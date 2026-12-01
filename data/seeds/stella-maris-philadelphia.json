@@ -1,0 +1,1426 @@
+{
+  "schema_version": 1,
+  "parish_slug": "stella-maris-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:47:11Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T09:03:15Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend (Sat 5 PM; Sun 8, 10:30 AM), Tue-Sat 8 AM Mass and Sat 4-4:45 PM confession agree in both issues and on the website. Open: placing the rectory-basement perpetual chapel (key fob) at the church, an unlabelled Monday 7:30 Adoration line in the intentions, and the undated holy-day times for Dec 7-8.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+      "fetched_at": "2026-11-15T16:47:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "abf49a46be3366f0f9e97f299e486ed589132d78a0996d0734aaba43a4bfdfae",
+      "fetched_at": "2026-11-08T15:55:35Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+      "bulletins": [
+        "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+        "abf49a46be3366f0f9e97f299e486ed589132d78a0996d0734aaba43a4bfdfae"
+      ],
+      "cached": false,
+      "cost_usd": 0.005351,
+      "at": "2026-12-01T09:07:39.288293+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Saturday: 5:00pm (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Saturday: 5:00pm (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 2,
+          "said": "Saturday November 14 5:00 + All Poor Souls and Romolini Family"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 5:00pm (Vigil Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass box of both issues and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Sundays: 8:00am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Sundays: 8:00am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 2,
+          "said": "Sunday November 15 8:00 ... 10:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 8:00am and 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass box of both issues and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Sundays: 8:00am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Sundays: 8:00am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 2,
+          "said": "Sunday November 15 8:00 ... 10:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 8:00am and 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass box of both issues and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 2,
+          "said": "Tuesday November 17 8:00 ... Saturday November 21 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00am (Tuesday through Saturday)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass box of both issues and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 2,
+          "said": "Tuesday November 17 8:00 ... Saturday November 21 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00am (Tuesday through Saturday)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass box of both issues and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 2,
+          "said": "Tuesday November 17 8:00 ... Saturday November 21 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00am (Tuesday through Saturday)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass box of both issues and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 2,
+          "said": "Tuesday November 17 8:00 ... Saturday November 21 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00am (Tuesday through Saturday)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass box of both issues and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Daily Mass 8:00am (Tuesday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 2,
+          "said": "Tuesday November 17 8:00 ... Saturday November 21 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00am (Tuesday through Saturday)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass box of both issues and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Confession 4:00pm-4:45pm Saturday in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Confession 4:00pm-4:45pm Saturday in Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “4:00pm-4:45pm Saturday in Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both issues; the website gives 'Confessions : 4:00-4:45 PM Saturdays'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Miraculous Medal Novena Each Saturday following the 8am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Miraculous Medal Novena Each Saturday following the 8am Mass"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Perpetual Adoration Come adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel. You can purchase a Fob in the rectory office Monday thru Friday, 9am to 4pm for fifteen dollars."
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Perpetual Adoration Come adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel. You can purchase a Fob in the rectory office Monday thru Friday, 9am to 4pm for fifteen dollars."
+        }
+      ],
+      "rationale": "R46, R32: a perpetual chapel in the parish's own p1 box of both issues. No address is printed for the rectory; the masthead gives only the church's 2901 S. 10th St. and a 'Rectory Phone', and the parish has one church, so leaning per precedent ss-philip-and-james-exton s15 and our-lady-of-consolation-philadelphia s9 (chapel in the parish's own box, no other address, placed at the church). Access: a fob bought at the rectory is closest to 'arrangement' (open to whoever arranges it with the parish); it is not a door code. Hard because the rectory's address isn't printed and R46's access values don't name a key fob.",
+      "question": "Is the Little Flower Perpetual Adoration Chapel (rectory basement, key fob needed) at Stella Maris Church, and record it as a 24-hour chapel by arrangement?",
+      "options": [
+        {
+          "label": "24-hour chapel, by arrangement (key fob)",
+          "entry": {
+            "church_slug": "stella-maris-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Little Flower Perpetual Adoration Chapel, rectory basement; key fob from the rectory office",
+            "access": "arrangement",
+            "open_from": null,
+            "open_until": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "24-hour chapel, access not stated",
+          "entry": {
+            "church_slug": "stella-maris-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Little Flower Perpetual Adoration Chapel, rectory basement",
+            "access": "not_stated",
+            "open_from": null,
+            "open_until": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 2,
+          "said": "Monday November 16 7:30 + Eucharistic Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 2,
+          "said": "Monday November 9 7:30 + Eucharistic Adoration"
+        }
+      ],
+      "rationale": "R35 would make it weekly (same line on two consecutive Mondays), but R31/R30: neither issue says AM or PM, its end, or whether it is in the church or the perpetual chapel; the p1 box and website don't mention it. It sits in the morning-Mass slot of a day with no Mass, which suggests 7:30 AM, but a wrong time is worse than a missing one (POLICY) and the 24-hour chapel already offers Adoration at either hour. gpt-6-luna read it as a Monday 7:30 Mass (the line sits in the Mass intentions list); the p1 box and website give daily Mass only 'Tuesday through Saturday', and the line's text names Adoration, so that reading is offered but not leaned.",
+      "question": "Add the Monday 7:30 'Eucharistic Adoration' that both weeks' Mass intentions list (AM or PM not printed, no end or place)?",
+      "options": [
+        {
+          "label": "Mondays 7:30 AM Adoration",
+          "entry": {
+            "church_slug": "stella-maris-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Mondays 7:30 PM Adoration",
+          "entry": {
+            "church_slug": "stella-maris-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Mondays 7:30 AM Mass",
+          "entry": {
+            "church_slug": "stella-maris-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Holy Days: 5:00pm (Vigil) 8:00am and 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Holy Days: 5:00pm (Vigil) 8:00am and 7:00pm"
+        }
+      ],
+      "rationale": "POLICY, Dates: the line is the year-round box with no date or this-year notice, leaning per precedent st-isaac-jogues-wayne s27 (undated standing box left out); unlike our-lady-of-consolation-parkesburg s12, no dated notice ties it to Dec 8 this year. The website repeats the same undated line. The 8:00 AM falls on the weekly Tuesday Mass (POLICY rule 7). December issues will print it for update mode.",
+      "question": "Add this year's Immaculate Conception Masses from the standing Holy Days line (Mon Dec 7 5:00 PM vigil; Tue Dec 8 7:00 PM)?",
+      "options": [
+        {
+          "label": "Include Dec 7 5 PM and Dec 8 7 PM",
+          "entry": {
+            "church_slug": "stella-maris-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "holyday"
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a462282c",
+          "page": 1,
+          "said": "Holy Days: 5:00pm (Vigil) 8:00am and 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "abf49a46",
+          "page": 1,
+          "said": "Holy Days: 5:00pm (Vigil) 8:00am and 7:00pm"
+        }
+      ],
+      "rationale": "POLICY, Dates: the line is the year-round box with no date or this-year notice, leaning per precedent st-isaac-jogues-wayne s27 (undated standing box left out); unlike our-lady-of-consolation-parkesburg s12, no dated notice ties it to Dec 8 this year. The website repeats the same undated line. The 8:00 AM falls on the weekly Tuesday Mass (POLICY rule 7). December issues will print it for update mode.",
+      "question": "Add this year's Immaculate Conception Masses from the standing Holy Days line (Mon Dec 7 5:00 PM vigil; Tue Dec 8 7:00 PM)?",
+      "options": [
+        {
+          "label": "Include Dec 7 5 PM and Dec 8 7 PM",
+          "entry": {
+            "church_slug": "stella-maris-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "holyday"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e10ed0cf1561d35a0a7424e310b9e0f2",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:07:39.288293+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a462282c44620391a63fa5dcd85193b99c93d08d33706959cbd8f08e83049fbf",
+        "fetched_at": "2026-11-15T16:47:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "abf49a46be3366f0f9e97f299e486ed589132d78a0996d0734aaba43a4bfdfae",
+        "fetched_at": "2026-11-08T15:55:35Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005351,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday November 16\n7:30 + Eucharistic Adoration"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday November 9\n7:30 + Eucharistic Adoration"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00am (Tuesday through Saturday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 5:00pm (Vigil Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 5:00pm (Vigil Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 8:00am and 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 8:00am and 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 8:00am and 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 8:00am and 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "4:00pm-4:45pm Saturday in Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "4:00pm-4:45pm Saturday in Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Little Flower Perpetual Adoration Chapel, basement of the rectory; key fob required",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Little Flower Perpetual Adoration Chapel, basement of the rectory; key fob required",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Little Flower Perpetual Adoration Chapel, basement of the rectory; key fob required",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Little Flower Perpetual Adoration Chapel, basement of the rectory; key fob required",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Little Flower Perpetual Adoration Chapel, basement of the rectory; key fob required",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Little Flower Perpetual Adoration Chapel, basement of the rectory; key fob required",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "stella-maris-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Little Flower Perpetual Adoration Chapel, basement of the rectory; key fob required",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Perpetual Adoration\nCome adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9b66535ca2dffcc43c94aae22cbca192a648f719b0472b55255c726c4e28da77",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o1"
+        ],
+        "slots": [],
+        "opinion_said": "mass Mon 07:30 @stella-maris-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o11",
+          "o12",
+          "o13",
+          "o14",
+          "o15",
+          "o16",
+          "o17"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Mon,Tue,Wed,Thu,Fri,Sat,Sun 00:00-23:59 @stella-maris-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "a462282c",
+              "page": 1,
+              "said": "Perpetual Adoration Come adore our Eucharistic Lord in the Little Flower Perpetual Adoration Chapel. Chapel is located in the basement of the rectory. A Key Fob is necessary to gain entrance into the chapel."
+            }
+          ],
+          "why": "R46: a chapel open around the clock is one continuous 'adoration 24h' slot, never seven 00:00-23:59 weekly slots; s11 already asks to include it that way (leaning include, by arrangement).",
+          "at": "2026-12-01T09:08:09Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o1"
+        ],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "mass Mon 07:30 @stella-maris-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
