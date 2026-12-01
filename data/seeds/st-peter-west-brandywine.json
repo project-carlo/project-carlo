@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "parish_slug": "st-peter-west-brandywine",
-  "status": "blocked",
+  "status": "needs_review",
   "as_of": "2026-11-15T16:46:48Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-26T20:01:27Z",
   "reviewer": null,
   "approved_at": null,
-  "summary": "One church (St. Peter, West Brandywine). Weekend Masses Sat 8:30/5:00, Sun 7/9/11; weekday 8:30 Mon/Tue/Thu (no Wednesday Mass) and First Friday 9:30; Confession Tue 6:15-7 and Sat 3:30-4:30. Two bulletins and the website agree. Open: the perpetual Adoration chapel (asked only because of a checker crash; include), whether Friday 8:30 Mass also happens on first Fridays (C4), and a one-off youth Holy Hour on Nov 18.",
-  "blocked_reason": "R34: s13 (24-hour Perpetual Adoration Chapel) is settled include per the owner's answer, but this working copy's src/pdf_extract/seeding/checks.py:343 still compares a continuous entry's null date with as_of, so check/finalize crash. The #282 fix was said to be merged before this job; it is not present here. Once it is, clear the block (seed block --clear), finalize, and approve.",
+  "summary": "One church (St. Peter, West Brandywine). Weekend Masses Sat 8:30/5:00, Sun 7/9/11; weekday 8:30 Mon/Tue/Thu (no Wednesday Mass) and First Friday 9:30; Confession Tue 6:15-7 and Sat 3:30-4:30; a 24-hour perpetual Adoration chapel (settled per the owner's answer). Two bulletins and the website agree. Open: whether Friday 8:30 Mass also happens on first Fridays (C4), and a one-off youth Holy Hour on Nov 18.",
+  "blocked_reason": null,
   "bulletins": [
     {
       "content_hash": "2f66858484ade0d5d4b2530ac593405b4248ec6b8f9d99cb704149cccea25ce1",
