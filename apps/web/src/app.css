@@ -16,6 +16,10 @@
 @import "@fontsource/cardo/latin-ext-700.css";
 @import "@fontsource-variable/eb-garamond";
 @import "@fontsource-variable/eb-garamond/wght-italic.css";
+/* System serifs scaled to Cardo's and EB Garamond's size, listed after each
+ * in the font stacks below, so text doesn't shift when the web fonts swap in
+ * (src/lib/fontFallbacks.ts). */
+@import "./fontFallbacks.css";
 
 /* Dark mode is intentionally disabled. The `dark` variant is kept as a no-op
  * so existing `dark:*` utilities in shadcn primitives compile without error,
@@ -666,7 +670,7 @@
   transition: transform 200ms ease;
 }
 .church-map-cluster-count {
-  font-family: "Cardo", Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.9375rem;
   font-weight: 700;
   line-height: 1;
@@ -780,15 +784,17 @@
 
 @theme inline {
   --font-display:
-    "Cardo", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia,
-    serif;
+    "Cardo", "Cardo Fallback: Georgia", "Cardo Fallback: Noto Serif",
+    "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
   --font-heading:
-    "Cardo", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia,
-    serif;
+    "Cardo", "Cardo Fallback: Georgia", "Cardo Fallback: Noto Serif",
+    "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
   --font-serif:
-    "EB Garamond Variable", "EB Garamond", "Iowan Old Style", Georgia, serif;
+    "EB Garamond Variable", "EB Garamond", "EB Garamond Fallback: Georgia",
+    "EB Garamond Fallback: Noto Serif", "Iowan Old Style", Georgia, serif;
   --font-sans:
-    "EB Garamond Variable", "EB Garamond", "Iowan Old Style", Georgia, serif;
+    "EB Garamond Variable", "EB Garamond", "EB Garamond Fallback: Georgia",
+    "EB Garamond Fallback: Noto Serif", "Iowan Old Style", Georgia, serif;
   --color-paper: var(--paper);
   --color-paper-deep: var(--paper-deep);
   --color-paper-edge: var(--paper-edge);

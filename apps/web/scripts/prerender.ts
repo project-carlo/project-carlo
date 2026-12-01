@@ -222,6 +222,22 @@ function replaceShellTag(html: string, pattern: RegExp, replacement: string): st
   return html.replace(pattern, replacement);
 }
 
+const SHELL_STYLESHEET = /<link rel="stylesheet"[^>]*>/;
+
+/** The shell with the fonts preloaded, just ahead of its stylesheet. The same
+ *  tags as StaticPageHead's. */
+function withFontPreloads(shell: string, fontPaths: string[]): string {
+  const stylesheet = shell.match(SHELL_STYLESHEET)?.[0];
+  if (!stylesheet) {
+    throw new Error(`index.html no longer matches ${SHELL_STYLESHEET}; update prerender.ts`);
+  }
+  const preloads = fontPaths.map(
+    (path) =>
+      `<link rel="preload" as="font" type="font/woff2" crossorigin="anonymous" href="${path}">`,
+  );
+  return shell.replace(SHELL_STYLESHEET, () => [...preloads, stylesheet].join("\n    "));
+}
+
 /** The shell marked noindex, without the homepage's canonical or og:url. */
 function noindexShell(shell: string): string {
   const html = replaceShellTag(shell, SHELL_CANONICAL, '<meta name="robots" content="noindex" />');
@@ -239,10 +255,17 @@ function noindexShell(shell: string): string {
  * as is the analytics dashboard (admin/analytics.html), which Cloudflare
  * Access keeps to the site's owners anyway. 404.html is the shell too, so the router still renders the right "not
  * found" page (church, city or generic), and is noindex as well.
+ *
+ * The text pages (landing, about, 404) preload the fonts, as the prerendered
+ * pages do, so the text draws in them rather than swapping them in. The map
+ * pages (index.html, embed.html) don't: their first paint is "Loading map…"
+ * in a system serif (MapLoadingIndicator), and a preloaded font would compete
+ * with the map's code for the network.
  */
-function writeShellCopies(distDir: string, origin: string): void {
+function writeShellCopies(distDir: string, origin: string, fontPaths: string[]): void {
   const shell = readFileSync(resolve(distDir, "index.html"), "utf-8");
-  writeFileSync(resolve(distDir, "landing.html"), noindexShell(shell), "utf-8");
+  const textShell = withFontPreloads(shell, fontPaths);
+  writeFileSync(resolve(distDir, "landing.html"), noindexShell(textShell), "utf-8");
   // The map other sites frame (docs/embed.md): noindex, as it repeats the
   // homepage, and served at /embed without a redirect, as /landing is.
   writeFileSync(resolve(distDir, `${EMBED_PATH.slice(1)}.html`), noindexShell(shell), "utf-8");
@@ -250,11 +273,11 @@ function writeShellCopies(distDir: string, origin: string): void {
   writeFileSync(resolve(distDir, `${ANALYTICS_DASHBOARD_PATH.slice(1)}.html`), noindexShell(shell), "utf-8");
   if (isAboutPageEnabledAtBuild()) {
     const url = absoluteUrl(origin, "/about");
-    let html = replaceShellTag(shell, SHELL_CANONICAL, `<link rel="canonical" href="${url}" />`);
+    let html = replaceShellTag(textShell, SHELL_CANONICAL, `<link rel="canonical" href="${url}" />`);
     html = replaceShellTag(html, SHELL_OG_URL, `<meta property="og:url" content="${url}" />`);
     writeFileSync(resolve(distDir, "about.html"), html, "utf-8");
   }
-  writeFileSync(resolve(distDir, "404.html"), noindexShell(shell), "utf-8");
+  writeFileSync(resolve(distDir, "404.html"), noindexShell(textShell), "utf-8");
   console.log("Wrote 404.html and the SPA shell pages.");
 }
 
@@ -415,7 +438,7 @@ async function main() {
   }
   console.log(`Pre-rendered ${citySlugs.length} city pages.`);
 
-  writeShellCopies(DIST_DIR, origin);
+  writeShellCopies(DIST_DIR, origin, fontPaths);
 
   // The homepage is the app over the whole dataset, so it changes whenever
   // any prerendered page does.
