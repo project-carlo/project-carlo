@@ -1,0 +1,3087 @@
+{
+  "schema_version": 1,
+  "parish_slug": "catholic-community-of-hopewell-valley",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:51:43Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T23:09:13Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Three churches plus St. James Chapel; Mass, Confession and Adoration boxes are identical in all four issues (Nov 8-29). Dated: Dec 1 Advent Reconciliation, Dec 7-8 Immaculate Conception. Open: St. George Thursday Adoration time (website 1-3 PM vs bulletin), cancelling the Dec 8 chapel 9 AM Mass, and a website-only Dec 8 noon Mass at St. Alphonsus.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+      "fetched_at": "2026-11-29T17:51:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "117bf0f1f6b2cd80b23d5e85188a0ea6b3109cebe066307c9c779fb5a672ff44",
+      "fetched_at": "2026-11-24T00:08:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "58a2e5773dc364eb662dcb9e418be27195ea00642bc4f092fe1825e5e7311741",
+      "fetched_at": "2026-11-15T16:48:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6569e8d2220657f9f8617f3d433a91d61411e5563391ee8d02313d0f96ecf982",
+      "fetched_at": "2026-11-08T15:56:39Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+      "bulletins": [
+        "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+        "117bf0f1f6b2cd80b23d5e85188a0ea6b3109cebe066307c9c779fb5a672ff44",
+        "58a2e5773dc364eb662dcb9e418be27195ea00642bc4f092fe1825e5e7311741",
+        "6569e8d2220657f9f8617f3d433a91d61411e5563391ee8d02313d0f96ecf982"
+      ],
+      "cached": false,
+      "cost_usd": 0.005172,
+      "at": "2026-12-01T23:15:37.578110+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-alphonsus-hopewell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. Alphonsus Mass Times Saturday: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. Alphonsus Mass Times Saturday: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. Alphonsus Mass Times Saturday: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. Alphonsus Mass Times Saturday: 4:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday: 4:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Alphonsus Mass Times box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-alphonsus-hopewell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. Alphonsus Sunday: 8:00, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. Alphonsus Sunday: 8:00, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. Alphonsus Sunday: 8:00, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. Alphonsus Sunday: 8:00, 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 8:00, 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Alphonsus Mass Times box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-alphonsus-hopewell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. Alphonsus Sunday: 8:00, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. Alphonsus Sunday: 8:00, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. Alphonsus Sunday: 8:00, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. Alphonsus Sunday: 8:00, 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 8:00, 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Alphonsus Mass Times box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-alphonsus-hopewell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. Alphonsus Confession: Saturday 3:15-3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. Alphonsus Confession: Saturday 3:15-3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. Alphonsus Confession: Saturday 3:15-3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. Alphonsus Confession: Saturday 3:15-3:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Confession: Saturday 3:15-3:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Alphonsus box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. George Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. George Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. George Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. George Saturday: 5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday: 5:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. George Mass Times box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. George Sunday: 9:00, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. George Sunday: 9:00, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. George Sunday: 9:00, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. George Sunday: 9:00, 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 9:00, 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. George Mass Times box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. George Sunday: 9:00, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. George Sunday: 9:00, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. George Sunday: 9:00, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. George Sunday: 9:00, 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 9:00, 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. George Mass Times box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Weekday Mass: T, W, Th 12:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. George box of all four bulletins; the intentions list 12:15pm Tue-Thu.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Weekday Mass: T, W, Th 12:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. George box of all four bulletins; the intentions list 12:15pm Tue-Thu.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. George Weekday Mass: T, W, Th 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Weekday Mass: T, W, Th 12:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. George box of all four bulletins; the intentions list 12:15pm Tue-Thu.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": "17:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. George Confession: Saturday 4:30-5:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. George Confession: Saturday 4:30-5:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. George Confession: Saturday 4:30-5:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. George Confession: Saturday 4:30-5:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Confession: Saturday 4:30-5:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. George box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-pennington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. James Saturday: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. James Saturday: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. James Saturday: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. James Saturday: 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday: 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. James Mass Times box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-pennington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. James Sunday: 8:00, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. James Sunday: 8:00, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. James Sunday: 8:00, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. James Sunday: 8:00, 10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 8:00, 10:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. James Mass Times box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-pennington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. James Sunday: 8:00, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. James Sunday: 8:00, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. James Sunday: 8:00, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. James Sunday: 8:00, 10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 8:00, 10:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. James Mass Times box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-pennington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. James Confession: Saturday 4:00-4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. James Confession: Saturday 4:00-4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. James Confession: Saturday 4:00-4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. James Confession: Saturday 4:00-4:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Confession: Saturday 4:00-4:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. James box of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-chapel-pennington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. James Chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Weekday Mass: M, T, Th, F 9:00am Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the St. James box of all four bulletins; 'Chapel' is the listed St. James Chapel, 6 Eglantine Ave (p1 footer of each issue; website 'Saint James Chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-chapel-pennington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. James Chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Weekday Mass: M, T, Th, F 9:00am Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the St. James box of all four bulletins; 'Chapel' is the listed St. James Chapel, 6 Eglantine Ave (p1 footer of each issue; website 'Saint James Chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-chapel-pennington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. James Chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Weekday Mass: M, T, Th, F 9:00am Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the St. James box of all four bulletins; 'Chapel' is the listed St. James Chapel, 6 Eglantine Ave (p1 footer of each issue; website 'Saint James Chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-chapel-pennington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. James Chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "St. James Weekday Mass: M, T, Th, F 9:00am Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Weekday Mass: M, T, Th, F 9:00am Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the St. James box of all four bulletins; 'Chapel' is the listed St. James Chapel, 6 Eglantine Ave (p1 footer of each issue; website 'Saint James Chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-chapel-pennington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Eucharistic Service"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "Eucharistic Service: Wed. 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 4,
+          "said": "Eucharistic Service: Wed. 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 4,
+          "said": "Eucharistic Service: Wed. 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 4,
+          "said": "Eucharistic Service: Wed. 9:00am"
+        }
+      ],
+      "rationale": "POLICY, What to extract: a Eucharistic (Communion) Service is not a Mass; the intentions print 'Wednesday, 12/2 9:00am Eucharistic Prayer Service'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 3,
+          "said": "St. Alphonsus - Rosary is recited Fridays, 7:30pm; St. James - Rosary is recited after daily 9:00am Mass in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 3,
+          "said": "St. Alphonsus - Rosary is recited Fridays, 7:30pm; St. James - Rosary is recited after daily 9:00am Mass in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 3,
+          "said": "St. Alphonsus - Rosary is recited Fridays, 7:30pm; St. James - Rosary is recited after daily 9:00am Mass in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 3,
+          "said": "St. Alphonsus - Rosary is recited Fridays, 7:30pm; St. James - Rosary is recited after daily 9:00am Mass in the Chapel"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion, not Mass, Confession or Adoration (also St. George Rosary Thursday 12:45pm Chapel, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-alphonsus-hopewell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 10:30 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 3,
+          "said": "St. Alphonsus - First Sunday of the month, immediately following the 10:30am Mass - 3:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 3,
+          "said": "St. Alphonsus - First Sunday of the month, immediately following the 10:30am Mass - 3:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 3,
+          "said": "St. Alphonsus - First Sunday of the month, immediately following the 10:30am Mass - 3:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 3,
+          "said": "St. Alphonsus - First Sunday of the month, immediately following the 10:30am Mass - 3:30pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “St. Alphonsus - First Sunday of the month, immediately following the 10:30am Mass - 3:30pm.”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four issues; the newest week holds the first Sunday (Dec 6). No clock start, so after a Sunday Mass is an hour after it starts (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-chapel-pennington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. James Chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 3,
+          "said": "St. James (Chapel) - First Fridays of the month 9:30am-8pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 3,
+          "said": "St. James (Chapel) - First Fridays of the month 9:30am-8pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 3,
+          "said": "St. James (Chapel) - First Fridays of the month 9:30am-8pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 3,
+          "said": "St. James (Chapel) - First Fridays of the month 9:30am-8pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “St. James (Chapel) - First Fridays of the month 9:30am-8pm.”"
+        }
+      ],
+      "rationale": "R1: printed in all four issues; the newest week holds the first Friday (Dec 4). 'St. James (Chapel)' is the listed St. James Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-chapel-pennington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "third",
+          "fourth",
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. James Chapel; after the 9:00 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 3,
+          "said": "Other Fridays following the 9am Mass - 1pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 3,
+          "said": "Other Fridays following the 9am Mass - 1pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 3,
+          "said": "Other Fridays following the 9am Mass - 1pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 3,
+          "said": "Other Fridays following the 9am Mass - 1pm"
+        },
+        {
+          "source": "website",
+          "url": "https://thecatholiccommunityofhopewellvalley.org/eucharistic-adoration",
+          "said": "St. James: following the 9AM Mass until 1pm on Fridays"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Other Fridays following the 9am Mass - 1pm”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four issues; after a weekday 9:00 Mass starts 9:30. 'Other Fridays' are the weeks other than the first (POLICY, Weekly qualifiers).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 3,
+          "said": "St. George - Thursdays immediately following the 12:15pm Mass - 2:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 3,
+          "said": "St. George - Thursdays immediately following the 12:15pm Mass - 2:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "58a2e577",
+          "page": 3,
+          "said": "St. George - Thursdays immediately following the 12:15pm Mass - 2:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6569e8d2",
+          "page": 3,
+          "said": "St. George - Thursdays immediately following the 12:15pm Mass - 2:00pm."
+        },
+        {
+          "source": "website",
+          "url": "https://thecatholiccommunityofhopewellvalley.org/eucharistic-adoration",
+          "said": "St. George: Thursdays, 1pm - 3pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “St. George - Thursdays immediately following the 12:15pm Mass - 2:00pm.”"
+        }
+      ],
+      "rationale": "R6/R28: the parish's Adoration page conflicts with the bulletin. Leaning to the bulletin: all four issues (Nov 8-Nov 29) print it, and the site's page is undated; 12:45 is POLICY's 30 minutes after a weekday Mass (R10).",
+      "question": "St. George Thursday Adoration: 12:45-2:00 PM (bulletin) or 1:00-3:00 PM (website)?",
+      "options": [
+        {
+          "label": "12:45-2:00 PM",
+          "entry": {
+            "church_slug": "st-george-titusville",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:45",
+            "end_time": "14:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "after the 12:15 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "1:00-3:00 PM",
+          "entry": {
+            "church_slug": "st-george-titusville",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "13:00",
+            "end_time": "15:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 6,
+          "said": "Reconciliation Tuesday, December 1 St. George Church 9am-12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 7,
+          "said": "Tuesday, December 1 St. George Church 9am-12pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Tuesday, December 1\nSt. George Church\n9am-12pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Reconciliation after as_of, in both latest issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-alphonsus-hopewell",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "13:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 6,
+          "said": "St. Alphonsus Church 1-4pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 7,
+          "said": "St. Alphonsus Church 1-4pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Tuesday, December 1\nSt. Alphonsus Church\n1-4pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Reconciliation on Dec 1, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-pennington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "16:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 6,
+          "said": "St. James Church 4-7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117bf0f1",
+          "page": 7,
+          "said": "St. James Church 4-7pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Tuesday, December 1\nSt. James Church\n4-7pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Reconciliation on Dec 1, after as_of; 'St. James Church', not the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-alphonsus-hopewell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception (Vigil)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 6,
+          "said": "Holy Day of Obligation celebrated Monday, December 7th (Vigil) St. Alphonsus Church - 7pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Monday, December 7th (Vigil)\nSt. Alphonsus Church\n- 7pm”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: a holy-day Mass outside the weekly schedule is dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-pennington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 6,
+          "said": "Tuesday, December 8th St. James Church - 9am"
+        },
+        {
+          "source": "website",
+          "url": "https://thecatholiccommunityofhopewellvalley.org/",
+          "said": "Immaculate Conception December 8 : 9:00 AM ... St. James Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Tuesday, December 8th\nSt. James Church - 9am”"
+        }
+      ],
+      "rationale": "R1: the holy-day Mass is at St. James Church, not the chapel where the weekly Tuesday 9 AM is; dated (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 6,
+          "said": "Tuesday, December 8th St. George Church - 7pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Tuesday, December 8th\nSt. George Church - 7pm”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: holy-day Mass outside the weekly schedule. The 12:15pm St. George Mass that day is the weekly Tuesday slot (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 6,
+          "said": "Tuesday, December 8th St. James Church - 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 4,
+          "said": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+        }
+      ],
+      "rationale": "R17 records no cancellation the bulletin doesn't state, but this is the same hour moved from the chapel to the church; leaning per precedent st-catherine-of-siena-farmingdale s29.",
+      "question": "Cancel the Tuesday 9 AM St. James Chapel Mass on Dec 8, when the 9 AM holy-day Mass is printed at St. James Church?",
+      "options": [
+        {
+          "label": "Cancel the chapel Mass on Dec 8",
+          "entry": {
+            "church_slug": "st-james-chapel-pennington",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception Mass at St. James Church"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Keep it (no cancellation)",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://thecatholiccommunityofhopewellvalley.org/",
+          "said": "Immaculate Conception December 8 : ... 12:00 PM English St. Alphonsus Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 6,
+          "said": "Tuesday, December 8th St. James Church - 9am, St. George Church - 12:15pm, St. George Church - 7pm"
+        }
+      ],
+      "rationale": "R6/R28: the homepage's holy-day widget lists a noon Mass at St. Alphonsus that the newest bulletin's holy-day card (Nov 29) does not; the card gives the midday Mass at St. George 12:15 and the vigil at St. Alphonsus 7pm. Leaning to the newer, specific bulletin card.",
+      "question": "Add a 12:00 PM Immaculate Conception Mass at St. Alphonsus on Dec 8 (website only)?",
+      "options": [
+        {
+          "label": "Dec 8 12:00 PM",
+          "entry": {
+            "church_slug": "st-alphonsus-hopewell",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "07fff2c4",
+          "page": 7,
+          "said": "December 2, 2026 7pm-9pm St. Francis House of Prayer 84 Walnford Rd. Allentown ... evening of Adoration"
+        }
+      ],
+      "rationale": "R22: a diocesan event at a retreat house elsewhere, for young adults 18-39 with registration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "941cd8dbb79651c7465c9b825dac5527",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T23:15:37.578110+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "07fff2c4237fb71b9d7439d315b81b530c266a4cc2819c517e14829b7f73305b",
+        "fetched_at": "2026-11-29T17:51:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "117bf0f1f6b2cd80b23d5e85188a0ea6b3109cebe066307c9c779fb5a672ff44",
+        "fetched_at": "2026-11-24T00:08:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "58a2e5773dc364eb662dcb9e418be27195ea00642bc4f092fe1825e5e7311741",
+        "fetched_at": "2026-11-15T16:48:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "6569e8d2220657f9f8617f3d433a91d61411e5563391ee8d02313d0f96ecf982",
+        "fetched_at": "2026-11-08T15:56:39Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005172,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-alphonsus-hopewell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday: 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday: 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday: 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Saturday: 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-alphonsus-hopewell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-alphonsus-hopewell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday: 5:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday: 5:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday: 5:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Saturday: 5:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 9:00, 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday: 9:00, 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday: 9:00, 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Sunday: 9:00, 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 9:00, 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday: 9:00, 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday: 9:00, 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Sunday: 9:00, 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Weekday Mass: T, W, Th 12:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-james-pennington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday: 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday: 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday: 5:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Saturday: 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-james-pennington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-james-pennington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Sunday: 8:00, 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-james-chapel-pennington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-james-chapel-pennington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-james-chapel-pennington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-james-chapel-pennington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Weekday Mass: M, T, Th, F 9:00am Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-alphonsus-hopewell",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Confession: Saturday 3:15-3:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Confession: Saturday 3:15-3:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Confession: Saturday 3:15-3:45pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Confession: Saturday 3:15-3:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": "17:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Confession: Saturday 4:30-5:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Confession: Saturday 4:30-5:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Confession: Saturday 4:30-5:15pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Confession: Saturday 4:30-5:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-james-pennington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Confession: Saturday 4:00-4:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Confession: Saturday 4:00-4:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Confession: Saturday 4:00-4:45pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Confession: Saturday 4:00-4:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-alphonsus-hopewell",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 10:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "St. Alphonsus - First Sunday of the month, immediately following the 10:30am Mass - 3:30pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "St. Alphonsus - First Sunday of the month, immediately following the 10:30am Mass - 3:30pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "St. Alphonsus - First Sunday of the month, immediately following the 10:30am Mass - 3:30pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "St. Alphonsus - First Sunday of the month, immediately following the 10:30am Mass - 3:30pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:45",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 12:15 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "St. George - Thursdays immediately following the 12:15pm Mass - 2:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "St. George - Thursdays immediately following the 12:15pm Mass - 2:00pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "St. George - Thursdays immediately following the 12:15pm Mass - 2:00pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "St. George - Thursdays immediately following the 12:15pm Mass - 2:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-james-chapel-pennington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. James Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "St. James (Chapel) - First Fridays of the month 9:30am-8pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "St. James (Chapel) - First Fridays of the month 9:30am-8pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "St. James (Chapel) - First Fridays of the month 9:30am-8pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "St. James (Chapel) - First Fridays of the month 9:30am-8pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-james-chapel-pennington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "third",
+            "fourth",
+            "fifth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. James Chapel; after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Other Fridays following the 9am Mass - 1pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Other Fridays following the 9am Mass - 1pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Other Fridays following the 9am Mass - 1pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Other Fridays following the 9am Mass - 1pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-alphonsus-hopewell",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Monday, December 7th (Vigil)\nSt. Alphonsus Church\n- 7pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-james-pennington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Tuesday, December 8th\nSt. James Church - 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Tuesday, December 8th\nSt. George Church - 7pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-george-titusville",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "09:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Tuesday, December 1\nSt. George Church\n9am-12pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Tuesday, December 1\nSt. George Church\n9am-12pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-alphonsus-hopewell",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "13:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Tuesday, December 1\nSt. Alphonsus Church\n1-4pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Tuesday, December 1\nSt. Alphonsus Church\n1-4pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-james-pennington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "16:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Tuesday, December 1\nSt. James Church\n4-7pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Tuesday, December 1\nSt. James Church\n4-7pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c4604b72b823b8420929eb611049f3d7327bf080dadf2a9db79dc57aff8404cc",
+    "differences": []
+  }
+}
