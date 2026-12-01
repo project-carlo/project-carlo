@@ -1,0 +1,1425 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-bridget-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:44:44Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T08:12:51Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (St. Bridget, East Falls). Both November issues print the same box: Sat 4 PM, Sun 9 and 11 AM, weekdays 8 AM; confession Sat 3:00-3:45 and Sun 8:30-8:45 AM; Thursday Adoration 8:30-11:30 AM and 5-7 PM; plus a dated Thanksgiving 9 AM Mass. Open: the website's dated Immaculate Conception and Christmas Masses, which match the bulletin's undated holy-day line.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+      "fetched_at": "2026-11-15T16:44:44Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "673c9ae467f71647d3cd941ed9340e7ca1910fc7c976155a2d43c8c9b4949ce9",
+      "fetched_at": "2026-11-08T15:53:43Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+      "bulletins": [
+        "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+        "673c9ae467f71647d3cd941ed9340e7ca1910fc7c976155a2d43c8c9b4949ce9"
+      ],
+      "cached": false,
+      "cost_usd": 0.002564,
+      "at": "2026-12-01T08:18:08.821264+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass: 4:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read (Nov 15, Nov 8); intentions list Sat 4PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Sunday Masses: 9:00AM & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "Sunday Masses: 9:00AM & 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 9:00AM & 11:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues; both weeks' intentions list Sunday 9AM and 11AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Sunday Masses: 9:00AM & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "Sunday Masses: 9:00AM & 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 9:00AM & 11:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues; both weeks' intentions list Sunday 9AM and 11AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 2,
+          "said": "Monday Nov 16 - 8AM ... Friday Nov 20 - 8AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: 8:00AM M-F”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday's 8AM appears in both weeks' intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 2,
+          "said": "Monday Nov 16 - 8AM ... Friday Nov 20 - 8AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: 8:00AM M-F”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday's 8AM appears in both weeks' intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 2,
+          "said": "Monday Nov 16 - 8AM ... Friday Nov 20 - 8AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: 8:00AM M-F”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday's 8AM appears in both weeks' intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 2,
+          "said": "Monday Nov 16 - 8AM ... Friday Nov 20 - 8AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: 8:00AM M-F”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday's 8AM appears in both weeks' intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "Weekday Masses: 8:00AM M-F"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 2,
+          "said": "Monday Nov 16 - 8AM ... Friday Nov 20 - 8AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: 8:00AM M-F”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday's 8AM appears in both weeks' intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE Saturdays 3:00 PM to 3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE Saturdays 3:00 PM to 3:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays 3:00 PM to 3:45 PM”"
+        }
+      ],
+      "rationale": "R1: confession box and Sacraments box ('every Saturday 3:00-3:45 PM') of both issues; website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Sundays 8:30 AM to 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 1,
+          "said": "Sundays 8:30 AM to 8:45 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbridgeteastfalls.org/",
+          "said": "Sunday 8:30 AM upon request"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays 8:30 AM to 8:45 AM”"
+        }
+      ],
+      "rationale": "R1: printed with a clock time in the confession box of both issues; the Sacraments box adds 'also on Sundays before the 9:00 A.M. Mass'. The website's 'upon request' doesn't override the bulletin's printed window.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 6,
+          "said": "WEEKLY ADORATION ... Thursday from 8:30 AM to 11:30 AM and 5:00 PM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 2,
+          "said": "Thursday November 19 Adoration 8:30 - 11:30 AM; 5:00 - 7:00 PM; 6:45 PM Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 6,
+          "said": "Hours are Thursday from 8:30 AM to 11:30 AM and 5:00 PM to 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Hours are Thursday from 8:30 AM to 11:30 AM and 5:00 PM to 7:00 PM.”"
+        }
+      ],
+      "rationale": "R1: the Weekly Adoration notice and the calendar of both issues. The website's 'Monthly Eucharistic Adoration announced at Mass' is outdated against two current issues that call it weekly.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction at 6:45 PM"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 6,
+          "said": "Thursday from 8:30 AM to 11:30 AM and 5:00 PM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 2,
+          "said": "Adoration 8:30 - 11:30 AM; 5:00 - 7:00 PM; 6:45 PM Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "673c9ae4",
+          "page": 2,
+          "said": "Adoration 8:30 - 11:30 AM; 5:00 - 7:00 PM; 6:45 PM Benediction"
+        }
+      ],
+      "rationale": "R1: both issues' notice and calendar give 5:00-7:00 PM; Benediction at 6:45 is noted (POLICY, Benediction), and the stated end is kept.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 5,
+          "said": "Here at St. Bridget's, Mass is offered on Thanksgiving day at 9 o'clock in the morning"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Here at St. Bridget’s, Mass is offered on Thanksgiving day at 9 o’clock in the morning”"
+        }
+      ],
+      "rationale": "R1, R16, R17: the pastor's letter dates a 9 AM Thanksgiving Mass (Nov 26, after as_of). It does not say the weekly Thursday 8 AM is cancelled, so the weekly slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 7,
+          "said": "A Mass is said each month for the Members of the St. Bridget Memorial Fund"
+        }
+      ],
+      "rationale": "R24, R26: a memorial Mass for fund members with no date or time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stbridgeteastfalls.org/",
+          "said": "Upcoming Holy Days Immaculate Conception December 7 : 7:00 PM ... December 8 : 8:00 AM ... 12:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T08:15:35Z",
+            "current_because": "The homepage Upcoming Holy Days block lists only this Advent/Christmas season (Dec 7-25), read 2026-12-01; its weekend, weekday and Saturday confession times match both November 2026 issues.",
+            "bulletin": "6f0b831f",
+            "fits_because": "The bulletin's standing holy-day line gives exactly these times (vigil 7 PM; 8 AM and noon) but no date; the website dates them."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Holyday Vigil Mass: 7:00PM Holyday Masses: 8:00AM & 12:00 Noon"
+        }
+      ],
+      "rationale": "R6/POLICY Dates: the bulletin's holy-day line is undated, so alone it would be left out (st-isaac-jogues-wayne s27); the website's date-driven block dates it and matches it exactly. Leaning per precedent st-cecilia-philadelphia s24 and st-matthias-bala-cynwyd s17. The Dec 8 8:00 AM is the weekly Tuesday slot (POLICY rule 6), so not added. Hard because no year is printed and no bulletin dates it.",
+      "question": "Add the Immaculate Conception Masses from the website's Upcoming Holy Days (Mon Dec 7 7:00 PM vigil; Tue Dec 8 12:00 PM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-bridget-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "imm-conc"
+    },
+    {
+      "id": "s16",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stbridgeteastfalls.org/",
+          "said": "December 8 : 8:00 AM ... 12:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T08:15:35Z",
+            "current_because": "The homepage Upcoming Holy Days block lists only this Advent/Christmas season (Dec 7-25), read 2026-12-01; its weekend, weekday and Saturday confession times match both November 2026 issues.",
+            "bulletin": "6f0b831f",
+            "fits_because": "Matches the bulletin's standing holy-day line (8 AM and 12 Noon); Dec 8 is a Tuesday, whose 8 AM is already weekly."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0b831f",
+          "page": 1,
+          "said": "Holyday Masses: 8:00AM & 12:00 Noon"
+        }
+      ],
+      "rationale": "R6/POLICY Dates: same question as the Dec 7 vigil; leaning per precedent st-cecilia-philadelphia s24 and st-matthias-bala-cynwyd s17.",
+      "question": "Add the Immaculate Conception Masses from the website's Upcoming Holy Days (Mon Dec 7 7:00 PM vigil; Tue Dec 8 12:00 PM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-bridget-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "imm-conc"
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stbridgeteastfalls.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM ... 7:00 PM ... December 25 : 9:00 AM ... No 11 AM Mass on Christmas Day",
+          "schedule_check": {
+            "checked_at": "2026-12-01T08:15:35Z",
+            "current_because": "The homepage Upcoming Holy Days block lists only this Advent/Christmas season (Dec 7-25), read 2026-12-01; its weekend, weekday and Saturday confession times match both November 2026 issues.",
+            "bulletin": "6f0b831f",
+            "fits_because": "No read bulletin prints Christmas times; nothing read contradicts the block, and its Dec 7-8 entries match the bulletin's holy-day line."
+          }
+        }
+      ],
+      "rationale": "R6: website-only dated Masses; leaning per precedent st-cecilia-philadelphia s26 and st-margaret-narberth s28. The weekly Thu/Fri 8 AM slots are left alone (R17). Hard because no bulletin prints Christmas and the list has no year.",
+      "question": "Add the Christmas Masses from the website's Upcoming Holy Days (Dec 24 4:00 and 7:00 PM; Dec 25 9:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-bridget-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stbridgeteastfalls.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM ... 7:00 PM ... December 25 : 9:00 AM ... No 11 AM Mass on Christmas Day",
+          "schedule_check": {
+            "checked_at": "2026-12-01T08:15:35Z",
+            "current_because": "The homepage Upcoming Holy Days block lists only this Advent/Christmas season (Dec 7-25), read 2026-12-01; its weekend, weekday and Saturday confession times match both November 2026 issues.",
+            "bulletin": "6f0b831f",
+            "fits_because": "No read bulletin prints Christmas times; nothing read contradicts the block, and its Dec 7-8 entries match the bulletin's holy-day line."
+          }
+        }
+      ],
+      "rationale": "R6: website-only dated Masses; leaning per precedent st-cecilia-philadelphia s26 and st-margaret-narberth s28. The weekly Thu/Fri 8 AM slots are left alone (R17). Hard because no bulletin prints Christmas and the list has no year.",
+      "question": "Add the Christmas Masses from the website's Upcoming Holy Days (Dec 24 4:00 and 7:00 PM; Dec 25 9:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-bridget-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stbridgeteastfalls.org/",
+          "said": "December 25 : 9:00 AM ... No 11 AM Mass on Christmas Day",
+          "schedule_check": {
+            "checked_at": "2026-12-01T08:15:35Z",
+            "current_because": "The homepage Upcoming Holy Days block lists only this Advent/Christmas season (Dec 7-25), read 2026-12-01; its weekend, weekday and Saturday confession times match both November 2026 issues.",
+            "bulletin": "6f0b831f",
+            "fits_because": "Dec 25 is a Friday; the weekly Friday 8 AM is left alone (R17)."
+          }
+        }
+      ],
+      "rationale": "R6: same question as the Christmas Eve Masses; leaning per precedent st-cecilia-philadelphia s26 and st-margaret-narberth s28.",
+      "question": "Add the Christmas Masses from the website's Upcoming Holy Days (Dec 24 4:00 and 7:00 PM; Dec 25 9:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-bridget-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "45dcd9bfbdf516724edd113d1db2d9c3",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T08:18:08.821264+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6f0b831f36ad85eafb394d6f78ab0f1cd3674a900b5b861dbbd9c8d6a16337d3",
+        "fetched_at": "2026-11-15T16:44:44Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "673c9ae467f71647d3cd941ed9340e7ca1910fc7c976155a2d43c8c9b4949ce9",
+        "fetched_at": "2026-11-08T15:53:43Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002564,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 9:00AM & 11:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 9:00AM & 11:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 9:00AM & 11:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 9:00AM & 11:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: 8:00AM M-F"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 3:00 PM to 3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays 3:00 PM to 3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays 8:30 AM to 8:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays 8:30 AM to 8:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "11:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Hours are Thursday from 8:30 AM to 11:30 AM and 5:00 PM to 7:00 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Hours are Thursday from 8:30 AM to 11:30 AM and 5:00 PM to 7:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Hours are Thursday from 8:30 AM to 11:30 AM and 5:00 PM to 7:00 PM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Adoration 8:30 - 11:30 AM; 5:00 - 7:00 PM; 6:45 PM Benediction"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Hours are Thursday from 8:30 AM to 11:30 AM and 5:00 PM to 7:00 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Adoration 8:30 - 11:30 AM; 5:00 - 7:00 PM; 6:45 PM Benediction"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-bridget-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Here at St. Bridget’s, Mass is offered on Thanksgiving day at 9 o’clock in the morning"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "435bd1ae1d24eb4c15e43ea83f8769270d42f88bee1007c440a1e9c67b42bbe7",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "adoration Thu 17:00-18:45 @st-bridget-philadelphia",
+        "seed_said": "adoration Thu 17:00-19:00 @st-bridget-philadelphia",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6f0b831f",
+              "page": 6,
+              "said": "Hours are Thursday from 8:30 AM to 11:30 AM and 5:00 PM to 7:00 PM."
+            }
+          ],
+          "why": "R1, POLICY Times: every source (p6 notice and p2 calendar of both issues) prints the clock end 7:00 PM; Benediction at 6:45 falls inside that period and is kept as the note, not as a new end. Unlike st-thomas-the-apostle-glen-mills s13, no source prints a 6:45 end.",
+          "at": "2026-12-01T08:18:41Z"
+        }
+      }
+    ]
+  }
+}
