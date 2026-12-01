@@ -1,0 +1,2443 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mark-sea-girt",
+  "status": "ready",
+  "as_of": "2026-11-29T17:52:45Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T13:46:54Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The p1 schedule block is identical in all four issues (Nov 8 to Nov 29): Sat 4:30 PM, Sun 8/10/12 and 5 PM Spanish; weekdays 7:30 and 11 AM, Sat 7:30 AM; Confession Sat 3:30-4:15 and Thursdays after both Masses; Friday Adoration after the 7:30 Mass to Benediction at 10:45; first-Friday Spanish Adoration 7 PM. Dated: Christmas Eve 4 PM Mass. The Dec 8 holy day Masses (7:30, 11:00) are the regular Tuesday Masses; no Monday vigil. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+      "fetched_at": "2026-11-29T17:52:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c0ef7f2d019f622724eb4c43838fdfa0c51f708c7a25d9bb4700a2a08f53701f",
+      "fetched_at": "2026-11-24T00:09:30Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "87edce5119857d97b219176e1fbac5cf82f8195608403754e4f773a14ea40aed",
+      "fetched_at": "2026-11-15T16:49:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c30951eaa626aa65c33a2ba5d4eceaaf6bc622ecbd71c1862b99fb566e5a9244",
+      "fetched_at": "2026-11-08T15:58:13Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+      "bulletins": [
+        "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+        "c0ef7f2d019f622724eb4c43838fdfa0c51f708c7a25d9bb4700a2a08f53701f",
+        "87edce5119857d97b219176e1fbac5cf82f8195608403754e4f773a14ea40aed",
+        "c30951eaa626aa65c33a2ba5d4eceaaf6bc622ecbd71c1862b99fb566e5a9244"
+      ],
+      "cached": false,
+      "cost_usd": 0.007536,
+      "at": "2026-12-01T13:50:38.285688+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Weekend Masses Saturday 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Weekend Masses Saturday 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Weekend Masses Saturday 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Weekend Masses Saturday 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Saturday, December 5th ... 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Sunday, December 6th 8:00 am ... 10:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8 AM, 10 AM, and 12 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Sunday, December 6th 8:00 am ... 10:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8 AM, 10 AM, and 12 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Sunday, December 6th 8:00 am ... 10:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8 AM, 10 AM, and 12 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon 5PM in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon 5PM in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon 5PM in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Sunday 8 AM, 10 AM, and 12 Noon 5PM in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Sunday, December 6th ... 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5PM in Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Daily Masses ... Monday-Friday at 7:30 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Monday, November 30th 7:30 am ... 11:00 am (and each weekday through Friday, December 4th)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday at 7:30 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues; the newest intentions list both Masses every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Saturday 7:30 AM Only (No 11 AM Mass on Saturdays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Saturday 7:30 AM Only (No 11 AM Mass on Saturdays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Saturday 7:30 AM Only (No 11 AM Mass on Saturdays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Saturday 7:30 AM Only (No 11 AM Mass on Saturdays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 3,
+          "said": "Saturday, December 5th 7:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 7:30 AM Only (No 11 AM Mass on Saturdays)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays 3:30 PM to 4:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays 3:30 PM to 4:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays 3:30 PM to 4:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays 3:30 PM to 4:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays 3:30 PM to 4:15 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule block of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Thursdays after the 7:30 AM and 11 AM Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Thursdays after the 7:30 AM and 11 AM Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Thursdays after the 7:30 AM and 11 AM Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Thursdays after the 7:30 AM and 11 AM Masses"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursdays after the 7:30 AM and 11 AM Masses”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four issues; after a weekday Mass is 30 minutes after it starts, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 11:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Thursdays after the 7:30 AM and 11 AM Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Thursdays after the 7:30 AM and 11 AM Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Thursdays after the 7:30 AM and 11 AM Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Thursdays after the 7:30 AM and 11 AM Masses"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursdays after the 7:30 AM and 11 AM Masses”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four issues; after a weekday Mass is 30 minutes after it starts, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "10:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:30 AM Mass; Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "Eucharistic Adoration on Fridays after 7:30 AM Mass. Benediction at 10:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "Eucharistic Adoration on Fridays after 7:30 AM Mass. Benediction at 10:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "Eucharistic Adoration on Fridays after 7:30 AM Mass. Benediction at 10:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "Eucharistic Adoration on Fridays after 7:30 AM Mass. Benediction at 10:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Eucharistic Adoration on Fridays after 7:30 AM Mass. Benediction at 10:45 AM”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four issues; starts 30 minutes after the 7:30 weekday Mass (POLICY, Times) and closes with Benediction at 10:45 AM, before the 11 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 1,
+          "said": "1st Fridays Spanish Adoration beginning at 7 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 1,
+          "said": "1st Fridays Spanish Adoration beginning at 7 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "87edce51",
+          "page": 1,
+          "said": "1st Fridays Spanish Adoration beginning at 7 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c30951ea",
+          "page": 1,
+          "said": "1st Fridays Spanish Adoration beginning at 7 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st Fridays Spanish Adoration beginning at 7 PM.”"
+        }
+      ],
+      "rationale": "R1: printed in the standing schedule block of all four issues; POLICY weeks-of-month rule; no end time given. The newest week holds a first Friday (Dec 4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; Nativity Play"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 9,
+          "said": "Thursday, December 24th 4:00 p.m. Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 10,
+          "said": "THURSDAY, DECEMBER 24th 4:00 P.M. MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0ef7f2d",
+          "page": 9,
+          "said": "Thursday, December 24th 4:00 p.m. Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Thursday, December 24th 4:00 p.m. Mass.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Christmas Eve Mass after as_of, printed in the newest two issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe celebration, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 4,
+          "said": "Our Lady of Guadalupe Celebration ... Friday, December 11, 2026 Time: 6:00pm ... Procession, Rosary & Little Angels, Serenates, Dance presentations, Blessing of the Children, Refreshments, Our Lady of Guadalupe Play, Spanish Mass"
+        }
+      ],
+      "rationale": "R24, POLICY Final source checks: 6:00 PM is the start of the whole celebration; the Spanish Mass is listed last among its parts and has no time of its own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sea-girt",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At St. Denis, Manasquan"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb785382",
+          "page": 7,
+          "said": "FIRST FRIDAY MASS & ADORATION ... Join us after 7:30AM Mass to pray the rosary ... Adoration of the Blessed Sacrament @ noon at St. Denis."
+        }
+      ],
+      "rationale": "R22: St. Denis Church, Manasquan is another parish's church (st-denis-manasquan); the rosary after the 7:30 Mass is a devotion (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "92689516c83c76e8c7a90c7899aacfc2",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T13:50:38.285688+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "cb78538272723410a7865df0a4107d1bd3cea3c03f8310cbb93fcf5209184263",
+        "fetched_at": "2026-11-29T17:52:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c0ef7f2d019f622724eb4c43838fdfa0c51f708c7a25d9bb4700a2a08f53701f",
+        "fetched_at": "2026-11-24T00:09:30Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "87edce5119857d97b219176e1fbac5cf82f8195608403754e4f773a14ea40aed",
+        "fetched_at": "2026-11-15T16:49:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "c30951eaa626aa65c33a2ba5d4eceaaf6bc622ecbd71c1862b99fb566e5a9244",
+        "fetched_at": "2026-11-08T15:58:13Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007536,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Friday at 7:30 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 7:30 AM Only (No 11 AM Mass on Saturdays)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 7:30 AM Only (No 11 AM Mass on Saturdays)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 7:30 AM Only (No 11 AM Mass on Saturdays)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 7:30 AM Only (No 11 AM Mass on Saturdays)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4:30 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 4:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 8 AM, 10 AM, and 12 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5PM in Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5PM in Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5PM in Spanish"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "5PM in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 3:30 PM to 4:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays 3:30 PM to 4:15 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays 3:30 PM to 4:15 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturdays 3:30 PM to 4:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 7:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursdays after the 7:30 AM and 11 AM Masses"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursdays after the 7:30 AM and 11 AM Masses"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursdays after the 7:30 AM and 11 AM Masses"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Thursdays after the 7:30 AM and 11 AM Masses"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 11 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursdays after the 7:30 AM and 11 AM Masses"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursdays after the 7:30 AM and 11 AM Masses"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursdays after the 7:30 AM and 11 AM Masses"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Thursdays after the 7:30 AM and 11 AM Masses"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "10:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 7:30 AM Mass; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration on Fridays after 7:30 AM Mass. Benediction at 10:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration on Fridays after 7:30 AM Mass. Benediction at 10:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Eucharistic Adoration on Fridays after 7:30 AM Mass. Benediction at 10:45 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Eucharistic Adoration on Fridays after 7:30 AM Mass. Benediction at 10:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st Fridays Spanish Adoration beginning at 7 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1st Fridays Spanish Adoration beginning at 7 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1st Fridays Spanish Adoration beginning at 7 PM."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "1st Fridays Spanish Adoration beginning at 7 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-mark-sea-girt",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Nativity play",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Thursday, December 24th 4:00 p.m. Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "1c30b7e25fdc641238b0d709db2f1a997527feae0c6ad4f076b5916bde0dfb3c",
+    "differences": []
+  }
+}
