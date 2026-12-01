@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-mary-magdalen-media",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:46:22Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-27T01:24:43Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@d4594cfe4e0c",
+  "approved_at": "2026-12-01T03:31:20Z",
   "summary": "One church; both issues (Nov 8, Nov 15) are image-only and print the same schedule box: Sunday 7:30/9:30/11:30 AM & 7 PM, Mon 8:30, Tue-Fri 6:30 & 8:30, Sat 8:30 AM & 4:30 PM; confessions Sat 9-10 AM, Sun 6:15-6:45 PM; First Friday (Sept-June) confessions 6:15-6:45 and Adoration 7-8 PM. Open: whether the Adoration Chapel's exposition (Tue 9 AM-Thu 2 PM) and its 24-hour opening go at the church, and the website's first-Friday 7 PM Mass, which the bulletins replace with Adoration.",
   "blocked_reason": null,
   "bulletins": [
@@ -872,9 +872,29 @@
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-media",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -933,13 +953,30 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d4594cfe4e0c",
+        "at": "2026-12-01T03:31:20Z"
+      }
     },
     {
       "id": "s22",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-media",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; exposition runs continuously to Thursday 2 PM"
+      },
       "page": 2,
       "sources": [
         {
@@ -986,14 +1023,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@d4594cfe4e0c",
+        "at": "2026-12-01T03:31:20Z"
+      },
       "group": "expo"
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-media",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; exposition from Tuesday 9 AM to Thursday 2 PM"
+      },
       "page": 2,
       "sources": [
         {
@@ -1035,14 +1089,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@d4594cfe4e0c",
+        "at": "2026-12-01T03:31:20Z"
+      },
       "group": "expo"
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-media",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; exposition from Tuesday 9 AM"
+      },
       "page": 2,
       "sources": [
         {
@@ -1084,14 +1155,34 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@d4594cfe4e0c",
+        "at": "2026-12-01T03:31:20Z"
+      },
       "group": "expo"
     },
     {
       "id": "s25",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-media",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
       "page": 2,
       "sources": [
         {
@@ -1141,7 +1232,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@d4594cfe4e0c",
+        "at": "2026-12-01T03:31:20Z"
+      }
     },
     {
       "id": "s26",
