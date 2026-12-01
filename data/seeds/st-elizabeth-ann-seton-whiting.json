@@ -1,0 +1,1430 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-elizabeth-ann-seton-whiting",
+  "status": "ready",
+  "as_of": "2026-11-15T16:49:21Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T14:20:31Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church; daily Masses in All Saints Chapel at the church. Weekend, weekday, first-Saturday Mass and Saturday Confession times are identical in both bulletins (Nov 8 and Nov 15) and on the website. Adoration in the chapel has no stated hours and is left out; no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+      "fetched_at": "2026-11-15T16:49:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f09846fb4d024dfd63c2695d30dda91b5a1c9d2a1158e093b3faa8a692937889",
+      "fetched_at": "2026-11-08T22:02:02Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+      "bulletins": [
+        "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+        "f09846fb4d024dfd63c2695d30dda91b5a1c9d2a1158e093b3faa8a692937889"
+      ],
+      "cached": false,
+      "cost_usd": 0.004806,
+      "at": "2026-12-01T14:23:33.608619+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "MASSES Saturday ---- 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "MASSES Saturday ---- 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday ----------------------------4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; the website's Mass schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday ------ 8:00, 10:00 am & 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; the website's Mass schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday ------ 8:00, 10:00 am & 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; the website's Mass schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday ------ 8:00, 10:00 am & 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; the website's Mass schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "Daily Monday - Friday ---- 8:00 am & 12:00 pm ... Daily Masses in All Saints Chapel unless otherwise specified."
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The All Saints Chapel at Saint Elizabeth Ann Seton Church in Whiting, New Jersey was dedicated on May 2, 1998. The Chapel has daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both bulletins read; POLICY, Churches and chapels: the website places All Saints Chapel at the church, so the chapel is named in a note. The weekly Tuesday 12:00 pm Multi-Intention Mass 'Held in the Chapel' (p6) is this slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "First Saturday --------------------- 8:00 am Daily Masses in All Saints Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "First Saturday --------------------- 8:00 am Daily Masses in All Saints Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/",
+          "said": "Saturday: 8:00am ( First Saturdays of the month only)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Saturday --------------------- 8:00 am; Daily Masses in All Saints Chapel unless otherwise specified.”"
+        }
+      ],
+      "rationale": "R1: the Masses box of both bulletins prints 'First Saturday 8:00 am' as a standing weeks-of-the-month Mass (POLICY, Weekly or dated rule 2); the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-whiting",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4867e6b8",
+          "page": 2,
+          "said": "CONFESSIONS Saturday: 2:30 - 3:30 pm in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 2,
+          "said": "CONFESSIONS Saturday: 2:30 - 3:30 pm in Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 2:30 - 3:30 pm in Church”"
+        }
+      ],
+      "rationale": "R1: printed in both bulletins read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/about-us/chapel-columbarium",
+          "said": "The Chapel has daily Mass and Adoration of the Blessed Scarament. Many parishioners and visitors spend time every day before the exposed Blessed Sacrament. Each person who belongs to the Eucharistic Adoration Society spends an hour weekly at an appointed time"
+        }
+      ],
+      "rationale": "R26: the website describes Adoration in All Saints Chapel with no hours, and neither bulletin gives Adoration times or says it is open 24 hours, so there is no time to record (not R46).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://seaswhiting.org/",
+          "said": "Tuesdays during Lent from 2:00-3:00 pm"
+        }
+      ],
+      "rationale": "R5/R15: a Lenten Confession time on the website only; neither bulletin prints it and Lent is outside as_of, and no season can express Lent's moving dates, so it is left out for update mode to read from Lent bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f09846fb",
+          "page": 6,
+          "said": "Carmelites Meet after 8am Mass; Fatima Devotion after 8am Mass"
+        }
+      ],
+      "rationale": "R24: a Fatima devotion and a meeting are not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "bc371405112d22081bc75d7cea7e0ba3",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T14:23:33.608619+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "4867e6b8ab41cd0d72014499de6634d4d38e56f161b9f82efcc2cd133ab9c5e1",
+        "fetched_at": "2026-11-15T16:49:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f09846fb4d024dfd63c2695d30dda91b5a1c9d2a1158e093b3faa8a692937889",
+        "fetched_at": "2026-11-08T22:02:02Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004806,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday ----------------------------4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday ----------------------------4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday ------ 8:00, 10:00 am & 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday ---- 8:00 am & 12:00 pm; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "All Saints Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Saturday --------------------- 8:00 am; Daily Masses in All Saints Chapel unless otherwise specified."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Saturday --------------------- 8:00 am; Daily Masses in All Saints Chapel unless otherwise specified."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-whiting",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 2:30 - 3:30 pm in Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 2:30 - 3:30 pm in Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "32e8f68cff85d36c562e5c22966b8a8d4e65cb7ed35fe2a853cf01e88b17edc8",
+    "differences": []
+  }
+}
