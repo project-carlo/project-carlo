@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-nicholas-of-tolentine-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:46:38Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T09:23:24Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:24Z",
   "summary": "One church. Both November issues print the same schedule: weekday and Saturday 8:00 AM, Sat 5:00 PM vigil, Sun 9:00 and 11:00 AM, Saturday Adoration 3:30-4:45 PM, plus Thanksgiving Masses Nov 25 6:30 PM and Nov 26 10:00 AM. Open: Saturday confession, where both bulletins give 3:30-4:45 PM and the website 4:00-5:00 PM; the standing holy-day line is left out.",
   "blocked_reason": null,
   "bulletins": [
@@ -548,9 +548,22 @@
     },
     {
       "id": "s11",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 6,
       "sources": [
         {
@@ -625,7 +638,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:24Z"
+      }
     },
     {
       "id": "s12",

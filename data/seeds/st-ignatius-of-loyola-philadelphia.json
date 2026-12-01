@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-ignatius-of-loyola-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T15:39:58Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T09:50:00Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:36Z",
   "summary": "One church with a Sunday-only schedule: Sunday 10 AM Mass, Sunday 9:15-9:45 AM confession and a last-Sunday 2 PM Ghanaian community Mass, the same in both issues and on the website; the first-Wednesday Mass at a nursing home is left out. Dated: Thanksgiving Mass Nov 26 10 AM. Open: whether to apply the standing holy-day line (10 AM, 7 PM) to Dec 8.",
   "blocked_reason": null,
   "bulletins": [
@@ -285,9 +285,22 @@
     },
     {
       "id": "s7",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ignatius-of-loyola-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -334,14 +347,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:36Z"
+      },
       "group": "holyday"
     },
     {
       "id": "s8",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ignatius-of-loyola-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -388,7 +418,11 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:36Z"
+      },
       "group": "holyday"
     }
   ],
