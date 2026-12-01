@@ -1,0 +1,1801 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-aloysius-jackson",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:18Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T13:50:54Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend (Sat 5 PM; Sun 7, 8:30, 10:30) and weekday 8:30 AM Masses and Saturday 4 PM Confession agree in the p1 box of both issues read and in the intentions. Dated Immaculate Conception, Christmas and Advent confession times from p3 of the newest. Open: Dec 17 Adoration and Confession tied to a women's retreat, printed once with the wrong weekday.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+      "fetched_at": "2026-11-29T17:52:18Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a51f4dbe1e84f6322d3037ca466af17d8a35971c775f0899f0d399f4f78d5f79",
+      "fetched_at": "2026-11-24T00:09:05Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2f8c4d8817d31c688ef393f9e81201e4b4f8b3aa8a20331e61ac68ca86b8ca95",
+      "fetched_at": "2026-11-15T16:48:59Z",
+      "published_date": null,
+      "read": false
+    },
+    {
+      "content_hash": "825261f9885b3479c795fa7f4110d234ff3e966f60b80bd452d9a5e3ece907cb",
+      "fetched_at": "2026-11-08T15:57:12Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+      "bulletins": [
+        "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+        "a51f4dbe1e84f6322d3037ca466af17d8a35971c775f0899f0d399f4f78d5f79",
+        "2f8c4d8817d31c688ef393f9e81201e4b4f8b3aa8a20331e61ac68ca86b8ca95",
+        "825261f9885b3479c795fa7f4110d234ff3e966f60b80bd452d9a5e3ece907cb"
+      ],
+      "cached": false,
+      "cost_usd": 0.006733,
+      "at": "2026-12-01T13:54:17.499120+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 5,
+          "said": "Monday, November 30, 2026 8:30 a.m. ... Friday, December 4, 2026 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass - Monday through Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues read; the Mass intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 5,
+          "said": "Monday, November 30, 2026 8:30 a.m. ... Friday, December 4, 2026 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass - Monday through Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues read; the Mass intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 5,
+          "said": "Monday, November 30, 2026 8:30 a.m. ... Friday, December 4, 2026 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass - Monday through Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues read; the Mass intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 5,
+          "said": "Monday, November 30, 2026 8:30 a.m. ... Friday, December 4, 2026 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass - Monday through Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues read; the Mass intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Daily Mass - Monday through Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 5,
+          "said": "Monday, November 30, 2026 8:30 a.m. ... Friday, December 4, 2026 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass - Monday through Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues read; the Mass intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Saturday - 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Saturday - 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 5,
+          "said": "Saturday, December 5, 2026 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Sunday - 7:00am, 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Sunday - 7:00am, 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 5,
+          "said": "Sunday, December 6, 2026 7:00 a.m. / 8:30 a.m. / 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 7:00am, 8:30am and 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Sunday - 7:00am, 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Sunday - 7:00am, 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 5,
+          "said": "Sunday, December 6, 2026 7:00 a.m. / 8:30 a.m. / 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 7:00am, 8:30am and 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Sunday - 7:00am, 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Sunday - 7:00am, 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 5,
+          "said": "Sunday, December 6, 2026 7:00 a.m. / 8:30 a.m. / 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 7:00am, 8:30am and 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "Confession: Saturday at 4:00pm in the Church or by appointment by calling the parish office."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 1,
+          "said": "Confession: Saturday at 4:00pm in the Church or by appointment by calling the parish office."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Confession Times Saturday Evening at 4pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession: Saturday at 4:00pm in the Church or by appointment by calling the parish office.”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of both issues and in the p3 Confession Times box; no end time given, so none recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "or by appointment by calling the parish office."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 1,
+          "said": "The Church is open for daily prayer Monday through Friday from 8:00am to 4:00pm."
+        }
+      ],
+      "rationale": "POLICY, Churches and chapels / R38: a church open for prayer is not an Adoration schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Feast of the Immaculate Conception MASS SCHEDULE Monday, December 7th Vigil Mass - 6:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday, December 7th\nVigil Mass - 6:00pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Tuesday, December 8th 8:30am, 12:00pm and 4:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday, December 8th\n8:30am, 12:00pm and 4:00pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses; the 8:30am is the weekly Tuesday Mass and is not duplicated (POLICY, Weekly or dated rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Tuesday, December 8th 8:30am, 12:00pm and 4:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday, December 8th\n8:30am, 12:00pm and 4:00pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses; the 8:30am is the weekly Tuesday Mass and is not duplicated (POLICY, Weekly or dated rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Christmas Eve - December 24th 4:00pm and 6:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Christmas Eve - December 24th\n4:00pm and 6:00pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Christmas Eve - December 24th 4:00pm and 6:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Christmas Eve - December 24th\n4:00pm and 6:00pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Christmas Day 8:30am and 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Christmas Day\n8:30am and 11:00am”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass; the 8:30am falls on the weekly Friday 8:30 Mass and is not duplicated (POLICY, Weekly or dated rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-20",
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Confession Times ... Sunday, December 20 at 1:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday, December 20 at 1:00pm”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Advent confession time with no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Confession Times ... Monday, December 21 at 6:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday, December 21 at 6:30pm”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Advent confession time with no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 3,
+          "said": "Adoration Time Sunday, December 17th in the Church 8:00pm - 8:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 9,
+          "said": "Advent by Candlelight Retreat & Tea ... Thursday, December 17th at 6:30pm in Morello Hall ... Adoration and confession will be available in the Church from 8:00pm until 8:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 3,
+          "said": "Advent by Candlelight Retreat & Tea ... Thursday, December 17th at 6:30pm ... Adoration and confession will be available in the Church from 8:00pm until 8:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Sunday, December 17th\nin the Church\n8:00pm - 8:45pm”"
+        }
+      ],
+      "rationale": "R30/R28: p3 prints it as a public 'Adoration Time' in the church but with the weekday 'Sunday'; December 17, 2026 is a Thursday, and the women's retreat poster (p9 newest, p3 of a51f4dbe) gives Thursday, December 17th, 8:00-8:45 PM in the Church. Date and time agree in both, so leaning include on Dec 17; it follows a retreat with RSVP, but p3 lists the Adoration without restriction.",
+      "question": "Add Adoration on December 17, 8:00-8:45 PM in the church (printed as 'Sunday, December 17th'; Dec 17 is a Thursday)?",
+      "options": [
+        {
+          "label": "Dec 17 8:00-8:45 PM",
+          "entry": {
+            "church_slug": "st-aloysius-jackson",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-17",
+            "start_time": "20:00",
+            "end_time": "20:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a568e4b8",
+          "page": 9,
+          "said": "Adoration and confession will be available in the Church from 8:00pm until 8:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a51f4dbe",
+          "page": 3,
+          "said": "Adoration and confession will be available in the Church from 8:00pm until 8:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+          "page": 10,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p10 “Adoration and confession will be available in the Church from 8:00pm until 8:45pm”"
+        }
+      ],
+      "rationale": "R30: only the Walking with Purpose women's retreat poster (RSVP, space limited) prints it; the p3 Confession Times box omits it while its Adoration Time box lists the 8:00-8:45 PM hour. Leaning include as Confession during Adoration (POLICY, Times), in the church rather than the retreat hall.",
+      "question": "Add Confession on Thursday, December 17, 8:00-8:45 PM in the church (offered with the Advent retreat's Adoration)?",
+      "options": [
+        {
+          "label": "Dec 17 8:00-8:45 PM",
+          "entry": {
+            "church_slug": "st-aloysius-jackson",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-17",
+            "start_time": "20:00",
+            "end_time": "20:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Adoration"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "dc2e035cbf9608d0f6734bffeedfa741",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T13:54:17.499120+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a568e4b8cc5008bb5cd27905d4434dd41806ce700efe209b4c7f79bb1e6f00cb",
+        "fetched_at": "2026-11-29T17:52:18Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a51f4dbe1e84f6322d3037ca466af17d8a35971c775f0899f0d399f4f78d5f79",
+        "fetched_at": "2026-11-24T00:09:05Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "2f8c4d8817d31c688ef393f9e81201e4b4f8b3aa8a20331e61ac68ca86b8ca95",
+        "fetched_at": "2026-11-15T16:48:59Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "825261f9885b3479c795fa7f4110d234ff3e966f60b80bd452d9a5e3ece907cb",
+        "fetched_at": "2026-11-08T15:57:12Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006733,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass - Monday through Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - 5:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday - 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday - 7:00am, 8:30am and 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession: Saturday at 4:00pm in the Church or by appointment by calling the parish office."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession: Saturday at 4:00pm in the Church or by appointment by calling the parish office."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confession: Saturday at 4:00pm in the Church or by appointment by calling the parish office."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confession: Saturday at 4:00pm in the Church or by appointment by calling the parish office."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday, December 7th\nVigil Mass - 6:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8th\n8:30am, 12:00pm and 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8th\n8:30am, 12:00pm and 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Christmas Eve - December 24th\n4:00pm and 6:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Christmas Eve - December 24th\n4:00pm and 6:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Christmas Day\n8:30am and 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "20:00",
+          "end_time": "20:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Adoration and confession will be available in the Church from 8:00pm until 8:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Adoration and confession will be available in the Church from 8:00pm until 8:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-20",
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday, December 20 at 1:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday, December 21 at 6:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-aloysius-jackson",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "20:00",
+          "end_time": "20:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday, December 17th\nin the Church\n8:00pm - 8:45pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Adoration and confession will be available in the Church from 8:00pm until 8:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Adoration and confession will be available in the Church from 8:00pm until 8:45pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5ad97847b8051aaed563d9d14fbd3d6fd67faa03977927fe63840ea8ea7b36e4",
+    "differences": []
+  }
+}
