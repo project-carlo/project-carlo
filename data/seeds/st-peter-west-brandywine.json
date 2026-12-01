@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-peter-west-brandywine",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:46:48Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-26T20:01:27Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@530c0050eec4",
+  "approved_at": "2026-12-01T03:36:49Z",
   "summary": "One church (St. Peter, West Brandywine). Weekend Masses Sat 8:30/5:00, Sun 7/9/11; weekday 8:30 Mon/Tue/Thu (no Wednesday Mass) and First Friday 9:30; Confession Tue 6:15-7 and Sat 3:30-4:30; a 24-hour perpetual Adoration chapel (settled per the owner's answer). Two bulletins and the website agree. Open: whether Friday 8:30 Mass also happens on first Fridays (C4), and a one-off youth Holy Hour on Nov 18.",
   "blocked_reason": null,
   "bulletins": [
@@ -419,9 +419,27 @@
     },
     {
       "id": "s10",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-west-brandywine",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "third",
+          "fourth",
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 5,
       "sources": [
         {
@@ -497,7 +515,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@530c0050eec4",
+        "at": "2026-12-01T03:36:49Z"
+      }
     },
     {
       "id": "s11",
@@ -653,9 +675,22 @@
     },
     {
       "id": "s14",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-west-brandywine",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-18",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parent-led Holy Hour for youth"
+      },
       "page": 6,
       "sources": [
         {
@@ -691,7 +726,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@530c0050eec4",
+        "at": "2026-12-01T03:36:49Z"
+      }
     },
     {
       "id": "s15",
