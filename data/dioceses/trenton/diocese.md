@@ -239,6 +239,14 @@ Decisions that apply to more than one record, and who made them.
 - A language community styled a parish on the finder or GCatholic that worships in another parish's church, with its Masses in the host's bulletin (Korean Martyrs at St. Michael, Trenton), gets no church row of its own: link all its roster entries to the host's church row. (map batch `lawrenceville-korean-martyrs`, 2026-10-30)
 - A GCatholic entry is matched to a church by street address, not name: one with no live site, or under a merged-away parish's name, can be a merged parish's present church, an absorbed campus or its second church under the old name ("Divine Mercy" is Sacred Heart, Trenton's Holy Cross Church), and one carrying another parish's website can be its mission. Before excluding one, read the Mass schedule of every church the host's bulletin names, and match by phone, the old bulletin header and Discover Mass's name. (map batches `ewing-west-trenton-trenton-north`, `bay-head-lavallette-seaside`, `brick-lakewood` and `toms-river`, 2026-10-30)
 
+## Seeding precedents
+
+Seed questions `seed-review` settled that no rule covered: the situation, the choice and the parishes. Later reviews in this diocese follow them; only the owner turns one into a rule.
+
+- Add the 24/7 Adoration Pavilion at St. Gabriel's Church? The bulletin and website do not say where the pavilion stands. → Include, open 24 hours. The newest bulletin (a2a5b617 p3) prints 'come to our Adoration Pavillion! Come anytime day or night, 24 hours a day!!' in the same column as the St. Gabriel's Main Church intentions. The parish website's Adoration page says 'open 24/7 ... The Blessed Sacrament is exposed', and every page of the site gives only one address, 100 N Main St (the directions page too). The bulletin p2 lists the cemetery/mausoleum separately with its own contact, but there is no separate site for the pavilion. So it is most likely on the church grounds. What makes this hard: no source states its location, and POLICY leaves out a chapel whose location is unclear. Access not-stated per R46 (volunteers sign up, but nothing says access must be arranged). (st-gabriel-marlboro s25; 003-seed-review, 2026-12-01)
+- Add the Respect Life Holy Hour on First Fridays 9-10 PM? → First Fridays 9-10 PM. The bulletin (a2a5b617 p3, and the two earlier issues) prints 'Respect Life Holy Hour ... and on First Fridays Knights of Columbus/Respect Life'. The parish's own Adoration page gives 'First Fridays (9PM-10PM) Knights of Columbus/Respect Life - ALL ARE WELCOME', which fits the bulletin (R6 for the time). It is at the pavilion or the church, and both are at St. Gabriel's (see s25). Under R46/R37, a scheduled Holy Hour at a 24-hour chapel keeps its own slot. (st-gabriel-marlboro s26; 003-seed-review, 2026-12-01)
+
+
 ## Log
 
 Newest first: date, what was done, and the `pnpm diocese coverage` numbers after it.
