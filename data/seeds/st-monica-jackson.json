@@ -1,0 +1,2089 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-monica-jackson",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:53Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T14:26:47Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, Mon-Thu 9 AM, Saturday Confession and first-Wednesday Exposition agree in all four issues. Dated Advent/Christmas services from the newest issue's schedule image (p7), plus the Dec 23 cancellation. Open: whether 'Monday - Thursday 9:00 am (through December 17)' cancels the later unlisted weekday Masses (leaning no, R17).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+      "fetched_at": "2026-11-29T17:52:53Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e391968238552fe4dd16f16da5137388c569a222a4bf796e30f448f42af72dbd",
+      "fetched_at": "2026-11-24T00:09:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8ebc4f7078be3448117d7e94349ffd9ee91830e42b2c110a0ea74b3ecc5d0600",
+      "fetched_at": "2026-11-15T16:50:01Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f1fe131bbb47f25715e1dc3ef386e1400241a50f67b37ca41ad0752f1aafae08",
+      "fetched_at": "2026-11-08T15:58:33Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+      "bulletins": [
+        "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+        "e391968238552fe4dd16f16da5137388c569a222a4bf796e30f448f42af72dbd",
+        "8ebc4f7078be3448117d7e94349ffd9ee91830e42b2c110a0ea74b3ecc5d0600",
+        "f1fe131bbb47f25715e1dc3ef386e1400241a50f67b37ca41ad0752f1aafae08"
+      ],
+      "cached": false,
+      "cost_usd": 0.009672,
+      "at": "2026-12-01T14:29:56.847890+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ebc4f70",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1fe131b",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. to Thurs. 9 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box (p1, p4) and daily in the calendar of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ebc4f70",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1fe131b",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. to Thurs. 9 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box (p1, p4) and daily in the calendar of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ebc4f70",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1fe131b",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. to Thurs. 9 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box (p1, p4) and daily in the calendar of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ebc4f70",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1fe131b",
+          "page": 4,
+          "said": "Monday - Thursday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. to Thurs. 9 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box (p1, p4) and daily in the calendar of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 4,
+          "said": "Saturday 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 4,
+          "said": "Saturday 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ebc4f70",
+          "page": 4,
+          "said": "Saturday 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1fe131b",
+          "page": 4,
+          "said": "Saturday 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 4,
+          "said": "Sunday 9:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 4,
+          "said": "Sunday 9:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ebc4f70",
+          "page": 4,
+          "said": "Sunday 9:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1fe131b",
+          "page": 4,
+          "said": "Sunday 9:00 & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 9 am & 11 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 4,
+          "said": "Sunday 9:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 4,
+          "said": "Sunday 9:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ebc4f70",
+          "page": 4,
+          "said": "Sunday 9:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1fe131b",
+          "page": 4,
+          "said": "Sunday 9:00 & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 9 am & 11 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 4,
+          "said": "Reconciliation: Saturday 3:15 - 3:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 4,
+          "said": "Reconciliation: Saturday 3:15 - 3:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ebc4f70",
+          "page": 4,
+          "said": "Reconciliation: Saturday 3:15 - 3:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1fe131b",
+          "page": 4,
+          "said": "Reconciliation: Saturday 3:15 - 3:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays 3:15 pm to 3:45 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 4,
+          "said": "Exposition of the Holy Sacrament & Benediction 1st Wednesday of each month 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 3,
+          "said": "Wednesday, December 2 9:30 am Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 4,
+          "said": "Exposition of the Holy Sacrament & Benediction 1st Wednesday of each month 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ebc4f70",
+          "page": 4,
+          "said": "Exposition of the Holy Sacrament & Benediction 1st Wednesday of each month 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1fe131b",
+          "page": 4,
+          "said": "Exposition of the Holy Sacrament & Benediction 1st Wednesday of each month 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Exposition of the Holy Sacrament & Benediction 1st Wednesday of each month 9:30 am”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: a named first-Wednesday service in all four issues; Benediction is Adoration with that note; no end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Prayer Service"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 3,
+          "said": "Thursday, December 3 7:00 pm Advent Adoration Prayer Service"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 5,
+          "said": "Advent Prayer Service with Adoration of the Blessed Sacrament Thursday, 3 December 2026 7:00 PM St. Monica Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3919682",
+          "page": 3,
+          "said": "Thursday, December 3 7:00 pm Advent Adoration Prayer Service"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Advent Prayer Service with Adoration of the Blessed Sacrament Date: Thursday, 3 December 2026 Time: 7:00 PM Location: St. Monica Church, Jackson, NJ”"
+        }
+      ],
+      "rationale": "R1, R16: a one-off dated Adoration service at St. Monica on or after as_of; no end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Tuesday, December 8 Immaculate Conception (Holy Day) 9:00 am & 7:00 pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 3,
+          "said": "Tuesday, December 8 - Immaculate Conception 7:00 pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Tuesday, December 8 Immaculate Conception (Holy Day) 9:00 am & 7:00 pm Mass”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a holy-day Mass outside the weekly schedule; the 9:00 am is the weekly Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Parish Penance Service"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Advent Parish Penance Service Wednesday, December 9 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 3,
+          "said": "Wednesday, December 9 7:00 pm Advent Parish Penance Service"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Advent Parish Penance Service Wednesday, December 9 7:00 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY What to extract: Confession includes Penance; a dated parish penance service, no end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-18",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Simbang Gabi - Christmas Novena Rosary & Masses Friday, December 18 Rosary 6:30 pm Mass 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Simbang Gabi – Christmas Novena Rosary & Masses Friday, December 18 Rosary 6:30 pm Mass 7:00 pm”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass outside the weekly schedule (no Friday Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Friday, December 18 Rosary 6:30 pm"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Wednesday, December 23 - No 9:00 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Wednesday, December 23 - No 9:00 am Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the bulletin cancels one date of the weekly Wednesday 9:00 Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Christmas Eve - Thursday, December 24 (Holy Day) 4:00 & 10:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Christmas Eve - Thursday, December 24 (Holy Day) 4:00 & 10:00 pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Christmas Eve - Thursday, December 24 (Holy Day) 4:00 & 10:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Christmas Eve - Thursday, December 24 (Holy Day) 4:00 & 10:00 pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Christmas Day - Friday, December 25 (Holy Day) 9:00 am & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Christmas Day - Friday, December 25 (Holy Day) 9:00 & 11:00 am”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses on a Friday, outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Christmas Day - Friday, December 25 (Holy Day) 9:00 am & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Christmas Day - Friday, December 25 (Holy Day) 9:00 & 11:00 am”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses on a Friday, outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Solemnity of Mary - Friday, January 1 (Holy Day) Mass 9:00 am & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Solemnity of Mary - Friday, January 1 (Holy Day) Mass 9:00 am & 11:00 am”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses on a Friday, outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-jackson",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Solemnity of Mary - Friday, January 1 (Holy Day) Mass 9:00 am & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Solemnity of Mary - Friday, January 1 (Holy Day) Mass 9:00 am & 11:00 am”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses on a Friday, outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Daily Masses: Monday - Thursday 9:00 am (through December 17)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Wednesday, December 23 - No 9:00 am Mass"
+        }
+      ],
+      "rationale": "R17/R30: the bulletin does not cancel these dates by name. That it cancels only December 23 by name suggests the other weekday Masses go on (Dec 31 9:00 am is printed); the leaning follows R17. But 'through December 17' may mean weekday Masses stop then. Dates: Dec 21, 22, 24 (Christmas Eve lists only 4:00 and 10:00 pm), 28, 29, 30.",
+      "question": "The Advent schedule gives weekday Masses 'Monday - Thursday 9:00 am (through December 17)'. Cancel the 9:00 AM weekday Mass on the later Mon-Thu dates it does not list?",
+      "options": [
+        {
+          "label": "No; keep the weekly Mass on these dates",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes; cancel these dates",
+          "entry": {
+            "church_slug": "st-monica-jackson",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-21",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null,
+      "group": "through-dec-17"
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Daily Masses: Monday - Thursday 9:00 am (through December 17)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Wednesday, December 23 - No 9:00 am Mass"
+        }
+      ],
+      "rationale": "R17/R30: the bulletin does not cancel these dates by name. That it cancels only December 23 by name suggests the other weekday Masses go on (Dec 31 9:00 am is printed); the leaning follows R17. But 'through December 17' may mean weekday Masses stop then. Dates: Dec 21, 22, 24 (Christmas Eve lists only 4:00 and 10:00 pm), 28, 29, 30.",
+      "question": "The Advent schedule gives weekday Masses 'Monday - Thursday 9:00 am (through December 17)'. Cancel the 9:00 AM weekday Mass on the later Mon-Thu dates it does not list?",
+      "options": [
+        {
+          "label": "No; keep the weekly Mass on these dates",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes; cancel these dates",
+          "entry": {
+            "church_slug": "st-monica-jackson",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-22",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null,
+      "group": "through-dec-17"
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Daily Masses: Monday - Thursday 9:00 am (through December 17)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Wednesday, December 23 - No 9:00 am Mass"
+        }
+      ],
+      "rationale": "R17/R30: the bulletin does not cancel these dates by name. That it cancels only December 23 by name suggests the other weekday Masses go on (Dec 31 9:00 am is printed); the leaning follows R17. But 'through December 17' may mean weekday Masses stop then. Dates: Dec 21, 22, 24 (Christmas Eve lists only 4:00 and 10:00 pm), 28, 29, 30.",
+      "question": "The Advent schedule gives weekday Masses 'Monday - Thursday 9:00 am (through December 17)'. Cancel the 9:00 AM weekday Mass on the later Mon-Thu dates it does not list?",
+      "options": [
+        {
+          "label": "No; keep the weekly Mass on these dates",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes; cancel these dates",
+          "entry": {
+            "church_slug": "st-monica-jackson",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null,
+      "group": "through-dec-17"
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Daily Masses: Monday - Thursday 9:00 am (through December 17)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Wednesday, December 23 - No 9:00 am Mass"
+        }
+      ],
+      "rationale": "R17/R30: the bulletin does not cancel these dates by name. That it cancels only December 23 by name suggests the other weekday Masses go on (Dec 31 9:00 am is printed); the leaning follows R17. But 'through December 17' may mean weekday Masses stop then. Dates: Dec 21, 22, 24 (Christmas Eve lists only 4:00 and 10:00 pm), 28, 29, 30.",
+      "question": "The Advent schedule gives weekday Masses 'Monday - Thursday 9:00 am (through December 17)'. Cancel the 9:00 AM weekday Mass on the later Mon-Thu dates it does not list?",
+      "options": [
+        {
+          "label": "No; keep the weekly Mass on these dates",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes; cancel these dates",
+          "entry": {
+            "church_slug": "st-monica-jackson",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-28",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null,
+      "group": "through-dec-17"
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Daily Masses: Monday - Thursday 9:00 am (through December 17)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Wednesday, December 23 - No 9:00 am Mass"
+        }
+      ],
+      "rationale": "R17/R30: the bulletin does not cancel these dates by name. That it cancels only December 23 by name suggests the other weekday Masses go on (Dec 31 9:00 am is printed); the leaning follows R17. But 'through December 17' may mean weekday Masses stop then. Dates: Dec 21, 22, 24 (Christmas Eve lists only 4:00 and 10:00 pm), 28, 29, 30.",
+      "question": "The Advent schedule gives weekday Masses 'Monday - Thursday 9:00 am (through December 17)'. Cancel the 9:00 AM weekday Mass on the later Mon-Thu dates it does not list?",
+      "options": [
+        {
+          "label": "No; keep the weekly Mass on these dates",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes; cancel these dates",
+          "entry": {
+            "church_slug": "st-monica-jackson",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-29",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null,
+      "group": "through-dec-17"
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Daily Masses: Monday - Thursday 9:00 am (through December 17)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "412c30eb",
+          "page": 7,
+          "said": "Wednesday, December 23 - No 9:00 am Mass"
+        }
+      ],
+      "rationale": "R17/R30: the bulletin does not cancel these dates by name. That it cancels only December 23 by name suggests the other weekday Masses go on (Dec 31 9:00 am is printed); the leaning follows R17. But 'through December 17' may mean weekday Masses stop then. Dates: Dec 21, 22, 24 (Christmas Eve lists only 4:00 and 10:00 pm), 28, 29, 30.",
+      "question": "The Advent schedule gives weekday Masses 'Monday - Thursday 9:00 am (through December 17)'. Cancel the 9:00 AM weekday Mass on the later Mon-Thu dates it does not list?",
+      "options": [
+        {
+          "label": "No; keep the weekly Mass on these dates",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes; cancel these dates",
+          "entry": {
+            "church_slug": "st-monica-jackson",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-30",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null,
+      "group": "through-dec-17"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b7026941cca153cc8e0de66dca46f1ac",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T14:29:56.847890+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "412c30ebbc8db08c2a8e7f31e6aa9a9d9c6e97e40a781ef6b06c37ebef6643f3",
+        "fetched_at": "2026-11-29T17:52:53Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e391968238552fe4dd16f16da5137388c569a222a4bf796e30f448f42af72dbd",
+        "fetched_at": "2026-11-24T00:09:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "8ebc4f7078be3448117d7e94349ffd9ee91830e42b2c110a0ea74b3ecc5d0600",
+        "fetched_at": "2026-11-15T16:50:01Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "f1fe131bbb47f25715e1dc3ef386e1400241a50f67b37ca41ad0752f1aafae08",
+        "fetched_at": "2026-11-08T15:58:33Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.009672,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon. to Thurs. 9 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 4 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 9 am & 11 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 9 am & 11 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 9 am & 11 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 9 am & 11 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 9 am & 11 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 9 am & 11 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 9 am & 11 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 9 am & 11 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 3:15 pm to 3:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays 3:15 pm to 3:45 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays 3:15 pm to 3:45 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturdays 3:15 pm to 3:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Exposition of the Holy Sacrament & Benediction 1st Wednesday of each month 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Exposition of the Holy Sacrament & Benediction 1st Wednesday of each month 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Exposition of the Holy Sacrament & Benediction 1st Wednesday of each month 9:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Exposition of the Holy Sacrament & Benediction 1st Wednesday of each month 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Tuesday, December 8 Immaculate Conception (Holy Day) 9:00 am & 7:00 pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-18",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Simbang Gabi – Christmas Novena Rosary & Masses Friday, December 18 Rosary 6:30 pm Mass 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Christmas Eve - Thursday, December 24 (Holy Day) 4:00 & 10:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Christmas Eve - Thursday, December 24 (Holy Day) 4:00 & 10:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Christmas Day - Friday, December 25 (Holy Day) 9:00 & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Christmas Day - Friday, December 25 (Holy Day) 9:00 & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Solemnity of Mary - Friday, January 1 (Holy Day) Mass 9:00 am & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Solemnity of Mary - Friday, January 1 (Holy Day) Mass 9:00 am & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Advent Parish Penance Service Wednesday, December 9 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Prayer Service",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Advent Prayer Service with Adoration of the Blessed Sacrament Date: Thursday, 3 December 2026 Time: 7:00 PM Location: St. Monica Church, Jackson, NJ"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Advent Prayer Service with Adoration of the Blessed Sacrament Date: Thursday, December 3, 2026 Time: 7:00 PM Location: St. Monica Church, Jackson, New Jersey"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-monica-jackson",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-23",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Wednesday, December 23 - No 9:00 am Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a20a628bdad1da5feec90c8d740a4f9006994b70c6d9311327fd316f665b7549",
+    "differences": []
+  }
+}
