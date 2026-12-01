@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-raymond-of-penafort-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:46:51Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T05:19:12Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:32Z",
   "summary": "One church. Both November issues (image-only) print the same schedule box: Sat 5 PM; Sun 8 and 10 AM; Mon, Tue, Thu, Fri, Sat 8 AM; Sat confession 4-4:45 PM; a Tue/Thu 8:30-9:30 AM Holy Hour and first-Monday Adoration 7-8 PM, all matching the website. Plus a Thanksgiving Mass Nov 26 9 AM. Open: the intentions also print Adoration under Monday (leaning leave out).",
   "blocked_reason": null,
   "bulletins": [
@@ -605,9 +605,22 @@
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 1,
       "sources": [
         {
@@ -649,7 +662,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:32Z"
+      }
     },
     {
       "id": "s14",

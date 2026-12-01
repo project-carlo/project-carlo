@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "holy-cross-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:40:01Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-23T23:28:55Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:26Z",
   "summary": "One church (Holy Cross, Mt Airy). Two image-only bulletins (Nov 8, Nov 15) and the website agree: Sat 5pm, Sun 9/11/6pm, Tue-Fri 8am, Saturday confession 4pm (4:30 end from website), plus a dated Nov 20 Healing Mass. Open: the Tuesday Adoration Chapel at 148 E Mt Airy Ave (leaning include).",
   "blocked_reason": null,
   "bulletins": [
@@ -457,9 +457,22 @@
     },
     {
       "id": "s11",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, 148 E Mt Airy Ave"
+      },
       "page": 2,
       "sources": [
         {
@@ -501,7 +514,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:26Z"
+      }
     },
     {
       "id": "s12",

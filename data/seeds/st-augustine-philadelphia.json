@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-augustine-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:44:52Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T04:44:27Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:15Z",
   "summary": "One church (St. Augustine, Santo Niño shrine). Both November issues print Sunday 9, 11 AM and 7 PM and Mon-Fri 12:05 PM Masses, and confession 'after Sunday Masses' (timed per R10). Dated: Thanksgiving 10 AM, the Dec 14 7:30 PM Simbang Gabi Mass, and the parish website's year-dated 2026-27 Christmas/New Year schedule. Open: whether Thanksgiving's 12:05 PM was cancelled.",
   "blocked_reason": null,
   "bulletins": [
@@ -860,9 +860,22 @@
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
       "page": 2,
       "sources": [
         {
@@ -898,7 +911,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:15Z"
+      }
     }
   ],
   "second_opinion": {

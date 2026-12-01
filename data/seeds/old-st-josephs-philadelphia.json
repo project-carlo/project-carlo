@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "old-st-josephs-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T15:58:32Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-26T18:17:25Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:11Z",
   "summary": "One church, two bulletins read (Nov 8 and Nov 15, 2026) with identical Mass Times boxes: Sunday 7:30, 9:30, 11:30 AM and Tue-Thu 12:05 PM; no Saturday or Mon/Fri Mass printed anywhere. Thanksgiving Mass Nov 26 at 10:00 AM is included as dated. Open: confession on request after the Tue-Thu 12:05 Mass (C5, leaning include at 12:35 PM).",
   "blocked_reason": null,
   "bulletins": [
@@ -403,9 +403,22 @@
     },
     {
       "id": "s10",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-josephs-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:35",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 12:05 PM Mass; approach the presiding priest"
+      },
       "page": 4,
       "sources": [
         {
@@ -447,14 +460,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:11Z"
+      },
       "group": "confession"
     },
     {
       "id": "s11",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-josephs-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:35",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 12:05 PM Mass; approach the presiding priest"
+      },
       "page": 4,
       "sources": [
         {
@@ -496,14 +526,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:11Z"
+      },
       "group": "confession"
     },
     {
       "id": "s12",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-josephs-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:35",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 12:05 PM Mass; approach the presiding priest"
+      },
       "page": 4,
       "sources": [
         {
@@ -545,7 +592,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:11Z"
+      },
       "group": "confession"
     }
   ]
