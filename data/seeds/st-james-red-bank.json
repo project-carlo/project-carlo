@@ -1,0 +1,3204 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-james-red-bank",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:40Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T13:35:27Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. James, Red Bank. Weekend, weekday, confession and Friday Adoration times agree in all four bulletins and the website; dated Immaculate Conception and Christmas Masses are from the newest issue's images. Open: the Christmas Eve Family Mass in the unlocated Eck Center, and RBC's Dec 2 school Advent Masses.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+      "fetched_at": "2026-11-29T17:52:40Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "515c7f558c61def878e21ca0d81d549ed44c19c039f4a9e4be0db94c48d774a8",
+      "fetched_at": "2026-11-24T00:09:22Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d6001bc862d2746085ff82b2cd0f5edf1f16544e7df0aa4e2e544edf1cd51b3a",
+      "fetched_at": "2026-11-15T16:49:31Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f67a08534d1c6a548b67aaa66eba03db36d2d31549c4776cea4f662f5925fba4",
+      "fetched_at": "2026-11-08T15:58:03Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+      "bulletins": [
+        "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+        "515c7f558c61def878e21ca0d81d549ed44c19c039f4a9e4be0db94c48d774a8",
+        "d6001bc862d2746085ff82b2cd0f5edf1f16544e7df0aa4e2e544edf1cd51b3a",
+        "f67a08534d1c6a548b67aaa66eba03db36d2d31549c4776cea4f662f5925fba4"
+      ],
+      "cached": false,
+      "cost_usd": 0.011535,
+      "at": "2026-12-01T13:39:35.498133+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Saturday Evening Mass: 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Saturday Evening Mass: 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Saturday Evening Mass: 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Saturday Evening Mass: 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday Evening Mass: 5:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Masses: Monday to Friday 6:30 am and 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read, and in each week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Saturday Morning: 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "Saturday Morning: 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "Saturday Morning: 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "Saturday Morning: 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday Morning: 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:15 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four bulletins; after a weekday Mass is 30 minutes after it starts, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:15 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four bulletins; after a weekday Mass is 30 minutes after it starts, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:15 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four bulletins; after a weekday Mass is 30 minutes after it starts, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:15 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four bulletins; after a weekday Mass is 30 minutes after it starts, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:15 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "reconciliation Monday to Friday following the 8:15 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four bulletins; after a weekday Mass is 30 minutes after it starts, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "reconciliation ... Saturday at 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "515c7f55",
+          "page": 3,
+          "said": "reconciliation ... Saturday at 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "reconciliation ... Saturday at 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "reconciliation ... Saturday at 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship box of all four bulletins and each week's calendar; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 8,
+          "said": "Adoration of the Blessed Sacrament Fridays 8:45 to 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "8:45 am Adoration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6001bc8",
+          "page": 3,
+          "said": "8:45 am Adoration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f67a0853",
+          "page": 3,
+          "said": "8:45 am Adoration Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Adoration of the Blessed Sacrament Fridays 8:45 to 10:00 am”"
+        }
+      ],
+      "rationale": "R1: the Pray With Us box (image, p8) gives every Friday 8:45-10:00; the Friday calendar lists it in three issues (not in the Thanksgiving week, when offices were closed); the website's Adoration Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of the Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 7,
+          "said": "Solemnity of the Immaculate Conception ... Monday, December 7 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Solemnity of the Immaculate Conception of the Blessed Virgin Mary Monday, December 7 5:30 pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass after as_of (image on p7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of the Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 7,
+          "said": "Tuesday, December 8 6:30 am • 8:15 am 12:10 pm • 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Tuesday, December 8 6:30 am • 8:15 am • 12:10 pm • 7:00 pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses; the 6:30 and 8:15 AM are the weekly Tuesday Masses and are not duplicated (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of the Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 7,
+          "said": "Tuesday, December 8 6:30 am • 8:15 am 12:10 pm • 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Tuesday, December 8 6:30 am • 8:15 am • 12:10 pm • 7:00 pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses; the 6:30 and 8:15 AM are the weekly Tuesday Masses and are not duplicated (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 10,
+          "said": "Christmas Eve Thursday, December 24 ... 6:00 pm & 10:00 pm in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “6:00 pm & 10:00 pm in the Church”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses in the Christmas Mass Schedule (image, p10).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 10,
+          "said": "Christmas Eve Thursday, December 24 ... 6:00 pm & 10:00 pm in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “6:00 pm & 10:00 pm in the Church”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses in the Christmas Mass Schedule (image, p10).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 10,
+          "said": "Christmas Day Friday, December 25 7:30 am 9:30 am 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “7:30 am • 9:30 am • 11:30 am”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses; no cancellation of the weekly Friday Masses is printed (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 10,
+          "said": "Christmas Day Friday, December 25 7:30 am 9:30 am 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “7:30 am • 9:30 am • 11:30 am”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses; no cancellation of the weekly Friday Masses is printed (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 10,
+          "said": "Christmas Day Friday, December 25 7:30 am 9:30 am 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “7:30 am • 9:30 am • 11:30 am”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses; no cancellation of the weekly Friday Masses is printed (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 10,
+          "said": "Family Mass 4:00 pm in the Eck Center"
+        },
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "6:30 am That Man Is You ... Eck Center"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+          "page": 10,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p10 “Family Mass 4:00 pm in the Eck Center”"
+        }
+      ],
+      "rationale": "R30/R32: the Eck Center is a parish hall the calendar uses weekly, but no bulletin or website page gives its address (seed church finds none), and POLICY leaves out a hall at another address. Leaning include because the parish prints it in its own Christmas Mass Schedule beside the church Masses and gives only the 94 Broad St address, as precedent st-gabriel-marlboro s25 leaned for an unlocated parish venue.",
+      "question": "Add the Christmas Eve 4:00 PM Family Mass in the Eck Center at St. James?",
+      "options": [
+        {
+          "label": "Include, note Eck Center",
+          "entry": {
+            "church_slug": "st-james-red-bank",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Family Mass, Eck Center"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Dec 2 WED 9:30 am RBC Advent Mass 12:00 pm RBC Advent Mass Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 9,
+          "said": "Dec 2: School Masses"
+        }
+      ],
+      "rationale": "R30: POLICY leaves out a school Mass for students only; the bulletin lists these in the parish calendar without saying they are open or closed, and the school page calls them School Masses. Leaning leave out as school-day Masses for the RBC student body.",
+      "question": "Add the Red Bank Catholic Advent Masses on Wednesday, December 2 (9:30 AM, 12:00 PM) in the church?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-james-red-bank",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-02",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Red Bank Catholic Advent Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "rbc-advent"
+    },
+    {
+      "id": "s35",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 3,
+          "said": "Dec 2 WED 9:30 am RBC Advent Mass 12:00 pm RBC Advent Mass Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "45f24c33",
+          "page": 9,
+          "said": "Dec 2: School Masses"
+        }
+      ],
+      "rationale": "R30: POLICY leaves out a school Mass for students only; the bulletin lists these in the parish calendar without saying they are open or closed, and the school page calls them School Masses. Leaning leave out as school-day Masses for the RBC student body.",
+      "question": "Add the Red Bank Catholic Advent Masses on Wednesday, December 2 (9:30 AM, 12:00 PM) in the church?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-james-red-bank",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-02",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Red Bank Catholic Advent Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "rbc-advent"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0ef8f82ce7b467b36989f85dfdae653f",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T13:39:35.498133+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "45f24c33402579c0af870ff9739e11d6678c14f7bbf1d39d386d3f198fb1b0ea",
+        "fetched_at": "2026-11-29T17:52:40Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "515c7f558c61def878e21ca0d81d549ed44c19c039f4a9e4be0db94c48d774a8",
+        "fetched_at": "2026-11-24T00:09:22Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "d6001bc862d2746085ff82b2cd0f5edf1f16544e7df0aa4e2e544edf1cd51b3a",
+        "fetched_at": "2026-11-15T16:49:31Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "f67a08534d1c6a548b67aaa66eba03db36d2d31549c4776cea4f662f5925fba4",
+        "fetched_at": "2026-11-08T15:58:03Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.011535,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Weekday Masses: Monday to Friday 6:30 am and 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday Morning: 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday Morning: 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Saturday Morning: 8:15 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Saturday Morning: 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday Evening Mass: 5:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday Evening Mass: 5:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Saturday Evening Mass: 5:30 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Saturday Evening Mass: 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sunday Masses: 7:30 am, 9:00 am, 10:30 am, 12:00 pm and 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:15 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:15 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:15 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:15 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:15 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday to Friday following the 8:15 am Mass and Saturday at 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Adoration of the Blessed Sacrament Fridays 8:45 to 10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Adoration of the Blessed Sacrament Fridays 8:45 to 10:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Adoration of the Blessed Sacrament Fridays 8:45 to 10:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 8,
+            "quote": "Adoration of the Blessed Sacrament Fridays 8:45 to 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary Monday, December 7 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Tuesday, December 8 6:30 am • 8:15 am • 12:10 pm • 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Tuesday, December 8 6:30 am • 8:15 am • 12:10 pm • 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve Family Mass; Eck Center",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Family Mass 4:00 pm in the Eck Center"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "6:00 pm & 10:00 pm in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "6:00 pm & 10:00 pm in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "7:30 am • 9:30 am • 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "7:30 am • 9:30 am • 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-james-red-bank",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "7:30 am • 9:30 am • 11:30 am"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b20d334bd803514a84ef2d68b7fe320d77fb180912a861b8526fcf0ed9dad6ab",
+    "differences": []
+  }
+}
