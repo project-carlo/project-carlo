@@ -1,0 +1,1720 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sacred-heart-riverton",
+  "status": "ready",
+  "as_of": "2026-11-24T00:09:13Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T18:26:41Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The schedule box (Mass, Saturday Confession, Friday Adoration) is identical in all three bulletins (Nov 8, Nov 15, Nov 29) and the intentions agree; Wednesday is a weekly Communion Service. Dated Christmas, New Year's Eve and New Year's Day Masses come from the newest issue's p10. No open questions; no Dec 8 holy-day times are printed.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+      "fetched_at": "2026-11-24T00:09:13Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9ca7bf9193b4608b5ee6c5364c31c5e8d3479510e8e9dbf3a3ed3a3e2234d325",
+      "fetched_at": "2026-11-15T16:18:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "111d0ef6c54943d973055b3097b0e3a004566b329afef539a14db45ef97a0e80",
+      "fetched_at": "2026-11-08T15:43:21Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+      "bulletins": [
+        "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+        "9ca7bf9193b4608b5ee6c5364c31c5e8d3479510e8e9dbf3a3ed3a3e2234d325",
+        "111d0ef6c54943d973055b3097b0e3a004566b329afef539a14db45ef97a0e80"
+      ],
+      "cached": false,
+      "cost_usd": 0.007251,
+      "at": "2026-12-01T18:29:49.662817+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Saturday Vigil | 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Saturday Vigil | 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Saturday Vigil | 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil | 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list Saturday 4:00 pm each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday | 7:30 am, 9:30 am & 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday | 7:30 am, 9:30 am & 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday | 7:30 am, 9:30 am & 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday | 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday Masses printed in the Mass Schedule box of all three bulletins; the p3 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday | 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday Masses printed in the Mass Schedule box of all three bulletins; the p3 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday | 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday Masses printed in the Mass Schedule box of all three bulletins; the p3 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday | 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday Masses printed in the Mass Schedule box of all three bulletins; the p3 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Monday | 8:00 am Tuesday | 8:00 am ... Thursday | 8:00 am Friday | 8:00 am Saturday | 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday | 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday Masses printed in the Mass Schedule box of all three bulletins; the p3 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Wednesday | Communion Service"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Wednesday | Communion Service"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Wednesday | Communion Service"
+        },
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 3,
+          "said": "Wednesday, December 2, 2026 8:00 am Communion Service"
+        }
+      ],
+      "rationale": "POLICY, What to extract: a Communion Service is not a Mass; Wednesday has one every week, so no weekly Wednesday Mass and no cancellation.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Reconciliation Saturday | 2:30 pm - 3:30 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Reconciliation Saturday | 2:30 pm - 3:30 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Reconciliation Saturday | 2:30 pm - 3:30 pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday | 2:30 pm - 3:30 pm or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Reconciliation ... or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Eucharistic Adoration Friday | 8:30 am - 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Eucharistic Adoration Friday | 8:30 am - 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Eucharistic Adoration Friday | 8:30 am - 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday | 8:30 am - 9:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Miraculous Medal Novena"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Miraculous Medal Novena Tuesday | 8:30 am - 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9ca7bf91",
+          "page": 2,
+          "said": "Miraculous Medal Novena Tuesday | 8:30 am - 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "111d0ef6",
+          "page": 2,
+          "said": "Miraculous Medal Novena Tuesday | 8:30 am - 9:30 am"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not Mass, Confession or Adoration; the box lists it apart from Eucharistic Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 2,
+          "said": "Rosary Every day after the 8:00 am Mass"
+        }
+      ],
+      "rationale": "R24: the Rosary is a devotion POLICY leaves out.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 10,
+          "said": "Masses Christmas Eve 4:00 pm; 6:00 pm; and Midnight Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Masses Christmas Eve 4:00 pm; 6:00 pm; and Midnight Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Masses on or after as_of, in the parish's Christmas Season schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 10,
+          "said": "Masses Christmas Eve 4:00 pm; 6:00 pm; and Midnight Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Masses Christmas Eve 4:00 pm; 6:00 pm; and Midnight Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Masses on or after as_of, in the parish's Christmas Season schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 10,
+          "said": "Masses Christmas Eve 4:00 pm; 6:00 pm; and Midnight Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Masses Christmas Eve 4:00 pm; 6:00 pm; and Midnight Mass”"
+        }
+      ],
+      "rationale": "R1, R16: midnight after Christmas Eve is 12:00 AM on December 25 (as in st-gabriel-marlboro).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 10,
+          "said": "Christmas Day 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Christmas Day 8:00 am; 10:00 am and 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses in the Christmas Season schedule. Its 8:00 am (a Friday) is the weekly Friday 8:00 Mass, so it gets no dated slot (POLICY, Weekly or dated rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 10,
+          "said": "Christmas Day 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Christmas Day 8:00 am; 10:00 am and 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses in the Christmas Season schedule. Its 8:00 am (a Friday) is the weekly Friday 8:00 Mass, so it gets no dated slot (POLICY, Weekly or dated rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 10,
+          "said": "New Year's Eve 6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “New Year’s Eve 6:00 pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated New Year's Eve Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-riverton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "119d5bbc",
+          "page": 10,
+          "said": "New Year's Day 8:00 am and 12:15 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “New Year’s Day 8:00 am and 12:15 pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated New Year's Day Mass in the Christmas Season schedule. Its 8:00 am (a Friday) is the weekly Friday 8:00 Mass, so it gets no dated slot (POLICY, Weekly or dated rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "8b45174e2adc5902291689c95d2e9e67",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-01T18:29:49.662817+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "119d5bbce325713a406695b1136d54ccefcec6d2ff840d26e68b4630f1a50531",
+        "fetched_at": "2026-11-24T00:09:13Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "9ca7bf9193b4608b5ee6c5364c31c5e8d3479510e8e9dbf3a3ed3a3e2234d325",
+        "fetched_at": "2026-11-15T16:18:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "111d0ef6c54943d973055b3097b0e3a004566b329afef539a14db45ef97a0e80",
+        "fetched_at": "2026-11-08T15:43:21Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007251,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil | 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil | 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil | 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday | 7:30 am, 9:30 am & 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday | 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday | 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday | 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday | 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday | 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday | 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday | 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday | 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday | 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday | 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday | 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Friday | 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday | 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday | 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday | 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday | 2:30 pm - 3:30 pm or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday | 2:30 pm - 3:30 pm or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday | 2:30 pm - 3:30 pm or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday | 8:30 am - 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday | 8:30 am - 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Friday | 8:30 am - 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Masses Christmas Eve 4:00 pm; 6:00 pm; and Midnight Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Masses Christmas Eve 4:00 pm; 6:00 pm; and Midnight Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Midnight Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Masses Christmas Eve 4:00 pm; 6:00 pm; and Midnight Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Christmas Day 8:00 am; 10:00 am and 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Christmas Day 8:00 am; 10:00 am and 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Christmas Day 8:00 am; 10:00 am and 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "New Year’s Eve 6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "New Year’s Day 8:00 am and 12:15 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "sacred-heart-riverton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "New Year’s Day 8:00 am and 12:15 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ef80fff203a307e5063f64c8dffd892f1be4b00d5ddd44dd0fb65f66cadf48dd",
+    "differences": []
+  }
+}
