@@ -1,0 +1,1011 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-anne-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:44:32Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T04:12:37Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (St. Anne, Port Richmond). Both November issues (all image pages) print the same box: Sat 5 PM, Sun 7:30 and 10:30, Mon/Tue/Wed/Fri 6:30 AM Mass, Thursday 6:30 Communion Service (excluded), Sat 4:00-4:40 confession; Thanksgiving Nov 26 9 AM is dated. Open: website-only Saturday 4:00-4:45 PM Adoration in the Lower Church.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+      "fetched_at": "2026-11-15T16:44:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ebaa30c8f8ae9ad3bc26e1237458a687f22831276081a4967f5d5c8e0e973fd8",
+      "fetched_at": "2026-11-08T15:53:33Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+      "bulletins": [
+        "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+        "ebaa30c8f8ae9ad3bc26e1237458a687f22831276081a4967f5d5c8e0e973fd8"
+      ],
+      "cached": false,
+      "cost_usd": 0.001596,
+      "at": "2026-12-01T04:17:49.620090+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Saturday Evening: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Saturday Evening: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 3,
+          "said": "Saturday November 14 5:00 PM ... Saturday November 21 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 3,
+          "said": "Saturday November 14 5:00 PM ... Saturday November 21 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Evening: 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues and in every Saturday of their intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 3,
+          "said": "Sunday November 15 7:30 AM ... 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 3,
+          "said": "Sunday November 15 7:30 AM ... 10:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 10:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues and in their intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 3,
+          "said": "Sunday November 15 7:30 AM ... 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 3,
+          "said": "Sunday November 15 7:30 AM ... 10:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 10:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues and in their intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 3,
+          "said": "Tuesday November 17 6:30 AM Saint Anne Guild members ... Tuesday November 24 6:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannephila.org/",
+          "said": "Daily Mass Schedule M W F 6:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, Tuesday, Wednesday & Friday -6:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each weekday's intentions. The website's widget lists only M W F, but both bulletins' boxes and three weeks of Tuesday intentions (Nov 10, 17, 24) print a Tuesday 6:30 AM Mass, and the site's own calendar lists 'St. Anne Guild Tuesday, December 1, 6:30 AM'; a missing mention is not a conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 3,
+          "said": "Tuesday November 17 6:30 AM Saint Anne Guild members ... Tuesday November 24 6:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannephila.org/",
+          "said": "Daily Mass Schedule M W F 6:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, Tuesday, Wednesday & Friday -6:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each weekday's intentions. The website's widget lists only M W F, but both bulletins' boxes and three weeks of Tuesday intentions (Nov 10, 17, 24) print a Tuesday 6:30 AM Mass, and the site's own calendar lists 'St. Anne Guild Tuesday, December 1, 6:30 AM'; a missing mention is not a conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 3,
+          "said": "Tuesday November 17 6:30 AM Saint Anne Guild members ... Tuesday November 24 6:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannephila.org/",
+          "said": "Daily Mass Schedule M W F 6:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, Tuesday, Wednesday & Friday -6:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each weekday's intentions. The website's widget lists only M W F, but both bulletins' boxes and three weeks of Tuesday intentions (Nov 10, 17, 24) print a Tuesday 6:30 AM Mass, and the site's own calendar lists 'St. Anne Guild Tuesday, December 1, 6:30 AM'; a missing mention is not a conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 3,
+          "said": "Tuesday November 17 6:30 AM Saint Anne Guild members ... Tuesday November 24 6:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannephila.org/",
+          "said": "Daily Mass Schedule M W F 6:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, Tuesday, Wednesday & Friday -6:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each weekday's intentions. The website's widget lists only M W F, but both bulletins' boxes and three weeks of Tuesday intentions (Nov 10, 17, 24) print a Tuesday 6:30 AM Mass, and the site's own calendar lists 'St. Anne Guild Tuesday, December 1, 6:30 AM'; a missing mention is not a conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Thursday Communion Service - 6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Thursday Communion Service - 6:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 3,
+          "said": "Thursday November 19 6:30 AM Communion Service Deacon Jerry"
+        }
+      ],
+      "rationale": "R24, R25: a Communion Service is not a Mass (POLICY, What to extract).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:40",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Sacramental Confession Saturdays: 4:00 PM to 4:40 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Sacramental Confession Saturdays: 4:00 PM to 4:40 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannephila.org/confession-times",
+          "said": "Confession Times Saturday : 4:00 PM to 4:40 PM Lower Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturdays: 4:00 PM to 4:40 PM”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' schedule box; the website gives the same time and names the Lower Church for the note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anne-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 3,
+          "said": "Thursday-Thanksgiving November 26 9:00 AM Charles Daugherty requested by Jack and Mary Markov"
+        },
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Legal Holidays: ... Thanksgiving Day ... (9:00 AM Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thursday-Thanksgiving November 26\n9:00 AM Charles Daugherty requested by Jack and Mary Markov”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass after as_of (POLICY, Weekly or dated rule 7). Thursday has no weekly Mass (its 6:30 is a Communion Service), so no cancellation is recorded (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Legal Holidays: Memorial Day, Independence Day Thanksgiving Day, New Years Labor Day (9:00 AM Mass) every other holiday ( 6:30 AM Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Legal Holidays: Memorial Day, Independence Day Thanksgiving Day, New Years Labor Day (9:00 AM Mass) every other holiday ( 6:30 AM Mass)"
+        }
+      ],
+      "rationale": "POLICY, Dates: a standing holiday line names no dates; only Thanksgiving is dated, in the intentions (recorded separately). New Year's Day is left to the December issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 5,
+          "said": "AROUND THE ARCHDIOCESE ... Annual Eucharistic Devotion, 40 Hours ... Location: Cathedral Basilica of Saints Peter and Paul, Philadelphia"
+        }
+      ],
+      "rationale": "R22: held at another parish's church (the Cathedral), not at St. Anne.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stannephila.org/",
+          "said": "Adoration Times Saturday : 4:00 PM to 4:45 PM Lower Church"
+        }
+      ],
+      "rationale": "R6, R29: only the homepage's schedule widget gives it (read 2026-12-01; the site is current: Memorial Christmas Tree 2026, forms due December 15, 2026, and a calendar through Dec 1). Neither bulletin (169cd338 p2, ebaa30c8 p2) mentions Adoration, which R6 treats as a missing mention, and it fits beside the Sat 4:00-4:40 confession in the same Lower Church before the 5:00 PM Mass. Leaning per precedent st-basil-the-great-kimberton s19 (website-only Adoration whose other times match). Hard because the same widget lists daily Mass as 'M W F', dropping the Tuesday Mass both bulletins print, so it is not perfectly maintained, and the confession-times page itself shows only confession.",
+      "question": "Add Saturday Adoration 4:00-4:45 PM in the Lower Church, which only the website gives?",
+      "options": [
+        {
+          "label": "Saturdays 4:00-4:45 PM",
+          "entry": {
+            "church_slug": "st-anne-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "16:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "169cd338",
+          "page": 2,
+          "said": "Holy Day Mass Schedule Masses: 6:30AM, Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ebaa30c8",
+          "page": 2,
+          "said": "Holy Day Mass Schedule Masses: 6:30AM, Noon"
+        }
+      ],
+      "rationale": "POLICY, Dates: a standing holy-day line with no date or dated notice pins down no day; as st-isaac-jogues-wayne s27, update mode will read the December issues for Dec 8 (a Tuesday, whose 6:30 AM is already weekly).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "d98ac8ea4f3256eaf87652ce9a491f1a",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T04:17:49.620090+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "169cd338c2a2a97d13b23b567e9c477828e54c0abefb064eea28d6626605ccda",
+        "fetched_at": "2026-11-15T16:44:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "ebaa30c8f8ae9ad3bc26e1237458a687f22831276081a4967f5d5c8e0e973fd8",
+        "fetched_at": "2026-11-08T15:53:33Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001596,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-anne-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-anne-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-anne-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-anne-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, Tuesday, Wednesday & Friday -6:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-anne-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Evening: 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Evening: 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-anne-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-anne-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-anne-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:40",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays: 4:00 PM to 4:40 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturdays: 4:00 PM to 4:40 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-anne-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday-Thanksgiving November 26\n9:00 AM Charles Daugherty requested by Jack and Mary Markov"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a0a37ec50bd1dde2279d4debc4df0dcfb70b3ff2635daa2194aea1ac4c160368",
+    "differences": []
+  }
+}
