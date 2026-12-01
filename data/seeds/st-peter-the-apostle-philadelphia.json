@@ -1,0 +1,3196 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-peter-the-apostle-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:46:45Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T04:21:18Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (with the National Shrine of St. John Neumann). Both November issues print the same schedule box: Sat 12:15 and 5:30 PM, Sun 7:30, 9:30, 11:00 (Spanish), 12:30; Mon-Fri 7:30, 12:15, 5:30; First Wednesday 7 PM; confessions Mon-Sat 11:45 AM and 5 PM, Sun 10:30 AM Spanish. No Adoration is printed. Open: the 11:40 AM confession in the Nov 21 St. Ignatius day program (leaning leave out).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+      "fetched_at": "2026-11-15T16:46:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8c6385ce287a19f1292438e1632e7d4ad48c997bab8dfbfd95c3c238cce1a2ab",
+      "fetched_at": "2026-11-08T15:55:17Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+      "bulletins": [
+        "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+        "8c6385ce287a19f1292438e1632e7d4ad48c997bab8dfbfd95c3c238cce1a2ab"
+      ],
+      "cached": false,
+      "cost_usd": 0.003281,
+      "at": "2026-12-01T04:25:56.760083+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 12:15 p.m. 5:30 p.m. (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 12:15 p.m. 5:30 p.m. (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Saturday, November 14 12:15PM OLPH Mass League 5:30PM Dr. John Kernan"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 12:15 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues read; the intentions of both list Saturday 12:15 and 5:30 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 12:15 p.m. 5:30 p.m. (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 12:15 p.m. 5:30 p.m. (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Saturday, November 14 12:15PM OLPH Mass League 5:30PM Dr. John Kernan"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:30 p.m. (Vigil Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues read; the intentions of both list Saturday 12:15 and 5:30 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; both weeks' Sunday intentions list these Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; both weeks' Sunday intentions list these Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; both weeks' Sunday intentions list these Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Sunday: ... (Spanish) 11:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Sunday: ... (Spanish) 11:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “(Spanish) 11:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "Monday, November 16 7:30AM ... 12:15PM ... 5:30PM (likewise Tue-Fri)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "There's a daily Mass at 7:30am, Monday to Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions of both weeks list all three Masses Monday-Friday and none at 7:30 AM on Saturday, so 'Weekdays' is Mon-Fri (the reminder says 7:30 Monday to Friday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "First Wednesday of Every Month: 7 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "First Wednesday of Every Month: 7 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Wednesday of Every Month: 7 p.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: the schedule box of both issues names the week; neither issue's week holds a first Wednesday, so it isn't in the intentions (R11).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:15 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, and POLICY, Times leaves it open since it runs until the 12:15 Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:15 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, and POLICY, Times leaves it open since it runs until the 12:15 Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:15 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, and POLICY, Times leaves it open since it runs until the 12:15 Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:15 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, and POLICY, Times leaves it open since it runs until the 12:15 Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:15 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, and POLICY, Times leaves it open since it runs until the 12:15 Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:15 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, and POLICY, Times leaves it open since it runs until the 12:15 Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 5:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, as it runs until the 5:30 PM Mass (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 5:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, as it runs until the 5:30 PM Mass (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 5:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, as it runs until the 5:30 PM Mass (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 5:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, as it runs until the 5:30 PM Mass (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 5:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, as it runs until the 5:30 PM Mass (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 5:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "CONFESSIONS Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: (English) 11:45 a.m. and 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time, as it runs until the 5:30 PM Mass (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; before the 11:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "Sun: (Spanish)10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 1,
+          "said": "Sun: (Spanish)10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sun: (Spanish)10:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: confession box of both issues; no end time printed (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 6,
+          "said": "Saturday, November 21st 10:30 a.m. - 11:30 a.m. in the Media Center ... 11:40 a.m. Confessions 12:15 p.m. Mass in the Shrine ... If you are interested in attending, please contact S. Koreen Marie"
+        }
+      ],
+      "rationale": "Leaning per precedent st-agnes-west-chester s24: the confessions are a step in a program people sign up for ('If you are interested in attending, please contact'), and the weekly Saturday 11:45 AM confession already covers that day; a dated 11:40 would duplicate it 5 minutes earlier. Its 12:15 PM Mass is the regular Saturday Mass (POLICY Weekly rule 7). Hard because the confessions have their own clock time and nothing turns non-attendees away.",
+      "question": "Add the 11:40 AM Confessions in the St. Ignatius and Spiritual Freedom retreat program, Sat Nov 21?",
+      "options": [
+        {
+          "label": "Nov 21 11:40 AM",
+          "entry": {
+            "church_slug": "st-peter-the-apostle-philadelphia",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-21",
+            "start_time": "11:40",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "St. Ignatius and Spiritual Freedom day"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 2,
+          "said": "We invite you to join us each day at 11:55 a.m. in the Shrine as we pray the Rosary"
+        }
+      ],
+      "rationale": "R24: the daily Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4683b082",
+          "page": 1,
+          "said": "APPOINTMENTS: You are asked to arrange an appointment in advance by telephone with the Priest you wish to see."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-10",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service instead"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 3,
+          "said": "On November 10, 11 & 12 ... 12:15pm. Will be a Communion Service led by Sister Barbara Burnett, IHM"
+        }
+      ],
+      "rationale": "R16: these cancellations (a Communion Service replacing the 12:15 PM Mass) fall before as_of, so they stay out; the weekly 12:15 slots stand.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-11",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service instead"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 3,
+          "said": "On November 10, 11 & 12 ... 12:15pm. Will be a Communion Service led by Sister Barbara Burnett, IHM"
+        }
+      ],
+      "rationale": "R16: these cancellations (a Communion Service replacing the 12:15 PM Mass) fall before as_of, so they stay out; the weekly 12:15 slots stand.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-12",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service instead"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c6385ce",
+          "page": 3,
+          "said": "On November 10, 11 & 12 ... 12:15pm. Will be a Communion Service led by Sister Barbara Burnett, IHM"
+        }
+      ],
+      "rationale": "R16: these cancellations (a Communion Service replacing the 12:15 PM Mass) fall before as_of, so they stay out; the weekly 12:15 slots stand.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "6cf7f63499332d983e88371cd9c227f9",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T04:25:56.760083+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "4683b0820127f77b6e01263322d9b5ab196f15642c439a21d80502658e3fcea0",
+        "fetched_at": "2026-11-15T16:46:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "8c6385ce287a19f1292438e1632e7d4ad48c997bab8dfbfd95c3c238cce1a2ab",
+        "fetched_at": "2026-11-08T15:55:17Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003281,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 12:15 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 12:15 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:30 p.m. (Vigil Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:30 p.m. (Vigil Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "(Spanish) 11:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "(Spanish) 11:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: (English) 7:30 a.m. - 9:30 a.m. - 12:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:30 a.m. - 12:15 p.m. - 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Wednesday of Every Month: 7 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Wednesday of Every Month: 7 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: (English) 11:45 a.m. and 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sun: (Spanish)10:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun: (Spanish)10:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-philadelphia",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-21",
+          "start_time": "11:40",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Ignatius and Spiritual Freedom",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "11:40 a.m. Confessions"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8fbfcff0f349e59510b871cbb15f002853e9652d0d1832ddd6b51f0b06424a60",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o36"
+        ],
+        "slots": [
+          "s36"
+        ],
+        "opinion_said": "confession 2026-11-21 11:40 @st-peter-the-apostle-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
