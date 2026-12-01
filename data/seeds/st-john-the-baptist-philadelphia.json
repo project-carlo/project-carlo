@@ -1,0 +1,2171 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-the-baptist-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:45:56Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T08:19:24Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Three listed churches: St. John the Baptist (weekend Masses, confessions, Sunday 5 PM exposition from the website), All Saints' Chapel at 146 Rector St. (weekday 7 AM Mass, chapel Adoration) and St. Josaphat (first-Saturday 8:30 Mass and 8:00 confession). Both November issues agree. Open: Friday exposition end (3 vs 4 PM), whether Mon-Thu chapel hours count as Adoration, the Young Adult Wednesday Holy Hour, and the Dec 4 Moms Advent Mass evening (Exposition 7-8, Confessions 7:10-7:50, Mass 8 PM; one grouped question).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+      "fetched_at": "2026-11-15T16:45:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5cf0db4db75e21383f3383a9aacf2299f9ad68110a7df1fd3dcbdc77b69a350d",
+      "fetched_at": "2026-11-08T15:54:33Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+      "bulletins": [
+        "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+        "5cf0db4db75e21383f3383a9aacf2299f9ad68110a7df1fd3dcbdc77b69a350d"
+      ],
+      "cached": false,
+      "cost_usd": 0.003583,
+      "at": "2026-12-01T08:26:05.379965+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 2,
+          "said": "4:00 PM Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "4:00 PM Vigil"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 2,
+          "said": "9:00 AM / 11:00 AM / 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "9:00 AM / 11:00 AM / 6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 2,
+          "said": "9:00 AM / 11:00 AM / 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "9:00 AM / 11:00 AM / 6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 2,
+          "said": "9:00 AM / 11:00 AM / 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "9:00 AM / 11:00 AM / 6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints' Chapel, Parish Center"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; both weeks' intentions list a 7:00 AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints' Chapel, Parish Center"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; both weeks' intentions list a 7:00 AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints' Chapel, Parish Center"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; both weeks' intentions list a 7:00 AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints' Chapel, Parish Center"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; both weeks' intentions list a 7:00 AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All Saints' Chapel, Parish Center"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Parish Center: All Saints' Chapel: Weekdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "Monday-Friday 7:00 AM intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; both weeks' intentions list a 7:00 AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-josaphat-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Worship Site: St. Josaphat Church (124 Cotton St.): First Saturday Mass at 8:30 AM; confessions at 8:00 AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Worship Site: St. Josaphat Church (124 Cotton St.): First Saturday Mass at 8:30 AM; confessions at 8:00 AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 2,
+          "said": "Saturday, November 7 8:30 AM - Increased Devotion to St. John Paul II at St. Josaphat"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Worship Site: St. Josaphat Church (124 Cotton St.): First Saturday Mass at 8:30 AM; confessions at 8:00 AM.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: the box names the first-Saturday Mass; the Nov 8 issue's intentions show it on Sat Nov 7 (R11).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION IN CHURCH Saturdays, 3:00-3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION IN CHURCH Saturdays, 3:00-3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays, 3:00—3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION IN CHURCH Saturdays, 3:00-3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION IN CHURCH Saturdays, 3:00-3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays, 3:00—3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION IN CHURCH Saturdays, 3:00-3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION IN CHURCH Saturdays, 3:00-3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays, 3:00—3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-josaphat-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "First Saturday at St. Josaphat Church: 8:00 AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "First Saturday at St. Josaphat Church: 8:00 AM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Saturday at St. Josaphat Church: 8:00 AM.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: named first-Saturday confession at St. Josaphat; no end time printed (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/Mass-schedule",
+          "said": "Sunday: 9:00 & 11:00 AM, 6:00 PM; Eucharistic Adoration : 5:00 PM - 5:45 PM ... Sundays at 5:00 PM in St. John the Baptist Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T08:21:51Z",
+            "current_because": "Checked 2026-12-01: the homepage advertises a Mom's Advent Mass on Friday Dec. 4 (a Friday in 2026), and the schedule page's Mass and confession times match the Nov 15, 2026 box exactly.",
+            "bulletin": "092fbc5c",
+            "fits_because": "092fbc5c p1 lists Sunday Masses and 5-5:45 PM confession in the church but no Adoration; a missing mention, not a conflict (R6). Exposition during the Sunday confession hour before the 6 PM Mass fits."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/",
+          "said": "Eucharistic Exposition Sundays 5-5:45 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T08:21:51Z",
+            "current_because": "Checked 2026-12-01: the homepage advertises a Mom's Advent Mass on Friday Dec. 4 (a Friday in 2026), and the schedule page's Mass and confession times match the Nov 15, 2026 box exactly.",
+            "bulletin": "092fbc5c",
+            "fits_because": "092fbc5c p1 lists Sunday Masses and 5-5:45 PM confession in the church but no Adoration; a missing mention, not a conflict (R6). Exposition during the Sunday confession hour before the 6 PM Mass fits."
+          }
+        }
+      ],
+      "rationale": "R6: website-only Sunday exposition in the church; the site's other times match the newest bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM; Exposition of Most Blessed Sacrament: ... Fridays until 3PM followed by Divine Mercy Chaplet at 3PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM; Exposition of Most Blessed Sacrament: ... Fridays until 3PM followed by Divine Mercy Chaplet at 3PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/Mass-schedule",
+          "said": "Fridays after 7AM Mass, until 4:00 PM in the All Saints Chapel. Benediction at 4:00 PM. / Adoration is held on Fridays until 3:00 PM with Divine Mercy Chaplet at 3:00 Fridays"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/",
+          "said": "Eucharistic Exposition Fridays until 3:00 PM with Divine Mercy Novena at 3 on Fridays"
+        }
+      ],
+      "rationale": "R28/R6: both bulletins (p6, 'Please note change') and two website lines end at 3 PM; one website line ends at 4 PM with Benediction, likely the pre-change text. Bulletin over the less consistent site, leaning per precedent annunciation-bvm-havertown s9. The bulletin prints no start; the website's 'after 7AM Mass' gives 7:30 (R10, R6). Rectory Chapel = the chapel at 146 Rector St. (p1 'Office & Chapel at 146 Rector St.'), i.e. All Saints' Chapel, a listed church.",
+      "question": "Friday exposition in All Saints' Chapel: until 3:00 PM (bulletin, website footer) or 4:00 PM (website schedule page); start 7:30 AM after the 7 AM Mass?",
+      "options": [
+        {
+          "label": "Fri 7:30 AM-3:00 PM",
+          "entry": {
+            "church_slug": "all-saints-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "15:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "All Saints' Chapel; after the 7:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Fri 7:30 AM-4:00 PM, Benediction",
+          "entry": {
+            "church_slug": "all-saints-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "All Saints' Chapel; Benediction"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/Mass-schedule",
+          "said": "Open for Private Prayer after 7:00 AM Mass, until 4:00 PM M-TH"
+        }
+      ],
+      "rationale": "R38/R30: the bulletin calls the Mon-Thu chapel hours Adoration (exposition is listed separately only for Wed and Fri), so R38 would include them without claiming exposition, as st-malachy-philadelphia s20 did. Hard because the website calls the same hours private prayer, which R38 says doesn't establish Adoration. Start from the website's 'after 7:00 AM Mass' (R10); no start printed in the bulletin.",
+      "question": "Count the Mon-Thu 'Adoration in Rectory Chapel ... until 4PM' (website: open for private prayer after the 7 AM Mass until 4 PM) as Adoration, 7:30 AM-4:00 PM?",
+      "options": [
+        {
+          "label": "Mon-Thu 7:30 AM-4:00 PM",
+          "entry": {
+            "church_slug": "all-saints-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "All Saints' Chapel; Blessed Sacrament reserved"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "monthu"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/Mass-schedule",
+          "said": "Open for Private Prayer after 7:00 AM Mass, until 4:00 PM M-TH"
+        }
+      ],
+      "rationale": "R38/R30: the bulletin calls the Mon-Thu chapel hours Adoration (exposition is listed separately only for Wed and Fri), so R38 would include them without claiming exposition, as st-malachy-philadelphia s20 did. Hard because the website calls the same hours private prayer, which R38 says doesn't establish Adoration. Start from the website's 'after 7:00 AM Mass' (R10); no start printed in the bulletin.",
+      "question": "Count the Mon-Thu 'Adoration in Rectory Chapel ... until 4PM' (website: open for private prayer after the 7 AM Mass until 4 PM) as Adoration, 7:30 AM-4:00 PM?",
+      "options": [
+        {
+          "label": "Mon-Thu 7:30 AM-4:00 PM",
+          "entry": {
+            "church_slug": "all-saints-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "All Saints' Chapel; Blessed Sacrament reserved"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "monthu"
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/Mass-schedule",
+          "said": "Open for Private Prayer after 7:00 AM Mass, until 4:00 PM M-TH"
+        }
+      ],
+      "rationale": "R38/R30: the bulletin calls the Mon-Thu chapel hours Adoration (exposition is listed separately only for Wed and Fri), so R38 would include them without claiming exposition, as st-malachy-philadelphia s20 did. Hard because the website calls the same hours private prayer, which R38 says doesn't establish Adoration. Start from the website's 'after 7:00 AM Mass' (R10); no start printed in the bulletin.",
+      "question": "Count the Mon-Thu 'Adoration in Rectory Chapel ... until 4PM' (website: open for private prayer after the 7 AM Mass until 4 PM) as Adoration, 7:30 AM-4:00 PM?",
+      "options": [
+        {
+          "label": "Mon-Thu 7:30 AM-4:00 PM",
+          "entry": {
+            "church_slug": "all-saints-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "All Saints' Chapel; Blessed Sacrament reserved"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "monthu"
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 6,
+          "said": "Please note change: Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/Mass-schedule",
+          "said": "Open for Private Prayer after 7:00 AM Mass, until 4:00 PM M-TH"
+        }
+      ],
+      "rationale": "R38/R30: the bulletin calls the Mon-Thu chapel hours Adoration (exposition is listed separately only for Wed and Fri), so R38 would include them without claiming exposition, as st-malachy-philadelphia s20 did. Hard because the website calls the same hours private prayer, which R38 says doesn't establish Adoration. Start from the website's 'after 7:00 AM Mass' (R10); no start printed in the bulletin.",
+      "question": "Count the Mon-Thu 'Adoration in Rectory Chapel ... until 4PM' (website: open for private prayer after the 7 AM Mass until 4 PM) as Adoration, 7:30 AM-4:00 PM?",
+      "options": [
+        {
+          "label": "Mon-Thu 7:30 AM-4:00 PM",
+          "entry": {
+            "church_slug": "all-saints-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "All Saints' Chapel; Blessed Sacrament reserved"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "monthu"
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 6,
+          "said": "Exposition of Most Blessed Sacrament: Wednesdays for Young Adults 6-7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 6,
+          "said": "Exposition of Most Blessed Sacrament: Wednesdays for Young Adults 6-7 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/Mass-schedule",
+          "said": "Young Adult Holy hour every Wednesday 6-7 PM in the All Saints Chapel"
+        }
+      ],
+      "rationale": "R30: a group's own Holy Hour; leaning per precedent st-peter-west-brandywine s14 (youth Holy Hour left out) and st-thomas-of-villanova-villanova s19. Hard because it is on the parish's standing Adoration schedule with exposition, and nothing turns others away.",
+      "question": "Add the Wednesday 6-7 PM Young Adult exposition / Holy Hour in All Saints' Chapel?",
+      "options": [
+        {
+          "label": "Wednesdays 6:00-7:00 PM",
+          "entry": {
+            "church_slug": "all-saints-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "All Saints' Chapel; Young Adult Holy Hour"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/",
+          "said": "Mom's Advent Mass Moms-- join us Friday Dec. 4 in Church beginning at 7PM for a prayerful evening for Moms! Bring your mom or a friend!"
+        },
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 5,
+          "said": "MOMS ADVENT MASS ST JOHN THE BAPTIST - MANAYUNK 119 RECTOR ST FRIDAY, DECEMBER 4, 7:00PM-9:00PM All mothers are invited to a special time of worship ... Exposition of the Blessed Sacrament 7:00PM-8:00PM Confessions 7:10PM-7:50PM Mass 8:00PM-8:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 7,
+          "said": "FRIDAY, DECEMBER 4, 7:00PM-9:00PM ... Exposition of the Blessed Sacrament 7:00PM-8:00PM Confessions 7:10PM-7:50PM Mass 8:00PM-8:45PM"
+        }
+      ],
+      "rationale": "R30: the flyer (both issues) gives each part its own time, but the evening is addressed to a group: 'All mothers are invited ... All mothers of children of any age, living or deceased, please join us!' Leaning per precedent st-thomas-of-villanova-villanova s19 (men's Mass, 'invite a friend', left out) and st-peter-west-brandywine s14. Hard because nothing turns others away, children are welcome, and it is in the church; the website adds 'Bring your mom or a friend!'. One answer for all three parts.",
+      "question": "Include the Mom's Advent Mass evening, Fri Dec 4 in church (Exposition 7-8 PM, Confessions 7:10-7:50 PM, Mass 8:00 PM), invited for mothers?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-john-the-baptist-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "20:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Mom's Advent Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "moms"
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Holy Days of Obligation in St. John the Baptist Church: 7:00 AM, 12:05 PM, 7:00 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Holy Days of Obligation in St. John the Baptist Church: 7:00 AM, 12:05 PM, 7:00 PM."
+        }
+      ],
+      "rationale": "POLICY, Dates: a standing holy-day line with no date; Dec 8 is never printed, so the date would be projected (as st-isaac-jogues-wayne s27). Update mode will read December issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Holy Days of Obligation in St. John the Baptist Church: 7:00 AM, 12:05 PM, 7:00 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Holy Days of Obligation in St. John the Baptist Church: 7:00 AM, 12:05 PM, 7:00 PM."
+        }
+      ],
+      "rationale": "POLICY, Dates: a standing holy-day line with no date; Dec 8 is never printed, so the date would be projected (as st-isaac-jogues-wayne s27). Update mode will read December issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 1,
+          "said": "Holy Days of Obligation in St. John the Baptist Church: 7:00 AM, 12:05 PM, 7:00 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 1,
+          "said": "Holy Days of Obligation in St. John the Baptist Church: 7:00 AM, 12:05 PM, 7:00 PM."
+        }
+      ],
+      "rationale": "POLICY, Dates: a standing holy-day line with no date; Dec 8 is never printed, so the date would be projected (as st-isaac-jogues-wayne s27). Update mode will read December issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnmanayunk.org/Mass-schedule",
+          "said": "During the week following Christmas and Easter, weekday 7:00 AM Mass is held in the Church."
+        }
+      ],
+      "rationale": "POLICY, Dates / R33: no dates printed; moving the weekday Mass to the church for specific days would project dates. Update mode will read the December issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 5,
+          "said": "MOMS ADVENT MASS ST JOHN THE BAPTIST - MANAYUNK 119 RECTOR ST FRIDAY, DECEMBER 4, 7:00PM-9:00PM All mothers are invited to a special time of worship ... Exposition of the Blessed Sacrament 7:00PM-8:00PM Confessions 7:10PM-7:50PM Mass 8:00PM-8:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 7,
+          "said": "FRIDAY, DECEMBER 4, 7:00PM-9:00PM ... Exposition of the Blessed Sacrament 7:00PM-8:00PM Confessions 7:10PM-7:50PM Mass 8:00PM-8:45PM"
+        }
+      ],
+      "rationale": "R30: the flyer (both issues) gives each part its own time, but the evening is addressed to a group: 'All mothers are invited ... All mothers of children of any age, living or deceased, please join us!' Leaning per precedent st-thomas-of-villanova-villanova s19 (men's Mass, 'invite a friend', left out) and st-peter-west-brandywine s14. Hard because nothing turns others away, children are welcome, and it is in the church; the website adds 'Bring your mom or a friend!'. One answer for all three parts.",
+      "question": "Include the Mom's Advent Mass evening, Fri Dec 4 in church (Exposition 7-8 PM, Confessions 7:10-7:50 PM, Mass 8:00 PM), invited for mothers?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-john-the-baptist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "19:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Mom's Advent Mass evening"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "moms"
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "092fbc5c",
+          "page": 5,
+          "said": "MOMS ADVENT MASS ST JOHN THE BAPTIST - MANAYUNK 119 RECTOR ST FRIDAY, DECEMBER 4, 7:00PM-9:00PM All mothers are invited to a special time of worship ... Exposition of the Blessed Sacrament 7:00PM-8:00PM Confessions 7:10PM-7:50PM Mass 8:00PM-8:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5cf0db4d",
+          "page": 7,
+          "said": "FRIDAY, DECEMBER 4, 7:00PM-9:00PM ... Exposition of the Blessed Sacrament 7:00PM-8:00PM Confessions 7:10PM-7:50PM Mass 8:00PM-8:45PM"
+        }
+      ],
+      "rationale": "R30: the flyer (both issues) gives each part its own time, but the evening is addressed to a group: 'All mothers are invited ... All mothers of children of any age, living or deceased, please join us!' Leaning per precedent st-thomas-of-villanova-villanova s19 (men's Mass, 'invite a friend', left out) and st-peter-west-brandywine s14. Hard because nothing turns others away, children are welcome, and it is in the church; the website adds 'Bring your mom or a friend!'. One answer for all three parts.",
+      "question": "Include the Mom's Advent Mass evening, Fri Dec 4 in church (Exposition 7-8 PM, Confessions 7:10-7:50 PM, Mass 8:00 PM), invited for mothers?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-john-the-baptist-philadelphia",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "19:10",
+            "end_time": "19:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Mom's Advent Mass evening"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "moms"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e3b81a2a69fbcb58fc0b7dfe9e18b096",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T08:26:05.379965+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "092fbc5cfbbfdeb409cc92b51e2a8aeac3432c6197afaddd69f89952cf4ec055",
+        "fetched_at": "2026-11-15T16:45:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5cf0db4db75e21383f3383a9aacf2299f9ad68110a7df1fd3dcbdc77b69a350d",
+        "fetched_at": "2026-11-08T15:54:33Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003583,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-the-baptist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-the-baptist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-john-the-baptist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-john-the-baptist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Main Church: St. John the Baptist Church: Saturday, Vigil at 4:00 PM; Sunday, at 9 & 11 AM, 6PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-josaphat-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Worship Site: St. Josaphat Church (124 Cotton St.): First Saturday Mass at 8:30 AM; confessions at 8:00 AM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Worship Site: St. Josaphat Church (124 Cotton St.): First Saturday Mass at 8:30 AM; confessions at 8:00 AM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "all-saints-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "all-saints-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "all-saints-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "all-saints-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "all-saints-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Parish Center: All Saints’ Chapel: Weekdays at 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-john-the-baptist-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays, 3:00—3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays, 3:00—3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-john-the-baptist-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays, 3:00—3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays, 3:00—3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-john-the-baptist-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "17:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays, 3:00—3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays, 3:00—3:45 PM; Sundays 8-8:45 AM & 5-5:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-josaphat-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Saturday at St. Josaphat Church: 8:00 AM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Saturday at St. Josaphat Church: 8:00 AM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "all-saints-chapel-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rectory Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM; Exposition of Most Blessed Sacrament: Wednesdays for Young Adults 6-7 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Adoration in Rectory Chapel M-Th. until 4PM & Friday until 3PM; Exposition of Most Blessed Sacrament: Wednesdays for Young Adults 6-7 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-john-the-baptist-philadelphia",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:10",
+          "end_time": "19:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Moms Advent event",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "FRIDAY, DECEMBER 4, 7:00PM-9:00PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Confessions 7:10PM-7:50PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "FRIDAY, DECEMBER 4, 7:00PM-9:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Confessions 7:10PM-7:50PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-john-the-baptist-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Moms Advent event",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "FRIDAY, DECEMBER 4, 7:00PM-9:00PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Exposition of the Blessed Sacrament 7:00PM-8:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "FRIDAY, DECEMBER 4, 7:00PM-9:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Exposition of the Blessed Sacrament 7:00PM-8:00PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b535232ad83408e90db2469815e5e430cea04187721339fef16d17606de2f2c1",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o15"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "adoration Wed 18:00-19:00 @all-saints-chapel-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [],
+        "opinion_said": "confession 2026-12-04 19:10-19:50 @st-john-the-baptist-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-04 19:00-20:00 @st-john-the-baptist-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Sun 17:00-17:45 @st-john-the-baptist-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [
+          "s28"
+        ],
+        "opinion_said": "confession 2026-12-04 19:10-19:50 @st-john-the-baptist-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [
+          "s27"
+        ],
+        "opinion_said": "adoration 2026-12-04 19:00-20:00 @st-john-the-baptist-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
