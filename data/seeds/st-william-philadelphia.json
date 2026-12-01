@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-william-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:01:47Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T03:57:24Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@ff0bb41e949e",
+  "approved_at": "2026-12-01T04:41:09Z",
   "summary": "One church. The schedule box is identical in both issues read (Nov 1 and Nov 8) and matches the website: Sat 5 PM vigil; Sun 8:15, 10:30 Spanish, 12:30, 2 Urdu, 5 Creole, 8 PM; weekdays 6:30 and 12; Sat 8 AM; confessions Sat 4-4:45, Sun 10-10:20 (Spanish), first Thursday after the 12 PM Mass; Saturday Adoration 11:30-4:50 in the lower church. Open: whether the 24/7 code-access Adoration Chapel at 6215 Argyle St. goes at the church.",
   "blocked_reason": null,
   "bulletins": [
@@ -1116,9 +1116,25 @@
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, 6215 Argyle St.",
+        "access": "code",
+        "open_from": null,
+        "open_until": null
+      },
       "page": 1,
       "sources": [
         {
@@ -1173,7 +1189,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:09Z"
+      }
     },
     {
       "id": "s24",

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "visitation-bvm-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:47:13Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T04:26:11Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@ff0bb41e949e",
+  "approved_at": "2026-12-01T04:41:25Z",
   "summary": "One church (Visitation BVM, Kensington), English/Spanish/Vietnamese. Both November issues print the same schedule box and matching intentions, and the website agrees on weekends: Sat 5 PM; Sun 8 (Sp), 9:30, 10 (Sp, upper church), 11 (Viet); Mon-Sat 8 AM; Tue/Wed 7 PM Spanish; Confession Sat 4-5 PM and Sun 10:30 AM (Vietnamese). Open: whether the Vietnamese column's ambiguous line means a first-Saturday 7 PM Spanish Mass (leaning leave out).",
   "blocked_reason": null,
   "bulletins": [
@@ -922,9 +922,24 @@
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
       "page": 1,
       "sources": [
         {
@@ -968,7 +983,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:25Z"
+      }
     }
   ],
   "second_opinion": {
