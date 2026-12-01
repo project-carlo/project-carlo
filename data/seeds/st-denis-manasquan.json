@@ -1,0 +1,1005 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-denis-manasquan",
+  "status": "ready",
+  "as_of": "2026-11-15T16:49:14Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T13:45:09Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: St. Denis Church and the Our Lady Star of the Sea Beach Chapel. Both November bulletins print the same schedule box: Mon/Tue/Wed/Fri 7:30, Sat 8:30 and 4:30 PM, Sun 8:00 and 9:30 at St. Denis, Sun 10:00 at the Beach Chapel, Saturday Confession 3:30-4:15, and First Friday Adoration noon-1 PM in the church. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+      "fetched_at": "2026-11-15T16:49:14Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "197289ea7d9aac9363be520bbdfa9a7144d0cfd7f8aa2b65aee07862327cb678",
+      "fetched_at": "2026-11-08T22:01:56Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+      "bulletins": [
+        "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+        "197289ea7d9aac9363be520bbdfa9a7144d0cfd7f8aa2b65aee07862327cb678"
+      ],
+      "cached": false,
+      "cost_usd": 0.00528,
+      "at": "2026-12-01T13:46:38.908018+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read, and in each week's intentions (Thursday reads 'No Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read, and in each week's intentions (Thursday reads 'No Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read, and in each week's intentions (Thursday reads 'No Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read, and in each week's intentions (Thursday reads 'No Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "Saturday: 8:30 AM – St. Denis Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "Saturday: 8:30 AM – St. Denis Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:30 AM – St. Denis Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "Saturday Evening: 4:30 PM (fulfills Sunday obligation) - St. Denis Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "Saturday Evening: 4:30 PM (fulfills Sunday obligation) - St. Denis Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Evening: 4:30 PM (fulfills Sunday obligation) - St. Denis Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "Sunday: 8:00 AM & 9:30 AM - St. Denis Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "Sunday: 8:00 AM & 9:30 AM - St. Denis Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM & 9:30 AM - St. Denis Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "Sunday: 8:00 AM & 9:30 AM - St. Denis Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "Sunday: 8:00 AM & 9:30 AM - St. Denis Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM & 9:30 AM - St. Denis Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-manasquan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "Sunday: 10:00 AM - Our Lady Star of the Sea Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "Sunday: 10:00 AM - Our Lady Star of the Sea Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 10:00 AM - Our Lady Star of the Sea Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both November bulletins, with no seasonal limit; the intentions list 10:00 am each Sunday. The Beach Chapel (554 East Main Street) is a listed church of this parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION: Saturdays, 3:30-4:15 pm & by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION: Saturdays, 3:30-4:15 pm & by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SACRAMENT OF RECONCILIATION: Saturdays, 3:30-4:15 pm & by appointment.”"
+        }
+      ],
+      "rationale": "R1: printed in both bulletins; the schedule box is St. Denis's, and the parish's main church is where the Saturday Masses are.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 3,
+          "said": "EUCHARISTIC ADORATION takes place First Fridays from noon to 1:00 pm in the church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "197289ea",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION takes place First Fridays from noon to 1:00 pm in the church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “EUCHARISTIC ADORATION takes place First Fridays from noon to 1:00 pm in the church.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Friday service printed in both issues; 'the church' is St. Denis Church (the Beach Chapel is always called the chapel).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION: Saturdays, 3:30-4:15 pm & by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 1,
+          "said": "MIRACULOUS MEDAL DEVOTIONS: Tuesday morning after the 7:30 AM Mass-St. Denis Church"
+        }
+      ],
+      "rationale": "R24: a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-denis-manasquan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-20",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Healing Mass at the Church of the Epiphany, Brick"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4be738e",
+          "page": 6,
+          "said": "HEALING MASS- All are welcome at The Church of Epiphany, 615 Thiele Road in Brick for a Healing Mass on Friday, November 20, 2026 ... Mass will commence at 7:00 pm, followed by Prayers of Healing and Adoration."
+        }
+      ],
+      "rationale": "R22: held at another parish's church; also before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "977c42f0f26e49f16e8b214c5d5d07eb",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T13:46:38.908018+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "f4be738e09d168c4c6289490691cc69dfea2d76324dc1347d9dcac015d1916d0",
+        "fetched_at": "2026-11-15T16:49:14Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "197289ea7d9aac9363be520bbdfa9a7144d0cfd7f8aa2b65aee07862327cb678",
+        "fetched_at": "2026-11-08T22:01:56Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00528,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: 7:30 AM (Mon.-Tues.-Wed.-Fri.) – St. Denis Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:30 AM – St. Denis Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:30 AM – St. Denis Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Evening: 4:30 PM (fulfills Sunday obligation) - St. Denis Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Evening: 4:30 PM (fulfills Sunday obligation) - St. Denis Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM & 9:30 AM - St. Denis Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM & 9:30 AM - St. Denis Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM & 9:30 AM - St. Denis Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM & 9:30 AM - St. Denis Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-manasquan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 10:00 AM - Our Lady Star of the Sea Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 10:00 AM - Our Lady Star of the Sea Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SACRAMENT OF RECONCILIATION: Saturdays, 3:30-4:15 pm & by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SACRAMENT OF RECONCILIATION: Saturdays, 3:30-4:15 pm & by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-denis-manasquan",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "EUCHARISTIC ADORATION takes place First Fridays from noon to 1:00 pm in the church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "EUCHARISTIC ADORATION takes place First Fridays from noon to 1:00 pm in the church."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "3587e7b8ec053506e5ee9375cbdb9e3f07edf7050c28d7a30ab4e72428a5c8cc",
+    "differences": []
+  }
+}
