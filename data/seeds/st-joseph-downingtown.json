@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "parish_slug": "st-joseph-downingtown",
-  "status": "blocked",
+  "status": "needs_review",
   "as_of": "2026-11-15T16:00:27Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-26T19:56:09Z",
   "reviewer": null,
   "approved_at": null,
-  "summary": "One church, St. Joseph, Downingtown. Mass, Wednesday/Saturday Confession and the 24/7 Adoration chapel agree in both bulletins read and on the parish website; holy-day and Christmas Masses come from the website under R6. Open: the Adoration chapel (asked only because seed check crashes on a settled 24h slot; include it) and the Advent Penance Service (Dec 21, website only, no year).",
-  "blocked_reason": "Waiting for #282 to reach branch factory/philadelphia-seed-1: seed check (checks.py:343) still crashes on an included continuous 24h slot, so s23 (Perpetual Adoration Chapel) can't be settled as include, as the owner answered. Once the fix is merged, clear this block, settle s23 as include and finalize.",
+  "summary": "One church, St. Joseph, Downingtown. Mass, Wednesday/Saturday Confession and the 24/7 Adoration chapel agree in both bulletins read and on the parish website; holy-day and Christmas Masses come from the website under R6. Open: the Advent Penance Service (Dec 21, website only, no year).",
+  "blocked_reason": null,
   "bulletins": [
     {
       "content_hash": "b03c4d98231043af9d7e1954102c8d5254b04d35a935935e2c57e2c94f83c141",
@@ -983,9 +983,25 @@
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-downingtown",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Perpetual Adoration Chapel, Holy Family Center",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
       "page": 1,
       "sources": [
         {
@@ -1006,35 +1022,9 @@
           "said": "The Chapel is in the Holy Family Center (parish office), located behind the church, near the rectory and convent. It has a separate driveway off Manor Ave."
         }
       ],
-      "rationale": "R46, R1: a standing chapel open 24/7 in both issues; the website places it in the Holy Family Center behind the church on the same campus, and its FAQ says no sign-up is needed (the bulletin says nothing about access). The owner answered to settle it as include once seed check stops crashing on continuous entries (#282); that fix is not yet on this Run's branch, so it stays a question leaning include until it is.",
-      "question": "Include the 24/7 Perpetual Adoration Chapel (Holy Family Center, behind the church)?",
-      "options": [
-        {
-          "label": "Include, open 24 hours",
-          "entry": {
-            "church_slug": "st-joseph-downingtown",
-            "event_type": "adoration",
-            "event_kind": "continuous",
-            "day_of_week": null,
-            "date": null,
-            "start_time": null,
-            "end_time": null,
-            "cancelled": false,
-            "weeks_of_month": [],
-            "exclude_weeks": false,
-            "season": null,
-            "note": "Perpetual Adoration Chapel, Holy Family Center",
-            "access": "not_stated",
-            "open_from": null,
-            "open_until": null
-          },
-          "leaning": true
-        },
-        {
-          "label": "Leave out",
-          "entry": null
-        }
-      ],
+      "rationale": "R46, R1: a standing chapel open 24/7 in both issues (Perpetual Adoration Chapel, in the parish office building); the website places it in the Holy Family Center behind the church on the same campus, and its FAQ says no sign-up is needed (the bulletin says nothing about access). Settled as include per the owner's answer, now that seed check handles continuous entries (#282).",
+      "question": null,
+      "options": null,
       "answer": null
     },
     {
