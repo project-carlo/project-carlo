@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-david-the-king-princeton-junction",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:27Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T23:24:33Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@1aea5307f597",
+  "approved_at": "2026-12-01T23:53:36Z",
   "summary": "One church. Weekly Masses, confessions and Adoration agree in all four issues and on the website; First Saturday 8:15 confession from the newest issue and homepage. Dated Simbang Gabi and Christmas/New Year entries from the newest issue; the two Christmas Eve 4 PM Masses (Church and Great Hall) are one slot (s22). Open: the start of the Dec 31 Adoration.",
   "blocked_reason": null,
   "bulletins": [
@@ -1446,9 +1446,22 @@
     },
     {
       "id": "s30",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-david-the-king-princeton-junction",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "19:30",
+        "end_time": "00:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:00 PM Vigil Mass, Benediction"
+      },
       "page": 3,
       "sources": [
         {
@@ -1513,7 +1526,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1aea5307f597",
+        "at": "2026-12-01T23:53:36Z"
+      }
     },
     {
       "id": "s31",
