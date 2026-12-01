@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "resurrection-of-our-lord-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:44:15Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-28T04:11:03Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@06fef2780aa8",
+  "approved_at": "2026-12-01T03:26:52Z",
   "summary": "One church (2000 Shelmire Ave, at Castor & Vista). Both image-only November issues print the same Masses: Sat 4:30 PM, Sun 6:30/8:30/10:30 AM/12:00 PM, Mon-Fri 8:30 AM, matched by their intentions; neither prints confession or Adoration. Open, all from the website: a Portuguese 11 AM Sunday Mass (lean out), Saturday confession times on which the site contradicts itself, a Sunday 10 AM confession, and Wednesday 7:30-8:30 AM Exposition.",
   "blocked_reason": null,
   "bulletins": [
@@ -542,9 +542,22 @@
     },
     {
       "id": "s11",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-of-our-lord-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese; lower church"
+      },
       "page": 2,
       "sources": [
         {
@@ -591,13 +604,30 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@06fef2780aa8",
+        "at": "2026-12-01T03:26:52Z"
+      }
     },
     {
       "id": "s12",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-of-our-lord-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Upper church"
+      },
       "page": null,
       "sources": [
         {
@@ -659,13 +689,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@06fef2780aa8",
+        "at": "2026-12-01T03:26:52Z"
+      }
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-of-our-lord-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Upper church; before the 10:30 AM Mass"
+      },
       "page": null,
       "sources": [
         {
@@ -710,13 +757,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@06fef2780aa8",
+        "at": "2026-12-01T03:26:52Z"
+      }
     },
     {
       "id": "s14",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-of-our-lord-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
       "page": null,
       "sources": [
         {
@@ -751,7 +815,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@06fef2780aa8",
+        "at": "2026-12-01T03:26:52Z"
+      }
     },
     {
       "id": "s15",

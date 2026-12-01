@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-timothy-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:47:10Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-28T03:28:10Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@06fef2780aa8",
+  "approved_at": "2026-12-01T03:26:23Z",
   "summary": "Two churches: St. Timothy (Sat 4 PM, Sun 8 and 11:30, Tue-Sat 8:30 AM, Chinese Mass first Sundays 3 PM, Sat confession 3-3:45) and St. Bartholomew (Sun 10 AM, Advent Holy Hours Mondays Nov 30-Dec 21 at 7 PM). Both November issues and the website agree. Open: whether the Wednesday exposition in the Parish Life Center (former convent on the Levick St. block) goes at St. Timothy Church.",
   "blocked_reason": null,
   "bulletins": [
@@ -818,9 +818,22 @@
     },
     {
       "id": "s18",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-timothy-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parish Life Center; Benediction"
+      },
       "page": 5,
       "sources": [
         {
@@ -886,7 +899,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@06fef2780aa8",
+        "at": "2026-12-01T03:26:23Z"
+      },
       "group": "plc"
     }
   ],

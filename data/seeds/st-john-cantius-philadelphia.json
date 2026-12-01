@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-john-cantius-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:45:51Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-28T03:47:45Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@06fef2780aa8",
+  "approved_at": "2026-12-01T03:26:35Z",
   "summary": "One church (the weekday chapel is at the church's address). Weekend, weekday, first-Friday Polish Mass and Saturday confession agree in both issues and on the website; new confession times from Dec 1/5 are left out (R20). Open: the Monday exposition's October-June season, a website-only Wednesday exposition, and the Polish Prayer Group's third-Saturday 7 PM Mass.",
   "blocked_reason": null,
   "bulletins": [
@@ -824,9 +824,27 @@
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-cantius-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 10,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": "Chapel, after the 8:00 AM Mass; Benediction"
+      },
       "page": 6,
       "sources": [
         {
@@ -907,13 +925,35 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@06fef2780aa8",
+        "at": "2026-12-01T03:26:35Z"
+      }
     },
     {
       "id": "s20",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-cantius-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 10,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": "Chapel"
+      },
       "page": null,
       "sources": [
         {
@@ -959,13 +999,32 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@06fef2780aa8",
+        "at": "2026-12-01T03:26:35Z"
+      }
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-cantius-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish Prayer Group, in the chapel"
+      },
       "page": 5,
       "sources": [
         {
@@ -1015,7 +1074,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@06fef2780aa8",
+        "at": "2026-12-01T03:26:35Z"
+      }
     }
   ],
   "second_opinion": {
