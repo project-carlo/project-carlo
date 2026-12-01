@@ -1,0 +1,1451 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-peter-point-pleasant-beach",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:50:09Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T14:50:34Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Both issues (Nov 8, Nov 15) agree through their Mass intentions: Sat 5 PM, Sun 7:30/9/11, Mon-Fri 8:30 AM, Sat Confession 4-4:45 PM, Wed 7-8 PM Holy Hour; no schedule box, the website matches. Open: the website's holy-day/Christmas Masses (lean include) and its Advent Confession line with 2025 dates (lean leave out).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+      "fetched_at": "2026-11-15T16:50:09Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ac90b8a53415af0bd6281bccf2eb67692af665703dfe0ad9a0e3721694bdb146",
+      "fetched_at": "2026-11-08T22:02:21Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+      "bulletins": [
+        "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+        "ac90b8a53415af0bd6281bccf2eb67692af665703dfe0ad9a0e3721694bdb146"
+      ],
+      "cached": false,
+      "cost_usd": 0.003178,
+      "at": "2026-12-01T14:53:35.204921+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Saturday ... 5:00 p.m. 1. For the Deceased Sisters of St. Joseph"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Saturday ... 5:00 p.m. 1. For the Deceased Sisters of St. Joseph"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 8,
+          "said": "the 5:00 p.m. Saturday Vigil Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday November 21, 2026\n5:00 p.m. 1. For the Deceased Sisters of St. Joseph of Chestnut Hill, Philadelphia”"
+        }
+      ],
+      "rationale": "R1, R35: the Saturday 5:00 PM Mass is in the intentions of both issues (Nov 14, Nov 21); the website's Mass schedule gives Saturday 5:00 PM too.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Sunday ... 7:30 a.m. ... 9:00 a.m. ... 11:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Sunday ... 7:30 a.m. ... 9:00 a.m. ... 11:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 9,
+          "said": "Mass Attendance 5:00 p.m. 7:30 a.m. 9:00 a.m. 11:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday November 15, 2026\n7:30 a.m. 1. Thomas Manzi”"
+        }
+      ],
+      "rationale": "R1, R35: the Sunday 7:30, 9:00 and 11:00 AM Masses are in the intentions for Nov 8, 15 and 22 and in the attendance counts; the website lists the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Sunday ... 7:30 a.m. ... 9:00 a.m. ... 11:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Sunday ... 7:30 a.m. ... 9:00 a.m. ... 11:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 9,
+          "said": "Mass Attendance 5:00 p.m. 7:30 a.m. 9:00 a.m. 11:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday November 15, 2026\n9:00 a.m. 1. For the People of the Parish”"
+        }
+      ],
+      "rationale": "R1, R35: the Sunday 7:30, 9:00 and 11:00 AM Masses are in the intentions for Nov 8, 15 and 22 and in the attendance counts; the website lists the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Sunday ... 7:30 a.m. ... 9:00 a.m. ... 11:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Sunday ... 7:30 a.m. ... 9:00 a.m. ... 11:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 9,
+          "said": "Mass Attendance 5:00 p.m. 7:30 a.m. 9:00 a.m. 11:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday November 15, 2026\n11:00 a.m. 1. Lt. Randy Brunday (Navy) KIA 1967”"
+        }
+      ],
+      "rationale": "R1, R35: the Sunday 7:30, 9:00 and 11:00 AM Masses are in the intentions for Nov 8, 15 and 22 and in the attendance counts; the website lists the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday November 16, 2026\n8:30 a.m. 1. Josephine Corona”"
+        }
+      ],
+      "rationale": "R1, R35: an 8:30 AM Mass is in the intentions every weekday of both issues; the website's Daily Mass Schedule gives Monday-Friday 8:30 AM. No Saturday morning Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday November 17, 2026\n8:30 a.m. 1. Joan Spiegel Fahner”"
+        }
+      ],
+      "rationale": "R1, R35: an 8:30 AM Mass is in the intentions every weekday of both issues; the website's Daily Mass Schedule gives Monday-Friday 8:30 AM. No Saturday morning Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday November 18, 2026\n8:30 a.m. 1. Robert Yannazzone”"
+        }
+      ],
+      "rationale": "R1, R35: an 8:30 AM Mass is in the intentions every weekday of both issues; the website's Daily Mass Schedule gives Monday-Friday 8:30 AM. No Saturday morning Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday November 19, 2026\n8:30 a.m. 1. Carol Imgrund”"
+        }
+      ],
+      "rationale": "R1, R35: an 8:30 AM Mass is in the intentions every weekday of both issues; the website's Daily Mass Schedule gives Monday-Friday 8:30 AM. No Saturday morning Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Monday ... Friday 8:30 a.m. 1. [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday November 20, 2026\n8:30 a.m. 1. Edward Lyons”"
+        }
+      ],
+      "rationale": "R1, R35: an 8:30 AM Mass is in the intentions every weekday of both issues; the website's Daily Mass Schedule gives Monday-Friday 8:30 AM. No Saturday morning Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Confessions are held on Saturdays from 4:00 - 4:45 p.m. and other times by request only."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Confessions are held on Saturdays from 4:00 - 4:45 p.m. and other times by request only."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions are held on Saturdays from 4:00 - 4:45 p.m. and other times by request only.”"
+        }
+      ],
+      "rationale": "R1: printed in the Reconciliation box of both issues; by-request times have no time (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-point-pleasant-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Eucharistic Holy Hour"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "Wednesday ... 7:00 p.m. Eucharistic Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "Wednesday ... 7:00 p.m. Eucharistic Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 8,
+          "said": "Eucharistic Holy Hour on Wednesday at 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 6,
+          "said": "Nov. 18th- Adoration 7 pm- 8 pm in Church"
+        },
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Wednesday 7:00 PM to 8:00 PM Eucharistic Holy Hour: Music/Gospel Reading/Homily/Silent Prayer"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday November 18, 2026\n7:00 p.m. Eucharistic Adoration”"
+        }
+      ],
+      "rationale": "R1, R35: Wednesday 7:00 PM Eucharistic Adoration is in both issues' intentions; the end is one hour (a Holy Hour, POLICY Times) and the older issue's youth calendar gives 7-8 pm. The newest p7 '7:00 p.m. – 7:00 p.m.' for Nov 18 is a misprint.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 8,
+          "said": "We gather in the Church at 8:00 a.m. [daily Rosary]"
+        }
+      ],
+      "rationale": "R24: the weekday 8:00 AM Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff192ae3",
+          "page": 2,
+          "said": "3:00 p.m. Montenegro ~ Mieczkowski Wedding"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac90b8a5",
+          "page": 2,
+          "said": "10:00 a.m. Funeral Mass +Sharon Moran"
+        }
+      ],
+      "rationale": "R24: weddings and funerals are closed; both dates are before as_of anyway.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Upcoming Holy Days ... December 7 : 7:00 PM"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin (Nov 8, Nov 15) prints holy-day times; the homepage's 'Upcoming Holy Days' block gives them, and its weekly Mass, Confession and Holy Hour times match both issues (ff192ae3 p2). It shows on 2026-12-01 as upcoming, which suggests 2026 entries, and Dec 8 8:30 AM matches the weekday Mass (not a separate slot, POLICY rule 6). Doubt: the same page's 'Advent Confessions on 12/3, 12/10, 12/17' under Wednesday uses 2025's Wednesdays (12/3/2026 is a Thursday), so parts of the page are last year's. Leaning include; update mode will read the December bulletins.",
+      "question": "Add the website's Immaculate Conception and Christmas Masses (Dec 7 7 PM; Dec 8 7 PM; Dec 24 4 and 6 PM; Dec 25 midnight, 9 and 11 AM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-holydays"
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Upcoming Holy Days ... December 8 : 8:30 AM 7:00 PM"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin (Nov 8, Nov 15) prints holy-day times; the homepage's 'Upcoming Holy Days' block gives them, and its weekly Mass, Confession and Holy Hour times match both issues (ff192ae3 p2). It shows on 2026-12-01 as upcoming, which suggests 2026 entries, and Dec 8 8:30 AM matches the weekday Mass (not a separate slot, POLICY rule 6). Doubt: the same page's 'Advent Confessions on 12/3, 12/10, 12/17' under Wednesday uses 2025's Wednesdays (12/3/2026 is a Thursday), so parts of the page are last year's. Leaning include; update mode will read the December bulletins.",
+      "question": "Add the website's Immaculate Conception and Christmas Masses (Dec 7 7 PM; Dec 8 7 PM; Dec 24 4 and 6 PM; Dec 25 midnight, 9 and 11 AM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-holydays"
+    },
+    {
+      "id": "s16",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Upcoming Holy Days ... December 24 : 4:00 PM Christmas Eve Mass"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin (Nov 8, Nov 15) prints holy-day times; the homepage's 'Upcoming Holy Days' block gives them, and its weekly Mass, Confession and Holy Hour times match both issues (ff192ae3 p2). It shows on 2026-12-01 as upcoming, which suggests 2026 entries, and Dec 8 8:30 AM matches the weekday Mass (not a separate slot, POLICY rule 6). Doubt: the same page's 'Advent Confessions on 12/3, 12/10, 12/17' under Wednesday uses 2025's Wednesdays (12/3/2026 is a Thursday), so parts of the page are last year's. Leaning include; update mode will read the December bulletins.",
+      "question": "Add the website's Immaculate Conception and Christmas Masses (Dec 7 7 PM; Dec 8 7 PM; Dec 24 4 and 6 PM; Dec 25 midnight, 9 and 11 AM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-holydays"
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Upcoming Holy Days ... December 24 : 6:00 PM Christmas Eve Mass"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin (Nov 8, Nov 15) prints holy-day times; the homepage's 'Upcoming Holy Days' block gives them, and its weekly Mass, Confession and Holy Hour times match both issues (ff192ae3 p2). It shows on 2026-12-01 as upcoming, which suggests 2026 entries, and Dec 8 8:30 AM matches the weekday Mass (not a separate slot, POLICY rule 6). Doubt: the same page's 'Advent Confessions on 12/3, 12/10, 12/17' under Wednesday uses 2025's Wednesdays (12/3/2026 is a Thursday), so parts of the page are last year's. Leaning include; update mode will read the December bulletins.",
+      "question": "Add the website's Immaculate Conception and Christmas Masses (Dec 7 7 PM; Dec 8 7 PM; Dec 24 4 and 6 PM; Dec 25 midnight, 9 and 11 AM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-holydays"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Upcoming Holy Days ... December 25 : 12:00 AM Christmas Eve Midnight Mass"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin (Nov 8, Nov 15) prints holy-day times; the homepage's 'Upcoming Holy Days' block gives them, and its weekly Mass, Confession and Holy Hour times match both issues (ff192ae3 p2). It shows on 2026-12-01 as upcoming, which suggests 2026 entries, and Dec 8 8:30 AM matches the weekday Mass (not a separate slot, POLICY rule 6). Doubt: the same page's 'Advent Confessions on 12/3, 12/10, 12/17' under Wednesday uses 2025's Wednesdays (12/3/2026 is a Thursday), so parts of the page are last year's. Leaning include; update mode will read the December bulletins.",
+      "question": "Add the website's Immaculate Conception and Christmas Masses (Dec 7 7 PM; Dec 8 7 PM; Dec 24 4 and 6 PM; Dec 25 midnight, 9 and 11 AM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "00:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Midnight Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-holydays"
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Upcoming Holy Days ... December 25 : 9:00 AM Christmas Day Mass"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin (Nov 8, Nov 15) prints holy-day times; the homepage's 'Upcoming Holy Days' block gives them, and its weekly Mass, Confession and Holy Hour times match both issues (ff192ae3 p2). It shows on 2026-12-01 as upcoming, which suggests 2026 entries, and Dec 8 8:30 AM matches the weekday Mass (not a separate slot, POLICY rule 6). Doubt: the same page's 'Advent Confessions on 12/3, 12/10, 12/17' under Wednesday uses 2025's Wednesdays (12/3/2026 is a Thursday), so parts of the page are last year's. Leaning include; update mode will read the December bulletins.",
+      "question": "Add the website's Immaculate Conception and Christmas Masses (Dec 7 7 PM; Dec 8 7 PM; Dec 24 4 and 6 PM; Dec 25 midnight, 9 and 11 AM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-holydays"
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Upcoming Holy Days ... December 25 : 11:00 AM Christmas Day Mass"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin (Nov 8, Nov 15) prints holy-day times; the homepage's 'Upcoming Holy Days' block gives them, and its weekly Mass, Confession and Holy Hour times match both issues (ff192ae3 p2). It shows on 2026-12-01 as upcoming, which suggests 2026 entries, and Dec 8 8:30 AM matches the weekday Mass (not a separate slot, POLICY rule 6). Doubt: the same page's 'Advent Confessions on 12/3, 12/10, 12/17' under Wednesday uses 2025's Wednesdays (12/3/2026 is a Thursday), so parts of the page are last year's. Leaning include; update mode will read the December bulletins.",
+      "question": "Add the website's Immaculate Conception and Christmas Masses (Dec 7 7 PM; Dec 8 7 PM; Dec 24 4 and 6 PM; Dec 25 midnight, 9 and 11 AM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-holydays"
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Wednesday 7:00 PM to 8:00 PM Advent Confessions on 12/3, 12/10, 12/17"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin prints Advent Confessions. The website's dates 12/3, 12/10, 12/17 are Wednesdays in 2025 but Thursdays in 2026, so the line looks left over from last Advent; leaning leave out until a bulletin prints this year's dates.",
+      "question": "Add Advent Confessions Wednesdays 7-8 PM, which the website dates 12/3, 12/10, 12/17?",
+      "options": [
+        {
+          "label": "Wednesdays Dec 2, 9, 16, 7-8 PM",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-02",
+            "start_time": "19:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Confessions"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "s21"
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Wednesday 7:00 PM to 8:00 PM Advent Confessions on 12/3, 12/10, 12/17"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin prints Advent Confessions. The website's dates 12/3, 12/10, 12/17 are Wednesdays in 2025 but Thursdays in 2026, so the line looks left over from last Advent; leaning leave out until a bulletin prints this year's dates.",
+      "question": "Add Advent Confessions Wednesdays 7-8 PM, which the website dates 12/3, 12/10, 12/17?",
+      "options": [
+        {
+          "label": "Wednesdays Dec 2, 9, 16, 7-8 PM",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-09",
+            "start_time": "19:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Confessions"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "s21"
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpetersbytheshore.org/",
+          "said": "Wednesday 7:00 PM to 8:00 PM Advent Confessions on 12/3, 12/10, 12/17"
+        }
+      ],
+      "rationale": "R6/R29: neither bulletin prints Advent Confessions. The website's dates 12/3, 12/10, 12/17 are Wednesdays in 2025 but Thursdays in 2026, so the line looks left over from last Advent; leaning leave out until a bulletin prints this year's dates.",
+      "question": "Add Advent Confessions Wednesdays 7-8 PM, which the website dates 12/3, 12/10, 12/17?",
+      "options": [
+        {
+          "label": "Wednesdays Dec 2, 9, 16, 7-8 PM",
+          "entry": {
+            "church_slug": "st-peter-point-pleasant-beach",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-16",
+            "start_time": "19:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Confessions"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "s21"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "eeeece12a172cf4316aa7fd28809564a",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T14:53:35.204921+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "ff192ae329c55efadcbc54258e9676755f99f7db504b95a67943ef6fe1bdedfb",
+        "fetched_at": "2026-11-15T16:50:09Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "ac90b8a53415af0bd6281bccf2eb67692af665703dfe0ad9a0e3721694bdb146",
+        "fetched_at": "2026-11-08T22:02:21Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003178,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday November 16, 2026\n8:30 a.m. 1. Josephine Corona"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday November 9, 2026\n8:30 a.m. 1. Timothy J. Redmond"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday November 17, 2026\n8:30 a.m. 1. Joan Spiegel Fahner"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday November 10, 2026\n8:30 a.m. 1. Anna & Eli Besida"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday November 18, 2026\n8:30 a.m. 1. Robert Yannazzone"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday November 11, 2026\n8:30 a.m. 1. Patrick J. Kelly"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday November 19, 2026\n8:30 a.m. 1. Carol Imgrund"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday November 12, 2026\n8:30 a.m. 1. Josephine Corona"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday November 20, 2026\n8:30 a.m. 1. Edward Lyons"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday November 13, 2026\n8:30 a.m. 1. Thomas J. Davey, Jr."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday November 21, 2026\n5:00 p.m. 1. For the Deceased Sisters of St. Joseph of Chestnut Hill, Philadelphia"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday November 14, 2026\n5:00 p.m. 1. For the Deceased Sisters of St. Joseph of Chestnut Hill, Philadelphia"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday November 15, 2026\n7:30 a.m. 1. Thomas Manzi"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday November 8, 2026\n7:30 a.m. 1. For the People of the Parish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday November 15, 2026\n9:00 a.m. 1. For the People of the Parish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday November 8, 2026\n9:00 a.m. 1. Maria Elma Santos Peniche"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday November 15, 2026\n11:00 a.m. 1. Lt. Randy Brunday (Navy) KIA 1967"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday November 8, 2026\n11:00 a.m. 1. Kathleen Donnelly"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions are held on Saturdays from 4:00 - 4:45 p.m. and other times by request only."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions are held on Saturdays from 4:00 - 4:45 p.m. and other times by request only."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-peter-point-pleasant-beach",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday November 18, 2026\n7:00 p.m. Eucharistic Adoration"
+          },
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Nov. 18th – Adoration\n7:00 p.m. – 7:00 p.m. in Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday November 11, 2026\n7:00 p.m. Eucharistic Adoration"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Nov. 18th – Adoration\n7 pm – 8 pm in Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "during Eucharistic Holy Hour on Wednesday at 7:00 p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b2796316a04834c227596e61338fc5cfc17b4bef87b5f3553cf2bdd2f560b678",
+    "differences": []
+  }
+}
