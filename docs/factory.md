@@ -94,7 +94,9 @@ seed Run  seed × each parish, a batch at a time ─▶ seed-review of a chunk �
 
 1. **Merge main.** At the start of each stage, if `origin/main` has moved, the dispatcher
    merges it into the Run branch, then loads the stage spec, so a job always runs with
-   the spec and prompt of one commit. A conflict blocks the Run, except in
+   the spec and prompt of one commit. A job taking up the owner's answer merges main
+   too, even mid-stage, since an answer often rests on a fix just merged (unless the
+   job's checkout has uncommitted work). A conflict blocks the Run, except in
    `parishes.csv` and `churches.csv`, where main's side wins and promote runs again.
 2. **Choose an account** under its caps (below).
 3. **Start the worker** on the Run's checkout, on the host or in a sandbox (below). The stage prompt is appended to Claude
