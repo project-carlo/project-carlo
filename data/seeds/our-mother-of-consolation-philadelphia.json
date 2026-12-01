@@ -1,0 +1,1270 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-mother-of-consolation-philadelphia",
+  "status": "ready",
+  "as_of": "2026-11-15T16:43:58Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T05:12:03Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, weekday, Saturday confession and First Friday Adoration (Sept-June) agree in both November issues' schedule box and the website. Left out: the chapel's weekday and Wednesday evening 'Private Prayer' hours (not called Adoration) and an off-site Advent retreat Mass. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+      "fetched_at": "2026-11-15T16:43:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "12e8a9aa09b1f4030a8ab2461bc245b314c60ac51d9f0e9c1e2c5ac444d4d62a",
+      "fetched_at": "2026-11-08T15:53:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+      "bulletins": [
+        "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+        "12e8a9aa09b1f4030a8ab2461bc245b314c60ac51d9f0e9c1e2c5ac444d4d62a"
+      ],
+      "cached": false,
+      "cost_usd": 0.002132,
+      "at": "2026-12-01T05:15:17.822850+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20 7:00 AM (Announced Masses)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; both weeks' intentions list a 7:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20 7:00 AM (Announced Masses)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; both weeks' intentions list a 7:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20 7:00 AM (Announced Masses)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; both weeks' intentions list a 7:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20 7:00 AM (Announced Masses)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; both weeks' intentions list a 7:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20 7:00 AM (Announced Masses)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; both weeks' intentions list a 7:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Saturday Vigil 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Saturday Vigil 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 3,
+          "said": "Saturday, November 21 4:30 PM: Vigil Mass (Church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil 4:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Sunday 7:30 AM 9:00 AM 11:00 AM*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Sunday 7:30 AM 9:00 AM 11:00 AM*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 2,
+          "said": "Sunday, November 22 7:30 AM ... 9:00 AM ... 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Sunday 7:30 AM 9:00 AM 11:00 AM*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Sunday 7:30 AM 9:00 AM 11:00 AM*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 2,
+          "said": "Sunday, November 22 7:30 AM ... 9:00 AM ... 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 AM\n9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Sunday 7:30 AM 9:00 AM 11:00 AM*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Sunday 7:30 AM 9:00 AM 11:00 AM*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 2,
+          "said": "Sunday, November 22 7:30 AM ... 9:00 AM ... 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 AM\n9:00 AM\n11:00 AM*”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Reconciliation (Confessions) Saturday: 3:30 PM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Reconciliation (Confessions) Saturday: 3:30 PM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 3,
+          "said": "Saturday, November 21 3:30 PM: Confessions (Church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:30 PM to 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the week's calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "17:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": "Vespers and Benediction at 5:30 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Eucharistic Adoration First Friday of the month (September through June): 7:30 AM to 5:30 PM in Church with Vespers & Benediction - 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Eucharistic Adoration First Friday of the month (September through June): 7:30 AM to 5:30 PM in Church with Vespers & Benediction - 5:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.omcparish.com/",
+          "said": "Adoration Times 1st Friday : 7:30 AM to 5:30 PM Exposition 5:30 PM Vespers & Benediction"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday of the month (September through June): 7:30 AM to 5:30 PM in Church with Vespers & Benediction - 5:30 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: the newest issue's own schedule box names the week and the months (season September-June); the website agrees. Neither read issue's week holds a first Friday, but the box itself prints it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel, private prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        }
+      ],
+      "rationale": "R38: the box calls these hours 'Private Prayer', separate from its 'Eucharistic Adoration' heading; a church or chapel open for prayer is not an Adoration schedule. The website's Adoration Times list only First Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel, private prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        }
+      ],
+      "rationale": "R38: the box calls these hours 'Private Prayer', separate from its 'Eucharistic Adoration' heading; a church or chapel open for prayer is not an Adoration schedule. The website's Adoration Times list only First Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel, private prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        }
+      ],
+      "rationale": "R38: the box calls these hours 'Private Prayer', separate from its 'Eucharistic Adoration' heading; a church or chapel open for prayer is not an Adoration schedule. The website's Adoration Times list only First Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel, private prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        }
+      ],
+      "rationale": "R38: the box calls these hours 'Private Prayer', separate from its 'Eucharistic Adoration' heading; a church or chapel open for prayer is not an Adoration schedule. The website's Adoration Times list only First Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel, private prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Private Prayer Weekdays: 7:00 AM to 7:00 PM (Chapel)"
+        }
+      ],
+      "rationale": "R38: the box calls these hours 'Private Prayer', separate from its 'Eucharistic Adoration' heading; a church or chapel open for prayer is not an Adoration schedule. The website's Adoration Times list only First Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Church, private prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 1,
+          "said": "Private Prayer ... Wednesday: 7:00 PM to 8:00 PM (Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e8a9aa",
+          "page": 1,
+          "said": "Private Prayer ... Wednesday: 7:00 PM to 8:00 PM (Church)"
+        }
+      ],
+      "rationale": "R38: listed under 'Private Prayer', not under 'Eucharistic Adoration'; nothing says the Sacrament is exposed or calls it a Holy Hour, and the website's Adoration Times list only First Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-consolation-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat at Daylesford Abbey, Paoli"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb14b7b7",
+          "page": 9,
+          "said": "ADVENT RETREAT St. Raymond Nonnatus Foundation Saturday, December 19, 2026 11:30 AM - 5:00 PM Daylesford Abbey 220 S. Valley Road, Paoli ... Mass at 4:00 PM"
+        }
+      ],
+      "rationale": "R22: a registered retreat at Daylesford Abbey, Paoli, not at the parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "9886e940a0fae28eb6acc49e6ca3ce03",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T05:15:17.822850+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "eb14b7b788e71ea39d2f8be5c0e2b05b583119d13baf780b6b7253c4810a7b9f",
+        "fetched_at": "2026-11-15T16:43:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "12e8a9aa09b1f4030a8ab2461bc245b314c60ac51d9f0e9c1e2c5ac444d4d62a",
+        "fetched_at": "2026-11-08T15:53:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002132,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil 4:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil 4:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 AM\n9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 AM\n9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 AM\n9:00 AM\n11:00 AM*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 AM\n9:00 AM\n11:00 AM*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:30 PM to 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:30 PM to 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-mother-of-consolation-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "17:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday of the month (September through June): 7:30 AM to 5:30 PM in Church with Vespers & Benediction - 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday of the month (September through June): 7:30 AM to 5:30 PM in Church with Vespers & Benediction - 5:30 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7157eac2229d076f81da16542f2944c15177ab763cae58ecd861770028fc3d2a",
+    "differences": []
+  }
+}
