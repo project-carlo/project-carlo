@@ -1,0 +1,1753 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-patrick-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:46:43Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T04:56:17Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (upper and lower churches). Both bulletins are worship aids with no Mass schedule; their weekly page gives Mon Adoration, Thu Holy Hour with confessions and Sat Adoration, and the parish's current website supplies Mass and other confession times (R6). Open: Saturday Adoration start (8:45 vs 8:30), Sunday morning confession (10:30 vs 10:15), Thanksgiving's 8 AM-only Mass, and the undated holy-day evening Masses.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5e0f67b0989071f1275a238ef9c534f4f5c288cd9f463e04cc82a7669421890d",
+      "fetched_at": "2026-11-15T16:46:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "de4c63d78661206c5500137160990d7a96360ea9f2b8a5c421412db979866bf6",
+      "fetched_at": "2026-11-08T15:55:16Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5e0f67b0989071f1275a238ef9c534f4f5c288cd9f463e04cc82a7669421890d",
+      "bulletins": [
+        "5e0f67b0989071f1275a238ef9c534f4f5c288cd9f463e04cc82a7669421890d",
+        "de4c63d78661206c5500137160990d7a96360ea9f2b8a5c421412db979866bf6"
+      ],
+      "cached": false,
+      "cost_usd": 0.001991,
+      "at": "2026-12-01T05:00:40.210314+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Saturday ... 4:30pm Confessions 5:15pm Mass (Sunday Vigil)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/",
+          "said": "SATURDAY EVENING 4:30 p.m. Confessions (Lower Church) 5:15 p.m. Vigil Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no Mass schedule; the parish's current standing schedule, repeated in this weekend's dated block, gives it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Sunday 5:15pm Saturday Vigil Mass 8:30am Mass 10:30am Confessions 11am Mass 5:45pm Confessions 6:30pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/",
+          "said": "SUNDAY 8:30 a.m. Mass (Lower Church ) ... 6:30 p.m. Mass (Lower Church)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no Mass schedule; the site's standing schedule and its dated Nov 29 block agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Sunday 5:15pm Saturday Vigil Mass 8:30am Mass 10:30am Confessions 11am Mass 5:45pm Confessions 6:30pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/",
+          "said": "SUNDAY 8:30 a.m. Mass (Lower Church ) ... 6:30 p.m. Mass (Lower Church)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no Mass schedule; the site's standing schedule and its dated Nov 29 block agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Sunday ... 11am Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e0f67b0",
+          "page": 9,
+          "said": "At our 11:00 AM Mass this Sunday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de4c63d7",
+          "page": 6,
+          "said": "Anthem (11 am)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e0f67b0989071f1275a238ef9c534f4f5c288cd9f463e04cc82a7669421890d",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “At our 11:00 AM Mass this Sunday, we will celebrate the combined Rite of Acceptance into the Order of Catechumens and Rite of Welcoming”"
+        }
+      ],
+      "rationale": "R6: the site's standing schedule; both worship aids also name the 11:00 AM Sunday Mass in passing.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass ... Thursday 7:30am Mass 12:05pm Mass ... Friday 7:30am Mass 12:05pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print no weekday Masses; the site's standing schedule gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Saturday 8am Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the site's standing schedule; the bulletins print no Mass schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 5:15 PM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Saturday ... 4:30pm Confessions 5:15pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6, POLICY Times: a clock start running to the 5:15 PM Mass, so no end.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 6:30 PM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "5:45pm Confessions 6:30pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6, POLICY Times: a clock start running to the 6:30 PM Mass, so no end.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Friday 7:30am Mass 12:05pm Mass 12:30pm Confessions",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R6: the site's standing schedule; no end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During the Holy Hour, Lower Church"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e0f67b0",
+          "page": 10,
+          "said": "Thursday ... Holy Hour 7:00 - 8:00 p.m. in the Lower Church Confessions 7:00 - 7:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "de4c63d7",
+          "page": 10,
+          "said": "Thursday ... Holy Hour 7:00 - 8:00 p.m. in the Lower Church Confessions 7:00 - 7:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/adoration.html",
+          "said": "Thursdays: 7 - 8pm Holy Hour Confessions 7pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e0f67b0989071f1275a238ef9c534f4f5c288cd9f463e04cc82a7669421890d",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Confessions 7:00 - 7:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed with its own clock times on the Weekly Spiritual Nourishment page of both issues (Nov 12 and Nov 19).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour, Lower Church; Benediction"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e0f67b0",
+          "page": 10,
+          "said": "Thursday ... Holy Hour 7:00 - 8:00 p.m. in the Lower Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de4c63d7",
+          "page": 10,
+          "said": "Thursday ... Holy Hour 7:00 - 8:00 p.m. in the Lower Church"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/adoration.html",
+          "said": "Thursdays: 7 - 8pm Holy Hour"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e0f67b0989071f1275a238ef9c534f4f5c288cd9f463e04cc82a7669421890d",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Holy Hour\n7:00 - 8:00 p.m. in the Lower Church”"
+        }
+      ],
+      "rationale": "R1, R35: under 'Weekly Spiritual Nourishment' on consecutive Thursdays (Nov 12, Nov 19); POLICY counts a Holy Hour as Adoration, and the site says it ends with Benediction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:45",
+        "end_time": "20:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e0f67b0",
+          "page": 10,
+          "said": "Monday ... Eucharistic Adoration 5:45 p.m. to 8:45 p.m. + Upper Church +"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de4c63d7",
+          "page": 10,
+          "said": "Monday ... Eucharistic Adoration 5:45 p.m. to 8:45 p.m. + Upper Church +"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/adoration.html",
+          "said": "Adoration of the Blessed Sacrament (Lower Church) Mondays: 5:45 - 8:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e0f67b0989071f1275a238ef9c534f4f5c288cd9f463e04cc82a7669421890d",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Eucharistic Adoration\n5:45 p.m. to 8:45 p.m.\n+ Upper Church +”"
+        }
+      ],
+      "rationale": "R1, R35: under 'Weekly Spiritual Nourishment' on consecutive Mondays (Nov 9, Nov 16) and on the Adoration page. The bulletin's Upper Church and the site's Lower Church are the same church (the upper church is used mid-March to Advent), so no place note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:45",
+        "end_time": "20:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass 5:45-8:45pm Adoration 9pm Night Prayer"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/adoration.html",
+          "said": "Mondays: 5:45 - 8:45pm"
+        }
+      ],
+      "rationale": "R6: only the homepage's 'Mon - Wed' block could be read as Tue/Wed Adoration; the Adoration page and the Mass & Confession Times page give Monday only, and both bulletins' weekly page lists Monday only.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:45",
+        "end_time": "20:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/",
+          "said": "Mon - Wed 7:30am Mass 12:05pm Mass 5:45-8:45pm Adoration 9pm Night Prayer"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/adoration.html",
+          "said": "Mondays: 5:45 - 8:45pm"
+        }
+      ],
+      "rationale": "R6: only the homepage's 'Mon - Wed' block could be read as Tue/Wed Adoration; the Adoration page and the Mass & Confession Times page give Monday only, and both bulletins' weekly page lists Monday only.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-30",
+        "start_time": "17:45",
+        "end_time": "20:45",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Feast of St. Andrew"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/",
+          "said": "MONDAY, NOVEMBER 30 Feast of St. Andrew No Adoration Tonight: We'll resume next week.",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:58:41Z",
+            "current_because": "The homepage dates its weekend schedule Nov 28-29 (First Sunday of Advent) and lists each day through Sat Dec 5, 2026; the Mass & Confession Times page repeats its standing schedule word for word.",
+            "bulletin": "5e0f67b0",
+            "fits_because": "5e0f67b0 is a worship aid with no Mass or confession schedule; its p10 weekly page (Mon Adoration 5:45-8:45 PM, Thu Holy Hour 7-8 PM with confessions) and p9 11:00 AM Sunday Mass match the site."
+          }
+        }
+      ],
+      "rationale": "R16, R40: the site's dated notice cancels one Monday of the weekly Adoration; on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Chapel (Lower Church) Hours: 7am - 9:20pm (Every Day) Upper Church Hours: 6pm - 9:20pm"
+        }
+      ],
+      "rationale": "R38: the church being open for prayer is not an Adoration schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e0f67b0",
+          "page": 10,
+          "said": "Saturday ... Eucharistic Adoration 8:45 a.m. - 12:00 p.m. Lower Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de4c63d7",
+          "page": 10,
+          "said": "Saturday ... Eucharistic Adoration 8:45 a.m. - 12:00 p.m. Lower Church"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/adoration.html",
+          "said": "Saturdays: 8:30am - 12pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Saturday 8am Mass 8:30am - 12pm Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e0f67b0989071f1275a238ef9c534f4f5c288cd9f463e04cc82a7669421890d",
+          "page": 10,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p10 “Eucharistic Adoration 8:45 a.m. - 12:00 p.m.\nLower Church”"
+        }
+      ],
+      "rationale": "R28/C8: both issues (Nov 14, Nov 21) print 8:45 as a clock time; the Adoration page and the homepage say 8:30, which is also POLICY's 'after' the 8 AM Mass. Leaning to the bulletin, the weekly-edited source (as annunciation-bvm-havertown s9), and a later start claims nothing false (as our-lady-of-mount-carmel-doylestown s16).",
+      "question": "Saturday Adoration in the Lower Church: start 8:45 AM (bulletin) or 8:30 AM (website), end 12:00 PM?",
+      "options": [
+        {
+          "label": "Sat 8:45 AM-12:00 PM",
+          "entry": {
+            "church_slug": "st-patrick-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:45",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sat 8:30 AM-12:00 PM",
+          "entry": {
+            "church_slug": "st-patrick-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Sunday ... 10:30am Confessions 11am Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/",
+          "said": "SCHEDULE FOR SUNDAY - NOVEMBER 28-29 ... 10:15 a.m. Confessions (Lower church) 11:00 a.m. Mass"
+        }
+      ],
+      "rationale": "R6, R40: no bulletin prints it. The standing schedule (on the homepage and the Mass & Confession Times page) says 10:30; the dated weekend block says 10:15, which may be one weekend's change or the newer time. Leaning to the standing schedule, which R40 keeps against a one-date listing. No end (runs to the 11:00 Mass).",
+      "question": "Sunday morning confession: 10:30 AM (standing schedule) or 10:15 AM (homepage's Nov 29 block)?",
+      "options": [
+        {
+          "label": "Sundays from 10:30 AM",
+          "entry": {
+            "church_slug": "st-patrick-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 11:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sundays from 10:15 AM",
+          "entry": {
+            "church_slug": "st-patrick-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 11:00 AM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "National Holidays: 8:00am Mass ONLY (with some exceptions, which are announced and published)"
+        }
+      ],
+      "rationale": "R6, R17: a standing line naming no holiday; leaning per precedent our-lady-help-of-christians-abington s19 (Thanksgiving is the plainest holiday) and our-mother-of-good-counsel-bryn-mawr s21 ('ONLY' states the others don't take place). Hard because no Thanksgiving notice was read and the line allows exceptions. The date has passed.",
+      "question": "Thanksgiving, Thu Nov 26: 8:00 AM Mass only, cancelling the 7:30 AM and 12:05 PM Masses?",
+      "options": [
+        {
+          "label": "Record it",
+          "entry": {
+            "church_slug": "st-patrick-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "thanksgiving"
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "National Holidays: 8:00am Mass ONLY (with some exceptions, which are announced and published)"
+        }
+      ],
+      "rationale": "R6, R17: a standing line naming no holiday; leaning per precedent our-lady-help-of-christians-abington s19 (Thanksgiving is the plainest holiday) and our-mother-of-good-counsel-bryn-mawr s21 ('ONLY' states the others don't take place). Hard because no Thanksgiving notice was read and the line allows exceptions. The date has passed.",
+      "question": "Thanksgiving, Thu Nov 26: 8:00 AM Mass only, cancelling the 7:30 AM and 12:05 PM Masses?",
+      "options": [
+        {
+          "label": "Record it",
+          "entry": {
+            "church_slug": "st-patrick-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "thanksgiving"
+    },
+    {
+      "id": "s30",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "National Holidays: 8:00am Mass ONLY (with some exceptions, which are announced and published)"
+        }
+      ],
+      "rationale": "R6, R17: a standing line naming no holiday; leaning per precedent our-lady-help-of-christians-abington s19 (Thanksgiving is the plainest holiday) and our-mother-of-good-counsel-bryn-mawr s21 ('ONLY' states the others don't take place). Hard because no Thanksgiving notice was read and the line allows exceptions. The date has passed.",
+      "question": "Thanksgiving, Thu Nov 26: 8:00 AM Mass only, cancelling the 7:30 AM and 12:05 PM Masses?",
+      "options": [
+        {
+          "label": "Record it",
+          "entry": {
+            "church_slug": "st-patrick-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "12:05",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "thanksgiving"
+    },
+    {
+      "id": "s31",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Holy Day Mass Schedule: 7pm Vigil / 7:30am 12:05pm 7pm (day of)"
+        }
+      ],
+      "rationale": "POLICY Dates: the line is undated and names no holy day; leaning per precedent st-isaac-jogues-wayne s27 (undated standing box left out). The 7:30 AM and 12:05 PM are the weekly Tuesday slots anyway. Hard because the homepage is current and Dec 8 is the next holy day; December issues will settle it. Christmas and Jan 1 are left out alike.",
+      "question": "Add the Immaculate Conception evening Masses (Mon Dec 7 7:00 PM vigil, Tue Dec 8 7:00 PM) from the standing holy-day line?",
+      "options": [
+        {
+          "label": "Record them",
+          "entry": {
+            "church_slug": "st-patrick-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "holyday"
+    },
+    {
+      "id": "s32",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpatrickphilly.org/mass--confession-times.html",
+          "said": "Holy Day Mass Schedule: 7pm Vigil / 7:30am 12:05pm 7pm (day of)"
+        }
+      ],
+      "rationale": "POLICY Dates: the line is undated and names no holy day; leaning per precedent st-isaac-jogues-wayne s27 (undated standing box left out). The 7:30 AM and 12:05 PM are the weekly Tuesday slots anyway. Hard because the homepage is current and Dec 8 is the next holy day; December issues will settle it. Christmas and Jan 1 are left out alike.",
+      "question": "Add the Immaculate Conception evening Masses (Mon Dec 7 7:00 PM vigil, Tue Dec 8 7:00 PM) from the standing holy-day line?",
+      "options": [
+        {
+          "label": "Record them",
+          "entry": {
+            "church_slug": "st-patrick-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "holyday"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "105f8fa2c3ed7064ca4e60c9955f5614",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T05:00:40.210314+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5e0f67b0989071f1275a238ef9c534f4f5c288cd9f463e04cc82a7669421890d",
+        "fetched_at": "2026-11-15T16:46:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "de4c63d78661206c5500137160990d7a96360ea9f2b8a5c421412db979866bf6",
+        "fetched_at": "2026-11-08T15:55:16Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001991,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-patrick-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "At our 11:00 AM Mass this Sunday, we will celebrate the combined Rite of Acceptance into the Order of Catechumens and Rite of Welcoming"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Anthem (11 am)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-patrick-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Confessions 7:00 - 7:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Confessions 7:00 - 7:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-patrick-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:45",
+          "end_time": "20:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Eucharistic Adoration\n5:45 p.m. to 8:45 p.m.\n+ Upper Church +"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Eucharistic Adoration\n5:45 p.m. to 8:45 p.m.\n+ Upper Church +"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-patrick-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Holy Hour in the Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Holy Hour\n7:00 - 8:00 p.m. in the Lower Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Holy Hour\n7:00 - 8:00 p.m. in the Lower Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-patrick-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Eucharistic Adoration 8:45 a.m. - 12:00 p.m.\nLower Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Eucharistic Adoration 8:45 a.m. - 12:00 p.m.\nLower Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5f8fe9119635679477de134148bd9f2ca5afeee06775fd34721bab5f4b6aa47d",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s1"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Sat 17:15 @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Sat 08:00 @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s2"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Sun 08:30 @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s3"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Sun 18:30 @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s5",
+          "s7",
+          "s9",
+          "s11",
+          "s13"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Mon,Tue,Wed,Thu,Fri 07:30 @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s6",
+          "s8",
+          "s10",
+          "s12",
+          "s14"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Mon,Tue,Wed,Thu,Fri 12:05 @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sat 16:30 @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sun 17:45 @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Fri 12:30 @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d10",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-11-30 17:45-20:45 cancelled @st-patrick-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
