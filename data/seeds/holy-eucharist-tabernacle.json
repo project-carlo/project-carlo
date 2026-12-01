@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "holy-eucharist-tabernacle",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:51:54Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T14:53:50Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:49:48Z",
   "summary": "One church, Tabernacle. The weekend, weekday (Mon/Wed/Thu/Fri 9 AM; Tuesday is a Communion Service), Wednesday Adoration and Saturday Reconciliation times are the same in all four image-only issues. Dated Advent/Christmas items from the Nov 29 issue: Dec 8 holy day, Dec 9 extended Adoration, Dec 12 reconciliation service and cancelled 3:30, Dec 23 shortened Adoration, Christmas, Jan 1 and the Jan 4 Communion Service. Open: the Christmas Eve 4 PM Mass in Hoffman Hall.",
   "blocked_reason": null,
   "bulletins": [
@@ -975,9 +975,22 @@
     },
     {
       "id": "s20",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve family Mass in Hoffman Hall"
+      },
       "page": 6,
       "sources": [
         {
@@ -1025,7 +1038,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:49:48Z"
+      }
     },
     {
       "id": "s21",

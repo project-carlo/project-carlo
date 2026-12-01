@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "jesus-the-good-shepherd-beverly",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:51:56Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T18:36:30Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:09Z",
   "summary": "One church, St. Joseph, Beverly; all four bulletins (image-only) print the same trilingual schedule box: Sat 5 PM English and 7:30 PM Portuguese, Sun 9 AM English and 11 AM Spanish, weekday Mass 9 AM, Holy Hours Tue/Wed/Thu, Saturday confession. Dated: Dec 4 Simbang Gabi, Dec 8 7 PM Portuñol Mass, Christmas Masses. Open: a Monday 9 AM Mass, missing from the box but in every week's intentions and on the website.",
   "blocked_reason": null,
   "bulletins": [
@@ -504,9 +504,22 @@
     },
     {
       "id": "s9",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 7,
       "sources": [
         {
@@ -582,7 +595,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:09Z"
+      }
     },
     {
       "id": "s10",

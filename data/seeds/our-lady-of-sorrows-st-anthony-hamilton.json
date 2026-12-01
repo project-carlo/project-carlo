@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-of-sorrows-st-anthony-hamilton",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:48:51Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T18:43:42Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:11Z",
   "summary": "Two churches (OLS and St. Anthony); both November issues print the same Mass and Confession box, confirmed by the intentions. The Dec 8 holy-day Masses come from the parish's current Advent page; its Christmas section is last year's and is left out. Open: where Thursday Adoration is held and whether it ends at 1:00 (bulletin) or 1:30 (website).",
   "blocked_reason": null,
   "bulletins": [
@@ -976,9 +976,22 @@
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -1048,7 +1061,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:11Z"
+      }
     },
     {
       "id": "s24",

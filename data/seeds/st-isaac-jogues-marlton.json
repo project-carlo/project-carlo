@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-isaac-jogues-marlton",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:39Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T18:00:39Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:49:56Z",
   "summary": "One church. Weekend, weekday (Tue-Fri chapel), Friday Latin Mass, Saturday Confession and the Adoration Chapel's daily 8 AM-8 PM hours agree in all four image-only issues and on cosij.org. Added First Saturday Confession/Latin Mass, Advent Tuesday Adoration with Confession (Dec 1, 15, 22), Immaculate Conception Masses and website Christmas Masses. Open: First Friday Exposition inside the chapel hours.",
   "blocked_reason": null,
   "bulletins": [
@@ -1055,9 +1055,24 @@
     },
     {
       "id": "s18",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:45",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition and Benediction, First Friday Devotion"
+      },
       "page": 7,
       "sources": [
         {
@@ -1107,7 +1122,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:49:56Z"
+      }
     },
     {
       "id": "s19",

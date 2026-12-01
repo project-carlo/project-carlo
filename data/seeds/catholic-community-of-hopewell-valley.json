@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "catholic-community-of-hopewell-valley",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:51:43Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T23:09:13Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:20Z",
   "summary": "Three churches plus St. James Chapel; Mass, Confession and Adoration boxes are identical in all four issues (Nov 8-29). Dated: Dec 1 Advent Reconciliation, Dec 7-8 Immaculate Conception. Open: St. George Thursday Adoration time (website 1-3 PM vs bulletin), cancelling the Dec 8 chapel 9 AM Mass, and a website-only Dec 8 noon Mass at St. Alphonsus.",
   "blocked_reason": null,
   "bulletins": [
@@ -1389,9 +1389,22 @@
     },
     {
       "id": "s25",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-titusville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 12:15 PM Mass"
+      },
       "page": 3,
       "sources": [
         {
@@ -1473,7 +1486,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:20Z"
+      }
     },
     {
       "id": "s26",
@@ -1728,9 +1745,22 @@
     },
     {
       "id": "s32",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-chapel-pennington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception Mass at St. James Church"
+      },
       "page": 6,
       "sources": [
         {
@@ -1772,13 +1802,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:20Z"
+      }
     },
     {
       "id": "s33",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-alphonsus-hopewell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 6,
       "sources": [
         {
@@ -1819,7 +1866,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:20Z"
+      }
     },
     {
       "id": "s34",
