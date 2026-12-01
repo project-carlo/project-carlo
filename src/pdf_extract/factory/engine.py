@@ -288,7 +288,8 @@ class Engine:
         except FactoryError as exc:
             return self._block_run(run, job, f"Can't set up the Run's worktree: {exc}")
         # Merge first, so the job runs with the stage spec and prompt of the same commit.
-        if job["status"] in (QUEUED, WAITING_USAGE) and not self._attempts(job["id"]):
+        starting = job["status"] in (QUEUED, WAITING_USAGE) and not self._attempts(job["id"])
+        if starting or answered(job):
             merged = self._merge_main(run, job, worktree)
             if merged is not None:
                 return merged
@@ -324,9 +325,15 @@ class Engine:
         """At the start of a stage, merge main into the Run branch if it has moved."""
         if job["stage"] == "pr":
             return None
-        done = [j for j in self.ledger.jobs(run["id"]) if j["status"] == DONE]
-        if done and done[-1]["stage"] == job["stage"]:
-            return None
+        if answered(job):
+            # An answer often rests on a fix the owner just merged, so it merges mid-stage
+            # too; but not over a parked job's uncommitted work, which a merge could refuse.
+            if not git.ok(worktree, "diff", "--quiet", "HEAD"):
+                return None
+        else:
+            done = [j for j in self.ledger.jobs(run["id"]) if j["status"] == DONE]
+            if done and done[-1]["stage"] == job["stage"]:
+                return None
         git.fetch(worktree, self.config.remote)
         merge = git.merge_upstream(worktree, self.config.upstream)
         if merge.conflicts:
@@ -906,6 +913,16 @@ class Engine:
             git.commit(worktree, f"{run['diocese']}: leave out seeds not approved ({run['id']})",
                        _trailers(run, job))
         return dropped
+
+
+def answered(job: Any) -> bool:
+    """Whether the job's next attempt takes up the owner's answer to its flag."""
+    if job["status"] not in (QUEUED, WAITING_USAGE, SENT_BACK):
+        return False
+    pending = json.loads(job["pending_prompt"] or "null")
+    if pending is None:  # a parked parish requeued with its answer (answers.py)
+        return bool(job["resumes_job"])
+    return bool(pending.get("kind") == "answer")
 
 
 def _fits(row: Any, newest: dict[str, Any] | None) -> bool:

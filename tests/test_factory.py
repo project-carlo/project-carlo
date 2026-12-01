@@ -778,6 +778,27 @@ def test_answers_while_the_run_is_active_requeue_the_job(env: Env) -> None:
     assert stages.index("reconcile") > stages.index("map", 4)
 
 
+def test_an_answered_parish_merges_main_mid_stage(env: Env) -> None:
+    # The owner's answer may rest on a fix just merged, so the requeued job merges main
+    # though the job before it was of the same stage.
+    seen: dict[int, bool] = {}
+
+    def mapping(req: WorkerRequest, attempt: int) -> StubAction:
+        seen[req.job_id] = (req.worktree / "docs" / "fix.md").exists()
+        return parking_map(req, attempt)
+
+    d = env.dispatcher(map_script(map=mapping))
+    for _ in range(4):  # survey, survey-review, map b2 (parks directory:3), map b1
+        d.tick()
+    run = map_run(env)
+    env.commit_main({"docs/fix.md": "the fix\n"}, "the fix the answer rests on")
+    env.answer(1, "/accept")
+    d.answers.poll_issues()
+    requeued = env.ledger.jobs(run["id"], "map")[-1]
+    d.tick()
+    assert seen[requeued["id"]]
+
+
 def test_only_the_owners_comments_answer(env: Env) -> None:
     issue = forge_mod.Issue(1, "CLOSED", [
         forge_mod.Comment("owner", "Keep it open"),
@@ -1002,6 +1023,28 @@ def test_a_run_level_flag_blocks_until_answered(env: Env) -> None:
     kinds = [a["kind"] for a in env.ledger.all(
         "SELECT kind FROM attempt WHERE job_id = ? ORDER BY n", reconcile["id"])]
     assert kinds == ["start", "answer"]
+
+
+def test_a_job_resumed_with_an_answer_merges_main(env: Env) -> None:
+    seen: list[bool] = []
+
+    def reconciling(req: WorkerRequest, attempt: int) -> StubAction:
+        seen.append((req.worktree / "docs" / "fix.md").exists())
+        if attempt == 1:
+            return StubAction(handoff={"status": "blocked", "summary": "s", "flags": [{
+                "severity": "blocking", "scope": "run", "subject": "testd-map-1",
+                "question": "Two batches claim St. Bede"}]})
+        return StubAction(handoff=done())
+
+    d = env.dispatcher(map_script(reconcile=reconciling))
+    drive(d)
+    run = map_run(env)
+    env.commit_main({"docs/fix.md": "the fix\n"}, "the fix the answer rests on")
+    env.answer(1, "Fixed on main; St. Bede belongs to b1.")
+    d.answers.poll_issues()
+    drive(d)
+    assert env.ledger.run(run["id"])["status"] == IN_REVIEW
+    assert seen == [False, True]
 
 
 def test_every_answer_to_a_jobs_run_level_flags_reaches_it(env: Env) -> None:
