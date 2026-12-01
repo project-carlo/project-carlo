@@ -1,0 +1,3694 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-the-evangelist-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:16:30Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T04:50:09Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (Mass in the lower church weekdays, upper church weekends). Masses and Wed-Sat confession agree in both issues and the website. Open: Adoration hours (bulletin 12:30-5:00 vs website 12:45-4:50) and Thanksgiving-week cancellations from the parish's dated 2026 post. Holy Redeemer Chinese Church (915 Vine St.) is not on the church list.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+      "fetched_at": "2026-11-15T16:16:30Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a6cfb9e5c3ff7498b74bf5c7e840d5c232b13df61bdf5961793a17327ad063a2",
+      "fetched_at": "2026-11-08T15:41:45Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+      "bulletins": [
+        "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+        "a6cfb9e5c3ff7498b74bf5c7e840d5c232b13df61bdf5961793a17327ad063a2"
+      ],
+      "cached": false,
+      "cost_usd": 0.002933,
+      "at": "2026-12-01T04:55:23.305447+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “7:45 am        Thomas Lucidonio, Jr.”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "Saturday ... 7:45 am ... 12:05 pm (intentions, Nov 14 and Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “12:05 pm       James McElhare”"
+        }
+      ],
+      "rationale": "R1, R35: the box's weekday times in both issues; both weeks' intentions list 7:45 and 12:05 on Saturday too, so 'Weekdays' includes Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1: the weekday 5:15 in both issues' box and intentions Mon-Fri; Saturday's 5:15 is the vigil (separate slot).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1: the weekday 5:15 in both issues' box and intentions Mon-Fri; Saturday's 5:15 is the vigil (separate slot).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1: the weekday 5:15 in both issues' box and intentions Mon-Fri; Saturday's 5:15 is the vigil (separate slot).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1: the weekday 5:15 in both issues' box and intentions Mon-Fri; Saturday's 5:15 is the vigil (separate slot).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Weekdays (lower church) 7:45, 12:05, 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 3,
+          "said": "5:15 pm (Mon-Fri intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays (lower church) 7:45, 12:05, 5:15”"
+        }
+      ],
+      "rationale": "R1: the weekday 5:15 in both issues' box and intentions Mon-Fri; Saturday's 5:15 is the vigil (separate slot).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Upper church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Sunday (upper church) Saturday vigil 5:15"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Sunday (upper church) Saturday vigil 5:15"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday (upper church) Saturday vigil 5:15”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Upper church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Sunday (upper church) ... 8:30, 10:30 12:30, 6:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Sunday (upper church) ... 8:30, 10:30 12:30, 6:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday (upper church) 8:30, 10:30”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and intentions; the website gives the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Upper church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Sunday (upper church) ... 8:30, 10:30 12:30, 6:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Sunday (upper church) ... 8:30, 10:30 12:30, 6:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday (upper church) 8:30, 10:30”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and intentions; the website gives the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Upper church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Sunday (upper church) ... 8:30, 10:30 12:30, 6:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Sunday (upper church) ... 8:30, 10:30 12:30, 6:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday (upper church) 12:30, 6:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and intentions; the website gives the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Upper church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Sunday (upper church) ... 8:30, 10:30 12:30, 6:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Sunday (upper church) ... 8:30, 10:30 12:30, 6:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday (upper church) 12:30, 6:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and intentions; the website gives the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Reconciliation Wednesday through Saturday: 3:30—4:45 PM No Confessions on Holy Days"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Reconciliation Wednesday through Saturday: 3:30—4:45 PM No Confessions on Holy Days"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday through Saturday: 3:30—4:45 PM”"
+        }
+      ],
+      "rationale": "R1: both issues' box; the website gives the same times (LC). 'No Confessions on Holy Days' names no date, so no cancellation is projected (POLICY, Dates).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Reconciliation Wednesday through Saturday: 3:30—4:45 PM No Confessions on Holy Days"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Reconciliation Wednesday through Saturday: 3:30—4:45 PM No Confessions on Holy Days"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday through Saturday: 3:30—4:45 PM”"
+        }
+      ],
+      "rationale": "R1: both issues' box; the website gives the same times (LC). 'No Confessions on Holy Days' names no date, so no cancellation is projected (POLICY, Dates).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Reconciliation Wednesday through Saturday: 3:30—4:45 PM No Confessions on Holy Days"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Reconciliation Wednesday through Saturday: 3:30—4:45 PM No Confessions on Holy Days"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday through Saturday: 3:30—4:45 PM”"
+        }
+      ],
+      "rationale": "R1: both issues' box; the website gives the same times (LC). 'No Confessions on Holy Days' names no date, so no cancellation is projected (POLICY, Dates).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Reconciliation Wednesday through Saturday: 3:30—4:45 PM No Confessions on Holy Days"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Reconciliation Wednesday through Saturday: 3:30—4:45 PM No Confessions on Holy Days"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday through Saturday: 3:30—4:45 PM”"
+        }
+      ],
+      "rationale": "R1: both issues' box; the website gives the same times (LC). 'No Confessions on Holy Days' names no date, so no cancellation is projected (POLICY, Dates).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/",
+          "said": "Eucharistic Adoration Monday–Saturday 12:45 pm–4:50 pm (LC) Evening Prayer and Benediction Monday–Saturday 4:50 pm (LC)"
+        }
+      ],
+      "rationale": "R28/R6: both bulletins print 12:30-5:00 PM; the current homepage (Thanksgiving 2026 post, Nov 15 pastor's column) prints 12:45-4:50. Leaning to the weekly-edited bulletin per precedent st-john-chrysostom-wallingford s10 and annunciation-bvm-havertown s9. The 4:50 Benediction lies inside the period, so it is a note, not a slot (R37).",
+      "question": "Weekday Adoration: bulletin 12:30-5:00 PM (Benediction at 4:50 Mon-Fri) or website 12:45-4:50 PM?",
+      "options": [
+        {
+          "label": "Bulletin: Mon-Sat 12:30-5:00 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "12:30",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Evening Prayer and Benediction 4:50 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Website: Mon-Sat 12:45-4:50 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "12:45",
+            "end_time": "16:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower church; Evening Prayer and Benediction 4:50 PM"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-hours"
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/",
+          "said": "Eucharistic Adoration Monday–Saturday 12:45 pm–4:50 pm (LC) Evening Prayer and Benediction Monday–Saturday 4:50 pm (LC)"
+        }
+      ],
+      "rationale": "R28/R6: both bulletins print 12:30-5:00 PM; the current homepage (Thanksgiving 2026 post, Nov 15 pastor's column) prints 12:45-4:50. Leaning to the weekly-edited bulletin per precedent st-john-chrysostom-wallingford s10 and annunciation-bvm-havertown s9. The 4:50 Benediction lies inside the period, so it is a note, not a slot (R37).",
+      "question": "Weekday Adoration: bulletin 12:30-5:00 PM (Benediction at 4:50 Mon-Fri) or website 12:45-4:50 PM?",
+      "options": [
+        {
+          "label": "Bulletin: Mon-Sat 12:30-5:00 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "12:30",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Evening Prayer and Benediction 4:50 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Website: Mon-Sat 12:45-4:50 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "12:45",
+            "end_time": "16:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower church; Evening Prayer and Benediction 4:50 PM"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-hours"
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/",
+          "said": "Eucharistic Adoration Monday–Saturday 12:45 pm–4:50 pm (LC) Evening Prayer and Benediction Monday–Saturday 4:50 pm (LC)"
+        }
+      ],
+      "rationale": "R28/R6: both bulletins print 12:30-5:00 PM; the current homepage (Thanksgiving 2026 post, Nov 15 pastor's column) prints 12:45-4:50. Leaning to the weekly-edited bulletin per precedent st-john-chrysostom-wallingford s10 and annunciation-bvm-havertown s9. The 4:50 Benediction lies inside the period, so it is a note, not a slot (R37).",
+      "question": "Weekday Adoration: bulletin 12:30-5:00 PM (Benediction at 4:50 Mon-Fri) or website 12:45-4:50 PM?",
+      "options": [
+        {
+          "label": "Bulletin: Mon-Sat 12:30-5:00 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "12:30",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Evening Prayer and Benediction 4:50 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Website: Mon-Sat 12:45-4:50 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "12:45",
+            "end_time": "16:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower church; Evening Prayer and Benediction 4:50 PM"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-hours"
+    },
+    {
+      "id": "s30",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/",
+          "said": "Eucharistic Adoration Monday–Saturday 12:45 pm–4:50 pm (LC) Evening Prayer and Benediction Monday–Saturday 4:50 pm (LC)"
+        }
+      ],
+      "rationale": "R28/R6: both bulletins print 12:30-5:00 PM; the current homepage (Thanksgiving 2026 post, Nov 15 pastor's column) prints 12:45-4:50. Leaning to the weekly-edited bulletin per precedent st-john-chrysostom-wallingford s10 and annunciation-bvm-havertown s9. The 4:50 Benediction lies inside the period, so it is a note, not a slot (R37).",
+      "question": "Weekday Adoration: bulletin 12:30-5:00 PM (Benediction at 4:50 Mon-Fri) or website 12:45-4:50 PM?",
+      "options": [
+        {
+          "label": "Bulletin: Mon-Sat 12:30-5:00 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:30",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Evening Prayer and Benediction 4:50 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Website: Mon-Sat 12:45-4:50 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:45",
+            "end_time": "16:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower church; Evening Prayer and Benediction 4:50 PM"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-hours"
+    },
+    {
+      "id": "s31",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM ... Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/",
+          "said": "Eucharistic Adoration Monday–Saturday 12:45 pm–4:50 pm (LC) Evening Prayer and Benediction Monday–Saturday 4:50 pm (LC)"
+        }
+      ],
+      "rationale": "R28/R6: both bulletins print 12:30-5:00 PM; the current homepage (Thanksgiving 2026 post, Nov 15 pastor's column) prints 12:45-4:50. Leaning to the weekly-edited bulletin per precedent st-john-chrysostom-wallingford s10 and annunciation-bvm-havertown s9. The 4:50 Benediction lies inside the period, so it is a note, not a slot (R37).",
+      "question": "Weekday Adoration: bulletin 12:30-5:00 PM (Benediction at 4:50 Mon-Fri) or website 12:45-4:50 PM?",
+      "options": [
+        {
+          "label": "Bulletin: Mon-Sat 12:30-5:00 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:30",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Evening Prayer and Benediction 4:50 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Website: Mon-Sat 12:45-4:50 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:45",
+            "end_time": "16:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower church; Evening Prayer and Benediction 4:50 PM"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-hours"
+    },
+    {
+      "id": "s32",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/",
+          "said": "Eucharistic Adoration Monday–Saturday 12:45 pm–4:50 pm (LC) Evening Prayer and Benediction Monday–Saturday 4:50 pm (LC)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM”"
+        }
+      ],
+      "rationale": "R28/R6: both bulletins print 12:30-5:00 PM; the current homepage prints 12:45-4:50 and adds a Saturday Benediction the bulletin limits to Mon-Fri. Leaning to the bulletin per precedent st-john-chrysostom-wallingford s10 and annunciation-bvm-havertown s9.",
+      "question": "Weekday Adoration: bulletin 12:30-5:00 PM (Benediction at 4:50 Mon-Fri) or website 12:45-4:50 PM?",
+      "options": [
+        {
+          "label": "Bulletin: Mon-Sat 12:30-5:00 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "12:30",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Website: Mon-Sat 12:45-4:50 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "12:45",
+            "end_time": "16:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower church; Evening Prayer and Benediction 4:50 PM"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-hours"
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Day before Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "November 25 Wednesday Mass 7:45 a.m. 12:05 p.m. NO 5:15 MASS NO CONFESSION",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:52:30Z",
+            "current_because": "Dated post of Nov 21, 2026 titled Thanksgiving Day 2026, naming Wed Nov 25-Fri Nov 27 by weekday; checked 2026-12-01",
+            "bulletin": "cf8ffa89",
+            "fits_because": "Its 7:45, 12:05 and 5:15 weekday Masses and Wed-Sat confession match the cf8ffa89 p1 box, which prints no holiday times"
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Thanksgiving 2026 post cancels the Nov 25 5:15 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "November 25 Wednesday ... NO CONFESSION",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:52:30Z",
+            "current_because": "Dated post of Nov 21, 2026 titled Thanksgiving Day 2026, naming Wed Nov 25-Fri Nov 27 by weekday; checked 2026-12-01",
+            "bulletin": "cf8ffa89",
+            "fits_because": "Its 7:45, 12:05 and 5:15 weekday Masses and Wed-Sat confession match the cf8ffa89 p1 box, which prints no holiday times"
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Thanksgiving 2026 post cancels Nov 25 confession.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-27",
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "November 27 Friday Mass 7:45 a.m. 12:05 p.m. NO 5:15 MASS NO CONFESSION",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:52:30Z",
+            "current_because": "Dated post of Nov 21, 2026 titled Thanksgiving Day 2026, naming Wed Nov 25-Fri Nov 27 by weekday; checked 2026-12-01",
+            "bulletin": "cf8ffa89",
+            "fits_because": "Its 7:45, 12:05 and 5:15 weekday Masses and Wed-Sat confession match the cf8ffa89 p1 box, which prints no holiday times"
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Thanksgiving 2026 post cancels the Nov 27 5:15 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-27",
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "November 27 Friday ... NO CONFESSION",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:52:30Z",
+            "current_because": "Dated post of Nov 21, 2026 titled Thanksgiving Day 2026, naming Wed Nov 25-Fri Nov 27 by weekday; checked 2026-12-01",
+            "bulletin": "cf8ffa89",
+            "fits_because": "Its 7:45, 12:05 and 5:15 weekday Masses and Wed-Sat confession match the cf8ffa89 p1 box, which prints no holiday times"
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Thanksgiving 2026 post cancels Nov 27 confession.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "November 26 THANKSGIVING DAY Thursday Mass 9:00 a.m. mass only",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:52:30Z",
+            "current_because": "Dated post of Nov 21, 2026 titled Thanksgiving Day 2026, naming Wed Nov 25-Fri Nov 27 by weekday; checked 2026-12-01",
+            "bulletin": "cf8ffa89",
+            "fits_because": "Its 7:45, 12:05 and 5:15 weekday Masses and Wed-Sat confession match the cf8ffa89 p1 box, which prints no holiday times"
+          }
+        }
+      ],
+      "rationale": "R6, R16, POLICY rule 7: a dated holiday Mass outside the weekly schedule, from the parish's dated Thanksgiving 2026 post. The date has passed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "November 26 THANKSGIVING DAY Thursday Mass 9:00 a.m. mass only Church will close immediately following the 9:00 a.m. Mass"
+        }
+      ],
+      "rationale": "R17: 'mass only' plus the church closing after it states the others don't take place; leaning per precedent our-mother-of-good-counsel-bryn-mawr s21 and our-lady-of-mount-carmel-doylestown s15. The date has passed.",
+      "question": "Record Thanksgiving's '9:00 a.m. mass only' as cancelling the Thu Nov 26 7:45, 12:05 and 5:15 Masses?",
+      "options": [
+        {
+          "label": "Record the cancellations",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "07:45",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "tg-masses"
+    },
+    {
+      "id": "s39",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "November 26 THANKSGIVING DAY Thursday Mass 9:00 a.m. mass only"
+        }
+      ],
+      "rationale": "R17: leaning per precedent our-mother-of-good-counsel-bryn-mawr s21. The date has passed.",
+      "question": "Record Thanksgiving's '9:00 a.m. mass only' as cancelling the Thu Nov 26 7:45, 12:05 and 5:15 Masses?",
+      "options": [
+        {
+          "label": "Record the cancellations",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "12:05",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "tg-masses"
+    },
+    {
+      "id": "s40",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "November 26 THANKSGIVING DAY Thursday Mass 9:00 a.m. mass only"
+        }
+      ],
+      "rationale": "R17: leaning per precedent our-mother-of-good-counsel-bryn-mawr s21. The date has passed.",
+      "question": "Record Thanksgiving's '9:00 a.m. mass only' as cancelling the Thu Nov 26 7:45, 12:05 and 5:15 Masses?",
+      "options": [
+        {
+          "label": "Record the cancellations",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "tg-masses"
+    },
+    {
+      "id": "s41",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "Church will close immediately following the 12:05 p.m. Mass / Church will close immediately following the 9:00 a.m. Mass"
+        }
+      ],
+      "rationale": "R17, R40: the post doesn't name Adoration, but a closed church can't hold 12:30-5:00 Adoration; Nov 26's confession likewise. Leaning to record, as the closure is stated. Dates have passed.",
+      "question": "Record the church closing (Nov 25 and 27 after the 12:05 Mass; Nov 26 after the 9:00 Mass) as cancelling that day's afternoon Adoration, and Thursday's confession?",
+      "options": [
+        {
+          "label": "Record the cancellations",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-25",
+            "start_time": "12:30",
+            "end_time": "17:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "tg-closure"
+    },
+    {
+      "id": "s42",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "Church will close immediately following the 12:05 p.m. Mass / Church will close immediately following the 9:00 a.m. Mass"
+        }
+      ],
+      "rationale": "R17, R40: the post doesn't name Adoration, but a closed church can't hold 12:30-5:00 Adoration; Nov 26's confession likewise. Leaning to record, as the closure is stated. Dates have passed.",
+      "question": "Record the church closing (Nov 25 and 27 after the 12:05 Mass; Nov 26 after the 9:00 Mass) as cancelling that day's afternoon Adoration, and Thursday's confession?",
+      "options": [
+        {
+          "label": "Record the cancellations",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "12:30",
+            "end_time": "17:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "tg-closure"
+    },
+    {
+      "id": "s43",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "Church will close immediately following the 12:05 p.m. Mass / Church will close immediately following the 9:00 a.m. Mass"
+        }
+      ],
+      "rationale": "R17, R40: the post doesn't name Adoration, but a closed church can't hold 12:30-5:00 Adoration; Nov 26's confession likewise. Leaning to record, as the closure is stated. Dates have passed.",
+      "question": "Record the church closing (Nov 25 and 27 after the 12:05 Mass; Nov 26 after the 9:00 Mass) as cancelling that day's afternoon Adoration, and Thursday's confession?",
+      "options": [
+        {
+          "label": "Record the cancellations",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-27",
+            "start_time": "12:30",
+            "end_time": "17:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "tg-closure"
+    },
+    {
+      "id": "s44",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnsphilly.org/2026/11/21/thanksgiving-day-2026/",
+          "said": "Church will close immediately following the 9:00 a.m. Mass"
+        }
+      ],
+      "rationale": "R17, R40: the post doesn't name confession, but the church is closed. Dates have passed.",
+      "question": "Record the church closing (Nov 25 and 27 after the 12:05 Mass; Nov 26 after the 9:00 Mass) as cancelling that day's afternoon Adoration, and Thursday's confession?",
+      "options": [
+        {
+          "label": "Record the cancellations",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-philadelphia",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "15:30",
+            "end_time": "16:45",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "tg-closure"
+    },
+    {
+      "id": "s45",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Redeemer Chinese Catholic Church, 915 Vine St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "HOLY REDEEMER CHINESE CATHOLIC CHURCH 915 Vine St., Phila., PA Sunday Mass Schedule: 10:00am - Cantonese 11:15am - English 12:30pm - Mandarin"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "HOLY REDEEMER CHINESE CATHOLIC CHURCH 915 Vine St., Phila., PA Sunday Mass Schedule: 10:00am - Cantonese 11:15am - English 12:30pm - Mandarin"
+        }
+      ],
+      "rationale": "R23: Holy Redeemer Chinese Catholic Church (915 Vine St.), served by the same pastor, is not on the church list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s46",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Redeemer Chinese Catholic Church, 915 Vine St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "HOLY REDEEMER CHINESE CATHOLIC CHURCH 915 Vine St., Phila., PA Sunday Mass Schedule: 10:00am - Cantonese 11:15am - English 12:30pm - Mandarin"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "HOLY REDEEMER CHINESE CATHOLIC CHURCH 915 Vine St., Phila., PA Sunday Mass Schedule: 10:00am - Cantonese 11:15am - English 12:30pm - Mandarin"
+        }
+      ],
+      "rationale": "R23: Holy Redeemer Chinese Catholic Church (915 Vine St.), served by the same pastor, is not on the church list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s47",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Redeemer Chinese Catholic Church, 915 Vine St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 1,
+          "said": "HOLY REDEEMER CHINESE CATHOLIC CHURCH 915 Vine St., Phila., PA Sunday Mass Schedule: 10:00am - Cantonese 11:15am - English 12:30pm - Mandarin"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6cfb9e5",
+          "page": 1,
+          "said": "HOLY REDEEMER CHINESE CATHOLIC CHURCH 915 Vine St., Phila., PA Sunday Mass Schedule: 10:00am - Cantonese 11:15am - English 12:30pm - Mandarin"
+        }
+      ],
+      "rationale": "R23: Holy Redeemer Chinese Catholic Church (915 Vine St.), served by the same pastor, is not on the church list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s48",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cf8ffa89",
+          "page": 3,
+          "said": "Solemn Vespers at the Cathedral ... first Sunday of each month at 6 PM ... 6:30 Mass will follow"
+        }
+      ],
+      "rationale": "R22: at the Cathedral Basilica, another parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "church_list_issues": [
+    {
+      "church": "Holy Redeemer Chinese Catholic Church, 915 Vine St., Philadelphia",
+      "said": "Sunday Mass Schedule: 10:00am - Cantonese 11:15am - English 12:30pm - Mandarin",
+      "bulletin": "cf8ffa89",
+      "page": 1
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "16e4ac80532225d664c556925e9b7248",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T04:55:23.305447+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "cf8ffa896c4dafb706ceab2396e3ae1e068ede89bd00134b38b3a80150242e6d",
+        "fetched_at": "2026-11-15T16:16:30Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a6cfb9e5c3ff7498b74bf5c7e840d5c232b13df61bdf5961793a17327ad063a2",
+        "fetched_at": "2026-11-08T15:41:45Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002933,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays (lower church) 7:45, 12:05, 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "7:45 am        Thomas Lucidonio, Jr."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "7:45 am        Craigor Jamgochian (L)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "12:05 pm       James McElhare"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "12:05 pm       Ann Elizabeth Clark"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Upper church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday (upper church) Saturday vigil 5:15"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday (upper church) Saturday vigil 5:15"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Upper church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday (upper church) 8:30, 10:30"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday (upper church) 8:30, 10:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Upper church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday (upper church) 8:30, 10:30"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday (upper church) 8:30, 10:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Upper church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday (upper church) 12:30, 6:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday (upper church) 12:30, 6:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Upper church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday (upper church) 12:30, 6:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday (upper church) 12:30, 6:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday through Saturday: 3:30—4:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday through Saturday: 3:30—4:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday through Saturday: 3:30—4:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday through Saturday: 3:30—4:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday through Saturday: 3:30—4:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday through Saturday: 3:30—4:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday through Saturday: 3:30—4:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday through Saturday: 3:30—4:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": "16:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": "16:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": "16:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": "16:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": "16:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Evening Prayer and Benediction Monday through Friday: 4:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "79d160bd8c3c68f3882b04a5cb0e6af9526402ab037ef81d8148e15133e5d1fa",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o27",
+          "o28",
+          "o29",
+          "o30",
+          "o31"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Mon,Tue,Wed,Thu,Fri 12:30-16:50 @st-john-the-evangelist-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "cf8ffa89",
+              "page": 1,
+              "said": "Eucharistic Adoration: Monday through Saturday, 12:30-5:00 PM"
+            }
+          ],
+          "why": "POLICY, Times (a clock time stated wins) and R37: the box prints 5:00 PM as Adoration's end for every day Mon-Sat; Evening Prayer and Benediction at 4:50 PM falls inside that period and is kept as a note on the Mon-Fri slots, not as the end. The hours themselves are already an open question (group adoration-hours, bulletin vs website 12:45-4:50).",
+          "at": "2026-12-01T04:55:37Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s33"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-11-25 17:15 cancelled @st-john-the-evangelist-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s34"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-11-25 15:30-16:45 cancelled @st-john-the-evangelist-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s35"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-11-27 17:15 cancelled @st-john-the-evangelist-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s36"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-11-27 15:30-16:45 cancelled @st-john-the-evangelist-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s37"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-11-26 09:00 @st-john-the-evangelist-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
