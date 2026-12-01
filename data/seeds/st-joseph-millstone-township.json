@@ -1,0 +1,1122 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-millstone-township",
+  "status": "ready",
+  "as_of": "2026-11-29T17:19:44Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T13:10:27Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. Joseph, Millstone Township. All four issues read (fetched Nov 8 to Nov 29, 2026) print the same Mass Times box: Sat 5 PM; Sun 9 and 11 AM; Mon, Tue, Wed and Fri 9 AM. Confession is Saturdays after the 5 PM Mass (6 PM per R10). Dated entries: an Immaculate Conception 7 PM Mass on Dec 8 and a Christmas Eve 4 PM Mass. No Adoration is printed, and there are no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+      "fetched_at": "2026-11-29T17:19:44Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f77ce869cfe85ee0f92ea42770875ba8c5dd46d0b676d746486723cf54be24ae",
+      "fetched_at": "2026-11-24T00:18:40Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0fe78bddc9a115e4abbaa7d434fbd14a3090c6388a01dd399f9eeb4f025bfdf0",
+      "fetched_at": "2026-11-15T16:02:37Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "21b388a695105a52919c6a8ef4fceb6482cd3139abffabec5403b65dd2562fcb",
+      "fetched_at": "2026-11-08T15:30:26Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+      "bulletins": [
+        "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+        "f77ce869cfe85ee0f92ea42770875ba8c5dd46d0b676d746486723cf54be24ae",
+        "0fe78bddc9a115e4abbaa7d434fbd14a3090c6388a01dd399f9eeb4f025bfdf0",
+        "21b388a695105a52919c6a8ef4fceb6482cd3139abffabec5403b65dd2562fcb"
+      ],
+      "cached": false,
+      "cost_usd": 0.007928,
+      "at": "2026-12-01T13:12:50.656971+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 1,
+          "said": "MASS Saturday 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 9,
+          "said": "Saturday Evening – 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f77ce869",
+          "page": 9,
+          "said": "Saturday Evening – 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fe78bdd",
+          "page": 9,
+          "said": "Saturday Evening – 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b388a6",
+          "page": 10,
+          "said": "Saturday Evening – 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Saturday Evening – 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of the newest bulletin and all three earlier issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 1,
+          "said": "SUNDAY 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 9,
+          "said": "Sunday Morning – 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f77ce869",
+          "page": 9,
+          "said": "Sunday Morning – 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fe78bdd",
+          "page": 9,
+          "said": "Sunday Morning – 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b388a6",
+          "page": 10,
+          "said": "Sunday Morning – 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Sunday Morning – 9:00 AM & 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of the newest bulletin and all three earlier issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 1,
+          "said": "SUNDAY 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 9,
+          "said": "Sunday Morning – 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f77ce869",
+          "page": 9,
+          "said": "Sunday Morning – 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fe78bdd",
+          "page": 9,
+          "said": "Sunday Morning – 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b388a6",
+          "page": 10,
+          "said": "Sunday Morning – 9:00 AM & 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Sunday Morning – 9:00 AM & 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of the newest bulletin and all three earlier issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 1,
+          "said": "Mon. Tues. Wed. Fri. 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f77ce869",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fe78bdd",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b388a6",
+          "page": 10,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Mon, Tues, Wed & Fri – 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in the weekly calendar; Thursdays read 'No Morning Mass', so there is no Thursday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 1,
+          "said": "Mon. Tues. Wed. Fri. 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f77ce869",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fe78bdd",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b388a6",
+          "page": 10,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Mon, Tues, Wed & Fri – 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in the weekly calendar; Thursdays read 'No Morning Mass', so there is no Thursday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 1,
+          "said": "Mon. Tues. Wed. Fri. 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f77ce869",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fe78bdd",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b388a6",
+          "page": 10,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Mon, Tues, Wed & Fri – 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in the weekly calendar; Thursdays read 'No Morning Mass', so there is no Thursday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 1,
+          "said": "Mon. Tues. Wed. Fri. 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f77ce869",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fe78bdd",
+          "page": 9,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b388a6",
+          "page": 10,
+          "said": "Mon, Tues, Wed & Fri – 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Mon, Tues, Wed & Fri – 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in the weekly calendar; Thursdays read 'No Morning Mass', so there is no Thursday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 5:00 PM Mass"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 9,
+          "said": "Confessions take place on Saturdays after the 5:00PM Mass or anytime by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f77ce869",
+          "page": 9,
+          "said": "Confessions take place on Saturdays after the 5:00PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fe78bdd",
+          "page": 9,
+          "said": "Confessions take place on Saturdays after the 5:00PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b388a6",
+          "page": 10,
+          "said": "Confessions take place on Saturdays after the 5:00PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Confessions: Confessions take place on Saturdays after the 5:00PM Mass or anytime by appointment.”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: no clock time given; after a weekend Mass is one hour after it starts (5:00 PM -> 6:00 PM), with no end time. Printed in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 9,
+          "said": "or anytime by appointment."
+        }
+      ],
+      "rationale": "R26: Confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 4,
+          "said": "Monday, December 8 is the Feast of the Immaculate Conception and is a Holy Day of obligation. Mass will be celebrated at 9:00AM and 7:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 2,
+          "said": "Tuesday – Dec. 8 Immaculate Conception 9:00AM – Mass ... 7:00PM - Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday, December 8 is the Feast of the Immaculate Conception and is a Holy Day of obligation. Mass will be celebrated at 9:00AM and 7:00PM.”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule, on or after as_of. The p4 notice misprints the weekday as Monday; the p2 calendar and the 2026 calendar both put December 8 on Tuesday. The 9:00 AM Mass is the weekly Tuesday slot (POLICY, Weekly or dated rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-millstone-township",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ad95a3b8",
+          "page": 4,
+          "said": "The children will be singing at the 4:00PM Mass on Christmas Eve."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f77ce869",
+          "page": 5,
+          "said": "The children will be singing at the 4:00PM Mass on Christmas Eve."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “The children will be singing at the 4:00PM Mass on Christmas Eve.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Christmas Eve Mass (December 24) printed in the newest two issues. No other Christmas Mass times are printed yet.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "abb1212d497eee652de0633ace1222f7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T13:12:50.656971+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "ad95a3b8f35a390b1e1d88e4fb43625cfe099fc4b4f4c1af8ec1b5b0fb8b3545",
+        "fetched_at": "2026-11-29T17:19:44Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f77ce869cfe85ee0f92ea42770875ba8c5dd46d0b676d746486723cf54be24ae",
+        "fetched_at": "2026-11-24T00:18:40Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "0fe78bddc9a115e4abbaa7d434fbd14a3090c6388a01dd399f9eeb4f025bfdf0",
+        "fetched_at": "2026-11-15T16:02:37Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "21b388a695105a52919c6a8ef4fceb6482cd3139abffabec5403b65dd2562fcb",
+        "fetched_at": "2026-11-08T15:30:26Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007928,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Saturday Evening – 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Saturday Evening – 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Saturday Evening – 5:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Saturday Evening – 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Sunday Morning – 9:00 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Sunday Morning – 9:00 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Sunday Morning – 9:00 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Sunday Morning – 9:00 AM & 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Sunday Morning – 9:00 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Sunday Morning – 9:00 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Sunday Morning – 9:00 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Sunday Morning – 9:00 AM & 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Mon, Tues, Wed & Fri – 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 5:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Confessions: Confessions take place on Saturdays after the 5:00PM Mass or anytime by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Confessions: Confessions take place on Saturdays after the 5:00PM Mass or anytime by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Confessions: Confessions take place on Saturdays after the 5:00PM Mass or anytime by appointment."
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Confessions: Confessions take place on Saturdays after the 5:00PM Mass or anytime by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday, December 8 is the Feast of the Immaculate Conception and is a Holy Day of obligation. Mass will be celebrated at 9:00AM and 7:00PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-millstone-township",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The children will be singing at the 4:00PM Mass on Christmas Eve."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "The children will be singing at the 4:00PM Mass on Christmas Eve."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "56c80b9a520dc029fc8f12016013856d4c107eddc3fc622c2f02fe520b03fd81",
+    "differences": []
+  }
+}
