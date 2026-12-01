@@ -1,0 +1,1625 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-cross-rumson",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:51:51Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T13:20:49Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (Holy Cross, Rumson). Weekend and weekday Mass and Friday Confession agree across all four bulletins (all image-only) and the website. Open: the Wednesday Adoration end time (Liturgy box says 12:30; calendars and website say noon).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+      "fetched_at": "2026-11-29T17:51:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "efb51ad6367648ee85e26cfde35fb2bd3a1dfdf3edb44815f0f23687f23b56ad",
+      "fetched_at": "2026-11-24T00:08:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a96fd29b63b542c45b660dacbd079d0460e6a3a3f3e67a36aad8adcdde0fcc3f",
+      "fetched_at": "2026-11-15T16:48:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "34a99215ce11984ca742018bcbda9607f59ddf0153a56d05e8ba12acf57ca0d0",
+      "fetched_at": "2026-11-08T15:56:49Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+      "bulletins": [
+        "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+        "efb51ad6367648ee85e26cfde35fb2bd3a1dfdf3edb44815f0f23687f23b56ad",
+        "a96fd29b63b542c45b660dacbd079d0460e6a3a3f3e67a36aad8adcdde0fcc3f",
+        "34a99215ce11984ca742018bcbda9607f59ddf0153a56d05e8ba12acf57ca0d0"
+      ],
+      "cached": false,
+      "cost_usd": 0.00747,
+      "at": "2026-12-01T13:24:05.901126+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Saturday Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Saturday Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Saturday Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Saturday Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 5,
+          "said": "Saturday 11/28/26 5:00 PM; Saturday 12/5/26 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil: 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 5,
+          "said": "Sunday 11/29/26 8:00 AM, 10:30 AM, 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Masses: 8:00 am, 10:30 am & 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 5,
+          "said": "Sunday 11/29/26 8:00 AM, 10:30 AM, 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Masses: 8:00 am, 10:30 am & 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 5,
+          "said": "Sunday 11/29/26 8:00 AM, 10:30 AM, 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Masses: 8:00 am, 10:30 am & 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 5,
+          "said": "Monday 11/30/26 9:00 AM ... Friday 12/4/26 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossrumson.org/liturgy",
+          "said": "Monday 9:00 am Tuesday 9:00 am Wednesday 9:00 am Thursday 9:00 am Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekday Mass: 9:00am”"
+        }
+      ],
+      "rationale": "R1: the Liturgy box of all four bulletins gives Weekday Mass 9:00am; the newest intentions list 9:00 AM Monday to Friday and none on Saturday morning, and the website names Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 5,
+          "said": "Monday 11/30/26 9:00 AM ... Friday 12/4/26 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossrumson.org/liturgy",
+          "said": "Monday 9:00 am Tuesday 9:00 am Wednesday 9:00 am Thursday 9:00 am Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekday Mass: 9:00am”"
+        }
+      ],
+      "rationale": "R1: the Liturgy box of all four bulletins gives Weekday Mass 9:00am; the newest intentions list 9:00 AM Monday to Friday and none on Saturday morning, and the website names Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 5,
+          "said": "Monday 11/30/26 9:00 AM ... Friday 12/4/26 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossrumson.org/liturgy",
+          "said": "Monday 9:00 am Tuesday 9:00 am Wednesday 9:00 am Thursday 9:00 am Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekday Mass: 9:00am”"
+        }
+      ],
+      "rationale": "R1: the Liturgy box of all four bulletins gives Weekday Mass 9:00am; the newest intentions list 9:00 AM Monday to Friday and none on Saturday morning, and the website names Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 5,
+          "said": "Monday 11/30/26 9:00 AM ... Friday 12/4/26 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossrumson.org/liturgy",
+          "said": "Monday 9:00 am Tuesday 9:00 am Wednesday 9:00 am Thursday 9:00 am Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekday Mass: 9:00am”"
+        }
+      ],
+      "rationale": "R1: the Liturgy box of all four bulletins gives Weekday Mass 9:00am; the newest intentions list 9:00 AM Monday to Friday and none on Saturday morning, and the website names Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 5,
+          "said": "Monday 11/30/26 9:00 AM ... Friday 12/4/26 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossrumson.org/liturgy",
+          "said": "Monday 9:00 am Tuesday 9:00 am Wednesday 9:00 am Thursday 9:00 am Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekday Mass: 9:00am”"
+        }
+      ],
+      "rationale": "R1: the Liturgy box of all four bulletins gives Weekday Mass 9:00am; the newest intentions list 9:00 AM Monday to Friday and none on Saturday morning, and the website names Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Confession: Friday, 9:30am ... Confessions are Friday morning at 9:30 or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Confession: Friday, 9:30am ... Confessions are Friday morning at 9:30 or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Confession: Friday, 9:30am ... Confessions are Friday morning at 9:30 or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Confession: Friday, 9:30am ... Confessions are Friday morning at 9:30 or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Friday, December 4 Confessions 9:30am Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confession: Friday, 9:30am”"
+        }
+      ],
+      "rationale": "R1: printed in every bulletin read; no end time is given, so end_time stays null (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Confessions are Friday morning at 9:30 or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efb51ad6",
+          "page": 2,
+          "said": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96fd29b",
+          "page": 2,
+          "said": "Wednesday, November 18 Exposition of the Blessed Sacrament 9:30am—12:00pm Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34a99215",
+          "page": 2,
+          "said": "Wednesday, November 11 Exposition of the Blessed Sacrament 9:30am—12:00pm Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Wednesday, December 2 Exposition of the Blessed Sacrament 9:00am–12:00pm Church"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossrumson.org/liturgy",
+          "said": "Wednesday 9:00 am Exposition of the Blessed Sacrament 9:30 am - Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Eucharistic Adoration: Wednesday, 9:30am–12:30pm”"
+        }
+      ],
+      "rationale": "R28/C8: the standing Liturgy box (all four issues) ends at 12:30, while the dated calendar entries (Nov 11, Nov 18, Dec 2) and the parish website's weekly schedule end at noon. Leaning 12:00 because three calendars and the website agree; start 9:30 per the box, two calendars and the website. The newest calendar's 'Dec 2 9:00am–12:00pm' looks like a slip (the 9:00 AM Mass is at that time; the website says Exposition follows Mass), so no dated entry is drafted for it. Nov 25's 'No Exposition' is before as_of (R16).",
+      "question": "Wednesday Adoration (Exposition) at Holy Cross: until 12:00 or 12:30?",
+      "options": [
+        {
+          "label": "Wednesdays 9:30 AM-12:00 PM",
+          "entry": {
+            "church_slug": "holy-cross-rumson",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Wednesdays 9:30 AM-12:30 PM",
+          "entry": {
+            "church_slug": "holy-cross-rumson",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "12:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "19:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Young Adult Advent Reflection, St. Francis House of Prayer, Allentown"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 7,
+          "said": "December 2, 2026 7pm-9pm St. Francis House of Prayer 84 Walnford Rd, Allentown, NJ ... an evening of Adoration, music and inspiration"
+        }
+      ],
+      "rationale": "R22: a diocesan young adult event at another address, not a Holy Cross church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Wednesday, December 2 Exposition of the Blessed Sacrament 9:00am–12:00pm Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Weekday Mass: 9:00am ... Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+        }
+      ],
+      "rationale": "R40/R30: the newest calendar dates Exposition at 9:00, but the 9:00 AM weekday Mass is printed at that same hour in the same box, and the Nov 11 and Nov 18 calendars print 9:30am. Leaning that 9:00 is a typo, so no dated entry. If the reviewer reads it as a real one-date change, this dated entry plus the grouped cancellation of the 9:30 occurrence record it (gpt-6-luna's reading).",
+      "question": "Treat the Dec 2 calendar's 'Exposition 9:00am-12:00pm' as a one-date change to Wednesday Adoration?",
+      "options": [
+        {
+          "label": "No: a slip, the weekly slot covers Dec 2",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes: Dec 2 at 9:00-12:00 instead",
+          "entry": {
+            "church_slug": "holy-cross-rumson",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-02",
+            "start_time": "09:00",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null,
+      "group": "dec2-exposition"
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Wednesday, December 2 Exposition of the Blessed Sacrament 9:00am–12:00pm Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "055d1636",
+          "page": 2,
+          "said": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+        }
+      ],
+      "rationale": "R40/R30: the cancellation half of the same decision (see the grouped slot). Leaning that 9:00 is a typo for 9:30, given the 9:00 AM weekday Mass, so the weekly 9:30 occurrence stands.",
+      "question": "Treat the Dec 2 calendar's 'Exposition 9:00am-12:00pm' as a one-date change to Wednesday Adoration?",
+      "options": [
+        {
+          "label": "No: a slip, the weekly slot covers Dec 2",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes: Dec 2 at 9:00-12:00 instead",
+          "entry": {
+            "church_slug": "holy-cross-rumson",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-02",
+            "start_time": "09:30",
+            "end_time": "12:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null,
+      "group": "dec2-exposition"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "8a52aea24c1403f630393cf5cb063740",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T13:24:05.901126+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "055d1636a7b055ce732c6ad021d34af9137468f6fa12874ac11406b442b61edb",
+        "fetched_at": "2026-11-29T17:51:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "efb51ad6367648ee85e26cfde35fb2bd3a1dfdf3edb44815f0f23687f23b56ad",
+        "fetched_at": "2026-11-24T00:08:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "a96fd29b63b542c45b660dacbd079d0460e6a3a3f3e67a36aad8adcdde0fcc3f",
+        "fetched_at": "2026-11-15T16:48:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "34a99215ce11984ca742018bcbda9607f59ddf0153a56d05e8ba12acf57ca0d0",
+        "fetched_at": "2026-11-08T15:56:49Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00747,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Weekday Mass: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil: 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil: 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil: 5:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil: 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00 am, 10:30 am & 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confession: Friday, 9:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confession: Friday, 9:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confession: Friday, 9:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confession: Friday, 9:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament 9:30am—12:00pm Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament 9:30am—12:00pm Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "09:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament 9:00am-12:00pm Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-cross-rumson",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Wednesday, 9:30am–12:30pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament 9:00am-12:00pm Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "427c9d10e5acbe8a525947301609417b9811564d5e8c99e261e8f8aec25d76ff",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-02 09:00-12:00 @holy-cross-rumson",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-02 09:30-12:00 cancelled @holy-cross-rumson",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "adoration 2026-12-02 09:00-12:00 @holy-cross-rumson",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "adoration 2026-12-02 09:30-12:00 cancelled @holy-cross-rumson",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
