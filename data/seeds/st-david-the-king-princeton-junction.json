@@ -7,7 +7,7 @@
   "drafted_at": "2026-12-01T23:24:33Z",
   "reviewer": null,
   "approved_at": null,
-  "summary": "One church. Weekly Masses, confessions and Adoration agree in all four issues and on the website; First Saturday 8:15 confession from the newest issue and homepage. Dated Simbang Gabi and Christmas/New Year entries from the newest issue. Open: the Great Hall Christmas Eve Mass and the start of the Dec 31 Adoration.",
+  "summary": "One church. Weekly Masses, confessions and Adoration agree in all four issues and on the website; First Saturday 8:15 confession from the newest issue and homepage. Dated Simbang Gabi and Christmas/New Year entries from the newest issue; the two Christmas Eve 4 PM Masses (Church and Great Hall) are one slot (s22). Open: the start of the Dec 31 Adoration.",
   "blocked_reason": null,
   "bulletins": [
     {
@@ -1182,7 +1182,7 @@
         "weeks_of_month": [],
         "exclude_weeks": false,
         "season": null,
-        "note": "Christmas Eve"
+        "note": "Christmas Eve, in the Church and in the Great Hall"
       },
       "page": 3,
       "sources": [
@@ -1193,13 +1193,19 @@
           "said": "CHRISTMAS EVE Thursday, December 24 Church – 4 p.m., 6 p.m., 12 Midnight"
         },
         {
+          "source": "agent",
+          "bulletin": "eefaf346",
+          "page": 3,
+          "said": "Great Hall – 4 p.m."
+        },
+        {
           "source": "c1",
           "bulletin": "eefaf346c048bd934bae81c4c0800a6c04074dccd4e1a429e6805bc9c3c9e4e7",
           "page": 3,
           "said": "gpt-6-luna read the same: B1 p3 “CHRISTMAS EVE\nThursday, December 24\nChurch – 4 p.m., 6 p.m., 12 Midnight”"
         }
       ],
-      "rationale": "R1, R16: the Christmas Mass Schedule; the website's 2026 Christmas page gives the same.",
+      "rationale": "R1, R16: the Christmas Mass Schedule prints 4 p.m. both in the Church and in the Great Hall (the parish's own hall, at the church's only address; per precedent st-james-red-bank s33). A seed holds one slot per church, date and time, so the two 4 PM Masses are one slot with a note naming both places.",
       "question": null,
       "options": null,
       "answer": null
@@ -1354,48 +1360,6 @@
       "rationale": "R1, R16: the Christmas Mass Schedule. R17: the weekly Friday 9 AM Mass and Adoration are not said to be cancelled, so they are left alone.",
       "question": null,
       "options": null,
-      "answer": null
-    },
-    {
-      "id": "s27",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
-      "page": 3,
-      "sources": [
-        {
-          "source": "agent",
-          "bulletin": "eefaf346",
-          "page": 3,
-          "said": "Christmas Eve Thursday, December 24 Church – 4 p.m., 6 p.m., 12 Midnight Great Hall – 4 p.m."
-        }
-      ],
-      "rationale": "R30: a second 4 PM Mass in the parish's Great Hall (used for the Carol Festival and Movie Nights, p5); the parish prints only its 1 New Village Road address. Leaning per precedent st-james-red-bank s33 (a hall Mass included with its church).",
-      "question": "Add the Christmas Eve 4:00 PM Mass in the Great Hall?",
-      "options": [
-        {
-          "label": "Include, note Great Hall",
-          "entry": {
-            "church_slug": "st-david-the-king-princeton-junction",
-            "event_type": "mass",
-            "event_kind": "specific_date",
-            "day_of_week": null,
-            "date": "2026-12-24",
-            "start_time": "16:00",
-            "end_time": null,
-            "cancelled": false,
-            "weeks_of_month": [],
-            "exclude_weeks": false,
-            "season": null,
-            "note": "Christmas Eve, in the Great Hall"
-          },
-          "leaning": true
-        },
-        {
-          "label": "Leave out",
-          "entry": null
-        }
-      ],
       "answer": null
     },
     {
