@@ -1,0 +1,2459 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-william-the-abbot-howell",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:53:12Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T13:00:28Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. All four issues (Nov 8-Nov 29, all image-only) print the same schedule box: Sat 4 PM vigil, Sun 8/10:15/11:45, Mon-Sat 9 AM, Wed 7 PM; Confession Sat after 9 AM Mass and 3-4 PM, half hour before weekend Masses, Wed 6 PM. Open: Mon-Sat 9:30 AM Exposition (with the Rosary after the 9 AM Mass; the second reader left it out), and whether to add a Sat 3:30 confession slot already inside the 3-4 PM window.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+      "fetched_at": "2026-11-29T17:53:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "202da2e68911b46cd00eafa9da38ceb56c7d01180d3b41d17b10871cb166b6ab",
+      "fetched_at": "2026-11-24T00:09:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7110b13eeaf30a94b8ddde20b347fd669b48227a10b8e7ba73b810365ddeb262",
+      "fetched_at": "2026-11-15T16:50:28Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a8e6bb0350a032269d756bb2de467dddbc93982581e53c51c2c62eea9e6464f5",
+      "fetched_at": "2026-11-08T15:58:49Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+      "bulletins": [
+        "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+        "202da2e68911b46cd00eafa9da38ceb56c7d01180d3b41d17b10871cb166b6ab",
+        "7110b13eeaf30a94b8ddde20b347fd669b48227a10b8e7ba73b810365ddeb262",
+        "a8e6bb0350a032269d756bb2de467dddbc93982581e53c51c2c62eea9e6464f5"
+      ],
+      "cached": false,
+      "cost_usd": 0.003308,
+      "at": "2026-12-01T13:04:12.936715+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKENDS Saturday: 4:00PM (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKENDS Saturday: 4:00PM (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKENDS Saturday: 4:00PM (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKENDS Saturday: 4:00PM (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Saturday, December 5 ... 4:00—Maureen McDonagh"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00PM (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the Mass intentions list 4:00 each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Sunday, December 6 8:00 ... 10:15 ... 11:45"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00, 10:15 & 11:45AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Sunday, December 6 8:00 ... 10:15 ... 11:45"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00, 10:15 & 11:45AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:15 & 11:45AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Sunday, December 6 8:00 ... 10:15 ... 11:45"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00, 10:15 & 11:45AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Monday, November 30 9:00 ... Saturday, December 5 9:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Tuesday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions list a 9:00 Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Monday, November 30 9:00 ... Saturday, December 5 9:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Tuesday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions list a 9:00 Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Monday, November 30 9:00 ... Saturday, December 5 9:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday: 9:00AM & 7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions list a 9:00 Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Monday, November 30 9:00 ... Saturday, December 5 9:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday, Friday & Saturday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions list a 9:00 Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Monday, November 30 9:00 ... Saturday, December 5 9:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday, Friday & Saturday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions list a 9:00 Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "WEEKDAYS Monday & Tuesday: 9:00AM Wednesday: 9:00AM & 7:00PM Thursday, Friday & Saturday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Monday, November 30 9:00 ... Saturday, December 5 9:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday, Friday & Saturday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions list a 9:00 Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "Wednesday: 9:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "Wednesday: 9:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "Wednesday: 9:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "Wednesday: 9:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Wednesday, December 2 ... 7:00--Archino Morsillo"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday: 9:00AM & 7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions list a 7:00 Wednesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "CONFESSIONS Saturday after the 9:00AM Mass, and 3:00 to 4:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "CONFESSIONS Saturday after the 9:00AM Mass, and 3:00 to 4:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "CONFESSIONS Saturday after the 9:00AM Mass, and 3:00 to 4:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "CONFESSIONS Saturday after the 9:00AM Mass, and 3:00 to 4:00PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday after the 9:00AM Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: after the Saturday-morning 9:00 AM Mass, which is not the vigil or a Sunday Mass, so 30 minutes after it starts; no end given. Printed in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "Saturday after the 9:00AM Mass, and 3:00 to 4:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "Saturday after the 9:00AM Mass, and 3:00 to 4:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "Saturday after the 9:00AM Mass, and 3:00 to 4:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "Saturday after the 9:00AM Mass, and 3:00 to 4:00PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3:00 to 4:00PM.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Half hour before each weekend Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: 'half hour before each weekend Mass' is one entry per weekend Mass, ending at its start. Printed in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:45",
+        "end_time": "10:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 10:15 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Half hour before each weekend Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: 'half hour before each weekend Mass' is one entry per weekend Mass, ending at its start. Printed in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": "11:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 11:45 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "Half hour before each weekend Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Half hour before each weekend Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: 'half hour before each weekend Mass' is one entry per weekend Mass, ending at its start. Printed in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "Saturday after the 9:00AM Mass, and 3:00 to 4:00PM. Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "Saturday after the 9:00AM Mass, and 3:00 to 4:00PM. Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "Saturday after the 9:00AM Mass, and 3:00 to 4:00PM. Half hour before each weekend Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "Saturday after the 9:00AM Mass, and 3:00 to 4:00PM. Half hour before each weekend Mass"
+        }
+      ],
+      "rationale": "R30: POLICY makes 'before every Mass' one entry per Mass, but this half hour lies wholly inside the printed 3:00-4:00 PM Saturday window, so a second slot would show the same availability twice. Leaning leave out.",
+      "question": "Add a separate Saturday 3:30-4:00 PM Confession (half hour before the 4:00 PM vigil), though the 3:00-4:00 PM Saturday Confession already covers it?",
+      "options": [
+        {
+          "label": "Leave out (covered by 3:00-4:00 PM)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Saturdays 3:30-4:00 PM",
+          "entry": {
+            "church_slug": "st-william-the-abbot-howell",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 4:00 PM Mass"
+          }
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "and Wednesday at 6:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "and Wednesday at 6:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "and Wednesday at 6:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "and Wednesday at 6:00PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday at 6:00PM.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; no end time given, so none recorded (POLICY Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        }
+      ],
+      "rationale": "R30, R10: Exposition of the Blessed Sacrament is Adoration (POLICY, What to extract), and 'after the 9:00AM Mass' is a permitted relative-to-Mass anchor: a weekday/Saturday-morning Mass, so 30 minutes after (9:30), with no end printed. Printed on p1 of all four issues. Asked because the Exposition is stated only as accompanying the Rosary (which POLICY excludes), and the second reader (gpt-6-luna) left it out. Leaning include.",
+      "question": "Add Exposition (Adoration) Mon-Sat at 9:30 AM, from 'The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament'?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:30 AM, no end",
+          "entry": {
+            "church_slug": "st-william-the-abbot-howell",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Exposition with the Rosary after the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "exposition"
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        }
+      ],
+      "rationale": "R30, R10: Exposition of the Blessed Sacrament is Adoration (POLICY, What to extract), and 'after the 9:00AM Mass' is a permitted relative-to-Mass anchor: a weekday/Saturday-morning Mass, so 30 minutes after (9:30), with no end printed. Printed on p1 of all four issues. Asked because the Exposition is stated only as accompanying the Rosary (which POLICY excludes), and the second reader (gpt-6-luna) left it out. Leaning include.",
+      "question": "Add Exposition (Adoration) Mon-Sat at 9:30 AM, from 'The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament'?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:30 AM, no end",
+          "entry": {
+            "church_slug": "st-william-the-abbot-howell",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Exposition with the Rosary after the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "exposition"
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        }
+      ],
+      "rationale": "R30, R10: Exposition of the Blessed Sacrament is Adoration (POLICY, What to extract), and 'after the 9:00AM Mass' is a permitted relative-to-Mass anchor: a weekday/Saturday-morning Mass, so 30 minutes after (9:30), with no end printed. Printed on p1 of all four issues. Asked because the Exposition is stated only as accompanying the Rosary (which POLICY excludes), and the second reader (gpt-6-luna) left it out. Leaning include.",
+      "question": "Add Exposition (Adoration) Mon-Sat at 9:30 AM, from 'The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament'?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:30 AM, no end",
+          "entry": {
+            "church_slug": "st-william-the-abbot-howell",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Exposition with the Rosary after the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "exposition"
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        }
+      ],
+      "rationale": "R30, R10: Exposition of the Blessed Sacrament is Adoration (POLICY, What to extract), and 'after the 9:00AM Mass' is a permitted relative-to-Mass anchor: a weekday/Saturday-morning Mass, so 30 minutes after (9:30), with no end printed. Printed on p1 of all four issues. Asked because the Exposition is stated only as accompanying the Rosary (which POLICY excludes), and the second reader (gpt-6-luna) left it out. Leaning include.",
+      "question": "Add Exposition (Adoration) Mon-Sat at 9:30 AM, from 'The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament'?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:30 AM, no end",
+          "entry": {
+            "church_slug": "st-william-the-abbot-howell",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Exposition with the Rosary after the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "exposition"
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        }
+      ],
+      "rationale": "R30, R10: Exposition of the Blessed Sacrament is Adoration (POLICY, What to extract), and 'after the 9:00AM Mass' is a permitted relative-to-Mass anchor: a weekday/Saturday-morning Mass, so 30 minutes after (9:30), with no end printed. Printed on p1 of all four issues. Asked because the Exposition is stated only as accompanying the Rosary (which POLICY excludes), and the second reader (gpt-6-luna) left it out. Leaning include.",
+      "question": "Add Exposition (Adoration) Mon-Sat at 9:30 AM, from 'The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament'?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:30 AM, no end",
+          "entry": {
+            "church_slug": "st-william-the-abbot-howell",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Exposition with the Rosary after the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "exposition"
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 1,
+          "said": "ROSARY The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament."
+        }
+      ],
+      "rationale": "R30, R10: Exposition of the Blessed Sacrament is Adoration (POLICY, What to extract), and 'after the 9:00AM Mass' is a permitted relative-to-Mass anchor: a weekday/Saturday-morning Mass, so 30 minutes after (9:30), with no end printed. Printed on p1 of all four issues. Asked because the Exposition is stated only as accompanying the Rosary (which POLICY excludes), and the second reader (gpt-6-luna) left it out. Leaning include.",
+      "question": "Add Exposition (Adoration) Mon-Sat at 9:30 AM, from 'The Rosary is recited weekdays and Saturdays after the 9:00AM Mass with the Exposition of the Blessed Sacrament'?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:30 AM, no end",
+          "entry": {
+            "church_slug": "st-william-the-abbot-howell",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Exposition with the Rosary after the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "exposition"
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 1,
+          "said": "HOLY DAYS OF OBLIGATION As announced in the bulletin."
+        }
+      ],
+      "rationale": "R26: no time; none of the four issues read announces times for the December 8 holy day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Around the World"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 4,
+          "said": "The festivities will take place on Saturday, December 5th, immediately following the 5:00 PM Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "202da2e6",
+          "page": 4,
+          "said": "The festivities will take place on Saturday, December 5th, immediately following the 5:00 PM Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "63cdba58",
+          "page": 6,
+          "said": "Saturday, December 5 ... 4:00—Maureen McDonagh"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7110b13e",
+          "page": 6,
+          "said": "The festivities will take place on Saturday, December 5th, immediately following the 5:00 PM Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8e6bb03",
+          "page": 6,
+          "said": "The festivities will take place on Saturday, December 5th, immediately following the 5:00 PM Mass."
+        }
+      ],
+      "rationale": "R40, POLICY Role: the same reused volunteer flyer (p4/p6 in all four issues) mentions a '5:00 PM Mass' in passing, but the schedule box gives the Saturday vigil at 4:00 PM and the newest issue's dated intentions list Saturday, December 5 at 4:00; nothing announces a time change, so the flyer's 5:00 is a misprint, not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b18f9b5ebc59f4d28c18fa50328f9a5d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T13:04:12.936715+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "63cdba589ab262dae4269756479d88f97f2a144ab6889b6d3399959dde92c37d",
+        "fetched_at": "2026-11-29T17:53:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "202da2e68911b46cd00eafa9da38ceb56c7d01180d3b41d17b10871cb166b6ab",
+        "fetched_at": "2026-11-24T00:09:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "7110b13eeaf30a94b8ddde20b347fd669b48227a10b8e7ba73b810365ddeb262",
+        "fetched_at": "2026-11-15T16:50:28Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "a8e6bb0350a032269d756bb2de467dddbc93982581e53c51c2c62eea9e6464f5",
+        "fetched_at": "2026-11-08T15:58:49Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003308,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00PM (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00PM (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00PM (Vigil)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 4:00PM (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 8:00, 10:15 & 11:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Tuesday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Tuesday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Tuesday: 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday & Tuesday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Tuesday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Tuesday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Tuesday: 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday & Tuesday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday: 9:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday: 9:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday: 9:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Wednesday: 9:00AM & 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday: 9:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday: 9:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday: 9:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Wednesday: 9:00AM & 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Thursday, Friday & Saturday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday after the 9:00AM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday after the 9:00AM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday after the 9:00AM Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday after the 9:00AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3:00 to 4:00PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3:00 to 4:00PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "3:00 to 4:00PM."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "3:00 to 4:00PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:45",
+          "end_time": "10:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": "11:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Half hour before each weekend Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday at 6:00PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday at 6:00PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday at 6:00PM."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Wednesday at 6:00PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-william-the-abbot-howell",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before Christmas Around the World festivities",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The festivities will take place on Saturday, December 5th, immediately following the 5:00 PM Mass."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The festivities will take place on Saturday, December 5th, immediately following the 5:00 PM Mass."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "The festivities will take place on Saturday, December 5th, immediately following the 5:00 PM Mass."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "The festivities will take place on Saturday, December 5th, immediately following the 5:00 PM Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "839013f8bbe9645f6206974807a670eb841f5e1e08ce54b5d2d7f0462b2484a4",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o18"
+        ],
+        "slots": [
+          "s26"
+        ],
+        "opinion_said": "mass 2026-12-05 17:00 @st-william-the-abbot-howell",
+        "seed_said": "mass 2026-12-05 17:00 @st-william-the-abbot-howell",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "63cdba58",
+              "page": 6,
+              "said": "Saturday, December 5 9:00--Archino Morsillo r/b Ellen Cerreta 4:00—Maureen McDonagh"
+            }
+          ],
+          "why": "R40, POLICY Role: the p1 schedule box of all four issues gives the Saturday vigil at 4:00 PM, and the newest issue's dated intentions list Saturday, December 5 at 4:00 only; the reused volunteer flyer's passing '5:00 PM Mass' announces no change and is a misprint, not a Mass.",
+          "at": "2026-12-01T13:04:33Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19",
+          "s20",
+          "s21",
+          "s22",
+          "s23",
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Mon,Tue,Wed,Thu,Fri,Sat 09:30 @st-william-the-abbot-howell",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
