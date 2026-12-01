@@ -1,0 +1,965 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-philip-neri-philadelphia",
+  "status": "ready",
+  "as_of": "2026-11-15T16:46:50Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T09:32:21Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Image-only bulletins with no schedule box; times come from both issues' Masses for the Week, Reconciliation and Adoration notices, and the website places every service at St. Philip Neri Church (218 Queen St.), matching the bulletin exactly. St. Stanislaus (the parish's second church, not on the church list) has no services listed. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+      "fetched_at": "2026-11-15T16:46:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0eb7c2bb4663fca7b2568b69a87b6bc0fe071129fbfbd5ecf5361fe94b60bc23",
+      "fetched_at": "2026-11-08T15:55:22Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+      "bulletins": [
+        "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+        "0eb7c2bb4663fca7b2568b69a87b6bc0fe071129fbfbd5ecf5361fe94b60bc23"
+      ],
+      "cached": false,
+      "cost_usd": 0.004283,
+      "at": "2026-12-01T09:36:13.753593+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 14, 2026 4:30 Vigil / SATURDAY, NOVEMBER 21, 2026 ... 4:30 Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 14, 2026 4:30 Vigil / SATURDAY, NOVEMBER 21, 2026 ... 4:30 Vigil"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "W E E K E N D at St. Philip Neri ... Saturday Vigil • 4:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAY, NOVEMBER 21, 2026\n4:30 Vigil\n+Frankie Lockwood Birthday Remembrance from Family”"
+        }
+      ],
+      "rationale": "R1, R35: the Masses for the Week print the 4:30 Vigil every Saturday in both issues read (Nov 7, 14, 21). The bulletin names no church; the parish website places every Mass at St. Philip Neri Church (R6: its times match the bulletin exactly), and St. Stanislaus, the parish's other church, has no Mass listed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 15, 2026 10:00 AM / SUNDAY, NOVEMBER 22, 2026 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 15, 2026 10:00 AM / SUNDAY, NOVEMBER 22, 2026 10:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "W E E K E N D at St. Philip Neri ... Sunday • 10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SUNDAY, NOVEMBER 22, 2026\n10:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: the 10:00 AM Sunday Mass is in the Masses for the Week of both issues (Nov 8, 15, 22). The website places it at St. Philip Neri Church (R6), matching the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "W E E K D A Y at St. Philip Neri Monday-Friday • 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “MONDAY, NOVEMBER 16, 2026\n7:30 AM”"
+        }
+      ],
+      "rationale": "R1, R35: each weekday has a 7:30 AM Mass in both weeks' intentions (Nov 9-13, Nov 16-20). The website gives Monday-Friday 7:30am at St. Philip Neri Church (R6), matching the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "W E E K D A Y at St. Philip Neri Monday-Friday • 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “TUESDAY, NOVEMBER 17, 2026\n7:30 AM”"
+        }
+      ],
+      "rationale": "R1, R35: each weekday has a 7:30 AM Mass in both weeks' intentions (Nov 9-13, Nov 16-20). The website gives Monday-Friday 7:30am at St. Philip Neri Church (R6), matching the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "W E E K D A Y at St. Philip Neri Monday-Friday • 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEDNESDAY, NOVEMBER 18, 2026\n7:30 AM”"
+        }
+      ],
+      "rationale": "R1, R35: each weekday has a 7:30 AM Mass in both weeks' intentions (Nov 9-13, Nov 16-20). The website gives Monday-Friday 7:30am at St. Philip Neri Church (R6), matching the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "W E E K D A Y at St. Philip Neri Monday-Friday • 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “THURSDAY, NOVEMBER 19, 2026\n7:30 AM”"
+        }
+      ],
+      "rationale": "R1, R35: each weekday has a 7:30 AM Mass in both weeks' intentions (Nov 9-13, Nov 16-20). The website gives Monday-Friday 7:30am at St. Philip Neri Church (R6), matching the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "MONDAY ... FRIDAY 7:30 AM (Masses for the Week, Nov 9-13 and Nov 16-20)"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "W E E K D A Y at St. Philip Neri Monday-Friday • 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “FRIDAY, NOVEMBER 20, 2026\n7:30 AM”"
+        }
+      ],
+      "rationale": "R1, R35: each weekday has a 7:30 AM Mass in both weeks' intentions (Nov 9-13, Nov 16-20). The website gives Monday-Friday 7:30am at St. Philip Neri Church (R6), matching the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 21, 2026 8:00 AM +White-Eckes Family"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 14, 2026 8:00 AM +Henry Jacobsen"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "W E E K E N D at St. Philip Neri Saturday • 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAY, NOVEMBER 21, 2026\n8:00 AM +White-Eckes Family from Lynda Eckes”"
+        }
+      ],
+      "rationale": "R1, R35: a Saturday 8:00 AM Mass is in the intentions for Nov 14 and Nov 21, and the website lists Saturday 8:00am at St. Philip Neri Church (R6). The intentions start each week at the Saturday vigil, so Nov 7's morning isn't shown.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:45",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "Reconciliation Saturday—3:45 p.m.—4:15 p.m.—SPN"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "Reconciliation Saturday—3:45 p.m.—4:15 p.m.—SPN"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "Confession is hosted at St. Philip Neri Saturday • 3:45pm-4:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday—3:45 p.m.—4:15 p.m.—SPN”"
+        }
+      ],
+      "rationale": "R1: printed in the Reconciliation box of both issues at SPN (St. Philip Neri); the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "Sunday—before 10:00 a.m. Mass—SPN"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "Sunday—before 10:00 a.m. Mass—SPN"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "Sunday • Before 10:00am Mass"
+        }
+      ],
+      "rationale": "R26, POLICY (What to extract; Times): 'before 10:00 a.m. Mass' gives no clock time or number of minutes, so there is no definite start to record.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-neri-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "Adoration at St. Philip Neri Church: Friday - 3:00—6:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 2,
+          "said": "Adoration at St. Philip Neri Church: Friday - 3:00—6:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 3,
+          "said": "Adoration of the Blessed Sacrament Fridays 3:00 pm - 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0eb7c2bb",
+          "page": 3,
+          "said": "Adoration of the Blessed Sacrament Fridays 3:00 pm - 6:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://queenvillagecatholic.com/mass-times/",
+          "said": "Join us in quiet worship at St. Philip Neri Friday • 3:00pm-6:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Adoration at St. Philip Neri Church:\nFriday - 3:00—6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed on p2 (at St. Philip Neri Church) and p3 of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c32fcd47",
+          "page": 2,
+          "said": "We are the first Parish to continnuously host an Annual Forty Hours Devotion."
+        }
+      ],
+      "rationale": "R24, R26: the annual Forty Hours is mentioned with no dates or hours.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "04e9ac1a7ef62e38200f38906d62baaf",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:36:13.753593+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c32fcd47f0ad91fb6d534a5009f58a804aaefa7bcec11ce14ec8f9c391523223",
+        "fetched_at": "2026-11-15T16:46:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "0eb7c2bb4663fca7b2568b69a87b6bc0fe071129fbfbd5ecf5361fe94b60bc23",
+        "fetched_at": "2026-11-08T15:55:22Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004283,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "MONDAY, NOVEMBER 16, 2026\n7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "MONDAY, NOVEMBER 9, 2026\n7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "TUESDAY, NOVEMBER 17, 2026\n7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "TUESDAY, NOVEMBER 10, 2026\n7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEDNESDAY, NOVEMBER 18, 2026\n7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEDNESDAY, NOVEMBER 11, 2026\n7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THURSDAY, NOVEMBER 19, 2026\n7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "THURSDAY, NOVEMBER 12, 2026\n7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "FRIDAY, NOVEMBER 20, 2026\n7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "FRIDAY, NOVEMBER 13, 2026\n7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY, NOVEMBER 21, 2026\n8:00 AM +White-Eckes Family from Lynda Eckes"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAY, NOVEMBER 14, 2026\n8:00 AM +Henry Jacobsen from Henry Cieplinski"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY, NOVEMBER 21, 2026\n4:30 Vigil\n+Frankie Lockwood Birthday Remembrance from Family"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAY, NOVEMBER 14, 2026\n4:30 Vigil\n+Theodore Yannone from Pat Panzera"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SUNDAY, NOVEMBER 22, 2026\n10:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SUNDAY, NOVEMBER 15, 2026\n10:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:45",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday—3:45 p.m.—4:15 p.m.—SPN"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday—3:45 p.m.—4:15 p.m.—SPN"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-philip-neri-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Adoration at St. Philip Neri Church:\nFriday - 3:00—6:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Adoration at St. Philip Neri Church:\nFriday - 3:00—6:00 p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9fa980c4cb480c91c191088c94ebfc3856943d85afcae6558df6e03a33c2896d",
+    "differences": []
+  }
+}
