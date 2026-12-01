@@ -1,0 +1,1152 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-richard-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:46:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T08:43:32Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: St. Richard (Sat 4:30 PM, Sun 8:00 and 11:30 AM) and Holy Spirit, a worship site (Sun 10:00 AM); both issues and the website agree, and the box's '11:30 PM' is a misprint for AM. Open: one grouped question on whether the unnamed weekday 8:30 AM Masses (Mon-Thu, Sat), Tuesday Holy Half-Hour (9:00-9:30) and Saturday 3:30-4:15 PM confession are at St. Richard (leaning yes).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+      "fetched_at": "2026-11-15T16:46:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "05075b83b11d17328eeb83a39fec5b241fee0b86323e23f2bf9d946caee8ff08",
+      "fetched_at": "2026-11-08T15:55:24Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+      "bulletins": [
+        "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+        "05075b83b11d17328eeb83a39fec5b241fee0b86323e23f2bf9d946caee8ff08"
+      ],
+      "cached": false,
+      "cost_usd": 0.005036,
+      "at": "2026-12-01T08:49:40.216164+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-richard-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Saturday Vigil 4:30 PM at St. Richard"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Saturday Vigil 4:30 PM at St. Richard"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil 4:30 PM at St. Richard”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of both issues; the intentions (p2) list a 4:30 PM Vigil each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-richard-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Sunday 8:00 AM at St. Richard"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Sunday 8:00 AM at St. Richard"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 AM at St. Richard”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Sunday 10:00 AM at Holy Spirit"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Sunday 10:00 AM at Holy Spirit"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 10:00 AM at Holy Spirit”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-richard-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Sunday 11:30 PM at St. Richard"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Sunday 11:30 PM at St. Richard"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 3,
+          "said": "Our 11:30 AM Mass is enhanced by our choir"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 5,
+          "said": "Mass Times – 4:30 PM Vigil, 8:00 AM, 10:00 AM (Holy Spirit), and 11:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://strichardchurch.org/mass-confession-schedule/",
+          "said": "Sunday 11:30 AM at St. Richard"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 11:30 PM at St. Richard”"
+        }
+      ],
+      "rationale": "R1: the box's '11:30 PM' is a misprint for AM: p3 (choir, baptisms 'following the 11:30 AM Mass'), the Nov 8 Mass Book notice and the website all give 11:30 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://strichardchurch.org/mass-confession-schedule/",
+          "said": "Weekday Mass Schedule: Monday through Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday — Thursday 8:30 AM”"
+        }
+      ],
+      "rationale": "R32: the box names a church for each weekend Mass but none for weekday Masses; nor do the intentions or the website. Leaning St. Richard: it is the parish church beside the rectory, Holy Spirit is styled a '(Worship Site)' with only the Sunday 10 AM Mass, and the weekend Masses either side of Saturday's are at St. Richard. The Friday 8:30 is left out (see the excluded Friday slot).",
+      "question": "Are the weekday 8:30 AM Masses, the Tuesday Holy Half-Hour and the Saturday 3:30 PM confession at St. Richard Church?",
+      "options": [
+        {
+          "label": "At St. Richard",
+          "entry": {
+            "church_slug": "st-richard-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "weekday-church"
+    },
+    {
+      "id": "s6",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://strichardchurch.org/mass-confession-schedule/",
+          "said": "Weekday Mass Schedule: Monday through Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday — Thursday 8:30 AM”"
+        }
+      ],
+      "rationale": "R32: the box names a church for each weekend Mass but none for weekday Masses; nor do the intentions or the website. Leaning St. Richard: it is the parish church beside the rectory, Holy Spirit is styled a '(Worship Site)' with only the Sunday 10 AM Mass, and the weekend Masses either side of Saturday's are at St. Richard. The Friday 8:30 is left out (see the excluded Friday slot).",
+      "question": "Are the weekday 8:30 AM Masses, the Tuesday Holy Half-Hour and the Saturday 3:30 PM confession at St. Richard Church?",
+      "options": [
+        {
+          "label": "At St. Richard",
+          "entry": {
+            "church_slug": "st-richard-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "weekday-church"
+    },
+    {
+      "id": "s7",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://strichardchurch.org/mass-confession-schedule/",
+          "said": "Weekday Mass Schedule: Monday through Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday — Thursday 8:30 AM”"
+        }
+      ],
+      "rationale": "R32: the box names a church for each weekend Mass but none for weekday Masses; nor do the intentions or the website. Leaning St. Richard: it is the parish church beside the rectory, Holy Spirit is styled a '(Worship Site)' with only the Sunday 10 AM Mass, and the weekend Masses either side of Saturday's are at St. Richard. The Friday 8:30 is left out (see the excluded Friday slot).",
+      "question": "Are the weekday 8:30 AM Masses, the Tuesday Holy Half-Hour and the Saturday 3:30 PM confession at St. Richard Church?",
+      "options": [
+        {
+          "label": "At St. Richard",
+          "entry": {
+            "church_slug": "st-richard-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "weekday-church"
+    },
+    {
+      "id": "s8",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://strichardchurch.org/mass-confession-schedule/",
+          "said": "Weekday Mass Schedule: Monday through Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday — Thursday 8:30 AM”"
+        }
+      ],
+      "rationale": "R32: the box names a church for each weekend Mass but none for weekday Masses; nor do the intentions or the website. Leaning St. Richard: it is the parish church beside the rectory, Holy Spirit is styled a '(Worship Site)' with only the Sunday 10 AM Mass, and the weekend Masses either side of Saturday's are at St. Richard. The Friday 8:30 is left out (see the excluded Friday slot).",
+      "question": "Are the weekday 8:30 AM Masses, the Tuesday Holy Half-Hour and the Saturday 3:30 PM confession at St. Richard Church?",
+      "options": [
+        {
+          "label": "At St. Richard",
+          "entry": {
+            "church_slug": "st-richard-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "weekday-church"
+    },
+    {
+      "id": "s9",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday — Thursday 8:30 AM Saturday 8:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://strichardchurch.org/mass-confession-schedule/",
+          "said": "Weekday Mass Schedule: Monday through Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Saturday 8:30 AM”"
+        }
+      ],
+      "rationale": "R32: the box names a church for each weekend Mass but none for weekday Masses; nor do the intentions or the website. Leaning St. Richard: it is the parish church beside the rectory, Holy Spirit is styled a '(Worship Site)' with only the Sunday 10 AM Mass, and the weekend Masses either side of Saturday's are at St. Richard. The Friday 8:30 is left out (see the excluded Friday slot).",
+      "question": "Are the weekday 8:30 AM Masses, the Tuesday Holy Half-Hour and the Saturday 3:30 PM confession at St. Richard Church?",
+      "options": [
+        {
+          "label": "At St. Richard",
+          "entry": {
+            "church_slug": "st-richard-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "weekday-church"
+    },
+    {
+      "id": "s10",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 3,
+          "said": "The Blessed Sacrament is exposed Tuesdays following the 8:30 AM Mass, followed by prayers for vocations and for priests, time for quiet Adoration, and concluding with Benediction of the Blessed Sacrament at 9:30 AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 3,
+          "said": "The Blessed Sacrament is exposed Tuesdays following the 8:30 AM Mass, followed by prayers for vocations and for priests, time for quiet Adoration, and concluding with Benediction of the Blessed Sacrament at 9:30 AM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “The Blessed Sacrament is exposed Tuesdays following the 8:30 AM Mass, followed by prayers for vocations and for priests, time for quiet Adoration, and concluding with Benediction of the Blessed Sacrament at 9:30 AM.”"
+        }
+      ],
+      "rationale": "R32, same location question as the weekday Masses. Times: R10 starts it 30 minutes after the 8:30 weekday Mass (9:00); the printed Benediction at 9:30 ends it, which fits its name 'Holy Half-Hour'.",
+      "question": "Are the weekday 8:30 AM Masses, the Tuesday Holy Half-Hour and the Saturday 3:30 PM confession at St. Richard Church?",
+      "options": [
+        {
+          "label": "At St. Richard",
+          "entry": {
+            "church_slug": "st-richard-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "09:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction; after the 8:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "weekday-church"
+    },
+    {
+      "id": "s11",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Confession Schedule Saturdays 3:30—4:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Confession Schedule Saturdays 3:30—4:15 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://strichardchurch.org/mass-confession-schedule/",
+          "said": "Saturdays 3:30—4:15 PM & Before each Sunday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Saturdays 3:30—4:15 PM”"
+        }
+      ],
+      "rationale": "R32, same location question: no church is printed, though it ends just before the 4:30 PM Vigil at St. Richard, which is why the lean is St. Richard.",
+      "question": "Are the weekday 8:30 AM Masses, the Tuesday Holy Half-Hour and the Saturday 3:30 PM confession at St. Richard Church?",
+      "options": [
+        {
+          "label": "At St. Richard",
+          "entry": {
+            "church_slug": "st-richard-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:15",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "weekday-church"
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 1,
+          "said": "Before each Sunday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 1,
+          "said": "Before each Sunday Mass"
+        }
+      ],
+      "rationale": "R26, POLICY Times: 'before each Sunday Mass' gives no number of minutes, so no definite start; nothing to record.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-richard-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 2,
+          "said": "FRIDAY November 20 No 8:30 AM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "05075b83",
+          "page": 2,
+          "said": "FRIDAY November 13 No 8:30 AM Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://strichardchurch.org/mass-confession-schedule/",
+          "said": "Monday through Saturday 8:30 AM"
+        }
+      ],
+      "rationale": "R25: the box says Monday-Thursday and Saturday, and both weeks' intentions print no Friday Mass; the website's 'Monday through Saturday' (page dated 2025-08) is older and is outweighed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48aa25e7",
+          "page": 3,
+          "said": "Novena Prayers (Following the 8:30 AM Mass) - Miraculous Medal Novena (Monday) - Novena to Saint Joseph (Wednesday) - Novena to Our Lady of Knock (Thursday)"
+        }
+      ],
+      "rationale": "R24: novenas are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "eb9475ba4f9385d6d0d98f747b109b21",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T08:49:40.216164+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "48aa25e7727c3482d0ecbb60eb2f0ce86644b0dc069a1aa5415db9f05b604df1",
+        "fetched_at": "2026-11-15T16:46:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "05075b83b11d17328eeb83a39fec5b241fee0b86323e23f2bf9d946caee8ff08",
+        "fetched_at": "2026-11-08T15:55:24Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005036,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil 4:30 PM at St. Richard"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil 4:30 PM at St. Richard"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 AM at St. Richard"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 AM at St. Richard"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-spirit-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 10:00 AM at Holy Spirit"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 10:00 AM at Holy Spirit"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 11:30 PM at St. Richard"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Our 11:30 AM Mass is enhanced by our choir."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 11:30 PM at St. Richard"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Our 11:30 AM Mass is enhanced by our choir."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday — Thursday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday — Thursday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday — Thursday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday — Thursday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday — Thursday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday — Thursday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday — Thursday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday — Thursday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 3:30—4:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays 3:30—4:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-richard-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "The Blessed Sacrament is exposed Tuesdays following the 8:30 AM Mass, followed by prayers for vocations and for priests, time for quiet Adoration, and concluding with Benediction of the Blessed Sacrament at 9:30 AM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "The Blessed Sacrament is exposed Tuesdays following the 8:30 AM Mass, followed by prayers for vocations and for priests, time for quiet Adoration, and concluding with Benediction of the Blessed Sacrament at 9:30 AM."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "cbf636ee1796208eadf9e2ab165ae9a723161635f4e82aacdb86bd0d9a8bf804",
+    "differences": []
+  }
+}
