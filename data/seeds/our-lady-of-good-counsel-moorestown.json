@@ -1,0 +1,2622 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-good-counsel-moorestown",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:04Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T15:07:22Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (Moorestown). Weekend Sat 5 PM, Sun 8, 10 (plus chapel Family Mass) and 12; Mon-Sat 9 AM; Saturday Confession 3:30-4:45 in the Crypt Chapel; a monthly First Friday 12 PM Mass (bulletin + website). Dated: Advent Tuesday Confessions Dec 8/15/22 8-9 PM and 12:15 cancellations Dec 1 and Dec 4. Open: the Advent-only Mon-Fri 12:15 PM Mass (leaning season Nov 29-Dec 24 per precedent) and whether First Friday Confession 11:15-11:50 recurs (leaning yes). Holy-day times are generic, with no dated Dec 8 listing, so left out.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+      "fetched_at": "2026-11-29T17:52:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c2400fc5ef946e8eb69b271a9a2c9971c653ac599d4830d5966dc6f18d488ddb",
+      "fetched_at": "2026-11-24T00:08:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c8dd754459cc454ddbb02d7ac8fd767a4ef0504ce536a5ce014adb941c7f2648",
+      "fetched_at": "2026-11-15T16:48:46Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8b0f7e63ebdc7a484f07a577aa3131a30b02cb09431a2cd3cfbf7ce9441a85a3",
+      "fetched_at": "2026-11-08T15:57:01Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+      "bulletins": [
+        "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+        "c2400fc5ef946e8eb69b271a9a2c9971c653ac599d4830d5966dc6f18d488ddb",
+        "c8dd754459cc454ddbb02d7ac8fd767a4ef0504ce536a5ce014adb941c7f2648",
+        "8b0f7e63ebdc7a484f07a577aa3131a30b02cb09431a2cd3cfbf7ce9441a85a3"
+      ],
+      "cached": false,
+      "cost_usd": 0.004941,
+      "at": "2026-12-01T15:12:47.093471+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Weekend Masses: Saturday 5pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Weekend Masses: Saturday 5pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Weekend Masses: Saturday 5pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Weekend Masses: Saturday 5pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "5:00 PM (Saturday intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "5:00 PM (Saturday intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "5:00 PM (Saturday intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "5:00 PM (Saturday intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKEND MASSES: SATURDAY 5PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box and the Saturday intentions of all four issues read; the website gives Saturday 5:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "8:00 AM ... 12:00 PM (Sunday intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "8:00 AM ... 12:00 PM (Sunday intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "8:00 AM ... 12:00 PM (Sunday intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "8:00 AM ... 12:00 PM (Sunday intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box and the Sunday intentions of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "8:00 AM ... 12:00 PM (Sunday intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "8:00 AM ... 12:00 PM (Sunday intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "8:00 AM ... 12:00 PM (Sunday intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "8:00 AM ... 12:00 PM (Sunday intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box and the Sunday intentions of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Main Church; a Family (Children's) Mass is in the Chapel at the same hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Sunday 8am, 10am, (Main Church, & Family Mass in Chapel) and 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "10:00 AM People of the Parish / 10:00 AM (Children's Mass) Children of the Parish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM”"
+        }
+      ],
+      "rationale": "R1: two Masses at 10 AM in the same church (main church and its chapel); one slot per day and time, the chapel Mass named in the note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news/mass-reconciliation-times",
+          "said": "Monday-Saturday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, Saint Andrew the Apostle, November 30 / 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Daily Mass: 9am' in the p1 box; the intentions of all four issues list 9:00 AM Monday through Saturday, and the website says Monday-Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news/mass-reconciliation-times",
+          "said": "Monday-Saturday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, Advent Weekday, December 1 / 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Daily Mass: 9am' in the p1 box; the intentions of all four issues list 9:00 AM Monday through Saturday, and the website says Monday-Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news/mass-reconciliation-times",
+          "said": "Monday-Saturday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, Advent Weekday, December 2 / 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Daily Mass: 9am' in the p1 box; the intentions of all four issues list 9:00 AM Monday through Saturday, and the website says Monday-Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news/mass-reconciliation-times",
+          "said": "Monday-Saturday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, St. Francis Xavier, Priest, December 3 / 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Daily Mass: 9am' in the p1 box; the intentions of all four issues list 9:00 AM Monday through Saturday, and the website says Monday-Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news/mass-reconciliation-times",
+          "said": "Monday-Saturday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday, St. John Damascene, December 4 / 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Daily Mass: 9am' in the p1 box; the intentions of all four issues list 9:00 AM Monday through Saturday, and the website says Monday-Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Daily Mass: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "9:00 AM (intentions every Monday to Saturday)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news/mass-reconciliation-times",
+          "said": "Monday-Saturday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, Advent Weekday, December 5 / 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Daily Mass: 9am' in the p1 box; the intentions of all four issues list 9:00 AM Monday through Saturday, and the website says Monday-Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Crypt Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Confessions: Saturday 3:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "Reconciliation: 3:30 PM Saturdays in the Crypt Chapel."
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 3,
+          "said": "In addition to the usual Saturday afternoon times (3:30-4:45)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "Reconciliation: 3:30 PM Saturdays in the Crypt Chapel."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "Reconciliation: 3:30 PM Saturdays in the Crypt Chapel."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "Reconciliation: 3:30 PM Saturdays in the Crypt Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS: SATURDAY 3:30PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: the start is printed in all four issues; the pastor's letter (p3) gives the usual Saturday times as 3:30-4:45, a clock end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "Daily Advent Mass Schedule: Monday - Friday 9 AM and 12:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "12:15 PM (intentions Mon Nov 30 - Thu Dec 3)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news-articles/480-advent-daily-mass-schedule",
+          "said": "Advent Daily Mass Schedule Monday - Friday 9 AM and 12:15 PM"
+        }
+      ],
+      "rationale": "R30/R15: the box names Advent but no end date; the three pre-Advent issues have no 12:15 Mass, so it is seasonal. Leaning per precedent nativity-fair-haven s14 (Advent 2026 = Nov 29-Dec 24, which covers every printed Advent weekday).",
+      "question": "Add the Advent weekday 12:15 PM Mass, Mon-Fri, for Advent 2026 only?",
+      "options": [
+        {
+          "label": "Mon-Fri 12:15 PM, Advent (Nov 29-Dec 24)",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 12:15 PM, every week",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-1215"
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "Daily Advent Mass Schedule: Monday - Friday 9 AM and 12:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "12:15 PM (intentions Mon Nov 30 - Thu Dec 3)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news-articles/480-advent-daily-mass-schedule",
+          "said": "Advent Daily Mass Schedule Monday - Friday 9 AM and 12:15 PM"
+        }
+      ],
+      "rationale": "R30/R15: the box names Advent but no end date; the three pre-Advent issues have no 12:15 Mass, so it is seasonal. Leaning per precedent nativity-fair-haven s14 (Advent 2026 = Nov 29-Dec 24, which covers every printed Advent weekday).",
+      "question": "Add the Advent weekday 12:15 PM Mass, Mon-Fri, for Advent 2026 only?",
+      "options": [
+        {
+          "label": "Mon-Fri 12:15 PM, Advent (Nov 29-Dec 24)",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 12:15 PM, every week",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-1215"
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "Daily Advent Mass Schedule: Monday - Friday 9 AM and 12:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "12:15 PM (intentions Mon Nov 30 - Thu Dec 3)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news-articles/480-advent-daily-mass-schedule",
+          "said": "Advent Daily Mass Schedule Monday - Friday 9 AM and 12:15 PM"
+        }
+      ],
+      "rationale": "R30/R15: the box names Advent but no end date; the three pre-Advent issues have no 12:15 Mass, so it is seasonal. Leaning per precedent nativity-fair-haven s14 (Advent 2026 = Nov 29-Dec 24, which covers every printed Advent weekday).",
+      "question": "Add the Advent weekday 12:15 PM Mass, Mon-Fri, for Advent 2026 only?",
+      "options": [
+        {
+          "label": "Mon-Fri 12:15 PM, Advent (Nov 29-Dec 24)",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 12:15 PM, every week",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-1215"
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "Daily Advent Mass Schedule: Monday - Friday 9 AM and 12:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "12:15 PM (intentions Mon Nov 30 - Thu Dec 3)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news-articles/480-advent-daily-mass-schedule",
+          "said": "Advent Daily Mass Schedule Monday - Friday 9 AM and 12:15 PM"
+        }
+      ],
+      "rationale": "R30/R15: the box names Advent but no end date; the three pre-Advent issues have no 12:15 Mass, so it is seasonal. Leaning per precedent nativity-fair-haven s14 (Advent 2026 = Nov 29-Dec 24, which covers every printed Advent weekday).",
+      "question": "Add the Advent weekday 12:15 PM Mass, Mon-Fri, for Advent 2026 only?",
+      "options": [
+        {
+          "label": "Mon-Fri 12:15 PM, Advent (Nov 29-Dec 24)",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 12:15 PM, every week",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-1215"
+    },
+    {
+      "id": "s16",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "Daily Advent Mass Schedule: Monday - Friday 9 AM and 12:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 2,
+          "said": "12:15 PM (intentions Mon Nov 30 - Thu Dec 3)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 2,
+          "said": "weekday intentions list only 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news-articles/480-advent-daily-mass-schedule",
+          "said": "Advent Daily Mass Schedule Monday - Friday 9 AM and 12:15 PM"
+        }
+      ],
+      "rationale": "R30/R15: the box names Advent but no end date; the three pre-Advent issues have no 12:15 Mass, so it is seasonal. Leaning per precedent nativity-fair-haven s14 (Advent 2026 = Nov 29-Dec 24, which covers every printed Advent weekday).",
+      "question": "Add the Advent weekday 12:15 PM Mass, Mon-Fri, for Advent 2026 only?",
+      "options": [
+        {
+          "label": "Mon-Fri 12:15 PM, Advent (Nov 29-Dec 24)",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 12:15 PM, every week",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-1215"
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "There will be no 12:15 PM Mass on Tuesday, December 1st"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/",
+          "said": "There will only be the 9 AM Mass celebrated today, Tuesday, December 1."
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “There will be no 12:15 PM Mass on Tuesday, December 1st”"
+        }
+      ],
+      "rationale": "R1, R16: the newest bulletin cancels the Advent 12:15 Mass on Dec 1, on or after as_of; kept apart from the Advent question (R27).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Replaced by the 12:00 PM First Friday Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "The Masses celebrated on December 4th will be at 9 AM and 12 PM Noon"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated: on Dec 4 the Advent 12:15 Mass moves to the 12:00 First Friday Mass; the moved occurrence is a cancellation.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sacred Heart of Jesus First Friday Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "Sacred Heart of Jesus First Friday Mass: Our Next First Friday Mass ... Friday, December 4, 2026 ... Mass 12:00 PM Noon"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news-articles/251-sacred-heart-of-jesus-first-friday-mass",
+          "said": "Our parish is accepting unannounced Mass Intentions for the First Friday 12 PM Mass for the Devotion to the Sacred Heart of Jesus."
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 2, R12: a named First Friday Mass ('Our Next First Friday Mass') is weekly with weeks_of_month even though this month's date is given; the newest issue's week holds the first Friday (Dec 4). No older issue's week held a first Friday (R11).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "Friday, December 4, 2026 Reconciliation 11:15 - 11:50 AM / Mass 12:00 PM Noon"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olgcnj.org/news-articles/251-sacred-heart-of-jesus-first-friday-mass",
+          "said": "Reconciliation 11:15 - 11:50 AM Mass 12:00 PM Noon"
+        }
+      ],
+      "rationale": "R30: printed inside the named First Friday Mass box (018a9401 p7), which POLICY rule 2 makes weekly, and the website's recurring First Friday article repeats it; but the time is given only with the Dec 4 date, while the website names only the Mass as the standing 'First Friday 12 PM Mass'. A second reader took it as dated. Leaning first Fridays.",
+      "question": "First Friday Reconciliation 11:15-11:50 AM: every first Friday, or only Dec 4?",
+      "options": [
+        {
+          "label": "First Fridays 11:15-11:50 AM",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "11:15",
+            "end_time": "11:50",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the First Friday Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Dec 4 only",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-moorestown",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "11:15",
+            "end_time": "11:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the First Friday Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "20:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Tuesday evening Reconciliation"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 3,
+          "said": "we have added again our Tuesday evening times for Reconciliation, on the 8th, 15th and 22nd from 8-9 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “our Tuesday evening times for Reconciliation, on the 8th, 15th and 22nd from 8-9 PM.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 3: dated Advent Tuesdays with a clock range, all on or after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "20:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Tuesday evening Reconciliation"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 3,
+          "said": "we have added again our Tuesday evening times for Reconciliation, on the 8th, 15th and 22nd from 8-9 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “our Tuesday evening times for Reconciliation, on the 8th, 15th and 22nd from 8-9 PM.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 3: dated Advent Tuesdays with a clock range, all on or after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "20:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Tuesday evening Reconciliation"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 3,
+          "said": "we have added again our Tuesday evening times for Reconciliation, on the 8th, 15th and 22nd from 8-9 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “our Tuesday evening times for Reconciliation, on the 8th, 15th and 22nd from 8-9 PM.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 3: dated Advent Tuesdays with a clock range, all on or after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 1,
+          "said": "Holy Days of Obligation: 9am, 12pm, and 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 1,
+          "said": "Holy Days of Obligation: 9am, 12pm, and 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8dd7544",
+          "page": 1,
+          "said": "Holy Days of Obligation: 9am, 12pm, and 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b0f7e63",
+          "page": 1,
+          "said": "Holy Days of Obligation: 9am, 12pm, and 7pm"
+        }
+      ],
+      "rationale": "POLICY Dates: a generic holy-day line pins no date, and no issue lists the Dec 8 Immaculate Conception Masses by date; projecting dates is forbidden. Update mode will read the dated holy-day and Christmas schedules.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "19:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Young Adult Advent Reflection at St. Francis House of Prayer, Burlington"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 4,
+          "said": "Young Adult Advent Reflection December 2, 2026 7pm-9pm St. Francis House of Prayer ... an evening of Adoration, music and inspiration $20 per person"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c2400fc5",
+          "page": 4,
+          "said": "Young Adult Advent Reflection December 2, 2026 7pm-9pm St. Francis House of Prayer ... an evening of Adoration, music and inspiration $20 per person"
+        }
+      ],
+      "rationale": "R22: a diocesan young-adult event at another site (St. Francis House of Prayer), ticketed; not at the parish church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "018a9401",
+          "page": 7,
+          "said": "The 9 Day Miraculous Medal Novena will be prayed daily after the 9 AM Mass ... every Monday throughout the year following the 9 AM Mass"
+        }
+      ],
+      "rationale": "R24: a Novena is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "37d0510ea4d5d0716cc0297c6180d9e2",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T15:12:47.093471+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "018a94013227b6438880742d1c9111281895e2bc1b1f7dd16d1c0024970c4a19",
+        "fetched_at": "2026-11-29T17:52:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c2400fc5ef946e8eb69b271a9a2c9971c653ac599d4830d5966dc6f18d488ddb",
+        "fetched_at": "2026-11-24T00:08:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "c8dd754459cc454ddbb02d7ac8fd767a4ef0504ce536a5ce014adb941c7f2648",
+        "fetched_at": "2026-11-15T16:48:46Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "8b0f7e63ebdc7a484f07a577aa3131a30b02cb09431a2cd3cfbf7ce9441a85a3",
+        "fetched_at": "2026-11-08T15:57:01Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004941,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, Advent Weekday, December 5 / 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, Weekday, November 21 / 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday, Presentation of the Blessed Virgin Mary, November 21 / 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday, Weekday, November 7 / 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKEND MASSES: SATURDAY 5PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKEND MASSES: SATURDAY 5PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKEND MASSES: SATURDAY 5PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "WEEKEND MASSES: SATURDAY 5PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Family Mass in chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SUNDAY 8AM, 10AM, (MAIN CHURCH, & FAMILY MASS IN CHAPEL) AND 12PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, Saint Andrew the Apostle, November 30 / 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, Sts. Clement I and Columban, November 23 / 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, Sts. Margaret of Scotland, Gertrude, Virgin, November 16 / 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday, Dedication of the Lateran Basilica, November 9 / 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, Advent Weekday, December 1 / 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, St. Andrew Dung-Lac Priest, and Companions Martyrs, November 24 / 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, St. Elizabeth of Hungary, November 17 / 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesday, St. Leo the Great, November 10 / 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, Advent Weekday, December 2 / 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday, St. Catherine of Alexandria Virgin and Martyr, November 25 / 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday, Dedications of Basilicas of Sts. Peter and Paul, St. Rose Philippine Duchesne, November 18 / 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Wednesday, St. Martin of Tours, November 11 / 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, St. Francis Xavier, Priest, December 3 / 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday, Thanksgiving Day, November 26 / 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday, Weekday, November 19 / 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Thursday, St. Josaphat, Bishop and Martyr, November 12 / 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, St. John Damascene, December 4 / 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday, Weekday, November 27 / 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Friday, Weekday, November 20 / 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Friday, St. Frances Xavier Cabrini, November 13 / 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Crypt Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: SATURDAY 3:30PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Reconciliation: 3:30 PM Saturdays in the Crypt Chapel."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "In addition to the usual Saturday afternoon times (3:30-4:45)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: SATURDAY 3:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Reconciliation: 3:30 PM Saturdays in the Crypt Chapel."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS: SATURDAY 3:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Reconciliation: 3:30 PM Saturdays in the Crypt Chapel."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "CONFESSIONS: SATURDAY 3:30PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Reconciliation: 3:30 PM Saturdays in the Crypt Chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "First Friday Sacred Heart of Jesus Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Friday, December 4, 2026 / Reconciliation 11:15 - 11:50 AM / Mass 12:00 PM Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "11:15",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Friday, December 4, 2026 / Reconciliation 11:15 - 11:50 AM / Mass 12:00 PM Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "20:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "our Tuesday evening times for Reconciliation, on the 8th, 15th and 22nd from 8-9 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-15",
+          "start_time": "20:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "our Tuesday evening times for Reconciliation, on the 8th, 15th and 22nd from 8-9 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-22",
+          "start_time": "20:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "our Tuesday evening times for Reconciliation, on the 8th, 15th and 22nd from 8-9 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-moorestown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "There will be no 12:15 PM Mass on Tuesday, December 1st"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a8af3ab1a8446788f02e344c414a2b04ab2692dc34b9aa8b6abc486540d6bb0c",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Fri 12:00 @our-lady-of-good-counsel-moorestown first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "018a9401",
+              "page": 7,
+              "said": "Sacred Heart of Jesus First Friday Mass: Our Next First Friday Mass for the Devotion to the Sacred Heart of Jesus will be celebrated on Friday, December 4, 2026 ... Mass 12:00 PM Noon"
+            }
+          ],
+          "why": "POLICY Weekly or dated rule 2, R12: a named First Friday Mass ('Our Next First Friday Mass') is weekly with weeks_of_month even when this month's date is printed; the parish website's standing article names 'the First Friday 12 PM Mass' (R6).",
+          "at": "2026-12-01T15:13:18Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Fri 11:15-11:50 @our-lady-of-good-counsel-moorestown first",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "confession 2026-12-04 11:15-11:50 @our-lady-of-good-counsel-moorestown",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
