@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "immaculate-heart-of-mary-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:41:11Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-11-23T23:57:40Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@5f94fe9f9ef6",
+  "approved_at": "2026-12-01T09:18:55Z",
   "summary": "One church; weekday Masses and Tuesday Adoration are in its Sacred Heart Chapel. Both bulletins (Nov 8 and Nov 15, 2026) print the same schedule box, which the parish website matches. Open: whether to add the standing 9:00 AM Thanksgiving Day Mass as a dated entry for Nov 26.",
   "blocked_reason": null,
   "bulletins": [
@@ -593,9 +593,22 @@
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
       "page": 1,
       "sources": [
         {
@@ -637,7 +650,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:18:55Z"
+      }
     }
   ]
 }

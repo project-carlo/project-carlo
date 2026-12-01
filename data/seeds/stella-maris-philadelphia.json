@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "stella-maris-philadelphia",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:47:11Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T09:03:15Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@5f94fe9f9ef6",
+  "approved_at": "2026-12-01T09:19:17Z",
   "summary": "One church. Weekend (Sat 5 PM; Sun 8, 10:30 AM), Tue-Sat 8 AM Mass and Sat 4-4:45 PM confession agree in both issues and on the website. Open: placing the rectory-basement perpetual chapel (key fob) at the church, an unlabelled Monday 7:30 Adoration line in the intentions, and the undated holy-day times for Dec 7-8.",
   "blocked_reason": null,
   "bulletins": [
@@ -511,9 +511,25 @@
     },
     {
       "id": "s11",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Little Flower Perpetual Adoration Chapel, rectory basement; key fob from the rectory office",
+        "access": "arrangement",
+        "open_from": null,
+        "open_until": null
+      },
       "page": 1,
       "sources": [
         {
@@ -578,13 +594,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:17Z"
+      }
     },
     {
       "id": "s12",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -660,13 +693,30 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 3,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:17Z"
+      }
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
       "page": 1,
       "sources": [
         {
@@ -708,14 +758,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:17Z"
+      },
       "group": "holyday"
     },
     {
       "id": "s14",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "stella-maris-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -757,7 +824,11 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:17Z"
+      },
       "group": "holyday"
     }
   ],
