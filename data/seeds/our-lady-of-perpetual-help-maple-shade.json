@@ -1,0 +1,1455 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-perpetual-help-maple-shade",
+  "status": "ready",
+  "as_of": "2026-11-15T16:48:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T18:14:22Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Mass, Adoration and Confession times agree in both bulletins' p3 box and on the website; the newest issue adds Tuesday 6:30-7:30pm Reconciliation beside Tuesday Adoration. Dated: Nov 22 Spanish Mass, Dec 5 Advent Day of Reconciliation, Dec 8 7pm, Christmas Eve 4pm (bulletin) and 6pm, Christmas Day 10am (website). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+      "fetched_at": "2026-11-15T16:48:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2716d2998f72cc16f45f9486985416778ff66ba0d3b17083ce66edd4d9bb511f",
+      "fetched_at": "2026-11-08T22:01:51Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+      "bulletins": [
+        "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+        "2716d2998f72cc16f45f9486985416778ff66ba0d3b17083ce66edd4d9bb511f"
+      ],
+      "cached": false,
+      "cost_usd": 0.002349,
+      "at": "2026-12-01T18:17:44.362854+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI 9am*”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of both bulletins; p2 intentions list 9AM Mon-Fri; the website gives Mon-Fri 9am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI 9am*”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of both bulletins; p2 intentions list 9AM Mon-Fri; the website gives Mon-Fri 9am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI 9am*”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of both bulletins; p2 intentions list 9AM Mon-Fri; the website gives Mon-Fri 9am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI 9am*”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of both bulletins; p2 intentions list 9AM Mon-Fri; the website gives Mon-Fri 9am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "MASS SCHEDULE MON-FRI 9am*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI 9am*”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of both bulletins; p2 intentions list 9AM Mon-Fri; the website gives Mon-Fri 9am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "MASS SCHEDULE ... SAT 5pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "MASS SCHEDULE ... SAT 5pm*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SAT 5pm*”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of both bulletins; p2 intentions list SAT 5PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "SUN 9am & 11am* (*live-stream available)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "SUN 9am & 11am* (*live-stream available)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SUN 9am & 11am* (*live-stream available)”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of both bulletins; p2 intentions list Sun 9AM and 11AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "SUN 9am & 11am* (*live-stream available)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "SUN 9am & 11am* (*live-stream available)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SUN 9am & 11am* (*live-stream available)”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of both bulletins; p2 intentions list Sun 9AM and 11AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "ADORATION TUES 6:30-7:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "ADORATION TUES 6:30-7:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “TUES 6:30-7:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of both bulletins; the website homepage gives 'Tuesday Evening 6:30pm-7:30pm'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "RECONCILIATION TUES 6:30-7:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “TUES 6:30-7:30pm”"
+        }
+      ],
+      "rationale": "R1: the newest bulletin's p3 Reconciliation box adds Tuesday 6:30-7:30pm, the same hour as Tuesday Adoration. R3: the Nov 8 issue (2716d299 p3) lists only Wed 8:15am and Sat 4pm, and the website's Confession list omits it too; an addition in the newest issue, not a contradiction (R6: a missing mention is not a conflict).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "RECONCILIATION WED 8:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "RECONCILIATION WED 8:15am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “WED 8:15am,”"
+        }
+      ],
+      "rationale": "R1: both bulletins' p3 box; no end time given, so none recorded (POLICY, Times). Website: 'Wednesday 8:15am'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "SAT 4pm or by appt"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 3,
+          "said": "SAT 4pm or by appt"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SAT 4pm or by appt,”"
+        }
+      ],
+      "rationale": "R1: both bulletins' p3 box; no end time given (POLICY, Times). 'By appt' part has no time (R26). Website: 'Saturday 4pm'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 3,
+          "said": "SAT 4pm or by appt, call (856) 667-8850"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-22",
+        "start_time": "12:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 4,
+          "said": "LA MISA EN ESPAÑOL November 22, 12:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2716d299",
+          "page": 4,
+          "said": "LA MISA EN ESPAÑOL November 22, 12:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “LA MISA EN ESPAÑOL November 22, 12:45pm”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Spanish Mass outside the weekly schedule, on or after as_of; listed in both issues' Upcoming Dates. Only one church in the parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Day of Reconciliation"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 4,
+          "said": "ADVENT DAY OF RECONCILIATION December 5, 10am-12pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “ADVENT DAY OF RECONCILIATION December 5, 10am-12pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated confession with clock times; the parish has one church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 4,
+          "said": "IMMACULATE CONCEPTION OF MARY December 8, 9am and 7pm Masses"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “IMMACULATE CONCEPTION OF MARY December 8, 9am and 7pm Masses”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule. The 9am is the regular Tuesday 9am Mass (POLICY, Weekly or dated rule 7), so not recorded separately. Website: '12/8, 9am & 7pm'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 8,
+          "said": "Christmas Nativity Play DEC. 24, 2026 | 3:40pm ... PERFORMANCE PRELUDES THE 4PM MASS"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass printed on the p8 Nativity Play graphic; website: 'Christmas Eve 12/24, 4pm & 6pm'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 6,
+          "said": "November 26th Thanksgiving MASS 9AM"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: Thanksgiving falls on Thursday at the regular weekday 9am Mass, already covered by the weekly slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pastor Installation Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88e4efa9",
+          "page": 7,
+          "said": "SATURDAY DEC, 2026 5 5:00PM MASS ... FORMALLY INSTALLS FATHER FERNANDO MONSALVE"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: the installation is celebrated at the regular Saturday 5pm Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://olphparish.com/",
+          "said": "Christmas Eve 12/24, 4pm & 6pm",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:16:50Z",
+            "current_because": "Checked 2026-12-01: the homepage's Holiday Mass Schedule lists this season's dates (Thanksgiving 11/26, 12/8, 12/24, 12/25, 1/1), links the November 29, 2026 bulletin, and names Father Fernando's December 5 installation.",
+            "bulletin": "88e4efa9",
+            "fits_because": "Fits 88e4efa9: its Thanksgiving 9am, Dec 8 9am & 7pm and Christmas Eve 4pm Mass match the same list; the bulletin prints no full Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish homepage's holiday schedule gives a 6pm Christmas Eve Mass; the bulletin prints only the 4pm (p8), and a missing mention is not a conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-maple-shade",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://olphparish.com/",
+          "said": "Christmas Day 12/25, 10am",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:16:54Z",
+            "current_because": "Checked 2026-12-01: the homepage's Holiday Mass Schedule lists this season's dates (Thanksgiving 11/26, 12/8, 12/24, 12/25, 1/1), links the November 29, 2026 bulletin, and names Father Fernando's December 5 installation.",
+            "bulletin": "88e4efa9",
+            "fits_because": "Fits 88e4efa9: its Thanksgiving 9am, Dec 8 9am & 7pm and Christmas Eve 4pm Mass match the same list; the bulletin prints no full Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish homepage's holiday schedule gives Christmas Day 10am. No cancellation of the Friday 9am Mass is stated (R17), so the weekly slot is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "cf9921063624d41e91b5dce2a13f7100",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T18:17:44.362854+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "88e4efa90fdafaaf3a17b0550e48dcbb76fba30f70e63fad08f3f7a48b27d2cc",
+        "fetched_at": "2026-11-15T16:48:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "2716d2998f72cc16f45f9486985416778ff66ba0d3b17083ce66edd4d9bb511f",
+        "fetched_at": "2026-11-08T22:01:51Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002349,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI 9am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SAT 5pm*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SAT 5pm*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUN 9am & 11am* (*live-stream available)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SUN 9am & 11am* (*live-stream available)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUN 9am & 11am* (*live-stream available)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SUN 9am & 11am* (*live-stream available)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "TUES 6:30-7:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "TUES 6:30-7:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "WED 8:15am,"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "WED 8:15am,"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SAT 4pm or by appt,"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SAT 4pm or by appt,"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "TUES 6:30-7:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "TUES 6:30-7:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-22",
+          "start_time": "12:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "LA MISA EN ESPAÑOL November 22, 12:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "LA MISA EN ESPAÑOL November 22, 12:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "IMMACULATE CONCEPTION OF MARY December 8, 9am and 7pm Masses"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-maple-shade",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "10:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Day of Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "ADVENT DAY OF RECONCILIATION December 5, 10am-12pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "265b96679544d1aa55d46771c993bc4a8c8eca7fb50cb30d340f2c8104cbbe4e",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:00 @our-lady-of-perpetual-help-maple-shade",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "88e4efa9",
+              "page": 8,
+              "said": "Christmas Nativity Play DEC. 24, 2026 | 3:40pm ... PERFORMANCE PRELUDES THE 4PM MASS ... Children need to be at church by 3:15pm on 12/24"
+            }
+          ],
+          "why": "R1, R16: the p8 graphic (image only, re-read zoomed) dates the 4pm Mass to Dec 24, 2026 at the church; the parish homepage confirms 'Christmas Eve 12/24, 4pm & 6pm'. The second reader likely missed the text inside the image.",
+          "at": "2026-12-01T18:18:18Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 18:00 @our-lady-of-perpetual-help-maple-shade",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 10:00 @our-lady-of-perpetual-help-maple-shade",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
