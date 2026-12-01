@@ -1,0 +1,2621 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-gabriel-marlboro",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:34Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T10:19:24Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. Gabriel's, Marlboro. Weekend, daily Mass and Confession times agree across the three issues read (Nov 15-29) and the website; Immaculate Conception and Christmas/New Year dated Masses recorded. Open: whether the 24/7 Adoration Pavilion (location unstated) and its First Friday 9-10 PM Respect Life Holy Hour belong at the church.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+      "fetched_at": "2026-11-29T17:52:34Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+      "fetched_at": "2026-11-24T00:09:16Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "aceb207a66b079e926ab13c35b3cc27a53e298a01c3d735f47081499466de4e1",
+      "fetched_at": "2026-11-15T16:49:25Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7d736884f8e8d69c4072be88e26e7b75776e416092251f5573ddebca1d83c90d",
+      "fetched_at": "2026-11-08T15:57:52Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+      "bulletins": [
+        "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+        "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+        "aceb207a66b079e926ab13c35b3cc27a53e298a01c3d735f47081499466de4e1",
+        "7d736884f8e8d69c4072be88e26e7b75776e416092251f5573ddebca1d83c90d"
+      ],
+      "cached": false,
+      "cost_usd": 0.004375,
+      "at": "2026-12-01T10:39:22.153762+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Saturday Evening Vigil: 4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Saturday Evening Vigil: 4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Saturday Evening Vigil: 4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Saturday, November 28, 2026 4:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Evening Vigil: 4:30PM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Sunday, November 29, 2026 8:00 AM / 9:30 AM / 11:00 AM / 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Sunday, November 29, 2026 8:00 AM / 9:30 AM / 11:00 AM / 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Sunday, November 29, 2026 8:00 AM / 9:30 AM / 11:00 AM / 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Sunday, November 29, 2026 8:00 AM / 9:30 AM / 11:00 AM / 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Daily Mass: Monday 9:00AM, ... Wednesday 9:00AM, ... Friday 9:00AM in the Main Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Daily Mass: Monday 9:00AM, ... Wednesday 9:00AM, ... Friday 9:00AM in the Main Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Daily Mass: Monday 9:00AM, ... Wednesday 9:00AM, ... Friday 9:00AM in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday 9:00AM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Daily Mass: Monday 9:00AM, ... Wednesday 9:00AM, ... Friday 9:00AM in the Main Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Daily Mass: Monday 9:00AM, ... Wednesday 9:00AM, ... Friday 9:00AM in the Main Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Daily Mass: Monday 9:00AM, ... Wednesday 9:00AM, ... Friday 9:00AM in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday 9:00AM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Daily Mass: Monday 9:00AM, ... Wednesday 9:00AM, ... Friday 9:00AM in the Main Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Daily Mass: Monday 9:00AM, ... Wednesday 9:00AM, ... Friday 9:00AM in the Main Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Daily Mass: Monday 9:00AM, ... Wednesday 9:00AM, ... Friday 9:00AM in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday 9:00AM in the Main Church”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Daily Mass: ... Tuesday 10:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Daily Mass: ... Tuesday 10:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Daily Mass: ... Tuesday 10:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Tuesday December 1, 2026 10:00 AM / 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday 10:00AM & 7:00PM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Daily Mass: ... Tuesday 10:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Daily Mass: ... Tuesday 10:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Daily Mass: ... Tuesday 10:00AM & 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Tuesday December 1, 2026 10:00 AM / 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday 10:00AM & 7:00PM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "Daily Mass: ... Thursday 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "Daily Mass: ... Thursday 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "Daily Mass: ... Thursday 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Thursday, December 3, 2026 10:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday 10:00AM”"
+        }
+      ],
+      "rationale": "R1: Liturgy Schedule box and Mass intentions of all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "CONFESSIONS TUESDAY 5:30PM - 6:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "CONFESSIONS TUESDAY 5:30PM - 6:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "CONFESSIONS TUESDAY 5:30PM - 6:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “TUESDAY 5:30PM - 6:30PM”"
+        }
+      ],
+      "rationale": "R1: printed under Confessions in all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 2,
+          "said": "CONFESSIONS SATURDAY 3:00PM - 4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 2,
+          "said": "CONFESSIONS SATURDAY 3:00PM - 4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 2,
+          "said": "CONFESSIONS SATURDAY 3:00PM - 4:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAY 3:00PM - 4:00PM”"
+        }
+      ],
+      "rationale": "R1: printed under Confessions in all three issues read; website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 9,
+          "said": "Immaculate Conception Mass Schedule Monday, December 7 7PM Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 9,
+          "said": "Immaculate Conception Mass Schedule Monday, December 7 7PM Vigil"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Monday, December 7\n7PM Vigil”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day vigil outside the weekly schedule is dated (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 9,
+          "said": "Tuesday, December 8 10AM, 12PM & 7PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 9,
+          "said": "Tuesday, December 8 10AM, 12PM & 7PM"
+        }
+      ],
+      "rationale": "R1, R16: the 12 PM is outside the weekly schedule, so dated; the 10 AM and 7 PM are the weekly Tuesday Masses and are not duplicated (POLICY, Weekly or dated rules 6-7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 7,
+          "said": "Christmas Eve, December 24 3:00 PM, 5:00 PM & Midnight"
+        },
+        {
+          "source": "c1",
+          "bulletin": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “Christmas Eve, December 24\n3:00 PM, 5:00 PM & Midnight”"
+        }
+      ],
+      "rationale": "R19: announced in the November 22 issue; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 7,
+          "said": "Christmas Eve, December 24 3:00 PM, 5:00 PM & Midnight"
+        },
+        {
+          "source": "c1",
+          "bulletin": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “Christmas Eve, December 24\n3:00 PM, 5:00 PM & Midnight”"
+        }
+      ],
+      "rationale": "R19: announced in the November 22 issue; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 7,
+          "said": "Christmas Eve, December 24 3:00 PM, 5:00 PM & Midnight"
+        }
+      ],
+      "rationale": "R19: announced in the November 22 issue; midnight after Christmas Eve is 12:00 AM on December 25.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 7,
+          "said": "Christmas Day, December 25 8:00 AM, 10:00 AM & 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “Christmas Day, December 25\n8:00 AM, 10:00 AM & 12:00 PM”"
+        }
+      ],
+      "rationale": "R19: announced in the November 22 issue; nothing newer contradicts it. R17: no cancellation of the Friday 9 AM is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 7,
+          "said": "Christmas Day, December 25 8:00 AM, 10:00 AM & 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “Christmas Day, December 25\n8:00 AM, 10:00 AM & 12:00 PM”"
+        }
+      ],
+      "rationale": "R19: announced in the November 22 issue; nothing newer contradicts it. R17: no cancellation of the Friday 9 AM is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 7,
+          "said": "Christmas Day, December 25 8:00 AM, 10:00 AM & 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “Christmas Day, December 25\n8:00 AM, 10:00 AM & 12:00 PM”"
+        }
+      ],
+      "rationale": "R19: announced in the November 22 issue; nothing newer contradicts it. R17: no cancellation of the Friday 9 AM is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 7,
+          "said": "New Year's Eve, December 31 4:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “New Year's Eve, December 31\n4:30 PM”"
+        }
+      ],
+      "rationale": "R19: announced in the November 22 issue; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 7,
+          "said": "New Year's Day, January 1 10:00 AM & 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “New Year's Day, January 1\n10:00 AM & 12:00 PM”"
+        }
+      ],
+      "rationale": "R19: announced in the November 22 issue; nothing newer contradicts it. R17: no cancellation of the Friday 9 AM is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-marlboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 7,
+          "said": "New Year's Day, January 1 10:00 AM & 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “New Year's Day, January 1\n10:00 AM & 12:00 PM”"
+        }
+      ],
+      "rationale": "R19: announced in the November 22 issue; nothing newer contradicts it. R17: no cancellation of the Friday 9 AM is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "come to our Adoration Pavillion! Come anytime day or night, 24 hours a day!!"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 3,
+          "said": "come to our Adoration Pavillion! Come anytime day or night, 24 hours a day!!"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 3,
+          "said": "come to our Adoration Pavillion! Come anytime day or night, 24 hours a day!!"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stgabrielsparish.org/eucharistic-adoration",
+          "said": "The Adoration Pavilion is open 24/7 for Eucharistic Adoration. The Blessed Sacrament is exposed"
+        }
+      ],
+      "rationale": "POLICY, Churches and chapels / R32: a parish adoration chapel counts only at a listed church's location. The parish has one address (100 N Main St) and calls it 'our' pavilion, so it is very likely on the church grounds, but no source says so. Leaning include (R46, access not stated; volunteers sign up for hours but nothing says access needs arranging).",
+      "question": "Add the 24/7 Adoration Pavilion at St. Gabriel's Church? The bulletin and website do not say where the pavilion stands.",
+      "options": [
+        {
+          "label": "Include, open 24 hours",
+          "entry": {
+            "church_slug": "st-gabriel-marlboro",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Pavilion",
+            "access": "not_stated",
+            "open_from": null,
+            "open_until": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Respect Life Holy Hour Thursday, all day. and on First Fridays Knights of Columbus/Respect Life"
+        },
+        {
+          "source": "agent",
+          "bulletin": "333f49c7",
+          "page": 3,
+          "said": "Respect Life Holy Hour Thursday, all day. and on First Fridays Knights of Columbus/Respect Life"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aceb207a",
+          "page": 3,
+          "said": "Respect Life Holy Hour Thursday, all day. and on First Fridays Knights of Columbus/Respect Life"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stgabrielsparish.org/eucharistic-adoration",
+          "said": "First Fridays (9PM-10PM) Knights of Columbus/Respect Life - ALL ARE WELCOME"
+        }
+      ],
+      "rationale": "R6, R37/R46: the bulletin names First Fridays without a time; the parish's own Adoration page gives 9-10 PM and fits the bulletin. Its place is unstated (likely the Adoration Pavilion, see the pavilion question). Leaning include if the pavilion is accepted as on site.",
+      "question": "Add the Respect Life Holy Hour on First Fridays 9-10 PM?",
+      "options": [
+        {
+          "label": "First Fridays 9-10 PM",
+          "entry": {
+            "church_slug": "st-gabriel-marlboro",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "21:00",
+            "end_time": "22:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Respect Life Holy Hour"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2a5b617",
+          "page": 3,
+          "said": "Respect Life Holy Hour Thursday, all day."
+        }
+      ],
+      "rationale": "R24, R26: 'all day' gives no definite time; it is a sign-up within the 24/7 pavilion's hours.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "9bad6105d32ffdb55e7459e346dfc4a0",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T10:39:22.153762+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a2a5b617059358fec883829a1ccf9e00ac4ade8f983e2aad7ea9320ab0b9b974",
+        "fetched_at": "2026-11-29T17:52:34Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "333f49c768bffcdb55e911fdf5482fbae1d3f91cd1ef0b0a21be281a725237d9",
+        "fetched_at": "2026-11-24T00:09:16Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "aceb207a66b079e926ab13c35b3cc27a53e298a01c3d735f47081499466de4e1",
+        "fetched_at": "2026-11-15T16:49:25Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "7d736884f8e8d69c4072be88e26e7b75776e416092251f5573ddebca1d83c90d",
+        "fetched_at": "2026-11-08T15:57:52Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004375,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Evening Vigil: 4:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Evening Vigil: 4:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Evening Vigil: 4:30PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Evening Vigil: 4:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Masses: 8:00AM; 9:30AM; 11:00AM; 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday 10:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday 10:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday 10:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesday 10:00AM & 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday 10:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday 10:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday 10:00AM & 7:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesday 10:00AM & 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday 9:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Wednesday 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday 10:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday 10:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday 10:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Thursday 10:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday 9:00AM in the Main Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday 9:00AM in the Main Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Friday 9:00AM in the Main Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Friday 9:00AM in the Main Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "TUESDAY 5:30PM - 6:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "TUESDAY 5:30PM - 6:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "TUESDAY 5:30PM - 6:30PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "TUESDAY 5:30PM - 6:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY 3:00PM - 4:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAY 3:00PM - 4:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SATURDAY 3:00PM - 4:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SATURDAY 3:00PM - 4:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Pavilion",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Pavilion",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Pavilion",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Pavilion; Respect Life Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Pavilion",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Pavilion",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Pavilion",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Come anytime day or night, 24 hours a day!!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Monday, December 7\n7PM Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Christmas Eve, December 24\n3:00 PM, 5:00 PM & Midnight"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Christmas Eve, December 24\n3:00 PM, 5:00 PM & Midnight"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Christmas Eve, December 24\n3:00 PM, 5:00 PM & Midnight"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Christmas Day, December 25\n8:00 AM, 10:00 AM & 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Christmas Day, December 25\n8:00 AM, 10:00 AM & 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Christmas Day, December 25\n8:00 AM, 10:00 AM & 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "New Year's Eve, December 31\n4:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "New Year's Day, January 1\n10:00 AM & 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-gabriel-marlboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "New Year's Day, January 1\n10:00 AM & 12:00 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0d78474a00abeeee772c438987c131b3e17f09dc734a688cf12778dce1372056",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o14",
+          "o15",
+          "o16",
+          "o17",
+          "o18",
+          "o19",
+          "o20"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Mon,Tue,Wed,Thu,Fri,Sat,Sun 00:00-23:59 @st-gabriel-marlboro",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "a2a5b617",
+              "page": 3,
+              "said": "Then may we inviteyou to come to our AdorationPavillion! Come anytime day or night, 24 hours a day!!"
+            }
+          ],
+          "why": "R46: a chapel open around the clock is one continuous 'adoration 24h' slot, never seven 00:00-23:59 weekly slots; whether the pavilion is at the church is asked in s25 (POLICY, Churches and chapels; R32), with that continuous entry as the leaning option.",
+          "at": "2026-12-01T10:39:45Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-24 00:00 @st-gabriel-marlboro",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "333f49c7",
+              "page": 7,
+              "said": "Christmas Eve, December 24 3:00 PM, 5:00 PM & Midnight"
+            }
+          ],
+          "why": "POLICY, Dates and Times: the Christmas Eve Midnight Mass begins at 12:00 AM on December 25 (slot s18); 00:00 on December 24 is the night before, which the bulletin never lists.",
+          "at": "2026-12-01T10:40:27Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 12:00 @st-gabriel-marlboro",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "a2a5b617",
+              "page": 9,
+              "said": "Immaculate Conception Mass Schedule ... Tuesday, December 8 10AM, 12PM & 7PM"
+            }
+          ],
+          "why": "R1, R16, POLICY Weekly or dated rule 7: the holy-day 12 PM is outside the weekly Tuesday 10 AM/7 PM schedule, so it is a dated Mass; it is printed in the newest issue and the Nov 22 issue.",
+          "at": "2026-12-01T10:39:57Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 00:00 @st-gabriel-marlboro",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "333f49c7",
+              "page": 7,
+              "said": "Christmas Eve, December 24 3:00 PM, 5:00 PM & Midnight"
+            }
+          ],
+          "why": "R19: announced in the Nov 22 issue; the Christmas Eve Midnight Mass is at 12:00 AM on December 25 (luna dated the same Mass December 24, see d2).",
+          "at": "2026-12-01T10:39:53Z"
+        }
+      }
+    ]
+  }
+}
