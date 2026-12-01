@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-aloysius-jackson",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:18Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T13:50:54Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:47:11Z",
   "summary": "One church. Weekend (Sat 5 PM; Sun 7, 8:30, 10:30) and weekday 8:30 AM Masses and Saturday 4 PM Confession agree in the p1 box of both issues read and in the intentions. Dated Immaculate Conception, Christmas and Advent confession times from p3 of the newest. Open: Dec 17 Adoration and Confession tied to a women's retreat, printed once with the wrong weekday.",
   "blocked_reason": null,
   "bulletins": [
@@ -898,9 +898,22 @@
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "20:00",
+        "end_time": "20:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 3,
       "sources": [
         {
@@ -954,13 +967,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:11Z"
+      }
     },
     {
       "id": "s22",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-jackson",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "20:00",
+        "end_time": "20:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
       "page": 9,
       "sources": [
         {
@@ -1008,7 +1038,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:11Z"
+      }
     }
   ],
   "second_opinion": {

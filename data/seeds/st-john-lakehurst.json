@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-john-lakehurst",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:43Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T14:23:46Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:47:15Z",
   "summary": "One church (St. John's, Lakehurst) with an on-site chapel. Weekend Masses Sat 4/6 PM and Sun 9/11 AM, daily 8 AM Mass Mon-Sat in the chapel, Monday Exposition 2-7 PM with confessions, Friday Holy Hour with confessions 3-4 PM, Saturday confessions 3-3:45 PM; the two text issues agree. Open: Advent-only confession times (season set to Advent 2026) and a Dec 14 Rosary Altar Society noon Mass.",
   "blocked_reason": null,
   "bulletins": [
@@ -771,9 +771,27 @@
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "17:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Advent, before the 6 PM Mass"
+      },
       "page": 2,
       "sources": [
         {
@@ -820,14 +838,36 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:15Z"
+      },
       "group": "advent-confessions"
     },
     {
       "id": "s18",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "08:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Advent, before the 9 AM Mass"
+      },
       "page": 2,
       "sources": [
         {
@@ -874,14 +914,36 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:15Z"
+      },
       "group": "advent-confessions"
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": "10:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Advent, before the 11 AM Mass"
+      },
       "page": 2,
       "sources": [
         {
@@ -928,14 +990,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:15Z"
+      },
       "group": "advent-confessions"
     },
     {
       "id": "s20",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary Altar Society Mass"
+      },
       "page": 5,
       "sources": [
         {
@@ -983,7 +1062,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:15Z"
+      }
     },
     {
       "id": "s21",

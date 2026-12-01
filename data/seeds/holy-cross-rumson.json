@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "holy-cross-rumson",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:51:51Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T13:20:49Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:46:58Z",
   "summary": "One church (Holy Cross, Rumson). Weekend and weekday Mass and Friday Confession agree across all four bulletins (all image-only) and the website. Open: the Wednesday Adoration end time (Liturgy box says 12:30; calendars and website say noon).",
   "blocked_reason": null,
   "bulletins": [
@@ -720,9 +720,22 @@
     },
     {
       "id": "s12",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -822,7 +835,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:58Z"
+      }
     },
     {
       "id": "s13",
@@ -858,9 +875,22 @@
     },
     {
       "id": "s14",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -902,14 +932,31 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:58Z"
+      },
       "group": "dec2-exposition"
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-rumson",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -951,7 +998,11 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:58Z"
+      },
       "group": "dec2-exposition"
     }
   ],

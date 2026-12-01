@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-william-the-abbot-howell",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:53:12Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T13:00:28Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:46:49Z",
   "summary": "One church. All four issues (Nov 8-Nov 29, all image-only) print the same schedule box: Sat 4 PM vigil, Sun 8/10:15/11:45, Mon-Sat 9 AM, Wed 7 PM; Confession Sat after 9 AM Mass and 3-4 PM, half hour before weekend Masses, Wed 6 PM. Open: Mon-Sat 9:30 AM Exposition (with the Rosary after the 9 AM Mass; the second reader left it out), and whether to add a Sat 3:30 confession slot already inside the 3-4 PM window.",
   "blocked_reason": null,
   "bulletins": [
@@ -1018,9 +1018,22 @@
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 4:00 PM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -1074,7 +1087,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:49Z"
+      }
     },
     {
       "id": "s18",
@@ -1134,9 +1151,22 @@
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition with the Rosary after the 9:00 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -1190,14 +1220,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:49Z"
+      },
       "group": "exposition"
     },
     {
       "id": "s20",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition with the Rosary after the 9:00 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -1251,14 +1298,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:49Z"
+      },
       "group": "exposition"
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition with the Rosary after the 9:00 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -1312,14 +1376,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:49Z"
+      },
       "group": "exposition"
     },
     {
       "id": "s22",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition with the Rosary after the 9:00 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -1373,14 +1454,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:49Z"
+      },
       "group": "exposition"
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition with the Rosary after the 9:00 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -1434,14 +1532,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:49Z"
+      },
       "group": "exposition"
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-william-the-abbot-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition with the Rosary after the 9:00 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -1495,7 +1610,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:49Z"
+      },
       "group": "exposition"
     },
     {

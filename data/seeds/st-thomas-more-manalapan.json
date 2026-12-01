@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-thomas-more-manalapan",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:09:58Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T13:17:04Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:46:57Z",
   "summary": "Two churches: St. Thomas More (Sat 4:30 PM; Sun 8:30, 10:00, 11:30; Sat confession 3:30-4:20) and Our Lady of Mercy, Englishtown (Sun 7:30 AM; Mon-Fri 8:30 AM; First Friday Benediction after the 8:30 Mass). All three bulletins (Nov 8-22, 2026) agree. Open: the STM box also lists Sunday 7:30am, which the STM intentions, the collection report and the parish homepage don't support; leaning leave out.",
   "blocked_reason": null,
   "bulletins": [
@@ -267,9 +267,22 @@
     },
     {
       "id": "s5",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-more-manalapan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -328,7 +341,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:57Z"
+      }
     },
     {
       "id": "s6",

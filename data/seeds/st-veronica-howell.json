@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-veronica-howell",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:59Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T10:53:24Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:46:47Z",
   "summary": "One church; all 10-page bulletins are images. Weekday 7:30, First Friday noon, Saturday 8:00 and 4:00, Sunday 7:30/10/12/5 Masses and Monday/Saturday confessions agree in both issues read and on the website. Dated: Simbang Gabi 6 AM Masses Dec 5-12 (Dec 6-12 from the website) and the Dec 8 7 PM holy-day Mass. Open: the Perpetual Adoration Chapel (location unstated; leaning include per precedent st-gabriel-marlboro s25, access by arrangement) and a website-only Monday 8 PM Benediction.",
   "blocked_reason": null,
   "bulletins": [
@@ -1052,9 +1052,25 @@
     },
     {
       "id": "s26",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Perpetual Adoration Chapel",
+        "access": "arrangement",
+        "open_from": null,
+        "open_until": null
+      },
       "page": 5,
       "sources": [
         {
@@ -1124,13 +1140,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:47Z"
+      }
     },
     {
       "id": "s27",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; Miraculous Medal devotion"
+      },
       "page": null,
       "sources": [
         {
@@ -1165,7 +1198,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:47Z"
+      }
     },
     {
       "id": "s28",

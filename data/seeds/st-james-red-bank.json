@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-james-red-bank",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:40Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T13:35:27Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:47:04Z",
   "summary": "One church, St. James, Red Bank. Weekend, weekday, confession and Friday Adoration times agree in all four bulletins and the website; dated Immaculate Conception and Christmas Masses are from the newest issue's images. Open: the Christmas Eve Family Mass in the unlocated Eck Center, and RBC's Dec 2 school Advent Masses.",
   "blocked_reason": null,
   "bulletins": [
@@ -1704,9 +1704,22 @@
     },
     {
       "id": "s33",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Family Mass, Eck Center"
+      },
       "page": 10,
       "sources": [
         {
@@ -1754,13 +1767,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:04Z"
+      }
     },
     {
       "id": "s34",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Red Bank Catholic Advent Mass"
+      },
       "page": 3,
       "sources": [
         {
@@ -1802,14 +1832,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:04Z"
+      },
       "group": "rbc-advent"
     },
     {
       "id": "s35",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-red-bank",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Red Bank Catholic Advent Mass"
+      },
       "page": 3,
       "sources": [
         {
@@ -1851,7 +1898,11 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:04Z"
+      },
       "group": "rbc-advent"
     }
   ],

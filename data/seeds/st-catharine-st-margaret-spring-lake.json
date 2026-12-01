@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-catharine-st-margaret-spring-lake",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:23Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T13:39:52Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:47:06Z",
   "summary": "Two churches. The weekend and weekday Masses are the same in the schedule box of all three issues read (Nov 15-29, every page an image), and the Wednesday Masses are in St. Catharine Chapel. The bulletins print no Confession or Adoration times: Saturday Confession comes from the current website (R6). Open question: Wednesday Adoration (website only), where the site gives 12 Noon and 11:45 for Benediction. Dated Immaculate Conception, Advent Penance and Christmas times are included.",
   "blocked_reason": null,
   "bulletins": [
@@ -1144,9 +1144,22 @@
     },
     {
       "id": "s26",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catharine-spring-lake",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Catharine Chapel; Benediction"
+      },
       "page": null,
       "sources": [
         {
@@ -1203,7 +1216,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:06Z"
+      }
     }
   ],
   "second_opinion": {

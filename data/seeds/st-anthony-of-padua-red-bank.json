@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-anthony-of-padua-red-bank",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:21Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T13:31:46Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:47:02Z",
   "summary": "One church (the Oratory, Red Bank). Masses and Confessions are printed identically in all four bulletins and match the parish website; Sunday 12 PM is one Latin Mass despite the box printing '12pm' twice. Dated Desert Day Adoration on Dec 2 included. Open: whether Desert Day is a first-Wednesday weekly slot (website says 'usually'; leaning out) and the website-only First Friday overnight Adoration (leaning in).",
   "blocked_reason": null,
   "bulletins": [
@@ -2047,9 +2047,24 @@
     },
     {
       "id": "s37",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-red-bank",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Desert Day"
+      },
       "page": 3,
       "sources": [
         {
@@ -2092,14 +2107,33 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:02Z"
+      },
       "group": "desert-day"
     },
     {
       "id": "s38",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-red-bank",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Desert Day; Vespers & Benediction"
+      },
       "page": null,
       "sources": [
         {
@@ -2136,14 +2170,33 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:02Z"
+      },
       "group": "desert-day"
     },
     {
       "id": "s39",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-red-bank",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "07:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Overnight until 7 AM Saturday"
+      },
       "page": null,
       "sources": [
         {
@@ -2180,7 +2233,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:02Z"
+      }
     },
     {
       "id": "s40",

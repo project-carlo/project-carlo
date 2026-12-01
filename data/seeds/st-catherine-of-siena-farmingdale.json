@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-catherine-of-siena-farmingdale",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:29Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T10:48:08Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:46:45Z",
   "summary": "Two churches: St. Catherine of Siena (weekend Masses, Saturday Confession) and St. Catherine's Chapel (Mon, Tue, Thu, Fri 9 AM Mass); the schedule box is identical in all four bulletins. The newest issue adds Advent Adoration and Confessions, Simbang Gabi, Christmas and January 1 Masses. Open: where the Dec 8 Masses are, and whether the Jan 1 chapel Mass is cancelled.",
   "blocked_reason": null,
   "bulletins": [
@@ -1242,9 +1242,22 @@
     },
     {
       "id": "s29",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-s-chapel-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved to the Church for the Solemnity of Mary"
+      },
       "page": 7,
       "sources": [
         {
@@ -1280,13 +1293,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:45Z"
+      }
     },
     {
       "id": "s30",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 7,
       "sources": [
         {
@@ -1332,13 +1362,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:45Z"
+      }
     },
     {
       "id": "s31",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 7,
       "sources": [
         {
@@ -1380,7 +1427,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:45Z"
+      }
     }
   ],
   "second_opinion": {

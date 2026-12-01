@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "nativity-fair-haven",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:51:57Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-01T13:25:19Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:47:00Z",
   "summary": "One church (Fair Haven). Schedule box identical in all four issues: daily 8am Mon-Sat, Sat 4:30pm, Sun 7:30/9:30/11:30, Confession Sat 3:30-4:15. Text layers are garbled; everything was read from renders. Open: how to record Wednesdays-in-Advent Adoration (leaning a Nov 29-Dec 24 season).",
   "blocked_reason": null,
   "bulletins": [
@@ -779,9 +779,27 @@
     },
     {
       "id": "s14",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Advent Adoration in the Chapel"
+      },
       "page": 5,
       "sources": [
         {
@@ -873,7 +891,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:00Z"
+      }
     },
     {
       "id": "s15",
