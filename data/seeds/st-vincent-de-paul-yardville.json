@@ -1,0 +1,1412 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-vincent-de-paul-yardville",
+  "status": "ready",
+  "as_of": "2026-11-29T17:30:36Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T23:06:49Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. All four bulletins (Nov 8-29, 2026) print the same p1 box: Sat 4 PM vigil; Sun 7:30, 9:30, 11:30 AM and 4 PM; Tue/Thu/Fri/Sat 9 AM; Wed 4 PM; Confession after the Wed and Sat 4 PM Masses (timed by R10). The box keeps a stale 'JUNE 30, 2019' header, but each issue prints its own 2026 date and matching intentions. No Adoration, holy-day times or cancellations are printed. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+      "fetched_at": "2026-11-29T17:30:36Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "33fab52647f5a0c195cb2f70255ad785858fa97d38b0f6c0cb86a6d11722627f",
+      "fetched_at": "2026-11-23T23:55:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "216b16a6593adbd552b617a01bc7966418bfe1fc5d107a1f24c694c549a95525",
+      "fetched_at": "2026-11-15T15:45:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6b4753edfe3695823c2612d8343d9a14e17a03e846825e3f5f7044e6cfb66041",
+      "fetched_at": "2026-11-08T15:18:45Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+      "bulletins": [
+        "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+        "33fab52647f5a0c195cb2f70255ad785858fa97d38b0f6c0cb86a6d11722627f",
+        "216b16a6593adbd552b617a01bc7966418bfe1fc5d107a1f24c694c549a95525",
+        "6b4753edfe3695823c2612d8343d9a14e17a03e846825e3f5f7044e6cfb66041"
+      ],
+      "cached": false,
+      "cost_usd": 0.005552,
+      "at": "2026-12-01T23:08:57.427615+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass: 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read, and in each week's p2 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 2,
+          "said": "SUNDAY, DECEMBER 6, 2026 7:30 AM ... 9:30 AM ... 11:30 AM ... 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read; every week's intentions list all four Sunday Masses, including 4:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 2,
+          "said": "SUNDAY, DECEMBER 6, 2026 7:30 AM ... 9:30 AM ... 11:30 AM ... 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read; every week's intentions list all four Sunday Masses, including 4:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 2,
+          "said": "SUNDAY, DECEMBER 6, 2026 7:30 AM ... 9:30 AM ... 11:30 AM ... 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read; every week's intentions list all four Sunday Masses, including 4:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 2,
+          "said": "SUNDAY, DECEMBER 6, 2026 7:30 AM ... 9:30 AM ... 11:30 AM ... 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read; every week's intentions list all four Sunday Masses, including 4:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read, and in each week's p2 intentions. No Monday Mass is listed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read, and in each week's p2 intentions. No Monday Mass is listed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read, and in each week's p2 intentions. No Monday Mass is listed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read, and in each week's p2 intentions. No Monday Mass is listed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Weekdays: ... 4:00 PM Wednesday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Weekdays: ... 4:00 PM Wednesday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Weekdays: ... 4:00 PM Wednesday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Weekdays: ... 4:00 PM Wednesday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 2,
+          "said": "WEDNESDAY, DECEMBER 2, 2026 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “4:00 PM Wednesday”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box on p1 of all four bulletins read, and in each week's p2 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 4:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "CONFESSIONS: Wednesday: After 4:00 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "CONFESSIONS: Wednesday: After 4:00 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "CONFESSIONS: Wednesday: After 4:00 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "CONFESSIONS: Wednesday: After 4:00 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday: After 4:00 PM Mass”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass with no clock time is 30 minutes after it starts; no end given. Same in all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-vincent-de-paul-yardville",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 4:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: After 4:00 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: After 4:00 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: After 4:00 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: After 4:00 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: After 4:00 PM Mass”"
+        }
+      ],
+      "rationale": "R10: after the Saturday vigil (a weekend Mass) with no clock time is 1 hour after it starts; no end given. Same in all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Novena to Our Lady of the Miraculous Medal after the 9:00 AM Saturday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Novena to Our Lady of the Miraculous Medal after the 9:00 AM Saturday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Novena to Our Lady of the Miraculous Medal after the 9:00 AM Saturday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Novena to Our Lady of the Miraculous Medal after the 9:00 AM Saturday Mass"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e3313df",
+          "page": 1,
+          "said": "Holy Days: To Be Announced prior to Holy Day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "33fab526",
+          "page": 1,
+          "said": "Holy Days: To Be Announced prior to Holy Day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "216b16a6",
+          "page": 1,
+          "said": "Holy Days: To Be Announced prior to Holy Day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b4753ed",
+          "page": 1,
+          "said": "Holy Days: To Be Announced prior to Holy Day"
+        }
+      ],
+      "rationale": "R26: no holy-day times are printed in any bulletin read (none announces Dec 8 yet); update mode will read them when announced.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "9aa1c16012d3dc4a5e3e643b89c69fa5",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T23:08:57.427615+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5e3313df7f1fa3cf3a9d02800c21f6d1d06dd680d20eb77d6f96d2b3861a75ae",
+        "fetched_at": "2026-11-29T17:30:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "33fab52647f5a0c195cb2f70255ad785858fa97d38b0f6c0cb86a6d11722627f",
+        "fetched_at": "2026-11-23T23:55:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "216b16a6593adbd552b617a01bc7966418bfe1fc5d107a1f24c694c549a95525",
+        "fetched_at": "2026-11-15T15:45:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "6b4753edfe3695823c2612d8343d9a14e17a03e846825e3f5f7044e6cfb66041",
+        "fetched_at": "2026-11-08T15:18:45Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005552,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Mass: 7:30, 9:30 & 11:30 AM & 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekdays: 9:00AM Tuesday, Thursday, Friday, Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "4:00 PM Wednesday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "4:00 PM Wednesday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "4:00 PM Wednesday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "4:00 PM Wednesday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 4:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday: After 4:00 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday: After 4:00 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday: After 4:00 PM Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Wednesday: After 4:00 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-vincent-de-paul-yardville",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 4:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: After 4:00 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: After 4:00 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: After 4:00 PM Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: After 4:00 PM Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "75494be73e7f8077ed71423581b69519253508cb9df256510b3c74274fe3b60f",
+    "differences": []
+  }
+}
