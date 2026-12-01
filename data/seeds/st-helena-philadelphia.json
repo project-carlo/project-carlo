@@ -1,0 +1,1644 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-helena-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:45:42Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T03:46:15Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, weekday, Monday 7 PM and First Friday Masses, Monday and First Friday Adoration 6-7 PM, and Saturday confession agree in both issues' front-page boxes and the website. Open: whether to add Dec 8 holy-day Masses (7 PM, 9 AM school) from the undated standing Holy Days line; leaning leave out per st-isaac-jogues-wayne s27.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+      "fetched_at": "2026-11-15T16:45:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a78c047cb61bfb69ac3e4191ef4b87b5f5f4bc66e5fb842ef4b0bfa24d52b80e",
+      "fetched_at": "2026-11-08T15:54:22Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+      "bulletins": [
+        "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+        "a78c047cb61bfb69ac3e4191ef4b87b5f5f4bc66e5fb842ef4b0bfa24d52b80e"
+      ],
+      "cached": false,
+      "cost_usd": 0.002861,
+      "at": "2026-12-01T03:50:42.706456+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Saturday Vigil – 4:30PM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Saturday Vigil – 4:30PM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "SATURDAY, Nov. 21, 2026 ... 4:30pm Joseph Murray"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil – 4:30PM Mass in English”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Sunday – 8:00AM Mass & 11:15am Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Sunday – 8:00AM Mass & 11:15am Mass in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday – 8:00AM Mass & 11:15am Mass in English”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Sunday – 8:00AM Mass & 11:15am Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Sunday – 8:00AM Mass & 11:15am Mass in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday – 8:00AM Mass & 11:15am Mass in English”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "9:30AM Mass in Vietnamese"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "9:30AM Mass in Vietnamese"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30AM Mass in Vietnamese”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues; the Nov 15 cancellation is a separate dated slot (R18).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "12:30PM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "12:30PM Mass in Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30PM Mass in Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "MONDAY, Nov. 16, 2026 ... 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and listed every weekday in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "MONDAY, Nov. 16, 2026 ... 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and listed every weekday in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "MONDAY, Nov. 16, 2026 ... 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and listed every weekday in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "MONDAY, Nov. 16, 2026 ... 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and listed every weekday in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "MONDAY, Nov. 16, 2026 ... 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and listed every weekday in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Monday through Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "MONDAY, Nov. 16, 2026 ... 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the MASSES box of both issues and listed every weekday in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "MONDAY, Nov. 16, 2026 ... 7:00pm Dec. of the Nguyen Family"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 2,
+          "said": "MONDAY, Nov. 9, 2026 ... 7:00pm Peter Hoc Nguyen"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “MONDAY, Nov. 16, 2026 St. Margaret of Scotland, 8:00am Toma Vo Kien Chi 7:00pm Dec. of the Nguyen Family”"
+        }
+      ],
+      "rationale": "R1, R35: the DEVOTIONS box ties a 7:00 PM Mass to every Monday's Adoration, and both weeks' intentions list a Monday 7:00 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "First Fridays – 8:00AM and 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "First Fridays – 8:00AM and 7:00PM"
+        },
+        {
+          "source": "website",
+          "url": "https://sainthelenaparish.net/pray/mass-schedule/",
+          "said": "FIRST FRIDAYS 8:00 AM 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Fridays – 8:00AM and 7:00PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: the MASSES box of both issues names a First Friday 7:00 PM Mass; the 8:00 AM is the weekly Friday slot. Neither issue's week holds a first Friday (R11), so the intentions can't show it; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)”"
+        }
+      ],
+      "rationale": "R1: printed in the DEVOTIONS box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: the DEVOTIONS box of both issues names 1st Fridays; neither issue's week holds a first Friday (R11).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Confession Saturdays 4:00-4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Confession Saturdays 4:00-4:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession Saturdays 4:00-4:30PM”"
+        }
+      ],
+      "rationale": "R1: printed in the SACRAMENTS box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-15",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese Holy Martyrs Mass at St. Maria Goretti, Hatfield"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 5,
+          "said": "There will be NO 9:30AM Vietnamese Mass at St. Helena on November 15th."
+        },
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "9:30am NO Vietnamese Mass St. Maria Goretti"
+        },
+        {
+          "source": "c1",
+          "bulletin": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “There will be NO 9:30AM Vietnamese Mass at St. Helena on November 15th.”"
+        }
+      ],
+      "rationale": "R18, R16: the newest issue cancels one date of the weekly Sunday 9:30 AM, on as_of's date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-15",
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese Holy Martyrs Mass at St. Maria Goretti Church, Hatfield"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 5,
+          "said": "we will celebrate the Vietnamese Holy Martyrs Mass at St. Maria Goretti Church in Hatfield on November 15, 2026 at 2:00pm"
+        }
+      ],
+      "rationale": "R22: held at another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-21",
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Wedding"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 2,
+          "said": "SATURDAY, Nov. 21, 2026 ... 2:00pm Wedding"
+        }
+      ],
+      "rationale": "R24: a wedding is closed (POLICY, What to extract).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Daily Rosary Monday – Friday after 8:00AM Mass; MM Devotion Saturday – 7:50AM; OLLV Devotion Saturday – 8:30AM; Viet. Divine Mercy Sunday – 4:00pm; Grupo Carismático ... miercoles a las 7:00PM"
+        }
+      ],
+      "rationale": "R24: devotions and a prayer group, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Holy Days – (except Jan. 1 & Christmas) 8:00AM, 9:00AM (SCHOOL), 7:00PM Tri-lingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Holy Days – (except Jan. 1 & Christmas) 8:00AM, 9:00AM (SCHOOL), 7:00PM Tri-lingual"
+        },
+        {
+          "source": "website",
+          "url": "https://sainthelenaparish.net/pray/mass-schedule/",
+          "said": "HOLY DAYS OF OBLIGATION 8:00AM 9:00AM 7:00PM, Tri-lingual ... December 8 , the solemnity of the Immaculate Conception"
+        }
+      ],
+      "rationale": "POLICY, Dates: the holy-day line is a standing box with no year or dated notice; leaning per precedent st-isaac-jogues-wayne s27 (undated box left out), unlike our-lady-of-consolation-parkesburg s12 where a current dated notice tied it to this year. The website lists Dec 8 only in a generic canon-law list. The 8:00 AM is already the weekly Tuesday slot. Hard because Dec 8 is a fixed date and not among the line's exceptions; December issues will likely print it.",
+      "question": "Add the Immaculate Conception 7:00 PM tri-lingual Mass on Tue Dec 8 from the standing Holy Days line?",
+      "options": [
+        {
+          "label": "Dec 8 7:00 PM",
+          "entry": {
+            "church_slug": "st-helena-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, tri-lingual"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "73af7314",
+          "page": 1,
+          "said": "Holy Days – (except Jan. 1 & Christmas) 8:00AM, 9:00AM (SCHOOL), 7:00PM Tri-lingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a78c047c",
+          "page": 1,
+          "said": "Holy Days – (except Jan. 1 & Christmas) 8:00AM, 9:00AM (SCHOOL), 7:00PM Tri-lingual"
+        }
+      ],
+      "rationale": "POLICY, Dates as for the 7:00 PM: an undated standing line (leaning per precedent st-isaac-jogues-wayne s27). Also the '(SCHOOL)' tag may make it a school Mass, which POLICY leaves out unless open; nothing says all are welcome (contrast st-genevieve-flourtown s16).",
+      "question": "Add the Immaculate Conception 9:00 AM (SCHOOL) Mass on Tue Dec 8 from the standing Holy Days line?",
+      "options": [
+        {
+          "label": "Dec 8 9:00 AM",
+          "entry": {
+            "church_slug": "st-helena-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, school Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "da176b71ece0ecb798fbb2a062807daf",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T03:50:42.706456+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "73af7314eb6233cc464141b24521b52adbc3700febd29c378b5ef9b8b5073861",
+        "fetched_at": "2026-11-15T16:45:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a78c047cb61bfb69ac3e4191ef4b87b5f5f4bc66e5fb842ef4b0bfa24d52b80e",
+        "fetched_at": "2026-11-08T15:54:22Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002861,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil – 4:30PM Mass in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil – 4:30PM Mass in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday – 8:00AM Mass & 11:15am Mass in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday – 8:00AM Mass & 11:15am Mass in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30AM Mass in Vietnamese"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30AM Mass in Vietnamese"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday – 8:00AM Mass & 11:15am Mass in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday – 8:00AM Mass & 11:15am Mass in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30PM Mass in Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30PM Mass in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "MONDAY, Nov. 16, 2026 St. Margaret of Scotland, 8:00am Toma Vo Kien Chi 7:00pm Dec. of the Nguyen Family"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "MONDAY, Nov. 9, 2026 Ded. of St. John Lateran Basilica 8:00am Lap Van Vu 7:00pm Peter Hoc Nguyen"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Fridays – 8:00AM and 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Fridays – 8:00AM and 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession Saturdays 4:00-4:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession Saturdays 4:00-4:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration Every Monday & 1st Fridays 6:00pm to 7:00pm (Mass at 7:00pm)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-helena-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-15",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "There will be NO 9:30AM Vietnamese Mass at St. Helena on November 15th."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "There will be NO 9:30AM Vietnamese Mass at St. Helena on November 15th."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "dc6b2d92a31218a85551b17a9f398cb6bb81ed98ffba36c08a8f1a074d44500b",
+    "differences": []
+  }
+}
