@@ -1,0 +1,3913 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-martin-of-tours-philadelphia",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:46:21Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T03:50:56Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church; both November issues print the same box (weekend Masses in English, Portuguese, Q'eqchi and Spanish; weekday 8:30 AM in the chapel, Tue-Thu 7 PM, Fri 8 PM Portuguese). Saturday confession 3:15-3:55 PM comes from the website. Open: confession 30 minutes before every Mass ('ask the sacristan'), whether the Adoration Chapel (daily 7 AM-7 PM per the website) is at the church, and the website's holy-day Masses for Dec 8 and Christmas.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+      "fetched_at": "2026-11-15T16:46:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c11a8a90dc60c55ae1f117cdc9a62c11ed4cc32f76c72f4dab4a2977555cf04b",
+      "fetched_at": "2026-11-08T15:54:58Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+      "bulletins": [
+        "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+        "c11a8a90dc60c55ae1f117cdc9a62c11ed4cc32f76c72f4dab4a2977555cf04b"
+      ],
+      "cached": false,
+      "cost_usd": 0.005023,
+      "at": "2026-12-01T03:57:09.505522+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "SATURDAY 4:00 pm (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "SATURDAY 4:00 pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY 4:00 pm (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "SATURDAY 7:30 pm (Português)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "SATURDAY 7:30 pm (Português)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30 pm (Português)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and on the website (Brazilian Mass, Lower Church). Neither week's intentions (p2) lists it, which R39 says proves nothing against the box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Q'eqchi"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "SUNDAY 7:00 am (Q'eqchi)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "SUNDAY 7:00 am (Q'eqchi)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 am (Q'eqchi)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues; intentions list it (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "SUNDAY 8:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "SUNDAY 8:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues; intentions list it (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "SUNDAY 9:00 am (Português)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "SUNDAY 9:00 am (Português)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 am (Português)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues; intentions list it (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "SUNDAY 11:00 am (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "SUNDAY 11:00 am (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 am (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues; intentions list it (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "SUNDAY 1:00 pm (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "SUNDAY 1:00 pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:00 pm (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues; intentions list it (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MON-FRI 8:30 am (in chapel)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and in both weeks' intentions (p2); POLICY, Churches and chapels: 'in chapel' of the church belongs to it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MON-FRI 8:30 am (in chapel)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and in both weeks' intentions (p2); POLICY, Churches and chapels: 'in chapel' of the church belongs to it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MON-FRI 8:30 am (in chapel)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and in both weeks' intentions (p2); POLICY, Churches and chapels: 'in chapel' of the church belongs to it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MON-FRI 8:30 am (in chapel)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and in both weeks' intentions (p2); POLICY, Churches and chapels: 'in chapel' of the church belongs to it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "MON-FRI 8:30 am (in chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MON-FRI 8:30 am (in chapel)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and in both weeks' intentions (p2); POLICY, Churches and chapels: 'in chapel' of the church belongs to it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "TUE-THU 7:00 pm (in lower church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "TUE-THU 7:00 pm (in lower church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUE-THU 7:00 pm (in lower church)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and in both weeks' intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "TUE-THU 7:00 pm (in lower church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "TUE-THU 7:00 pm (in lower church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUE-THU 7:00 pm (in lower church)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and in both weeks' intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the lower church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "TUE-THU 7:00 pm (in lower church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "TUE-THU 7:00 pm (in lower church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUE-THU 7:00 pm (in lower church)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and in both weeks' intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "FRI 8:00 pm (Português)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "FRI 8:00 pm (Português)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “FRI 8:00 pm (Português)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both issues and in both weeks' intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-church-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:55",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower church, before the 4:00 PM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confession Times Saturday : 3:15 PM to 3:55 PM Lower Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T03:54:26Z",
+            "current_because": "Homepage read 2026-12-01: staff (pastor Fr. Andrew F. Lane, vicar, deacons) and every weekend and weekday Mass time match the Nov 15, 2026 bulletin box exactly",
+            "bulletin": "35b270fe",
+            "fits_because": "The 35b270fe p1 box gives the same Mass times and confession 30 min before every Mass; the site adds the clock times the box lacks"
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        }
+      ],
+      "rationale": "R6: the website's clock time for Saturday confession, on a homepage whose Mass times match the bulletin; POLICY, Times: a clock time wins over '30 min before', so this replaces the 3:30 slot before the 4:00 PM Mass rather than adding a second one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": "19:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 7:30 PM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": "07:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 7:00 AM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "08:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 8:00 AM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": "09:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 9:00 AM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:30",
+            "end_time": "11:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 11:00 AM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "12:30",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 1:00 PM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 8:30 AM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 8:30 AM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 8:30 AM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 8:30 AM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 8:30 AM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "18:30",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 7:00 PM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s30",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "18:30",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 7:00 PM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s31",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "18:30",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 7:00 PM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s32",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "CONFESSION 30 min before every Mass (ask the sacristan)"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Confessions Available 30 min Before Every Mass, and often during Sat 7:30pm and Sun 9am and 11am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 min before every Mass (ask the sacristan)”"
+        }
+      ],
+      "rationale": "C5 and POLICY, Times ('N minutes before Mass', one entry per Mass): both issues' box offers it before every Mass, on request to the sacristan; the website repeats it without the condition. Leaning per C5 and precedent st-joseph-coatesville s32 (included). Unlike s35 there, the website restates 'every Mass' unhedged. The Sat 4:00 PM Mass is covered by the website's 3:15-3:55 slot; the 'often during' Mass confessions are hedged and left out.",
+      "question": "Add confession 30 minutes before every Mass (bulletin: 'ask the sacristan')?",
+      "options": [
+        {
+          "label": "30 minutes before each Mass",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 8:00 PM Mass; ask the sacristan"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "before-mass"
+    },
+    {
+      "id": "s33",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Adoration Times Sun Sat 7:00 AM to 7:00 PM In Adoration Chapel (accessible through gate)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “7:00 am - 7:00 pm | Chapel”"
+        }
+      ],
+      "rationale": "R38, R6, R32: both issues' own schedule box prints the hours beside the Mass times but no days; the website (Mass times match the box exactly) gives Sun-Sat. The parish has one church and nothing places the chapel elsewhere. Leaning per precedent ss-philip-and-james-exton s15, sacred-heart-havertown s13 and st-pius-x-broomall s25. Hard because no page gives the chapel's address and 'accessible through gate' (with a door code) suggests a separate building, presumably on the grounds. No exposition claimed (R38).",
+      "question": "Is the Adoration Chapel at St. Martin of Tours Church, so its daily 7:00 AM-7:00 PM Adoration goes there?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM at the church, in the Adoration Chapel",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, entered through the gate"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-chapel"
+    },
+    {
+      "id": "s34",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Adoration Times Sun Sat 7:00 AM to 7:00 PM In Adoration Chapel (accessible through gate)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “7:00 am - 7:00 pm | Chapel”"
+        }
+      ],
+      "rationale": "R38, R6, R32: both issues' own schedule box prints the hours beside the Mass times but no days; the website (Mass times match the box exactly) gives Sun-Sat. The parish has one church and nothing places the chapel elsewhere. Leaning per precedent ss-philip-and-james-exton s15, sacred-heart-havertown s13 and st-pius-x-broomall s25. Hard because no page gives the chapel's address and 'accessible through gate' (with a door code) suggests a separate building, presumably on the grounds. No exposition claimed (R38).",
+      "question": "Is the Adoration Chapel at St. Martin of Tours Church, so its daily 7:00 AM-7:00 PM Adoration goes there?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM at the church, in the Adoration Chapel",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, entered through the gate"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-chapel"
+    },
+    {
+      "id": "s35",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Adoration Times Sun Sat 7:00 AM to 7:00 PM In Adoration Chapel (accessible through gate)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “7:00 am - 7:00 pm | Chapel”"
+        }
+      ],
+      "rationale": "R38, R6, R32: both issues' own schedule box prints the hours beside the Mass times but no days; the website (Mass times match the box exactly) gives Sun-Sat. The parish has one church and nothing places the chapel elsewhere. Leaning per precedent ss-philip-and-james-exton s15, sacred-heart-havertown s13 and st-pius-x-broomall s25. Hard because no page gives the chapel's address and 'accessible through gate' (with a door code) suggests a separate building, presumably on the grounds. No exposition claimed (R38).",
+      "question": "Is the Adoration Chapel at St. Martin of Tours Church, so its daily 7:00 AM-7:00 PM Adoration goes there?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM at the church, in the Adoration Chapel",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, entered through the gate"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-chapel"
+    },
+    {
+      "id": "s36",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Adoration Times Sun Sat 7:00 AM to 7:00 PM In Adoration Chapel (accessible through gate)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “7:00 am - 7:00 pm | Chapel”"
+        }
+      ],
+      "rationale": "R38, R6, R32: both issues' own schedule box prints the hours beside the Mass times but no days; the website (Mass times match the box exactly) gives Sun-Sat. The parish has one church and nothing places the chapel elsewhere. Leaning per precedent ss-philip-and-james-exton s15, sacred-heart-havertown s13 and st-pius-x-broomall s25. Hard because no page gives the chapel's address and 'accessible through gate' (with a door code) suggests a separate building, presumably on the grounds. No exposition claimed (R38).",
+      "question": "Is the Adoration Chapel at St. Martin of Tours Church, so its daily 7:00 AM-7:00 PM Adoration goes there?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM at the church, in the Adoration Chapel",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, entered through the gate"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-chapel"
+    },
+    {
+      "id": "s37",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Adoration Times Sun Sat 7:00 AM to 7:00 PM In Adoration Chapel (accessible through gate)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “7:00 am - 7:00 pm | Chapel”"
+        }
+      ],
+      "rationale": "R38, R6, R32: both issues' own schedule box prints the hours beside the Mass times but no days; the website (Mass times match the box exactly) gives Sun-Sat. The parish has one church and nothing places the chapel elsewhere. Leaning per precedent ss-philip-and-james-exton s15, sacred-heart-havertown s13 and st-pius-x-broomall s25. Hard because no page gives the chapel's address and 'accessible through gate' (with a door code) suggests a separate building, presumably on the grounds. No exposition claimed (R38).",
+      "question": "Is the Adoration Chapel at St. Martin of Tours Church, so its daily 7:00 AM-7:00 PM Adoration goes there?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM at the church, in the Adoration Chapel",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, entered through the gate"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-chapel"
+    },
+    {
+      "id": "s38",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Adoration Times Sun Sat 7:00 AM to 7:00 PM In Adoration Chapel (accessible through gate)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “7:00 am - 7:00 pm | Chapel”"
+        }
+      ],
+      "rationale": "R38, R6, R32: both issues' own schedule box prints the hours beside the Mass times but no days; the website (Mass times match the box exactly) gives Sun-Sat. The parish has one church and nothing places the chapel elsewhere. Leaning per precedent ss-philip-and-james-exton s15, sacred-heart-havertown s13 and st-pius-x-broomall s25. Hard because no page gives the chapel's address and 'accessible through gate' (with a door code) suggests a separate building, presumably on the grounds. No exposition claimed (R38).",
+      "question": "Is the Adoration Chapel at St. Martin of Tours Church, so its daily 7:00 AM-7:00 PM Adoration goes there?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM at the church, in the Adoration Chapel",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, entered through the gate"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-chapel"
+    },
+    {
+      "id": "s39",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "35b270fe",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c11a8a90",
+          "page": 1,
+          "said": "ADORATION 7:00 am - 7:00 pm | Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Adoration Times Sun Sat 7:00 AM to 7:00 PM In Adoration Chapel (accessible through gate)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “7:00 am - 7:00 pm | Chapel”"
+        }
+      ],
+      "rationale": "R38, R6, R32: both issues' own schedule box prints the hours beside the Mass times but no days; the website (Mass times match the box exactly) gives Sun-Sat. The parish has one church and nothing places the chapel elsewhere. Leaning per precedent ss-philip-and-james-exton s15, sacred-heart-havertown s13 and st-pius-x-broomall s25. Hard because no page gives the chapel's address and 'accessible through gate' (with a door code) suggests a separate building, presumably on the grounds. No exposition claimed (R38).",
+      "question": "Is the Adoration Chapel at St. Martin of Tours Church, so its daily 7:00 AM-7:00 PM Adoration goes there?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM at the church, in the Adoration Chapel",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, entered through the gate"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-chapel"
+    },
+    {
+      "id": "s40",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Immaculate Conception December 7 : 8:00 PM Portuguese Dezembro 7 (Vigilia)"
+        }
+      ],
+      "rationale": "R6, R29: no bulletin read prints holy-day times; the homepage's 'Upcoming Holy Days' block lists them with no year, on a page whose staff and weekly Mass times match the Nov 15 bulletin, and nothing contradicts it. Leaning per precedent st-matthias-bala-cynwyd s17 and st-margaret-narberth s28 (included). Hard because no year or weekday is printed (compare st-joseph-coatesville s45). The site's Dec 8 7:00 PM Spanish Mass is the weekly Tuesday 7:00 PM slot (POLICY rule 6), so not added; the weekly Dec 8 8:30 AM and Dec 25 Friday Masses are left alone (R17).",
+      "question": "Add the website's Upcoming Holy Days Masses (Immaculate Conception Dec 7-8, Christmas Dec 24-25)?",
+      "options": [
+        {
+          "label": "Include as the website gives",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "20:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil, Portuguese"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "holydays"
+    },
+    {
+      "id": "s41",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "December 8 : 10:00 AM English"
+        }
+      ],
+      "rationale": "R6, R29: no bulletin read prints holy-day times; the homepage's 'Upcoming Holy Days' block lists them with no year, on a page whose staff and weekly Mass times match the Nov 15 bulletin, and nothing contradicts it. Leaning per precedent st-matthias-bala-cynwyd s17 and st-margaret-narberth s28 (included). Hard because no year or weekday is printed (compare st-joseph-coatesville s45). The site's Dec 8 7:00 PM Spanish Mass is the weekly Tuesday 7:00 PM slot (POLICY rule 6), so not added; the weekly Dec 8 8:30 AM and Dec 25 Friday Masses are left alone (R17).",
+      "question": "Add the website's Upcoming Holy Days Masses (Immaculate Conception Dec 7-8, Christmas Dec 24-25)?",
+      "options": [
+        {
+          "label": "Include as the website gives",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, English"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "holydays"
+    },
+    {
+      "id": "s42",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "December 8 : 12:00 PM Bilingual English/Spanish"
+        }
+      ],
+      "rationale": "R6, R29: no bulletin read prints holy-day times; the homepage's 'Upcoming Holy Days' block lists them with no year, on a page whose staff and weekly Mass times match the Nov 15 bulletin, and nothing contradicts it. Leaning per precedent st-matthias-bala-cynwyd s17 and st-margaret-narberth s28 (included). Hard because no year or weekday is printed (compare st-joseph-coatesville s45). The site's Dec 8 7:00 PM Spanish Mass is the weekly Tuesday 7:00 PM slot (POLICY rule 6), so not added; the weekly Dec 8 8:30 AM and Dec 25 Friday Masses are left alone (R17).",
+      "question": "Add the website's Upcoming Holy Days Masses (Immaculate Conception Dec 7-8, Christmas Dec 24-25)?",
+      "options": [
+        {
+          "label": "Include as the website gives",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, English/Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "holydays"
+    },
+    {
+      "id": "s43",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM English"
+        }
+      ],
+      "rationale": "R6, R29: no bulletin read prints holy-day times; the homepage's 'Upcoming Holy Days' block lists them with no year, on a page whose staff and weekly Mass times match the Nov 15 bulletin, and nothing contradicts it. Leaning per precedent st-matthias-bala-cynwyd s17 and st-margaret-narberth s28 (included). Hard because no year or weekday is printed (compare st-joseph-coatesville s45). The site's Dec 8 7:00 PM Spanish Mass is the weekly Tuesday 7:00 PM slot (POLICY rule 6), so not added; the weekly Dec 8 8:30 AM and Dec 25 Friday Masses are left alone (R17).",
+      "question": "Add the website's Upcoming Holy Days Masses (Immaculate Conception Dec 7-8, Christmas Dec 24-25)?",
+      "options": [
+        {
+          "label": "Include as the website gives",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve, English"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "holydays"
+    },
+    {
+      "id": "s44",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "December 24 : 6:00 PM Spanish"
+        }
+      ],
+      "rationale": "R6, R29: no bulletin read prints holy-day times; the homepage's 'Upcoming Holy Days' block lists them with no year, on a page whose staff and weekly Mass times match the Nov 15 bulletin, and nothing contradicts it. Leaning per precedent st-matthias-bala-cynwyd s17 and st-margaret-narberth s28 (included). Hard because no year or weekday is printed (compare st-joseph-coatesville s45). The site's Dec 8 7:00 PM Spanish Mass is the weekly Tuesday 7:00 PM slot (POLICY rule 6), so not added; the weekly Dec 8 8:30 AM and Dec 25 Friday Masses are left alone (R17).",
+      "question": "Add the website's Upcoming Holy Days Masses (Immaculate Conception Dec 7-8, Christmas Dec 24-25)?",
+      "options": [
+        {
+          "label": "Include as the website gives",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve, Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "holydays"
+    },
+    {
+      "id": "s45",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "December 24 : 8:00 PM Portuguese"
+        }
+      ],
+      "rationale": "R6, R29: no bulletin read prints holy-day times; the homepage's 'Upcoming Holy Days' block lists them with no year, on a page whose staff and weekly Mass times match the Nov 15 bulletin, and nothing contradicts it. Leaning per precedent st-matthias-bala-cynwyd s17 and st-margaret-narberth s28 (included). Hard because no year or weekday is printed (compare st-joseph-coatesville s45). The site's Dec 8 7:00 PM Spanish Mass is the weekly Tuesday 7:00 PM slot (POLICY rule 6), so not added; the weekly Dec 8 8:30 AM and Dec 25 Friday Masses are left alone (R17).",
+      "question": "Add the website's Upcoming Holy Days Masses (Immaculate Conception Dec 7-8, Christmas Dec 24-25)?",
+      "options": [
+        {
+          "label": "Include as the website gives",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "20:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve, Portuguese"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "holydays"
+    },
+    {
+      "id": "s46",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://smtphila.org/",
+          "said": "December 25 : 10:00 AM Bilingual"
+        }
+      ],
+      "rationale": "R6, R29: no bulletin read prints holy-day times; the homepage's 'Upcoming Holy Days' block lists them with no year, on a page whose staff and weekly Mass times match the Nov 15 bulletin, and nothing contradicts it. Leaning per precedent st-matthias-bala-cynwyd s17 and st-margaret-narberth s28 (included). Hard because no year or weekday is printed (compare st-joseph-coatesville s45). The site's Dec 8 7:00 PM Spanish Mass is the weekly Tuesday 7:00 PM slot (POLICY rule 6), so not added; the weekly Dec 8 8:30 AM and Dec 25 Friday Masses are left alone (R17).",
+      "question": "Add the website's Upcoming Holy Days Masses (Immaculate Conception Dec 7-8, Christmas Dec 24-25)?",
+      "options": [
+        {
+          "label": "Include as the website gives",
+          "entry": {
+            "church_slug": "st-martin-of-tours-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas, bilingual"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "holydays"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "2efcbe90b10abba4663ba4ef4abed191",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T03:57:09.505522+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "35b270feb8a6353a49beae2ef399fd5306ffa1f54254c929ccd562ec43d4e329",
+        "fetched_at": "2026-11-15T16:46:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c11a8a90dc60c55ae1f117cdc9a62c11ed4cc32f76c72f4dab4a2977555cf04b",
+        "fetched_at": "2026-11-08T15:54:58Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005023,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY 4:00 pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY 4:00 pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30 pm (Português)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30 pm (Português)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Q'eqchi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am (Q'eqchi)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am (Q'eqchi)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 am (Português)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 am (Português)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 am (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 am (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00 pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00 pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "FRI 8:00 pm (Português)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "FRI 8:00 pm (Português)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 4:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY 4:00 pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY 4:00 pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 7:30 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30 pm (Português)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30 pm (Português)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": "07:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 7:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am (Q'eqchi)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am (Q'eqchi)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 am (Português)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 am (Português)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 11:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 am (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 am (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 1:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00 pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00 pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MON-FRI 8:30 am (in chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 7:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 7:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 7:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUE-THU 7:00 pm (in lower church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 8:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "FRI 8:00 pm (Português)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 min before every Mass (ask the sacristan)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "FRI 8:00 pm (Português)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "st-martin-of-tours-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am - 7:00 pm | Chapel"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d666f01abf419996dd88e5abc24581b25e67448c69d8c9e9a50436a2f3378c18",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "start time",
+          "end time"
+        ],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "confession Sat 15:30-16:00 @st-martin-of-tours-church-philadelphia",
+        "seed_said": "confession Sat 15:15-15:55 @st-martin-of-tours-church-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
