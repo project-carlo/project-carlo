@@ -1,0 +1,2141 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-veronica-howell",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:59Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T10:53:24Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church; all 10-page bulletins are images. Weekday 7:30, First Friday noon, Saturday 8:00 and 4:00, Sunday 7:30/10/12/5 Masses and Monday/Saturday confessions agree in both issues read and on the website. Dated: Simbang Gabi 6 AM Masses Dec 5-12 (Dec 6-12 from the website) and the Dec 8 7 PM holy-day Mass. Open: the Perpetual Adoration Chapel (location unstated; leaning include per precedent st-gabriel-marlboro s25, access by arrangement) and a website-only Monday 8 PM Benediction.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+      "fetched_at": "2026-11-29T17:52:59Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ce5b980edd4ef402f4691e1d9ba6e293fc89355efbfa52271f5b0fed54842ec1",
+      "fetched_at": "2026-11-24T00:09:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5beb9cf02ccd0b6afea414e56c55338f54d62434850ab15054818392f76ddbe2",
+      "fetched_at": "2026-11-15T16:50:16Z",
+      "published_date": null,
+      "read": false
+    },
+    {
+      "content_hash": "32bc8f94fda5ed694142d0f54220c3589697d3cec4ac1c373c704009acd7cbca",
+      "fetched_at": "2026-11-08T15:58:49Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+      "bulletins": [
+        "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+        "ce5b980edd4ef402f4691e1d9ba6e293fc89355efbfa52271f5b0fed54842ec1",
+        "5beb9cf02ccd0b6afea414e56c55338f54d62434850ab15054818392f76ddbe2",
+        "32bc8f94fda5ed694142d0f54220c3589697d3cec4ac1c373c704009acd7cbca"
+      ],
+      "cached": false,
+      "cost_usd": 0.007082,
+      "at": "2026-12-01T10:58:52.319351+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Masses: Mon - Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Join Us For Mass box of both issues read; the intentions (p4) list 7:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Masses: Mon - Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Join Us For Mass box of both issues read; the intentions (p4) list 7:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Masses: Mon - Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Join Us For Mass box of both issues read; the intentions (p4) list 7:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Masses: Mon - Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Join Us For Mass box of both issues read; the intentions (p4) list 7:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Daily Masses: Mon - Fri: 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Masses: Mon - Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Join Us For Mass box of both issues read; the intentions (p4) list 7:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "First Friday of each month: 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "First Friday of each month: 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "December 4: First Friday Mass at 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Friday of each month: 12:00 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named First Friday Mass in the schedule box of both issues; the newest week holds Friday Dec 4, whose intentions (p4) list 12:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Saturday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Saturday: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Saturday Vigil: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Saturday Vigil: 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil: 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues read; the ministers schedule (p5) and intentions (p4) list the same Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues read; the ministers schedule (p5) and intentions (p4) list the same Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues read; the ministers schedule (p5) and intentions (p4) list the same Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues read; the ministers schedule (p5) and intentions (p4) list the same Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Reconciliation: Monday: 7:00-8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Reconciliation: Monday: 7:00-8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday: 7:00-8:00 PM”"
+        }
+      ],
+      "rationale": "R1: Reconciliation box of both issues read; the website gives Mondays 7:00PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "Saturday: 2:30 - 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 2,
+          "said": "Saturday: 2:30 - 3:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 2:30 - 3:30 PM”"
+        }
+      ],
+      "rationale": "R1: Reconciliation box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "December 5: Simbang Gabi - Mass at 6 am (fellowship in PH)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 5: Simbang Gabi - Mass at 6 am (following in PH)”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass on or after as_of; fellowship in the parish hall places it at St. Veronica.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 2,
+          "said": "December 13: Simbang Mass at noon & fellowship"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 7: the culminating Simbang Gabi Mass is the regular Sunday 12:00 PM Mass (website: 'Culminating Mass celebrated on Sunday, December 13 at 12:00 PM'), so only the weekly slot is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 9,
+          "said": "December 9th: Presentation and Penance Service"
+        }
+      ],
+      "rationale": "R26: the Advent Mission penance service has no time in the bulletin or on the website (https://stveronica.com/ 'December 9 – Presentation and Penance Service').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/",
+          "said": "Simbang Gabi 2026: December 5 – 12, 6 AM Daily Mass each day. Sunday, December 13, Culminating Mass at 12:00 PM .",
+          "schedule_check": {
+            "checked_at": "2026-12-01T10:57:46Z",
+            "current_because": "The homepage on 2026-12-01 carries Advent 2026 notices (Simbang Gabi 2026, Advent Mission Dec 7-9, Dec 12 Guadalupe) and the Thanksgiving 2026 greeting.",
+            "bulletin": "68562e15",
+            "fits_because": "The newest bulletin (68562e15 p2) prints 'December 5: Simbang Gabi - Mass at 6 am' and 'December 13: Simbang Mass at noon'; the site fills in the daily 6 AM Masses between them."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish site's current Simbang Gabi notice gives a 6 AM Mass each day Dec 5-12; the bulletin's upcoming list names only the first and last.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/",
+          "said": "Simbang Gabi 2026: December 5 – 12, 6 AM Daily Mass each day. Sunday, December 13, Culminating Mass at 12:00 PM .",
+          "schedule_check": {
+            "checked_at": "2026-12-01T10:57:46Z",
+            "current_because": "The homepage on 2026-12-01 carries Advent 2026 notices (Simbang Gabi 2026, Advent Mission Dec 7-9, Dec 12 Guadalupe) and the Thanksgiving 2026 greeting.",
+            "bulletin": "68562e15",
+            "fits_because": "The newest bulletin (68562e15 p2) prints 'December 5: Simbang Gabi - Mass at 6 am' and 'December 13: Simbang Mass at noon'; the site fills in the daily 6 AM Masses between them."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish site's current Simbang Gabi notice gives a 6 AM Mass each day Dec 5-12; the bulletin's upcoming list names only the first and last.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/",
+          "said": "Simbang Gabi 2026: December 5 – 12, 6 AM Daily Mass each day. Sunday, December 13, Culminating Mass at 12:00 PM .",
+          "schedule_check": {
+            "checked_at": "2026-12-01T10:57:46Z",
+            "current_because": "The homepage on 2026-12-01 carries Advent 2026 notices (Simbang Gabi 2026, Advent Mission Dec 7-9, Dec 12 Guadalupe) and the Thanksgiving 2026 greeting.",
+            "bulletin": "68562e15",
+            "fits_because": "The newest bulletin (68562e15 p2) prints 'December 5: Simbang Gabi - Mass at 6 am' and 'December 13: Simbang Mass at noon'; the site fills in the daily 6 AM Masses between them."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish site's current Simbang Gabi notice gives a 6 AM Mass each day Dec 5-12; the bulletin's upcoming list names only the first and last.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/",
+          "said": "Simbang Gabi 2026: December 5 – 12, 6 AM Daily Mass each day. Sunday, December 13, Culminating Mass at 12:00 PM .",
+          "schedule_check": {
+            "checked_at": "2026-12-01T10:57:46Z",
+            "current_because": "The homepage on 2026-12-01 carries Advent 2026 notices (Simbang Gabi 2026, Advent Mission Dec 7-9, Dec 12 Guadalupe) and the Thanksgiving 2026 greeting.",
+            "bulletin": "68562e15",
+            "fits_because": "The newest bulletin (68562e15 p2) prints 'December 5: Simbang Gabi - Mass at 6 am' and 'December 13: Simbang Mass at noon'; the site fills in the daily 6 AM Masses between them."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish site's current Simbang Gabi notice gives a 6 AM Mass each day Dec 5-12; the bulletin's upcoming list names only the first and last.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/",
+          "said": "Simbang Gabi 2026: December 5 – 12, 6 AM Daily Mass each day. Sunday, December 13, Culminating Mass at 12:00 PM .",
+          "schedule_check": {
+            "checked_at": "2026-12-01T10:57:46Z",
+            "current_because": "The homepage on 2026-12-01 carries Advent 2026 notices (Simbang Gabi 2026, Advent Mission Dec 7-9, Dec 12 Guadalupe) and the Thanksgiving 2026 greeting.",
+            "bulletin": "68562e15",
+            "fits_because": "The newest bulletin (68562e15 p2) prints 'December 5: Simbang Gabi - Mass at 6 am' and 'December 13: Simbang Mass at noon'; the site fills in the daily 6 AM Masses between them."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish site's current Simbang Gabi notice gives a 6 AM Mass each day Dec 5-12; the bulletin's upcoming list names only the first and last.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/",
+          "said": "Simbang Gabi 2026: December 5 – 12, 6 AM Daily Mass each day. Sunday, December 13, Culminating Mass at 12:00 PM .",
+          "schedule_check": {
+            "checked_at": "2026-12-01T10:57:46Z",
+            "current_because": "The homepage on 2026-12-01 carries Advent 2026 notices (Simbang Gabi 2026, Advent Mission Dec 7-9, Dec 12 Guadalupe) and the Thanksgiving 2026 greeting.",
+            "bulletin": "68562e15",
+            "fits_because": "The newest bulletin (68562e15 p2) prints 'December 5: Simbang Gabi - Mass at 6 am' and 'December 13: Simbang Mass at noon'; the site fills in the daily 6 AM Masses between them."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish site's current Simbang Gabi notice gives a 6 AM Mass each day Dec 5-12; the bulletin's upcoming list names only the first and last.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/",
+          "said": "Simbang Gabi 2026: December 5 – 12, 6 AM Daily Mass each day. Sunday, December 13, Culminating Mass at 12:00 PM .",
+          "schedule_check": {
+            "checked_at": "2026-12-01T10:57:46Z",
+            "current_because": "The homepage on 2026-12-01 carries Advent 2026 notices (Simbang Gabi 2026, Advent Mission Dec 7-9, Dec 12 Guadalupe) and the Thanksgiving 2026 greeting.",
+            "bulletin": "68562e15",
+            "fits_because": "The newest bulletin (68562e15 p2) prints 'December 5: Simbang Gabi - Mass at 6 am' and 'December 13: Simbang Mass at noon'; the site fills in the daily 6 AM Masses between them."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish site's current Simbang Gabi notice gives a 6 AM Mass each day Dec 5-12; the bulletin's upcoming list names only the first and last.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; Advent Mission homily"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/",
+          "said": "December 8 – Holy Day Mass and Homily beginning at 7:00PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T10:57:46Z",
+            "current_because": "The homepage on 2026-12-01 carries the 2026 Advent Mission notice with its flyer, alongside other Dec 2026 events.",
+            "bulletin": "68562e15",
+            "fits_because": "The newest bulletin (68562e15 p2, p9) prints 'December 8: Holy Day Mass & Homily' and 'December 8th: Holy Day Mass and Homily' with no time; the site gives its time."
+          }
+        }
+      ],
+      "rationale": "R6, R16: a holy-day Mass the bulletin announces without a time; the parish site's current notice times it at 7:00 PM. Other Dec 8 Mass times are not printed, so none are added.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "68562e15",
+          "page": 5,
+          "said": "Perpetual Adoration Chapel ... Midnight to 1AM - Sunday, Monday, and Saturday ... All Adorers must be registered and make a weekly hour commitment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce5b980e",
+          "page": 5,
+          "said": "Perpetual Adoration Chapel ... Midnight to 1AM - Sunday, Monday, and Saturday ... All Adorers must be registered and make a weekly hour commitment."
+        },
+        {
+          "source": "website",
+          "url": "https://stveronica.com/devotions/",
+          "said": "The Blessed Sacrament is exposed at the Chapel for Eucharistic Adoration. It is open for registered adorers."
+        }
+      ],
+      "rationale": "R30, R46, POLICY Churches and chapels: no source says where the chapel stands, and POLICY leaves out a chapel whose location is unclear. Leaning include per precedent st-gabriel-marlboro s25: every page of the site and bulletin gives the one parish address (4215/4219 Route 9 North; directions page names one driveway), no other site is named, and seed church finds no other St. Veronica location. Round-the-clock hours (midnight-6 AM slots needing adorers) make it R46. Access: 'open for registered adorers' and 'must be registered' make it arrangement (R46), unlike s25's volunteer sign-up.",
+      "question": "Add the Perpetual Adoration Chapel as open 24 hours at St. Veronica (registered adorers)?",
+      "options": [
+        {
+          "label": "Include, 24 hours, access by arrangement",
+          "entry": {
+            "church_slug": "st-veronica-howell",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Perpetual Adoration Chapel",
+            "access": "arrangement",
+            "open_from": null,
+            "open_until": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Include, 24 hours, access not stated",
+          "entry": {
+            "church_slug": "st-veronica-howell",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Perpetual Adoration Chapel",
+            "access": "not_stated",
+            "open_from": null,
+            "open_until": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/devotions/",
+          "said": "Miraculous Medal Devotions Mondays after the 7:30AM Mass and Mondays at 8:00PM with Exposition and Benediction of the Blessed Sacrament"
+        }
+      ],
+      "rationale": "R29, R6: neither bulletin read (68562e15, ce5b980e) mentions it; the Devotions page is undated, though its other times (7:30 AM daily Mass, First Friday noon Mass) match the bulletin and it follows the bulletin's Monday 7-8 PM confessions. Leaning include under R6; R37/R46 keep a scheduled Benediction at a 24-hour chapel as its own slot. No end time is given.",
+      "question": "Add the Monday 8:00 PM Exposition and Benediction (Miraculous Medal devotion), given only on the website?",
+      "options": [
+        {
+          "label": "Mondays 8:00 PM",
+          "entry": {
+            "church_slug": "st-veronica-howell",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "20:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction; Miraculous Medal devotion"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Church open for private prayer"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/devotions/",
+          "said": "The church is open for private prayer and adoration Monday through Friday, from 6:30AM until 1:00PM."
+        }
+      ],
+      "rationale": "R38, R40: these are the church building's open hours for private prayer, not an Adoration schedule; exposition is in the Perpetual Adoration Chapel (see its question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Church open for private prayer"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/devotions/",
+          "said": "The church is open for private prayer and adoration Monday through Friday, from 6:30AM until 1:00PM."
+        }
+      ],
+      "rationale": "R38, R40: these are the church building's open hours for private prayer, not an Adoration schedule; exposition is in the Perpetual Adoration Chapel (see its question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Church open for private prayer"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/devotions/",
+          "said": "The church is open for private prayer and adoration Monday through Friday, from 6:30AM until 1:00PM."
+        }
+      ],
+      "rationale": "R38, R40: these are the church building's open hours for private prayer, not an Adoration schedule; exposition is in the Perpetual Adoration Chapel (see its question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Church open for private prayer"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/devotions/",
+          "said": "The church is open for private prayer and adoration Monday through Friday, from 6:30AM until 1:00PM."
+        }
+      ],
+      "rationale": "R38, R40: these are the church building's open hours for private prayer, not an Adoration schedule; exposition is in the Perpetual Adoration Chapel (see its question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-veronica-howell",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Church open for private prayer"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stveronica.com/devotions/",
+          "said": "The church is open for private prayer and adoration Monday through Friday, from 6:30AM until 1:00PM."
+        }
+      ],
+      "rationale": "R38, R40: these are the church building's open hours for private prayer, not an Adoration schedule; exposition is in the Perpetual Adoration Chapel (see its question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b3ed9f8c8cd31b1b7af36a6375a173c3",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T10:58:52.319351+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "68562e15ce830b4cc45d09c321bfde2b406de71890929311b6aad36fb6d94137",
+        "fetched_at": "2026-11-29T17:52:59Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "ce5b980edd4ef402f4691e1d9ba6e293fc89355efbfa52271f5b0fed54842ec1",
+        "fetched_at": "2026-11-24T00:09:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "5beb9cf02ccd0b6afea414e56c55338f54d62434850ab15054818392f76ddbe2",
+        "fetched_at": "2026-11-15T16:50:16Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "32bc8f94fda5ed694142d0f54220c3589697d3cec4ac1c373c704009acd7cbca",
+        "fetched_at": "2026-11-08T15:58:49Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007082,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Masses: Mon - Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Friday of each month: 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Friday of each month: 12:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "First Friday of each month: 12:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "First Friday of each month: 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 8:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 10:00 AM, 12:00 PM, 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday: 7:00-8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday: 7:00-8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday: 7:00-8:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday: 7:00-8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 2:30 - 3:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 2:30 - 3:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 2:30 - 3:30 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: 2:30 - 3:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-veronica-howell",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "06:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 5: Simbang Gabi - Mass at 6 am (following in PH)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d1e2eb7e11fba84e4755f2e4e7f5fed43806c48a4fbe02390ad678cd1a54e292",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-06 06:00 @st-veronica-howell",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-07 06:00 @st-veronica-howell",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 06:00 @st-veronica-howell",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s25"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 19:00 @st-veronica-howell",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-09 06:00 @st-veronica-howell",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-10 06:00 @st-veronica-howell",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-11 06:00 @st-veronica-howell",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-12 06:00 @st-veronica-howell",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
