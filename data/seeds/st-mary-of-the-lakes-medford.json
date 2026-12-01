@@ -1,0 +1,2524 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-of-the-lakes-medford",
+  "status": "ready",
+  "as_of": "2026-11-29T17:52:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T15:02:51Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (40 Jackson Road). Image-only bulletins; the p2 schedule box is the same in all four issues and the website agrees: Sat 5:30 PM vigil, Sun 7:30/9/10:30/12, Mon-Fri 7:15, Mon-Thu & Sat 9:00, Saturday confession after the 9 AM Mass (9:30) and 4:30 PM, and a 24/7 Adoration Chapel by the Jackson Road entrance. Dated: Dec 8 7 PM holy-day Mass, Christmas Eve and Day Masses. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+      "fetched_at": "2026-11-29T17:52:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b2b57a74701070c534980c92620dc8fd377a1b176a149e49dfeb15c2eb9ff72a",
+      "fetched_at": "2026-11-24T00:09:36Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ddd839d27f8f8bc2388a6853ebd2af21e3312dbe42af29bcb25c6315d4099b9e",
+      "fetched_at": "2026-11-15T16:49:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "003765e33928b349242c8e8cfce972c1cb8b133e6b1413562cae919bace6e71e",
+      "fetched_at": "2026-11-08T15:58:24Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+      "bulletins": [
+        "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+        "b2b57a74701070c534980c92620dc8fd377a1b176a149e49dfeb15c2eb9ff72a",
+        "ddd839d27f8f8bc2388a6853ebd2af21e3312dbe42af29bcb25c6315d4099b9e",
+        "003765e33928b349242c8e8cfce972c1cb8b133e6b1413562cae919bace6e71e"
+      ],
+      "cached": false,
+      "cost_usd": 0.010154,
+      "at": "2026-12-01T15:06:17.071113+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Saturday Vigil: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Saturday Vigil: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Saturday Vigil: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Saturday Vigil: 5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil: 5:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list 5:30pm on Nov 28 and Dec 5.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list all four Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list all four Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list all four Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list all four Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Friday (excl. 11/26): 7:15am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 7:15am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read (older ones exclude past holidays only); the p4 intentions list 7:15am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Friday (excl. 11/26): 7:15am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 7:15am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read (older ones exclude past holidays only); the p4 intentions list 7:15am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Friday (excl. 11/26): 7:15am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 7:15am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read (older ones exclude past holidays only); the p4 intentions list 7:15am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Friday (excl. 11/26): 7:15am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 7:15am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read (older ones exclude past holidays only); the p4 intentions list 7:15am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Friday: 7:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Friday (excl. 11/26): 7:15am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 7:15am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read (older ones exclude past holidays only); the p4 intentions list 7:15am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Thursday & Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list 9:00am Mon-Thu and Sat, none on Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Thursday & Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list 9:00am Mon-Thu and Sat, none on Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Thursday & Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list 9:00am Mon-Thu and Sat, none on Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Thursday & Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list 9:00am Mon-Thu and Sat, none on Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Monday-Thursday & Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Thursday & Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Times box of all four issues read; the p4 intentions list 9:00am Mon-Thu and Sat, none on Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 9:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Confession Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Confession Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Confession Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Confession Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+        },
+        {
+          "source": "website",
+          "url": "https://www.smlparish.org/liturgy",
+          "said": "Confession Times Saturday : 9:30 AM 4:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: After the 9:00am Mass, at 4:30pm, or by appointment”"
+        }
+      ],
+      "rationale": "R10: after a weekday (Saturday morning) Mass is 30 minutes after it starts; the parish's Mass Times page prints 9:30 AM, which agrees. No end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Confession Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "Confession Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "Confession Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "Confession Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: After the 9:00am Mass, at 4:30pm, or by appointment”"
+        }
+      ],
+      "rationale": "R1: clock time printed in all four issues; no end given, so none recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "24/7 Adoration Chapel, stop by, or if a regular, sign up at sml.weadorehim.com"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b57a74",
+          "page": 2,
+          "said": "24/7 Adoration Chapel, stop by, or if a regular, sign up at sml.weadorehim.com"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddd839d2",
+          "page": 2,
+          "said": "24/7 Adoration Chapel, stop by, or if a regular, sign up at sml.weadorehim.com"
+        },
+        {
+          "source": "agent",
+          "bulletin": "003765e3",
+          "page": 2,
+          "said": "24/7 Adoration Chapel, stop by, or if a regular, sign up at sml.weadorehim.com"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 6,
+          "said": "SML Lending Library located at the Jackson Road Entrance adjacent to the Adoration Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.smlparish.org/liturgy",
+          "said": "Sun Sat 12:00 AM to 11:59 PM Perpetual Adoration Chapel (24/7)"
+        }
+      ],
+      "rationale": "R46: a standing chapel open around the clock in all four issues. It is on site: p6 puts it beside the Jackson Road entrance (the church is 40 Jackson Road), and the site lists it on the church's Mass Times & Directions page. 'Stop by' is open to all; the sign-up code is for the scheduling website, not a door, so access is not stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 9,
+          "said": "Feast of the Immaculate Conception A Holy Day of Obligation Tuesday, December 8th 7:15am 9:00am (Livestreamed) 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Tuesday, December 8th 7:15am 9:00am (Livestreamed) 7:00pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: the holy-day 7:00pm Mass is outside the weekly schedule; the 7:15 and 9:00 Masses are the usual Tuesday slots and are not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 9,
+          "said": "Christmas Eve 4:00pm 6:00pm* (Children's Mass with Gospel Re-Enactment and Children's Choir) 8:00pm 10:00pm* with Festival Choir"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Christmas Eve 4:00pm*”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's own Christmas Mass card, at 40 Jackson Road; dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 9,
+          "said": "Christmas Eve 4:00pm 6:00pm* (Children's Mass with Gospel Re-Enactment and Children's Choir) 8:00pm 10:00pm* with Festival Choir"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “6:00pm* (Children's Mass with Gospel Re-Enactment and Children's Choir)”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's own Christmas Mass card, at 40 Jackson Road; dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 9,
+          "said": "Christmas Eve 4:00pm 6:00pm* (Children's Mass with Gospel Re-Enactment and Children's Choir) 8:00pm 10:00pm* with Festival Choir"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “8:00pm”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's own Christmas Mass card, at 40 Jackson Road; dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 9,
+          "said": "Christmas Eve 4:00pm 6:00pm* (Children's Mass with Gospel Re-Enactment and Children's Choir) 8:00pm 10:00pm* with Festival Choir"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “10:00pm* with Festival Choir and Brass Accompaniment”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's own Christmas Mass card, at 40 Jackson Road; dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 9,
+          "said": "Christmas Day 8:30am 10:00am (Livestreamed to YouTube.com/SMLParish) 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Christmas Day 8:30am (Livestreamed to YouTube/SMLParish) 11:30am”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's own Christmas Mass card; dated. R17: no cancellation of the weekly Friday 7:15 AM Mass is printed, so it is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 9,
+          "said": "Christmas Day 8:30am 10:00am (Livestreamed to YouTube.com/SMLParish) 11:30am"
+        }
+      ],
+      "rationale": "R1, R16: the parish's own Christmas Mass card; dated. R17: no cancellation of the weekly Friday 7:15 AM Mass is printed, so it is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 9,
+          "said": "Christmas Day 8:30am 10:00am (Livestreamed to YouTube.com/SMLParish) 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Christmas Day 8:30am (Livestreamed to YouTube/SMLParish) 11:30am”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's own Christmas Mass card; dated. R17: no cancellation of the weekly Friday 7:15 AM Mass is printed, so it is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lakes-medford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Chaplet of the Most Precious Blood Friday after 9:00am Mass"
+        }
+      ],
+      "rationale": "R24/R39: only a devotion line implies a Friday 9:00 Mass; the Mass Times box gives 9:00am Mon-Thu & Sat only and the p4 intentions list no Friday 9:00 Mass. Not a public Mass in the schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "62fb226e",
+          "page": 2,
+          "said": "Rosary Monday-Saturday: After each morning Mass; Monday-Friday: ~2:30pm; Miraculous Medal Novena Monday after 9:00am Mass; Our Lady of Perpetual Help Novena Tuesday and Saturday after 9:00am Mass"
+        }
+      ],
+      "rationale": "R24: Rosary and novenas are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "924ba4f030b9a7aabd2dca213e35cb97",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T15:06:17.071113+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "62fb226ec47424ad085d144cc946fdf8d62d9629ad30db0dd645f3def3f09c19",
+        "fetched_at": "2026-11-29T17:52:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b2b57a74701070c534980c92620dc8fd377a1b176a149e49dfeb15c2eb9ff72a",
+        "fetched_at": "2026-11-24T00:09:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "ddd839d27f8f8bc2388a6853ebd2af21e3312dbe42af29bcb25c6315d4099b9e",
+        "fetched_at": "2026-11-15T16:49:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "003765e33928b349242c8e8cfce972c1cb8b133e6b1413562cae919bace6e71e",
+        "fetched_at": "2026-11-08T15:58:24Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.010154,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil: 5:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil: 5:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil: 5:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil: 5:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 7:30am, 9:00am*, 10:30am, & 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/26): 7:15am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/11): 7:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/26): 7:15am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/11): 7:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/26): 7:15am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/11): 7:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/26): 7:15am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/11): 7:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/26): 7:15am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 7:15am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday (excl. 11/11): 7:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Thursday & Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: After the 9:00am Mass, at 4:30pm, or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": null,
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "24/7 Adoration Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "24/7 Adoration Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "24/7 Adoration Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "24/7 Adoration Chapel"
+          }
+        ],
+        "problems": [
+          "unreadable day 'Daily'"
+        ]
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Tuesday, December 8th 7:15am 9:00am (Livestreamed) 7:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Christmas Eve 4:00pm*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve; Children's Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "6:00pm* (Children's Mass with Gospel Re-Enactment and Children's Choir)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "8:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "10:00pm* with Festival Choir and Brass Accompaniment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Christmas Day 8:30am (Livestreamed to YouTube/SMLParish) 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-mary-of-the-lakes-medford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Christmas Day 8:30am (Livestreamed to YouTube/SMLParish) 11:30am"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "3cc4507db93f05f18513b31052f7fb4afb36280b789b13a5f47c5cc5350d6e71",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o18"
+        ],
+        "slots": [],
+        "opinion_said": "adoration  00:00-23:59 @st-mary-of-the-lakes-medford",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "62fb226e",
+              "page": 2,
+              "said": "24/7 Adoration Chapel, stop by, or if a regular, sign up at sml.weadorehim.com"
+            }
+          ],
+          "why": "R46: a chapel open around the clock is one continuous adoration 24h slot (s19), never a 00:00-23:59 weekly entry; same chapel and church as the opinion's reading.",
+          "at": "2026-12-01T15:06:31Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration None None @st-mary-of-the-lakes-medford",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "62fb226e",
+              "page": 2,
+              "said": "24/7 Adoration Chapel, stop by, or if a regular, sign up at sml.weadorehim.com"
+            }
+          ],
+          "why": "R46: s19 is the continuous entry for the 24/7 chapel the opinion recorded as 00:00-23:59 (d1); p6 places it by the Jackson Road entrance of the church.",
+          "at": "2026-12-01T15:06:35Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s26"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 10:00 @st-mary-of-the-lakes-medford",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "62fb226e",
+              "page": 9,
+              "said": "Christmas Day 8:30am 10:00am (Livestreamed to YouTube.com/SMLParish) 11:30am"
+            }
+          ],
+          "why": "R1, R16: the parish's Christmas card prints a 10:00am Christmas Day Mass between 8:30am and 11:30am; re-read at 188 dpi.",
+          "at": "2026-12-01T15:06:39Z"
+        }
+      }
+    ]
+  }
+}
