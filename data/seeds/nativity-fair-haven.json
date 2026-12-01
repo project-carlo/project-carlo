@@ -1,0 +1,1938 @@
+{
+  "schema_version": 1,
+  "parish_slug": "nativity-fair-haven",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:51:57Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T13:25:19Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (Fair Haven). Schedule box identical in all four issues: daily 8am Mon-Sat, Sat 4:30pm, Sun 7:30/9:30/11:30, Confession Sat 3:30-4:15. Text layers are garbled; everything was read from renders. Open: how to record Wednesdays-in-Advent Adoration (leaning a Nov 29-Dec 24 season).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+      "fetched_at": "2026-11-29T17:51:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "35ac8cfd01ca39946d3619d20488fff84755ad8c8f378d1c2a873123ecf5cbb5",
+      "fetched_at": "2026-11-24T00:08:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8bc9478f9edc57608fdd1fce28a8acaab58628cf41015d6a8ca2f5bd5b56a814",
+      "fetched_at": "2026-11-15T16:48:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ea506190907bc3f7b5d392f4f533de6c38f3038e37121576b7d11d795d9f8205",
+      "fetched_at": "2026-11-08T15:56:58Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+      "bulletins": [
+        "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+        "35ac8cfd01ca39946d3619d20488fff84755ad8c8f378d1c2a873123ecf5cbb5",
+        "8bc9478f9edc57608fdd1fce28a8acaab58628cf41015d6a8ca2f5bd5b56a814",
+        "ea506190907bc3f7b5d392f4f533de6c38f3038e37121576b7d11d795d9f8205"
+      ],
+      "cached": false,
+      "cost_usd": 0.008713,
+      "at": "2026-12-01T13:29:44.483845+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 4,
+          "said": "Monday, November 30 8:00am ... Saturday, December 5 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read; the Mass intentions list an 8:00am Mass every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 4,
+          "said": "Monday, November 30 8:00am ... Saturday, December 5 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read; the Mass intentions list an 8:00am Mass every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 4,
+          "said": "Monday, November 30 8:00am ... Saturday, December 5 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read; the Mass intentions list an 8:00am Mass every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 4,
+          "said": "Monday, November 30 8:00am ... Saturday, December 5 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read; the Mass intentions list an 8:00am Mass every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 4,
+          "said": "Monday, November 30 8:00am ... Saturday, December 5 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read; the Mass intentions list an 8:00am Mass every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "DAILY MASS Monday thru Saturday: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 4,
+          "said": "Monday, November 30 8:00am ... Saturday, December 5 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read; the Mass intentions list an 8:00am Mass every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "WEEKEND MASSES Saturday: 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "WEEKEND MASSES Saturday: 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "WEEKEND MASSES Saturday: 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "WEEKEND MASSES Saturday: 4:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 4:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read and in every week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read and in every week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 9:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read and in every week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "Sunday: 7:30am Sunday: 9:30am Sunday: 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read and in every week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "CONFESSIONS Saturday: 3:30-4:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 2,
+          "said": "CONFESSIONS Saturday: 3:30-4:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8bc9478f",
+          "page": 2,
+          "said": "CONFESSIONS Saturday: 3:30-4:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 2,
+          "said": "CONFESSIONS Saturday: 3:30-4:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 3,
+          "said": "Saturday, December 5 3:30pm Reconciliation (Church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 3:30-4:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy box of all four bulletins read; the calendar places it in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 2,
+          "said": "Or by appointment with the Parish Office"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 3,
+          "said": "Friday, December 4 - First Friday 8:30am Exposition of the Blessed Sacrament 10:00am Benediction & Reposition"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 5,
+          "said": "First Friday December 4th ... After 8:00am Mass Exposition of the Blessed Sacrament 10:00am Benediction & Reposition"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday, December 4 - First Friday\n8:30am Exposition of the Blessed Sacrament\n10:00am Benediction & Reposition”"
+        }
+      ],
+      "rationale": "R1, POLICY (Weekly or dated, rule 2): the bulletin names it First Friday, so it is weekly on first Fridays. R11: none of the older issues' weeks holds a first Friday (Nov 8 issue covers Nov 7-15), so it could only appear in the newest. The website gives the same hours in the Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 5,
+          "said": "Advent Adoration Wednesdays in Advent 4pm in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 3,
+          "said": "Wednesday, December 2 4:00pm Advent Adoration (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 5,
+          "said": "Advent Adoration Wednesdays in Advent 4pm in the Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://nativitychurchnj.org/",
+          "said": "Advent Adoration Wednesdays during Advent. 4pm-5:30pm in the Chapel."
+        }
+      ],
+      "rationale": "R30/R33: the bulletin limits it to Advent but prints only one date (Dec 2) and no months, so POLICY's season (months it gives) and R14 (dates it prints) don't settle it. Leaning to a season of Advent 2026 (Sun Nov 29 - Thu Dec 24), which covers exactly the Wednesdays meant (Dec 2, 9, 16, 23). End 5:30 PM from the parish homepage (R6: current, lists Dec 2-22 events, fits the bulletin's 4pm). The Chapel is on the parish campus at 180 Ridge Rd (calendar lists Chapel alongside Library and Parish Hall; one-church parish), so it is at Church of the Nativity (POLICY, Churches and chapels).",
+      "question": "Add Advent Adoration, Wednesdays 4:00-5:30 PM in the Chapel, for Advent 2026 only?",
+      "options": [
+        {
+          "label": "Wednesdays 4-5:30 PM, Nov 29-Dec 24",
+          "entry": {
+            "church_slug": "nativity-fair-haven",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "17:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "Advent Adoration in the Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Wednesday Dec 2 only, 4-5:30 PM",
+          "entry": {
+            "church_slug": "nativity-fair-haven",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-02",
+            "start_time": "16:00",
+            "end_time": "17:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Adoration in the Chapel"
+          }
+        },
+        {
+          "label": "Wednesday Dec 2 only, 4 PM, no end (bulletin alone)",
+          "entry": {
+            "church_slug": "nativity-fair-haven",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-02",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Adoration in the Chapel"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 7,
+          "said": "The Feast of the Immaculate Conception December 8th Mass Times: 8:00am 12:15pm 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “The Feast of the Immaculate Conception\nDecember 8th\nMass Times:\n8:00am\n12:15pm\n7:00pm”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY (Weekly or dated, rule 7): holy-day Masses outside the weekly schedule are dated; the 8:00am is the regular Tuesday Mass and needs no slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 7,
+          "said": "The Feast of the Immaculate Conception December 8th Mass Times: 8:00am 12:15pm 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “The Feast of the Immaculate Conception\nDecember 8th\nMass Times:\n8:00am\n12:15pm\n7:00pm”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY (Weekly or dated, rule 7): holy-day Masses outside the weekly schedule are dated; the 8:00am is the regular Tuesday Mass and needs no slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 7,
+          "said": "December 10 Holy Hour Pray with us 7:00pm in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea506190",
+          "page": 3,
+          "said": "Thursday, November 12 ... 7:00pm Holy Hour"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “December 10\nHoly Hour\n7:00pm\nin the Church”"
+        }
+      ],
+      "rationale": "R1, R13, R16: printed only with a date. Nov 12 and Dec 10 are both second Thursdays, but no bulletin names a week of the month, so it stays dated; update mode will promote it if it recurs.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 9,
+          "said": "Simbang Gabi 2026 ... 6:30 PM ROSARY 7:00 PM | MASS December 12 Church of the Nativity - Fair Haven"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 10,
+          "said": "Simbang Gabi 2026 December 12 Church of the Nativity - Fair Haven"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “DECEMBER 12\nCHURCH OF THE NATIVITY - FAIR HAVEN\n6:30 PM ROSARY 7:00 PM | MASS”"
+        }
+      ],
+      "rationale": "R1, R16: a dated public Mass at this church on the Monmouth County Simbang Gabi schedule; the 6:30 PM Rosary is left out (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 9,
+          "said": "Simbang Gabi December 13-19 at St Catherine of Siena Farmingdale, St. Joseph Keyport, St. Ann's Keansburg, St. James Red Bank, St. Benedict Holmdel, St. Michael's Long Branch, Holy Innocents Neptune; December 20 5:00 PM Mass St. Dorothea Church Eatontown"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 9,
+          "said": "Sensory Friendly Masses ... December 27th 2 p.m. St. Robert Bellarmine Freehold"
+        }
+      ],
+      "rationale": "R22: Masses at other parishes' churches belong to those parishes.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d8d3fc9",
+          "page": 8,
+          "said": "Fall Children's Choir ... plus Christmas Eve 4 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "35ac8cfd",
+          "page": 8,
+          "said": "plus Christmas Eve 4 PM Mass"
+        }
+      ],
+      "rationale": "R1, R16: the choir notice in both recent issues names a Christmas Eve 4 PM Mass at the parish; the full Christmas schedule is not yet printed and update mode will read it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "nativity-fair-haven",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent communal confessions with Holy Cross"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://nativitychurchnj.org/",
+          "said": "The Church of the Nativity and Holy Cross Church are hearing communal confessions on Tuesday, December 22, 7pm-8pm at the Church of the Nativity.",
+          "schedule_check": {
+            "checked_at": "2026-12-01T13:29:02Z",
+            "current_because": "Homepage news lists this Advent's events (Book Club Nov 30, Scripture Study Dec 2, Exposition Dec 4) matching the Nov 29 bulletin; checked 2026-12-01.",
+            "bulletin": "7d8d3fc9",
+            "fits_because": "The Nov 29 bulletin's Advent program (Advent Adoration, Dec 8, Dec 10 Holy Hour) fits an Advent penance service; nothing in it conflicts."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own current homepage gives a dated Advent penance service at this church with clock times; the bulletin has not printed it yet.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "9c3735fbeaea45fffd475cc3c9b68267",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T13:29:44.483845+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7d8d3fc9e8c6c5c6d5c696a845842569d03f6720b12538a69f1f36169071970e",
+        "fetched_at": "2026-11-29T17:51:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "35ac8cfd01ca39946d3619d20488fff84755ad8c8f378d1c2a873123ecf5cbb5",
+        "fetched_at": "2026-11-24T00:08:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "8bc9478f9edc57608fdd1fce28a8acaab58628cf41015d6a8ca2f5bd5b56a814",
+        "fetched_at": "2026-11-15T16:48:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "ea506190907bc3f7b5d392f4f533de6c38f3038e37121576b7d11d795d9f8205",
+        "fetched_at": "2026-11-08T15:56:58Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008713,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 4:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 4:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 4:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: 4:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 9:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 9:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 9:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 9:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 11:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 3:30-4:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 3:30-4:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 3:30-4:15pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: 3:30-4:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday, December 4 - First Friday\n8:30am Exposition of the Blessed Sacrament\n10:00am Benediction & Reposition"
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "First Friday\nDecember 4th\nAfter 8:00am Mass\nExposition of the Blessed Sacrament\n10:00am\nBenediction & Reposition"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "The Feast of the Immaculate Conception\nDecember 8th\nMass Times:\n8:00am\n12:15pm\n7:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "The Feast of the Immaculate Conception\nDecember 8th\nMass Times:\n8:00am\n12:15pm\n7:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "DECEMBER 12\nCHURCH OF THE NATIVITY - FAIR HAVEN\n6:30 PM ROSARY 7:00 PM | MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "DECEMBER 12\nCHURCH OF THE NATIVITY - FAIR HAVEN\n6:30 PM ROSARY 7:00 PM | MASS"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "DECEMBER 12\nCHURCH OF THE NATIVITY - FAIR HAVEN\n6:30 PM ROSARY 7:00 PM | MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "4:00pm Advent Adoration (Chapel)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Wednesdays in Advent\n4pm in the Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "nativity-fair-haven",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "December 10\nHoly Hour\n7:00pm\nin the Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5d86285c447d5c7db4d4095b67fd1f78549a2bdd8bd11250c902e21e94f80439",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-02 16:00 @nativity-fair-haven",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:00 @nativity-fair-haven",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "7d8d3fc9",
+              "page": 8,
+              "said": "Fall Children's Choir (4th-8th grade) Sing on Sunday, Dec 27 at 9:30 Mass plus Christmas Eve 4 PM Mass"
+            }
+          ],
+          "why": "R1, R16: the choir notice (also 35ac8cfd p8) names a Christmas Eve 4 PM Mass at the parish, and the Cherub Choir sings carols before it; a dated public Mass after as_of.",
+          "at": "2026-12-01T13:30:25Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-22 19:00-20:00 @nativity-fair-haven",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "adoration 2026-12-02 16:00 @nativity-fair-haven",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
