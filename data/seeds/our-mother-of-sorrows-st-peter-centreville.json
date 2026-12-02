@@ -1,0 +1,1786 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-mother-of-sorrows-st-peter-centreville",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:08:34Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:12:01Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: St. Peter (Sat 5 PM Vigil, Sat 3:30-4:45 confession) and Our Mother of Sorrows (Sun 9 and 11, Mon/Tue 8:30 Mass, Mon 4:45-6 Adoration and confession); the two image-only issues read agree, and the website places weekday Mass at OMOS. Wed-Fri 8:30 is a Prayer Service, left out. Holiday Masses from the p3 schedule and a Dec 29 no-Mass are dated. Open: where Dec 21 Reconciliation Monday is, and the calendar's Dec 7 4:30 Adoration.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+      "fetched_at": "2026-11-29T17:08:34Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4717990d9b558b07563956ab3685794703d95979cc59b35ca64c3b2d7a5414f1",
+      "fetched_at": "2026-11-24T00:07:49Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "60b1cafdb336c036e3d26451ffd682fd6da868a49113403ca32f9983a9e9d0e7",
+      "fetched_at": "2026-11-15T16:14:35Z",
+      "published_date": null,
+      "read": false
+    },
+    {
+      "content_hash": "93f3584fc9554a6fa32f809cacf52cbdf8ec5711f31b884ebdc1c323f9bcf07e",
+      "fetched_at": "2026-11-08T15:39:51Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+      "bulletins": [
+        "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+        "4717990d9b558b07563956ab3685794703d95979cc59b35ca64c3b2d7a5414f1",
+        "60b1cafdb336c036e3d26451ffd682fd6da868a49113403ca32f9983a9e9d0e7",
+        "93f3584fc9554a6fa32f809cacf52cbdf8ec5711f31b884ebdc1c323f9bcf07e"
+      ],
+      "cached": false,
+      "cost_usd": 0.00307,
+      "at": "2026-12-02T14:15:57.919847+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-queenstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Weekend Masses St Peter the Apostle Saturday | 5:00pm Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4717990d",
+          "page": 1,
+          "said": "Weekend Masses St Peter the Apostle Saturday | 5:00pm Vigil"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St Peter the Apostle Saturday | 5:00pm Vigil”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues read; the Dec calendar lists '5:00p Mass-STP' each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4717990d",
+          "page": 1,
+          "said": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Our Mother of Sorrows Sunday | 9:00am, 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4717990d",
+          "page": 1,
+          "said": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Our Mother of Sorrows Sunday | 9:00am, 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Weekday Masses Monday | 8:30am Tuesday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4717990d",
+          "page": 1,
+          "said": "Weekday Masses Monday | 8:30am Tuesday | 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.sorrowsparish.org/mass-times",
+          "said": "Monday - Tuesday: 8:30 AM at OMOS-CENTREVILLE, MD"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday | 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; the box names no church, and the parish's Mass Times page places it at OMOS (R6), as does p3's 'Tour of the Church Monday, Dec 7 after 8:30am Mass' about Our Mother of Sorrows Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Weekday Masses Monday | 8:30am Tuesday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4717990d",
+          "page": 1,
+          "said": "Weekday Masses Monday | 8:30am Tuesday | 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.sorrowsparish.org/mass-times",
+          "said": "Monday - Tuesday: 8:30 AM at OMOS-CENTREVILLE, MD"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday | 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; the box names no church, and the parish's Mass Times page places it at OMOS (R6), as does p3's 'Tour of the Church Monday, Dec 7 after 8:30am Mass' about Our Mother of Sorrows Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Prayer Service"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Wednesday-Fri |8:30am Prayer Service"
+        }
+      ],
+      "rationale": "R24, R39: the schedule box and website call the Wed-Fri 8:30 a Prayer Service, not a Mass; the intentions list's Wed-Fri 8:30 AM lines (p3) are intentions at that service, not proof of Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Prayer Service"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Wednesday-Fri |8:30am Prayer Service"
+        }
+      ],
+      "rationale": "R24, R39: the schedule box and website call the Wed-Fri 8:30 a Prayer Service, not a Mass; the intentions list's Wed-Fri 8:30 AM lines (p3) are intentions at that service, not proof of Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Prayer Service"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Wednesday-Fri |8:30am Prayer Service"
+        }
+      ],
+      "rationale": "R24, R39: the schedule box and website call the Wed-Fri 8:30 a Prayer Service, not a Mass; the intentions list's Wed-Fri 8:30 AM lines (p3) are intentions at that service, not proof of Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-queenstown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Confession Saturday | 3:30pm - 4:45pm -St Peters"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4717990d",
+          "page": 1,
+          "said": "Confession Saturday | 3:30pm - 4:45pm -St Peters"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession Saturday | 3:30pm - 4:45pm - St Peters”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box of both issues; the Dec calendar lists '3:30p Confession' each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "16:45",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 1,
+          "said": "Our Mother of Sorrows Mondays |4:45- 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4717990d",
+          "page": 1,
+          "said": "Our Mother of Sorrows Mondays |4:45- 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "ADORATION and Reconciliation Mondays Weekly 4:45-6:00PM Our Mother of Sorrows Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Our Mother of Sorrows Mondays |4:45 - 6:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box and the p3 Adoration and Reconciliation notice of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "16:45",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "ADORATION and Reconciliation Mondays Weekly 4:45-6:00PM Our Mother of Sorrows Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4717990d",
+          "page": 3,
+          "said": "ADORATION and Reconciliation Mondays Weekly 4:45-6:00PM Our Mother of Sorrows Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “ADORATION and Reconciliation Mondays Weekly 4:45-6:00PM Our Mother of Sorrows Church”"
+        }
+      ],
+      "rationale": "R1: the p3 notice in both issues; the website gives 'ADORATION: Mondays 4:45-6:00PM' at Mother of Sorrows.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-queenstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "IMMACULATE CONCEPTION DEC 7 5:00PM ST PETER THE APOSTLE"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “DEC 7 5:00PM ST PETER THE APOSTLE”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day vigil Mass on the p3 Holiday Mass Schedule, also in the p2 letter and the Dec 7 calendar ('5:00p Mass-STP').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "DEC 8 9:00AM AND 12 NOON AT OUR MOTHER OF SORROWS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “DEC 8 9:00AM AND 12 NOON AT OUR MOTHER OF SORROWS”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses on the p3 Holiday Mass Schedule and p2 letter. The Tue 8:30 Mass is not said to be cancelled, so no cancellation (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "DEC 8 9:00AM AND 12 NOON AT OUR MOTHER OF SORROWS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “DEC 8 9:00AM AND 12 NOON AT OUR MOTHER OF SORROWS”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses on the p3 Holiday Mass Schedule and p2 letter. The Tue 8:30 Mass is not said to be cancelled, so no cancellation (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve Children's Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "CHRISTMAS EVE 4:00PM OUR MOTHER OF SORROWS- CHILDRENS MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “4:00PM OUR MOTHER OF SORROWS CHILDRENS MASS”"
+        }
+      ],
+      "rationale": "R1, R16: p3 Holiday Mass Schedule and the Dec 24 calendar entry; a children's Mass is open, not limited to a group.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-queenstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "6:30PM ST PETER THE APOSTLE"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “6:30PM ST PETER THE APOSTLE”"
+        }
+      ],
+      "rationale": "R1, R16: p3 Holiday Mass Schedule under Christmas Eve; also the p5 choir notice 'Christmas Eve Mass, 6:30 PM at St Peters'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "CHRISTMAS DAY 9:00AM OUR MOTHER OF SORROWS 11:00AM OUR MOTHER OF SORROWS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “9:00AM OUR MOTHER OF SORROWS”"
+        }
+      ],
+      "rationale": "R1, R16: p3 Holiday Mass Schedule and the Dec 25 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "CHRISTMAS DAY 9:00AM OUR MOTHER OF SORROWS 11:00AM OUR MOTHER OF SORROWS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “11:00AM OUR MOTHER OF SORROWS”"
+        }
+      ],
+      "rationale": "R1, R16: p3 Holiday Mass Schedule and the Dec 25 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-queenstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "FEAST OF MOTHER MARY OUR QUEEN DEC 31 5:00PM ST PETER THE APOSTLE"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “DEC 31 5:00PM ST PETER THE APOSTLE”"
+        }
+      ],
+      "rationale": "R1, R16: p3 Holiday Mass Schedule (vigil of the Jan 1 solemnity) and the Dec 31 calendar '5:00p Feast of Mary Mother our Queen-Mass'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "JAN 1, 2027 9:00AM AND 11:00AM AT OUR MOTHER OF SORROWS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “JAN 1, 2027 9:00AM AND 11:00AM AT OUR MOTHER OF SORROWS”"
+        }
+      ],
+      "rationale": "R1, R16: p3 Holiday Mass Schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 3,
+          "said": "JAN 1, 2027 9:00AM AND 11:00AM AT OUR MOTHER OF SORROWS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “JAN 1, 2027 9:00AM AND 11:00AM AT OUR MOTHER OF SORROWS”"
+        }
+      ],
+      "rationale": "R1, R16: p3 Holiday Mass Schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-29",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 4,
+          "said": "29 Office Closed 8:30 NO MASS"
+        }
+      ],
+      "rationale": "R1, R16: the December calendar says no 8:30 Mass on Tuesday Dec 29; the weekday Mass is at OMOS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 2,
+          "said": "we will have another Reconciliation Monday here on 21 December. Confessions from 3 pm to 7 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 4,
+          "said": "21 Reconciliation Monday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “In preparation for Christmas, we will have another Reconciliation Monday here on 21 December. Confessions from 3 pm to 7 pm.”"
+        }
+      ],
+      "rationale": "R32: the pastor's letter says 'here' and the calendar names no church. Leaning Our Mother of Sorrows, where the weekly Monday confession and Adoration are held (p1, p3) and where the calendar puts that day's 4:45 Adoration.",
+      "question": "Add Reconciliation Monday confessions Dec 21, 3-7 PM, at Our Mother of Sorrows?",
+      "options": [
+        {
+          "label": "Dec 21 3-7 PM at Our Mother of Sorrows",
+          "entry": {
+            "church_slug": "our-mother-of-sorrows-centreville",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-21",
+            "start_time": "15:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Reconciliation Monday"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Dec 21 3-7 PM at St. Peter",
+          "entry": {
+            "church_slug": "st-peter-the-apostle-queenstown",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-21",
+            "start_time": "15:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Reconciliation Monday"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44ecd4e7",
+          "page": 4,
+          "said": "7 ... 4:30p Adoration 5:00p Mass-STP"
+        }
+      ],
+      "rationale": "C8/R40: the calendar gives 4:30 on Dec 7 against the standing Mondays 4:45-6:00 (p3), with no end time and no reason; it may be a dated change or a typo. Leaning per R40 to record the dated entry without cancelling the weekly 4:45 (R17); the calendar also omits that day's confession, which is not a stated cancellation.",
+      "question": "Add a Dec 7 Adoration at 4:30 PM (calendar) at Our Mother of Sorrows?",
+      "options": [
+        {
+          "label": "Dec 7 4:30 PM Adoration",
+          "entry": {
+            "church_slug": "our-mother-of-sorrows-centreville",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "16:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (weekly 4:45 covers it)",
+          "entry": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "41856be9ff4088a60d99698b20dab720",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T14:15:57.919847+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "44ecd4e785b521906225b15bfbf4e6367a0607184d9a92cd40828464165a0fe1",
+        "fetched_at": "2026-11-29T17:08:34Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4717990d9b558b07563956ab3685794703d95979cc59b35ca64c3b2d7a5414f1",
+        "fetched_at": "2026-11-24T00:07:49Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "60b1cafdb336c036e3d26451ffd682fd6da868a49113403ca32f9983a9e9d0e7",
+        "fetched_at": "2026-11-15T16:14:35Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "93f3584fc9554a6fa32f809cacf52cbdf8ec5711f31b884ebdc1c323f9bcf07e",
+        "fetched_at": "2026-11-08T15:39:51Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00307,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-queenstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St Peter the Apostle Saturday | 5:00pm Vigil"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St Peter the Apostle Saturday | 5:00pm Vigil"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St Peter the Apostle Saturday | 5:00pm Vigil"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "St Peter the Apostle Saturday | 5:00pm Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Sunday | 9:00am, 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday | 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday | 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday | 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday | 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday | 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday | 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday | 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday | 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-queenstown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession Saturday | 3:30pm - 4:45pm - St Peters"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession Saturday | 3:30pm - 4:45pm - St Peters"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confession Saturday | 3:30pm - 4:45pm - St Peters"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confession Saturday | 3:30pm - 4:45pm - St Peters"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "16:45",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Mondays |4:45 - 6:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Mondays |4:45 - 6:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Mondays |4:45 - 6:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Our Mother of Sorrows Mondays |4:45 - 6:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "16:45",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "ADORATION and Reconciliation Mondays Weekly 4:45-6:00PM Our Mother of Sorrows Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "ADORATION and Reconciliation Mondays Weekly 4:45-6:00PM Our Mother of Sorrows Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "ADORATION and Reconciliation Mondays Weekly 4:45-6:00PM Our Mother of Sorrows Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "ADORATION and Reconciliation Mondays Weekly 4:45-6:00PM Our Mother of Sorrows Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-queenstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "DEC 7 5:00PM ST PETER THE APOSTLE"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "DEC 8 9:00AM AND 12 NOON AT OUR MOTHER OF SORROWS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "DEC 8 9:00AM AND 12 NOON AT OUR MOTHER OF SORROWS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve Children's Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "4:00PM OUR MOTHER OF SORROWS CHILDRENS MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-queenstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6:30PM ST PETER THE APOSTLE"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "9:00AM OUR MOTHER OF SORROWS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "11:00AM OUR MOTHER OF SORROWS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-queenstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of Mother Mary Our Queen",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "DEC 31 5:00PM ST PETER THE APOSTLE"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "JAN 1, 2027 9:00AM AND 11:00AM AT OUR MOTHER OF SORROWS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "JAN 1, 2027 9:00AM AND 11:00AM AT OUR MOTHER OF SORROWS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-mother-of-sorrows-centreville",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "15:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "In preparation for Christmas, we will have another Reconciliation Monday here on 21 December. Confessions from 3 pm to 7 pm."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "3ddedc0a853aa439dbedf27faafa6019268cbe070cb7cc9c4f1ab6ae98ccd0c4",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-29 08:30 cancelled @our-mother-of-sorrows-centreville",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "44ecd4e7",
+              "page": 4,
+              "said": "29 Office Closed 8:30 NO MASS"
+            }
+          ],
+          "why": "R1, R16: the December calendar's Tuesday Dec 29 cell says the regular 8:30 Mass will not take place; the Tue 8:30 weekday Mass is at OMOS (p1 box, website).",
+          "at": "2026-12-02T14:16:18Z"
+        }
+      }
+    ]
+  }
+}
