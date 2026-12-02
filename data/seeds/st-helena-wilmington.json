@@ -1,0 +1,1454 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-helena-wilmington",
+  "status": "ready",
+  "as_of": "2026-11-29T17:46:03Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T09:29:54Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The Liturgical Schedule box (p7) is identical in all four bulletins read (Nov 8 to Nov 29, 2026): Mon-Sat 9 AM, Sat 5 PM vigil, Sun 8 and 10 AM; confession Saturdays 3:30-4:30 PM and first Fridays after the 9 AM Mass. The weekly intentions agree. No Adoration is printed; no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+      "fetched_at": "2026-11-29T17:46:03Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3a5bb69681bd5bf575eb0f04cd9123b14b942dabde0ef9b70af9c22c52ec02e6",
+      "fetched_at": "2026-11-24T00:03:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "12e2fa95aced830bb1e432eb16b7c8458814f9dbd69f3e04f5e7b6ec34e4922c",
+      "fetched_at": "2026-11-15T16:38:18Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b88b2a13073463bf5505a0f9cfcafab1594628f70cfbbd2d6351d9a2b4bc4b2b",
+      "fetched_at": "2026-11-08T15:52:20Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+      "bulletins": [
+        "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+        "3a5bb69681bd5bf575eb0f04cd9123b14b942dabde0ef9b70af9c22c52ec02e6",
+        "12e2fa95aced830bb1e432eb16b7c8458814f9dbd69f3e04f5e7b6ec34e4922c",
+        "b88b2a13073463bf5505a0f9cfcafab1594628f70cfbbd2d6351d9a2b4bc4b2b"
+      ],
+      "cached": false,
+      "cost_usd": 0.003451,
+      "at": "2026-12-02T09:32:24.506543+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Daily Mass: Monday ~ Saturday 9 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read, and the weekly Mass intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Daily Mass: Monday ~ Saturday 9 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read, and the weekly Mass intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Daily Mass: Monday ~ Saturday 9 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read, and the weekly Mass intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Daily Mass: Monday ~ Saturday 9 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read, and the weekly Mass intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Daily Mass: Monday ~ Saturday 9 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read, and the weekly Mass intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Daily Mass: Monday ~ Saturday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 2,
+          "said": "9:00 AM (Mass intentions listed every day Monday through Saturday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Daily Mass: Monday ~ Saturday 9 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read, and the weekly Mass intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Saturday Vigil 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Saturday Vigil 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Saturday Vigil 5 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Saturday Vigil 5 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Saturday Vigil 5 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read; the intentions list Saturday 5:00 PM each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Sunday 8 a.m. & 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Sunday 8 a.m. & 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Sunday 8 a.m. & 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Sunday 8 a.m. & 10 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Sunday 8 a.m. & 10 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read; the intentions list Sunday 8:00 and 10:00 AM each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Sunday 8 a.m. & 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Sunday 8 a.m. & 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Sunday 8 a.m. & 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Sunday 8 a.m. & 10 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Sunday 8 a.m. & 10 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read; the intentions list Sunday 8:00 and 10:00 AM each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Confessions: ... Saturdays 3:30 - 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Confessions: ... Saturdays 3:30 - 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Confessions: ... Saturdays 3:30 - 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Confessions: ... Saturdays 3:30 - 4:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Saturdays 3:30 - 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Confessions: First Fridays after 9 a.m. mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a5bb696",
+          "page": 7,
+          "said": "Confessions: First Fridays after 9 a.m. mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12e2fa95",
+          "page": 7,
+          "said": "Confessions: First Fridays after 9 a.m. mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b88b2a13",
+          "page": 7,
+          "said": "Confessions: First Fridays after 9 a.m. mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Confessions: First Fridays after 9 a.m. mass”"
+        }
+      ],
+      "rationale": "R1, R10: printed in the schedule box of all four bulletins; the newest bulletin's week holds Friday December 4, a first Friday. POLICY, Times: after a weekday Mass starts 30 minutes after it (9:30 AM), with no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 7,
+          "said": "Or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-helena-wilmington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Reconciliation"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "def529d1",
+          "page": 2,
+          "said": "Saturday, December 5th 10:30 AM — First Reconciliation"
+        }
+      ],
+      "rationale": "R24, R25: the children's First Reconciliation is a sacramental-preparation celebration for one class, not a confession time open to the public.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "cb34d8def04d8fc5a56e38127b199e2d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T09:32:24.506543+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "def529d1e7efd3b38c680830a45be435411315767826669bf51bdc948cab0896",
+        "fetched_at": "2026-11-29T17:46:03Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3a5bb69681bd5bf575eb0f04cd9123b14b942dabde0ef9b70af9c22c52ec02e6",
+        "fetched_at": "2026-11-24T00:03:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "12e2fa95aced830bb1e432eb16b7c8458814f9dbd69f3e04f5e7b6ec34e4922c",
+        "fetched_at": "2026-11-15T16:38:18Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "b88b2a13073463bf5505a0f9cfcafab1594628f70cfbbd2d6351d9a2b4bc4b2b",
+        "fetched_at": "2026-11-08T15:52:20Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003451,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Daily Mass: Monday ~ Saturday 9 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Saturday Vigil 5 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Saturday Vigil 5 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Saturday Vigil 5 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Saturday Vigil 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Sunday 8 a.m. & 10 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Sunday 8 a.m. & 10 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Sunday 8 a.m. & 10 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Sunday 8 a.m. & 10 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Sunday 8 a.m. & 10 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Sunday 8 a.m. & 10 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Sunday 8 a.m. & 10 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Sunday 8 a.m. & 10 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Confessions: First Fridays after 9 a.m. mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Confessions: First Fridays after 9 a.m. mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Confessions: First Fridays after 9 a.m. mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Confessions: First Fridays after 9 a.m. mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Saturdays 3:30 - 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Saturdays 3:30 - 4:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Saturdays 3:30 - 4:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Saturdays 3:30 - 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-helena-wilmington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, December 5th\n10:30 AM — First Reconciliation"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "88801de37e5f7ce5df528cf132e7967a324828fa379a1df87ee4a5b60bac4e51",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "confession 2026-12-05 10:30 @st-helena-wilmington",
+        "seed_said": "confession 2026-12-05 10:30 @st-helena-wilmington",
+        "resolution": {
+          "how": "auto",
+          "reason": "policy-exclusion"
+        }
+      }
+    ]
+  }
+}
