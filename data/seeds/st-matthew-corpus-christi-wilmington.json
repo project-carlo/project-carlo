@@ -1,0 +1,1855 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-matthew-corpus-christi-wilmington",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:08:59Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:09:57Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches sharing one pastor: St. Matthew and Corpus Christi. Weekend and weekday Masses agree in all four issues and on the website. The newest issue (Nov 29) adds a St. Matthew 1st Friday 6:00 PM Mass with a 5:00-5:45 Holy Hour and Confessions, and 1st Saturday Confession after the 8:30 Mass; the website confirms the 1st Friday schedule. Open: Corpus Christi Saturday Confession, 3:00-3:45 in the bulletins vs 3:15 on the website.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+      "fetched_at": "2026-11-29T17:08:59Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a4fd38f24c20002e0d90e73d934ef91e8b7249c389ab96986385bb301380cd96",
+      "fetched_at": "2026-11-24T00:08:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ffe16482b7b0c3b3941e21ead6d7fe154a1d58ada5f2aa4fe7789e4daa21f8b0",
+      "fetched_at": "2026-11-15T16:15:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b94256dab12d14f97ce4dc54d99865268be9cba28536b047ee7f8a7311f58a94",
+      "fetched_at": "2026-11-08T15:41:08Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+      "bulletins": [
+        "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+        "a4fd38f24c20002e0d90e73d934ef91e8b7249c389ab96986385bb301380cd96",
+        "ffe16482b7b0c3b3941e21ead6d7fe154a1d58ada5f2aa4fe7789e4daa21f8b0",
+        "b94256dab12d14f97ce4dc54d99865268be9cba28536b047ee7f8a7311f58a94"
+      ],
+      "cached": false,
+      "cost_usd": 0.003492,
+      "at": "2026-12-02T10:13:57.244650+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "STM MASS TIMES ... WEEKEND MASSES Saturday | 5:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "STM MASS TIMES ... WEEKEND MASSES Saturday | 5:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "STM MASS TIMES ... WEEKEND MASSES Saturday | 5:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "STM MASS TIMES ... WEEKEND MASSES Saturday | 5:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 5:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Matthew schedule box of all four issues read; the intentions list Sat 5:15PM at St. Matthew.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "STM MASS TIMES ... Sunday | 7:00am (No Music) & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "STM MASS TIMES ... Sunday | 7:00am (No Music) & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "STM MASS TIMES ... Sunday | 7:00am (No Music) & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "STM MASS TIMES ... Sunday | 7:00am (No Music) & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:00am (No Music) & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Matthew schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "STM MASS TIMES ... Sunday | 7:00am (No Music) & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "STM MASS TIMES ... Sunday | 7:00am (No Music) & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "STM MASS TIMES ... Sunday | 7:00am (No Music) & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "STM MASS TIMES ... Sunday | 7:00am (No Music) & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:00am (No Music) & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Matthew schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 2,
+          "said": "St. Matthew ... TUESDAY, DECEMBER 1 8:30AM ... THURSDAY, DECEMBER 3 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES Tuesday, Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES Tuesday, Thursday, and 1st Saturday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES Tuesday, Thursday, and 1st Saturday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES Tuesday, Thursday, and 1st Saturday | 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmatthewsde.com/",
+          "said": "Tuesday : 8:30 AM Thursday : 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “TUESDAY, DECEMBER 1\n  8:30AM - George Tressler”"
+        }
+      ],
+      "rationale": "R1, R35: the newest box lists Tuesday, Thursday without a time (the new 1st Friday line was inserted between them and the time), but its intentions give 8:30AM on Tue Dec 1 and Thu Dec 3, the three older boxes print Tuesday, Thursday 8:30am, and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 2,
+          "said": "St. Matthew ... TUESDAY, DECEMBER 1 8:30AM ... THURSDAY, DECEMBER 3 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES Tuesday, Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES Tuesday, Thursday, and 1st Saturday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES Tuesday, Thursday, and 1st Saturday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES Tuesday, Thursday, and 1st Saturday | 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmatthewsde.com/",
+          "said": "Tuesday : 8:30 AM Thursday : 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “THURSDAY, DECEMBER 3\n  8:30AM - Timothy James Poukish”"
+        }
+      ],
+      "rationale": "R1, R35: the newest box lists Tuesday, Thursday without a time (the new 1st Friday line was inserted between them and the time), but its intentions give 8:30AM on Tue Dec 1 and Thu Dec 3, the three older boxes print Tuesday, Thursday 8:30am, and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES ... 1st Saturday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 2,
+          "said": "St. Matthew SATURDAY, DECEMBER 5 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st Saturday | 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Matthew box of all four issues; the newest week holds the first Saturday (Dec 5) and its intentions list 8:30AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "STM MASS TIMES WEEKDAY MASSES ... 1st Friday | 6:00pm (Holy Hour 5:00pm - 5:45pm)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmatthewsde.com/",
+          "said": "First Friday : 5:00 PM Holy Hour; Mass begins at 6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st Friday | 6:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the newest St. Matthew schedule box, whose week holds the first Friday (Dec 4). New to the box since the Nov 22 issue (older weeks held no first Friday); the website's St. Matthew schedule gives the same First Friday 6:00 PM Mass, so it is a standing monthly Mass, not a one-off.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "1st Friday | 6:00pm (Holy Hour 5:00pm - 5:45pm)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmatthewsde.com/",
+          "said": "First Friday : 5:00 PM Holy Hour"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “(Holy Hour 5:00pm - 5:45pm)”"
+        }
+      ],
+      "rationale": "R1, POLICY (What to extract: a Holy Hour is Adoration): printed in the newest St. Matthew box with clock times; the website gives the same First Friday 5:00 PM Holy Hour.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "CONFESSIONS 1st Friday | 5:00pm - 5:45pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmatthewsde.com/",
+          "said": "Confession: Held during the Rosary following First Friday and Saturday Mass or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st Friday | 5:00pm - 5:45pm”"
+        }
+      ],
+      "rationale": "R1, POLICY (Times: a stated clock time wins): the newest St. Matthew box prints 1st Friday Confessions 5:00-5:45pm. The website's older wording (during the Rosary after the Mass) is superseded by the bulletin's clock time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "CONFESSIONS ... 1st Saturday after 8:30am Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmatthewsde.com/",
+          "said": "Confession: Held during the Rosary following First Friday and Saturday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st Saturday after 8:30am Mass”"
+        }
+      ],
+      "rationale": "R1, R10: the newest St. Matthew box prints Confessions on the 1st Saturday after the 8:30am Mass; a Saturday-morning Mass is a weekday Mass under POLICY, so it starts 30 minutes after, 9:00 AM, no end.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "CC MASS TIMES ... WEEKEND MASSES Saturday | 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "CC MASS TIMES ... WEEKEND MASSES Saturday | 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "CC MASS TIMES ... WEEKEND MASSES Saturday | 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "CC MASS TIMES ... WEEKEND MASSES Saturday | 4:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 4:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Corpus Christi schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "CC MASS TIMES ... Sunday | 8:00am (No Music) & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "CC MASS TIMES ... Sunday | 8:00am (No Music) & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "CC MASS TIMES ... Sunday | 8:00am (No Music) & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "CC MASS TIMES ... Sunday | 8:00am (No Music) & 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:00am (No Music) & 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Corpus Christi schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "CC MASS TIMES ... Sunday | 8:00am (No Music) & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "CC MASS TIMES ... Sunday | 8:00am (No Music) & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "CC MASS TIMES ... Sunday | 8:00am (No Music) & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "CC MASS TIMES ... Sunday | 8:00am (No Music) & 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:00am (No Music) & 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Corpus Christi schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 2,
+          "said": "Corpus Christi MONDAY, NOVEMBER 30 8:30AM ... WEDNESDAY, DECEMBER 2 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, and 1st Friday | 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Corpus Christi box of all four issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 2,
+          "said": "Corpus Christi MONDAY, NOVEMBER 30 8:30AM ... WEDNESDAY, DECEMBER 2 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, and 1st Friday | 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Corpus Christi box of all four issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "CC MASS TIMES WEEKDAY MASSES Monday, Wednesday, and 1st Friday | 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 2,
+          "said": "Corpus Christi FRIDAY, DECEMBER 4 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 2,
+          "said": "MONTHLY DEVOTIONS: First Friday of the month at 8:30AM – Sacred Heart."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, and 1st Friday | 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Corpus Christi box of all four issues; the newest week holds the first Friday and its intentions list 8:30am. The Sacred Heart devotion line names the same Mass, not another slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 1,
+          "said": "CC MASS TIMES ... CONFESSIONS Saturday | 3:00pm - 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4fd38f2",
+          "page": 1,
+          "said": "CC MASS TIMES ... CONFESSIONS Saturday | 3:00pm - 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ffe16482",
+          "page": 1,
+          "said": "CC MASS TIMES ... CONFESSIONS Saturday | 3:00pm - 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b94256da",
+          "page": 1,
+          "said": "CC MASS TIMES ... CONFESSIONS Saturday | 3:00pm - 3:45pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmatthewsde.com/",
+          "said": "Confession: Saturdays at 3:15 PM or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Saturday | 3:00pm - 3:45pm”"
+        }
+      ],
+      "rationale": "R6, R28: all four bulletins print 3:00-3:45pm, but the parish website's Corpus Christi box says Saturdays at 3:15 PM, a real conflict. Leaning to the bulletin: it is printed weekly and current, while the website's St. Matthew confession wording is already outdated against the newest bulletin.",
+      "question": "Corpus Christi Saturday Confession: the bulletins' 3:00-3:45 PM or the website's 3:15 PM?",
+      "options": [
+        {
+          "label": "Saturdays 3:00-3:45 PM",
+          "entry": {
+            "church_slug": "corpus-christi-wilmington",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "15:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Saturdays 3:15 PM",
+          "entry": {
+            "church_slug": "corpus-christi-wilmington",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stmatthewsde.com/",
+          "said": "Confession ... or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 2,
+          "said": "ROSARY: Weekdays following morning Mass at CC & STM. Saturday @ 3:30PM at Corpus Christi."
+        }
+      ],
+      "rationale": "R24: the Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ac8dd62",
+          "page": 2,
+          "said": "PRAYER GROUP: 2nd & 4th Tuesday of the month from 7PM to 8PM in the Chapel."
+        }
+      ],
+      "rationale": "R24: a prayer group, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "23be0ec04be8bc4ccc997d7f4c94fbc9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T10:13:57.244650+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2ac8dd62e9108fbc0f3116db178442ee5801dfaa3683f87914fe5bdcde85c1e4",
+        "fetched_at": "2026-11-29T17:08:59Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a4fd38f24c20002e0d90e73d934ef91e8b7249c389ab96986385bb301380cd96",
+        "fetched_at": "2026-11-24T00:08:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "ffe16482b7b0c3b3941e21ead6d7fe154a1d58ada5f2aa4fe7789e4daa21f8b0",
+        "fetched_at": "2026-11-15T16:15:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "b94256dab12d14f97ce4dc54d99865268be9cba28536b047ee7f8a7311f58a94",
+        "fetched_at": "2026-11-08T15:41:08Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003492,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "TUESDAY, DECEMBER 1\n  8:30AM - George Tressler"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THURSDAY, DECEMBER 3\n  8:30AM - Timothy James Poukish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st Friday | 6:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st Saturday | 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday, Thursday, and 1st Saturday | 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 5:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 5:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 5:15pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday | 5:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:00am (No Music) & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:00am (No Music) & 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 7:00am (No Music) & 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 7:00am (No Music) & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:00am (No Music) & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:00am (No Music) & 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 7:00am (No Music) & 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 7:00am (No Music) & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "corpus-christi-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "corpus-christi-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "corpus-christi-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Wednesday, and 1st Friday | 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "corpus-christi-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday | 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "corpus-christi-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:00am (No Music) & 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:00am (No Music) & 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:00am (No Music) & 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 8:00am (No Music) & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "corpus-christi-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:00am (No Music) & 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:00am (No Music) & 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:00am (No Music) & 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 8:00am (No Music) & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "corpus-christi-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 3:00pm - 3:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 3:00pm - 3:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 3:00pm - 3:45pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday | 3:00pm - 3:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "17:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st Friday | 5:00pm - 5:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st Saturday after 8:30am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-matthew-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "17:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "(Holy Hour 5:00pm - 5:45pm)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "91ae13bbf1a3ef7c5861041ef3322829234a1cabd8dea513daec594cdcd59253",
+    "differences": []
+  }
+}
