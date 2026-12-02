@@ -57,7 +57,8 @@ seed Run  seed × each parish, a batch at a time ─▶ seed-review of a chunk �
   into the playbook, keeps it near its target sizes, and lists each rule it merged or
   reworded, which the PR shows. Fixes across batches are advisory flags for `reconcile`.
 - **Promote and pr are code**: promote runs `factory/stages/promote.yaml`'s commands;
-  pr pushes, opens the PR and writes its summary from the ledger.
+  pr pushes, opens the PR and writes its summary from the ledger. A summary past GitHub's
+  65,536-character limit continues in PR comments.
 - **Seed Runs** use the map Run's batches: a parish's batch is the first one holding one
   of its churches' roster refs. Parishes are drafted a batch at a time, in plan order.
   At the end of a batch, `seed-review` takes every parish drafted and not reviewed since
