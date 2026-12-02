@@ -1,0 +1,1742 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-shelton",
+  "status": "ready",
+  "as_of": "2026-11-29T17:16:11Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T19:51:48Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, weekday and Saturday Confession times agree on p1 of all three issues and on the website; Adoration Tue and Fri 1-7 PM in the parish's Eucharistic Adoration Chapel. Dated Confession: a Dec 21 Penance Service and three Lenten speaker nights. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+      "fetched_at": "2026-11-29T17:16:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d5b2c7f994722f49f4fcfe76092e46807f3fbb4cc38a50c8dcf76a05fc658eba",
+      "fetched_at": "2026-11-24T00:15:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "27fef38b630f89e578caf7a9132f599dd6beb5ff37f631db72d24ad920df2260",
+      "fetched_at": "2026-11-15T16:32:57Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+      "bulletins": [
+        "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+        "d5b2c7f994722f49f4fcfe76092e46807f3fbb4cc38a50c8dcf76a05fc658eba",
+        "27fef38b630f89e578caf7a9132f599dd6beb5ff37f631db72d24ad920df2260"
+      ],
+      "cached": false,
+      "cost_usd": 0.008268,
+      "at": "2026-12-02T19:55:04.099472+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sjcshelton.org/",
+          "said": "Monday-Friday: 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: the Weekly Mass Schedule box on p1 of all three issues and the website give 7:00 AM; the intentions agree. One dated 6:45 AM intention (Fri Nov 20, 27fef38b p2) is a past one-off (R16) against the standing schedule (R40).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sjcshelton.org/",
+          "said": "Monday-Friday: 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: the Weekly Mass Schedule box on p1 of all three issues and the website give 7:00 AM; the intentions agree. One dated 6:45 AM intention (Fri Nov 20, 27fef38b p2) is a past one-off (R16) against the standing schedule (R40).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sjcshelton.org/",
+          "said": "Monday-Friday: 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: the Weekly Mass Schedule box on p1 of all three issues and the website give 7:00 AM; the intentions agree. One dated 6:45 AM intention (Fri Nov 20, 27fef38b p2) is a past one-off (R16) against the standing schedule (R40).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sjcshelton.org/",
+          "said": "Monday-Friday: 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: the Weekly Mass Schedule box on p1 of all three issues and the website give 7:00 AM; the intentions agree. One dated 6:45 AM intention (Fri Nov 20, 27fef38b p2) is a past one-off (R16) against the standing schedule (R40).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Weekly Mass Schedule Monday through Friday 7:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sjcshelton.org/",
+          "said": "Monday-Friday: 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: the Weekly Mass Schedule box on p1 of all three issues and the website give 7:00 AM; the intentions agree. One dated 6:45 AM intention (Fri Nov 20, 27fef38b p2) is a past one-off (R16) against the standing schedule (R40).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Saturday Vigil 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Saturday Vigil 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Saturday Vigil 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil 4:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues; the intentions list 4:00 p.m. every Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues and the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues and the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Sunday ... 9:00 a.m. ... No Sunday 9:00 a.m. Mass during June, July and August"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Sunday ... 9:00 a.m. ... No Sunday 9:00 a.m. Mass during June, July and August"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Sunday ... 9:00 a.m. ... No Sunday 9:00 a.m. Mass during June, July and August"
+        },
+        {
+          "source": "website",
+          "url": "https://www.sjcshelton.org/",
+          "said": "Sunday: 7:30 AM, 9:00 AM (September-May)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish) No Sunday 9:00 a.m. Mass during June, July and August”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the box gives the months it is not held, so the season is September through May (the website says the same).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "12:00 p.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "12:00 p.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "12:00 p.m. (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues; the intentions say 12:00 noon Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays 3:00 p.m. to 3:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays 3:00 p.m. to 3:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays 3:00 p.m. to 3:45 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays 3:00 p.m. to 3:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues and the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Eucharistic Adoration Chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 4,
+          "said": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m. and Fridays from 1:00-7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 5,
+          "said": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m. and Fridays from 1:00-7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 3,
+          "said": "1st Eucharistic Adoration (1 p.m., Chapel). 4th Eucharistic Adoration (1 -7 p.m., Chapel). Holy Hour for the Dying (1 p.m., Chapel)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R38: the Adoration box in all issues. The chapel is the parish's own: its calendar puts it beside the Choir Loft, Upper Room and the Pastoral Center behind the Church, and p1 has the Rosary 'in chapel'; the parish has one address. The Friday 1 PM Holy Hour for the Dying is inside this period (R37). The chapel closes when Shelton schools close for weather, a condition with no dates; the closure on Nov 26-27 (d5b2c7f9 p3) is past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Eucharistic Adoration Chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 4,
+          "said": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m. and Fridays from 1:00-7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 5,
+          "said": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m. and Fridays from 1:00-7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 3,
+          "said": "1st Eucharistic Adoration (1 p.m., Chapel). 4th Eucharistic Adoration (1 -7 p.m., Chapel). Holy Hour for the Dying (1 p.m., Chapel)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m. and Fridays from 1:00-7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R38: the Adoration box in all issues. The chapel is the parish's own: its calendar puts it beside the Choir Loft, Upper Room and the Pastoral Center behind the Church, and p1 has the Rosary 'in chapel'; the parish has one address. The Friday 1 PM Holy Hour for the Dying is inside this period (R37). The chapel closes when Shelton schools close for weather, a condition with no dates; the closure on Nov 26-27 (d5b2c7f9 p3) is past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Penance Service"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 4,
+          "said": "Dec. 21: Penance Service, 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5b2c7f9",
+          "page": 4,
+          "said": "Dec. 21: Penance Service, 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27fef38b",
+          "page": 4,
+          "said": "Dec. 21: Penance Service, 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Dec. 21: Penance Service, 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Advent Penance Service after as_of, printed in Save the Dates in all three issues. No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-02-16",
+        "start_time": "19:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lenten Speaker Series"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 4,
+          "said": "Lenten Speaker Series February 16th 7:00 p.m. ... February 23rd 7:00 p.m. ... March 2nd 7:00 p.m. ... The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Confession on the three printed speaker nights, all after as_of; printed in all three issues (d5b2c7f9 p4, 27fef38b p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-02-23",
+        "start_time": "19:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lenten Speaker Series"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 4,
+          "said": "Lenten Speaker Series February 16th 7:00 p.m. ... February 23rd 7:00 p.m. ... March 2nd 7:00 p.m. ... The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Confession on the three printed speaker nights, all after as_of; printed in all three issues (d5b2c7f9 p4, 27fef38b p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-03-02",
+        "start_time": "19:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lenten Speaker Series"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 4,
+          "said": "Lenten Speaker Series February 16th 7:00 p.m. ... February 23rd 7:00 p.m. ... March 2nd 7:00 p.m. ... The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Confession on the three printed speaker nights, all after as_of; printed in all three issues (d5b2c7f9 p4, 27fef38b p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "Holy Day Mass Schedule 5:30 p.m. Vigil Holy Day 7:00 a.m., 12:05 p.m., 5:30 p.m."
+        }
+      ],
+      "rationale": "POLICY Dates: a generic holy-day schedule names no date, so no dated Mass can be pinned down (Dec 8 is not printed); update mode will read the issue that dates it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Padre Pio Prayer Group at St. Jude Parish, Monroe"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 5,
+          "said": "Padre Pio Prayer Group ... December 5, 2026 St. Jude Parish 707 Monroe Turnpike Monroe, CT ... 8:30 a.m. Rosary Recitation & Confession 9:00 a.m. Mass"
+        }
+      ],
+      "rationale": "R22: held at another parish (St. Jude, Monroe); its 8:30 Confession is excluded with it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-shelton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Padre Pio Prayer Group at St. Jude Parish, Monroe"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 5,
+          "said": "8:30 a.m. Rosary Recitation & Confession"
+        }
+      ],
+      "rationale": "R22: held at another parish (St. Jude, Monroe).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 5,
+          "said": "Tota Pulchra Marian Conference ... St. Matthew's Parish, 216 Scribner Rd., Norwalk ... Daily Mass with Bishop Caggiano"
+        }
+      ],
+      "rationale": "R22, R26: at another parish, and the Mass has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 4,
+          "said": "April 23: Confirmation, 7 p.m. May 1: 1st Communion, 10 a.m."
+        }
+      ],
+      "rationale": "R24, POLICY What to extract: the bulletin does not call these a Mass, and both are sacramental celebrations for candidates' families; update mode will read later issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "568ecd43",
+          "page": 1,
+          "said": "The Rosary is prayed on Thursday evenings 7:00 p.m. to 8:00 p.m. in chapel."
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration. Same for Stations of the Cross on Lenten Fridays and the Miraculous Medal Novena (Thu 7 PM, p3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "1214535f981946da35f48c29f5ffc6c8",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T19:55:04.099472+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "568ecd43d99ad61ac2cfae5ef70e6442a3f184efe1fce9444482449cac9f47ae",
+        "fetched_at": "2026-11-29T17:16:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d5b2c7f994722f49f4fcfe76092e46807f3fbb4cc38a50c8dcf76a05fc658eba",
+        "fetched_at": "2026-11-24T00:15:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "27fef38b630f89e578caf7a9132f599dd6beb5ff37f631db72d24ad920df2260",
+        "fetched_at": "2026-11-15T16:32:57Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008268,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil 4:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil 4:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil 4:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 5,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish) No Sunday 9:00 a.m. Mass during June, July and August"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish) No Sunday 9:00 a.m. Mass during June, July and August"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish) No Sunday 9:00 a.m. Mass during June, July and August"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m., 10:30 a.m., 12:00 p.m. (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 3:00 p.m. to 3:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays 3:00 p.m. to 3:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays 3:00 p.m. to 3:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Eucharistic Adoration Chapel; closed if Shelton Schools are cancelled or have an early dismissal.",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Eucharistic Adoration Chapel; closed if Shelton Schools are cancelled or have an early dismissal.",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m. and Fridays from 1:00-7:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m. and Fridays from 1:00-7:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Adoration of the Blessed Sacrament takes place in the Eucharistic Adoration Chapel on Tuesdays from 1:00-7:00 p.m. and Fridays from 1:00-7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Penance Service",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Dec. 21: Penance Service, 7:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Dec. 21: Penance Service, 7:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Dec. 21: Penance Service, 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-02-16",
+          "start_time": "19:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lenten Speaker Series",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-02-23",
+          "start_time": "19:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lenten Speaker Series",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-joseph-shelton",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-03-02",
+          "start_time": "19:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lenten Speaker Series",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation will be offered each night 7:30-8:00 p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "3bde2e88c5101c141ad15399302d5396280e186c3fdfa10a4643b5a398d8937e",
+    "differences": []
+  }
+}
