@@ -1,0 +1,2281 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-toms-river",
+  "status": "needs_review",
+  "as_of": "2026-11-15T16:49:39Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T05:50:31Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: St. Joseph (all weekly Masses, Saturday confession) and St. Gertrude (2nd Sunday 9 AM). Both bulletins (Nov 8, Nov 15) agree; dated items are the Thanksgiving 7 AM cancellation and the Dec 15 Advent Penance Service. Open: 'Prayer in the Presence' (2nd Tue 7 PM) as Adoration, the website-only Adoration Chapel 9 AM-9 PM daily (location unstated), and St. Gertrude's summer Sundays.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+      "fetched_at": "2026-11-15T16:49:39Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5203d4995c86ca08fb027014d355ca69156c751736669952e8b6a2213b7881a5",
+      "fetched_at": "2026-11-08T22:02:39Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+      "bulletins": [
+        "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+        "5203d4995c86ca08fb027014d355ca69156c751736669952e8b6a2213b7881a5"
+      ],
+      "cached": false,
+      "cost_usd": 0.006592,
+      "at": "2026-12-02T05:55:00.604285+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Mass Schedule: Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "En Semana: 7:00am & 9:00am de lunes a viernes en inglés."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Weekdays: 7:00am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 7:00am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; p8 gives Monday to Friday, and every weekday in the p3 intentions has 7:00 and 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Saturday: 8:00am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Saturday: 8:00am, 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:00am, 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in the p3 intentions (Sat Nov 21 8:00).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Saturday: 8:00am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Saturday: 8:00am, 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:00am, 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in the p2 celebrant schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues, the p2 celebrant schedule and the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues, the p2 celebrant schedule and the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues, the p2 celebrant schedule and the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues, the p2 celebrant schedule and the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues, the p2 celebrant schedule and the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "6:30pm (Mass in Spanish) Misa en Espanol"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "Domingo: ... 6:30pm español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "6:30pm (Mass in Spanish) Misa en Espanol"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 and p8 schedule boxes of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gertrude-island-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "St. Gertrude, Island Heights: 2nd Sunday of the Month: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 3,
+          "said": "St. Gertrude's Church, Island Heights 9:00 Elizabeth Ulaky req. by her Family"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Gertrude, Island Heights: 2nd Sunday of the Month: 9:00am”"
+        }
+      ],
+      "rationale": "R1, POLICY weekly rule 2: the p1 box of both issues names the 2nd Sunday; the Nov 8 (2nd Sunday) intentions list the 9:00 St. Gertrude Mass, and the p2 celebrant schedule marks it n/a on Nov 22 and 29 (4th and 5th Sundays).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Saturdays 4:00 - 4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 8,
+          "said": "Confesiones : Sábado 4:00- 4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Saturdays 4:00 - 4:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Reconciliation/Confessions: Saturdays 4:00 - 4:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 and p8 boxes of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 4,
+          "said": "Thanksgiving Mass November 26 9:00AM There will not be a 7:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “November 26 at 9:00AM\nThere will not be a 7:00AM Mass”"
+        }
+      ],
+      "rationale": "R19, R16: the Nov 8 issue cancels the 7:00 AM Mass on Thanksgiving (after as_of); the newest issue's p7 still gives only the 9:00 AM Thanksgiving Mass, so nothing contradicts it. The 9:00 AM Mass is the weekly Thursday slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Penance Service"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 5,
+          "said": "Tuesday, December 15 7:00pm St. Joseph's Church Advent PENANCE SERVICE"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Tuesday, December 15\n7:00pm\nSt. Joseph’s Church\nPENANCE SERVICE”"
+        }
+      ],
+      "rationale": "R1: a dated Penance (Confession) service at the church; no end time is printed. The homepage also lists 'Advent Penance Services 2026'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Devotions: Miraculous Medal & St. Jude Novenas: Following Tuesday 9:00am Mass"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6666b6d3",
+          "page": 1,
+          "said": "Devotions: ... Prayer in the Presence: 2nd Tuesday 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5203d499",
+          "page": 4,
+          "said": "Prayer in the Presence Come Pray With Deacon ... Tuesday, November 10 at 7pm. Come and experience the intense love of God expressed in scripture, prayer and song!"
+        }
+      ],
+      "rationale": "R30: listed under Devotions, and the Nov 10 poster (a host above a chalice) describes scripture, prayer and song; no issue calls it Adoration, Exposition or a Holy Hour, and no church is named. POLICY leaves out a devotion not called Adoration, so I lean leave out. Doubt: 'in the Presence' suggests prayer before the Blessed Sacrament.",
+      "question": "Add 'Prayer in the Presence', 2nd Tuesdays 7:00 PM, as Adoration?",
+      "options": [
+        {
+          "label": "Second Tuesdays 7:00 PM at St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-toms-river",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "second"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Prayer in the Presence"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/organization-groups/adoration-chapel",
+          "said": "The Adoration Chapel is now open daily from 9:00am-9:00pm. Please call 732-349-0018 x2204 to hear the access code to enter the Chapel."
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/",
+          "said": "Adoration Chapel Open from 9:00am-9:00pm Call 732-349-0018 x2204 for access code"
+        }
+      ],
+      "rationale": "R32, R38, R6: the parish's own site (read 2026-12-02; its Mass and Confession times match 6666b6d3 p1) gives the chapel's hours, but neither bulletin mentions the chapel and no source says where it is. The site's 'Find Us' lists the church, the PMC (509 Hooper Ave), St. Gertrude and the cemetery, with no separate chapel address, so it is most likely at the church (685 Hooper Ave); leaning per precedent st-gabriel-marlboro s25 and st-james-red-bank s33. A code is needed at every hour; the format keeps access only for 24-hour chapels, so the note says so. Not 24 hours, so seven weekly slots (R46 not).",
+      "question": "Add the Adoration Chapel, open daily 9:00 AM-9:00 PM (website only, access code), at St. Joseph Church?",
+      "options": [
+        {
+          "label": "Daily 9 AM-9 PM at St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-toms-river",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel; access code from the parish office"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/organization-groups/adoration-chapel",
+          "said": "The Adoration Chapel is now open daily from 9:00am-9:00pm. Please call 732-349-0018 x2204 to hear the access code to enter the Chapel."
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/",
+          "said": "Adoration Chapel Open from 9:00am-9:00pm Call 732-349-0018 x2204 for access code"
+        }
+      ],
+      "rationale": "R32, R38, R6: the parish's own site (read 2026-12-02; its Mass and Confession times match 6666b6d3 p1) gives the chapel's hours, but neither bulletin mentions the chapel and no source says where it is. The site's 'Find Us' lists the church, the PMC (509 Hooper Ave), St. Gertrude and the cemetery, with no separate chapel address, so it is most likely at the church (685 Hooper Ave); leaning per precedent st-gabriel-marlboro s25 and st-james-red-bank s33. A code is needed at every hour; the format keeps access only for 24-hour chapels, so the note says so. Not 24 hours, so seven weekly slots (R46 not).",
+      "question": "Add the Adoration Chapel, open daily 9:00 AM-9:00 PM (website only, access code), at St. Joseph Church?",
+      "options": [
+        {
+          "label": "Daily 9 AM-9 PM at St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-toms-river",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel; access code from the parish office"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/organization-groups/adoration-chapel",
+          "said": "The Adoration Chapel is now open daily from 9:00am-9:00pm. Please call 732-349-0018 x2204 to hear the access code to enter the Chapel."
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/",
+          "said": "Adoration Chapel Open from 9:00am-9:00pm Call 732-349-0018 x2204 for access code"
+        }
+      ],
+      "rationale": "R32, R38, R6: the parish's own site (read 2026-12-02; its Mass and Confession times match 6666b6d3 p1) gives the chapel's hours, but neither bulletin mentions the chapel and no source says where it is. The site's 'Find Us' lists the church, the PMC (509 Hooper Ave), St. Gertrude and the cemetery, with no separate chapel address, so it is most likely at the church (685 Hooper Ave); leaning per precedent st-gabriel-marlboro s25 and st-james-red-bank s33. A code is needed at every hour; the format keeps access only for 24-hour chapels, so the note says so. Not 24 hours, so seven weekly slots (R46 not).",
+      "question": "Add the Adoration Chapel, open daily 9:00 AM-9:00 PM (website only, access code), at St. Joseph Church?",
+      "options": [
+        {
+          "label": "Daily 9 AM-9 PM at St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-toms-river",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel; access code from the parish office"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/organization-groups/adoration-chapel",
+          "said": "The Adoration Chapel is now open daily from 9:00am-9:00pm. Please call 732-349-0018 x2204 to hear the access code to enter the Chapel."
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/",
+          "said": "Adoration Chapel Open from 9:00am-9:00pm Call 732-349-0018 x2204 for access code"
+        }
+      ],
+      "rationale": "R32, R38, R6: the parish's own site (read 2026-12-02; its Mass and Confession times match 6666b6d3 p1) gives the chapel's hours, but neither bulletin mentions the chapel and no source says where it is. The site's 'Find Us' lists the church, the PMC (509 Hooper Ave), St. Gertrude and the cemetery, with no separate chapel address, so it is most likely at the church (685 Hooper Ave); leaning per precedent st-gabriel-marlboro s25 and st-james-red-bank s33. A code is needed at every hour; the format keeps access only for 24-hour chapels, so the note says so. Not 24 hours, so seven weekly slots (R46 not).",
+      "question": "Add the Adoration Chapel, open daily 9:00 AM-9:00 PM (website only, access code), at St. Joseph Church?",
+      "options": [
+        {
+          "label": "Daily 9 AM-9 PM at St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-toms-river",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel; access code from the parish office"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/organization-groups/adoration-chapel",
+          "said": "The Adoration Chapel is now open daily from 9:00am-9:00pm. Please call 732-349-0018 x2204 to hear the access code to enter the Chapel."
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/",
+          "said": "Adoration Chapel Open from 9:00am-9:00pm Call 732-349-0018 x2204 for access code"
+        }
+      ],
+      "rationale": "R32, R38, R6: the parish's own site (read 2026-12-02; its Mass and Confession times match 6666b6d3 p1) gives the chapel's hours, but neither bulletin mentions the chapel and no source says where it is. The site's 'Find Us' lists the church, the PMC (509 Hooper Ave), St. Gertrude and the cemetery, with no separate chapel address, so it is most likely at the church (685 Hooper Ave); leaning per precedent st-gabriel-marlboro s25 and st-james-red-bank s33. A code is needed at every hour; the format keeps access only for 24-hour chapels, so the note says so. Not 24 hours, so seven weekly slots (R46 not).",
+      "question": "Add the Adoration Chapel, open daily 9:00 AM-9:00 PM (website only, access code), at St. Joseph Church?",
+      "options": [
+        {
+          "label": "Daily 9 AM-9 PM at St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-toms-river",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel; access code from the parish office"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s30",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/organization-groups/adoration-chapel",
+          "said": "The Adoration Chapel is now open daily from 9:00am-9:00pm. Please call 732-349-0018 x2204 to hear the access code to enter the Chapel."
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/",
+          "said": "Adoration Chapel Open from 9:00am-9:00pm Call 732-349-0018 x2204 for access code"
+        }
+      ],
+      "rationale": "R32, R38, R6: the parish's own site (read 2026-12-02; its Mass and Confession times match 6666b6d3 p1) gives the chapel's hours, but neither bulletin mentions the chapel and no source says where it is. The site's 'Find Us' lists the church, the PMC (509 Hooper Ave), St. Gertrude and the cemetery, with no separate chapel address, so it is most likely at the church (685 Hooper Ave); leaning per precedent st-gabriel-marlboro s25 and st-james-red-bank s33. A code is needed at every hour; the format keeps access only for 24-hour chapels, so the note says so. Not 24 hours, so seven weekly slots (R46 not).",
+      "question": "Add the Adoration Chapel, open daily 9:00 AM-9:00 PM (website only, access code), at St. Joseph Church?",
+      "options": [
+        {
+          "label": "Daily 9 AM-9 PM at St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-toms-river",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel; access code from the parish office"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s31",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/organization-groups/adoration-chapel",
+          "said": "The Adoration Chapel is now open daily from 9:00am-9:00pm. Please call 732-349-0018 x2204 to hear the access code to enter the Chapel."
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/",
+          "said": "Adoration Chapel Open from 9:00am-9:00pm Call 732-349-0018 x2204 for access code"
+        }
+      ],
+      "rationale": "R32, R38, R6: the parish's own site (read 2026-12-02; its Mass and Confession times match 6666b6d3 p1) gives the chapel's hours, but neither bulletin mentions the chapel and no source says where it is. The site's 'Find Us' lists the church, the PMC (509 Hooper Ave), St. Gertrude and the cemetery, with no separate chapel address, so it is most likely at the church (685 Hooper Ave); leaning per precedent st-gabriel-marlboro s25 and st-james-red-bank s33. A code is needed at every hour; the format keeps access only for 24-hour chapels, so the note says so. Not 24 hours, so seven weekly slots (R46 not).",
+      "question": "Add the Adoration Chapel, open daily 9:00 AM-9:00 PM (website only, access code), at St. Joseph Church?",
+      "options": [
+        {
+          "label": "Daily 9 AM-9 PM at St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-toms-river",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel; access code from the parish office"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s32",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephtomsriver.org/",
+          "said": "St. Gertrude, Island Heights 2nd Sunday of Every Month: 9:00am Summer Months: Sunday : 9:00am"
+        }
+      ],
+      "rationale": "R6, R15: the site gives every Sunday at St. Gertrude in 'Summer Months' but no months; the bulletins give only the 2nd Sunday. June-August is a guess, so I lean leave out; update mode will read the summer bulletins.",
+      "question": "Add the summer Sunday 9:00 AM Mass at St. Gertrude (website only, months not given)?",
+      "options": [
+        {
+          "label": "Sundays 9 AM, June-August",
+          "entry": {
+            "church_slug": "st-gertrude-island-heights",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": null,
+              "end_month": 8,
+              "end_day": null
+            },
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b3c5eaa14c966502f311511f0a895ecb",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T05:55:00.604285+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6666b6d3b30a746b03ecafc9b30c339ad45af4dcc7207adbe8837c8751689b1e",
+        "fetched_at": "2026-11-15T16:49:39Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5203d4995c86ca08fb027014d355ca69156c751736669952e8b6a2213b7881a5",
+        "fetched_at": "2026-11-08T22:02:39Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006592,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 7:00am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:00am, 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:00am, 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:00am, 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:00am, 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:00am, 10:30am, 12:00noon, 5:00pm, & 6:30pm (Mass in Spanish) Misa en Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-gertrude-island-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Gertrude, Island Heights: 2nd Sunday of the Month: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Gertrude, Island Heights: 2nd Sunday of the Month: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Reconciliation/Confessions: Saturdays 4:00 - 4:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Reconciliation/Confessions: Saturdays 4:00 - 4:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-15",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Tuesday, December 15\n7:00pm\nSt. Joseph’s Church\nPENANCE SERVICE"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-joseph-toms-river",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "November 26 at 9:00AM\nThere will not be a 7:00AM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "November 26, 9:00 AM\nThere will not be a 7:00am Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a2c7c412e1018c270fc6b5c5c41212eeabe4af47c944ee1131c1c0c717c12b2e",
+    "differences": []
+  }
+}
