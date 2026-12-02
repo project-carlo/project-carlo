@@ -1,0 +1,1705 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-catherine-of-siena-wilmington",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:07:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T09:59:28Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend (Sat 7 PM Spanish; Sun 8 and 10:30), weekday (Mon-Fri 9 AM; Tue 7 PM Spanish) and confession times agree in all three issues (Nov 8, 22, 29). Dated: Guadalupe Mass Dec 12 3 PM, Christmas Eve 4 and 7 PM, Holy Family Saturday Dec 26 5 PM (Christmas Day and Jan 1 at 9 AM fall on the weekly 9 AM slot). Open: Tuesday Adoration ends 6:00 PM on page 2 but 6:30 PM with Benediction on page 4 of every issue.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+      "fetched_at": "2026-11-24T00:07:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cd68cb12f3ce330d838cae09ba3f437066091a7fa1ce39308cefa407345e7e14",
+      "fetched_at": "2026-11-15T16:14:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "076cf1ddd626b775ca19673ff14ef795ffb1cf9f22c810e8169545af928c4d65",
+      "fetched_at": "2026-11-08T15:40:00Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+      "bulletins": [
+        "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+        "cd68cb12f3ce330d838cae09ba3f437066091a7fa1ce39308cefa407345e7e14",
+        "076cf1ddd626b775ca19673ff14ef795ffb1cf9f22c810e8169545af928c4d65"
+      ],
+      "cached": false,
+      "cost_usd": 0.003081,
+      "at": "2026-12-02T10:03:54.810302+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Saturday/Sábados 7 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Saturday/Sábados 7 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Saturday/Sábados 7 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday/Sábados 7 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box on page 1 of all three issues; the intentions list Saturday 7:00pm each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Sunday/Domingos 8 & 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Sunday/Domingos 8 & 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Sunday/Domingos 8 & 10:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday/Domingos 8 & 10:30 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box on page 1 of all three issues, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Sunday/Domingos 8 & 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Sunday/Domingos 8 & 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Sunday/Domingos 8 & 10:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday/Domingos 8 & 10:30 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box on page 1 of all three issues, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday/Lunes-Viernes 9am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box on page 1 of all three issues; each weekday's intentions list 9:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday/Lunes-Viernes 9am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box on page 1 of all three issues; each weekday's intentions list 9:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday/Lunes-Viernes 9am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box on page 1 of all three issues; each weekday's intentions list 9:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday/Lunes-Viernes 9am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box on page 1 of all three issues; each weekday's intentions list 9:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Monday - Friday/Lunes-Viernes 9am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday/Lunes-Viernes 9am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box on page 1 of all three issues; each weekday's intentions list 9:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Tuesday/Martes 7pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Tuesday/Martes 7pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Tuesday/Martes 7pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 4,
+          "said": "7 pm – Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 4,
+          "said": "7 pm – Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 4,
+          "said": "7 pm – Misa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday/Martes 7pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box on page 1 of all three issues and in the Hispanic ministry's Adoration box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Tuesday/Martes - 8:15 - 8:45 am Thursday/Jueves - 8:15 - 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Tuesday/Martes - 8:15 - 8:45 am Thursday/Jueves - 8:15 - 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Tuesday/Martes - 8:15 - 8:45 am Thursday/Jueves - 8:15 - 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 2,
+          "said": "Penance (Confession): Tues. & Thurs., 8:15–8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 2,
+          "said": "Penance (Confession): Tues. & Thurs., 8:15–8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 2,
+          "said": "Penance (Confession): Tues. & Thurs., 8:15–8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday/Martes - 8:15 - 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed on pages 1 and 2 of all three issues (and on page 5 of the newest).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Tuesday/Martes - 8:15 - 8:45 am Thursday/Jueves - 8:15 - 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Tuesday/Martes - 8:15 - 8:45 am Thursday/Jueves - 8:15 - 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Tuesday/Martes - 8:15 - 8:45 am Thursday/Jueves - 8:15 - 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 2,
+          "said": "Penance (Confession): Tues. & Thurs., 8:15–8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 2,
+          "said": "Penance (Confession): Tues. & Thurs., 8:15–8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 2,
+          "said": "Penance (Confession): Tues. & Thurs., 8:15–8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday/Jueves - 8:15 - 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed on pages 1 and 2 of all three issues (and on page 5 of the newest).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Español Sábados/Saturday - 6 - 6:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Español Sábados/Saturday - 6 - 6:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Español Sábados/Saturday - 6 - 6:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sábados/Saturday - 6 - 6:45 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Reconciliation/Confesiones on page 1 of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Tuesdays, 3:00–6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Tuesdays, 3:00–6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Tuesdays, 3:00–6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 4,
+          "said": "ADORACION AL SANTISIMO TODOS LOS MARTES 3 pm – 6:30 pm – Exposición del Santísimo 6:30 – Bendición 7 pm – Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 4,
+          "said": "ADORACION AL SANTISIMO TODOS LOS MARTES 3 pm – 6:30 pm – Exposición del Santísimo 6:30 – Bendición 7 pm – Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 4,
+          "said": "ADORACION AL SANTISIMO TODOS LOS MARTES 3 pm – 6:30 pm – Exposición del Santísimo 6:30 – Bendición 7 pm – Misa"
+        },
+        {
+          "source": "website",
+          "url": "https://www.scswilmde.org/hispano",
+          "said": "ADORACION AL SANTISIMO 3 pm – 6:30 pm – Exposición del Santísimo 6:30 – La Bendición 7 pm – Santa Misa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Tuesdays, 3:00–6:00 PM”"
+        }
+      ],
+      "rationale": "R28: all three issues print both end times, 6:00 PM on page 2 and 6:30 PM with Benediction on page 4. Leaning 6:30: the page 4 box is the more detailed one (exposition until 6:30, Benediction at 6:30, then the 7 PM Spanish Mass), and the website's Hispano page gives the same times. The English homepage has no schedule.",
+      "question": "Tuesday Adoration: ends at 6:00 PM (Sacraments box) or 6:30 PM with Benediction (Hispanic ministry box)?",
+      "options": [
+        {
+          "label": "Tuesdays 3:00-6:30 PM, Benediction",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-wilmington",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "18:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Tuesdays 3:00-6:00 PM",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-wilmington",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "18:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 3,
+          "said": "Saturday, December 12, 2026 3:00 p.m. Our Lady of Guadalupe Mass - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday, December 12, 2026\n3:00 p.m. Our Lady of Guadalupe Mass – Church”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass at the church on or after as_of, open to all ('Everyone is welcome'). Only the newest issue prints it; the older two predate the announcement.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "05:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Las Mañanitas"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 3,
+          "said": "5:00 a.m. Las Mañanitas – Spanish morning songs to Our Lady of Guadalupe by Mariachi Los Arrieros de México – Church"
+        }
+      ],
+      "rationale": "R24: morning songs to Our Lady, not a Mass; the 12:00 PM procession is likewise not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 5,
+          "said": "Christmas Eve Masses Thursday, December 24 4pm, 7pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Eve Masses\nThursday, December 24\n4pm, 7pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass after as_of. The 9am Daily Mass that day is the weekly slot (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 5,
+          "said": "Christmas Eve Masses Thursday, December 24 4pm, 7pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Eve Masses\nThursday, December 24\n4pm, 7pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-26",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Family"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 5,
+          "said": "Feast of the Holy Family of Jesus, Mary and Joseph Saturday, December 26 at 5pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Feast of the Holy Family of Jesus, Mary and Joseph\nSaturday, December 26 at 5pm”"
+        }
+      ],
+      "rationale": "R1, R16, R17: a dated Mass outside the weekly schedule. The bulletin does not say it replaces the Saturday 7 PM Spanish Mass, so the weekly slot stays and no cancellation is recorded. Sunday Dec 27 at 8 and 10:30 are the weekly Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2fac2653",
+          "page": 1,
+          "said": "Confessions are also available at Saint John the Beloved on Saturday morning (8:45am - 10am)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd68cb12",
+          "page": 1,
+          "said": "Confessions are also available at Saint John the Beloved on Saturday morning (8:45am - 10am)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "076cf1dd",
+          "page": 1,
+          "said": "Confessions are also available at Saint John the Beloved on Saturday morning (8:45am - 10am)"
+        }
+      ],
+      "rationale": "R22: St. John the Beloved (907 Milltown Road) is another parish's listed church; its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "afdfcd7d94904abcb4d06f461d0761bd",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T10:03:54.810302+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2fac26539c1c843680af27b97f17d81b9cb9f6ddf8e64b4529d9ae441f0e2c92",
+        "fetched_at": "2026-11-24T00:07:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "cd68cb12f3ce330d838cae09ba3f437066091a7fa1ce39308cefa407345e7e14",
+        "fetched_at": "2026-11-15T16:14:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "076cf1ddd626b775ca19673ff14ef795ffb1cf9f22c810e8169545af928c4d65",
+        "fetched_at": "2026-11-08T15:40:00Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003081,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday/Lunes-Viernes 9am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday/Martes 7pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday/Martes 7pm (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday/Martes 7pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday/Sábados 7 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday/Sábados 7 pm (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday/Sábados 7 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday/Domingos 8 & 10:30 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday/Domingos 8 & 10:30 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday/Domingos 8 & 10:30 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday/Domingos 8 & 10:30 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday/Domingos 8 & 10:30 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday/Domingos 8 & 10:30 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday/Martes - 8:15 - 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday/Martes - 8:15 - 8:45 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday/Martes - 8:15 - 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday/Jueves - 8:15 - 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday/Jueves - 8:15 - 8:45 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday/Jueves - 8:15 - 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sábados/Saturday - 6 - 6:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sábados/Saturday - 6 - 6:45 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sábados/Saturday - 6 - 6:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesdays, 3:00–6:00 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "ADORACIÓN AL SANTÍSIMO TODOS LOS MARTES\n3 pm – 6:30 pm – Exposición del Santísimo\n6:30 – Bendición"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesdays, 3:00–6:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "ADORACIÓN AL SANTÍSIMO TODOS LOS MARTES\n3 pm – 6:30 pm – Exposición del Santísimo\n6:30 – Bendición"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesdays, 3:00–6:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "ADORACIÓN AL SANTÍSIMO TODOS LOS MARTES\n3 pm – 6:30 pm – Exposición del Santísimo\n6:30 – Bendición"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, December 12, 2026\n3:00 p.m. Our Lady of Guadalupe Mass – Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve Masses\nThursday, December 24\n4pm, 7pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve Masses\nThursday, December 24\n4pm, 7pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-26",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Holy Family",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Feast of the Holy Family of Jesus, Mary and Joseph\nSaturday, December 26 at 5pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "eae317182537f54b203e335238440cb2f443f97820ad2f487d9e197cb60e1c76",
+    "differences": []
+  }
+}
