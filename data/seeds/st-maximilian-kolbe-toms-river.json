@@ -1,0 +1,1423 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-maximilian-kolbe-toms-river",
+  "status": "ready",
+  "as_of": "2026-11-15T16:50:02Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T06:02:17Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Both issues read (Nov 8, Nov 15) print the same Liturgical Schedule box: Sat 4 PM, Sun 7/9/11 AM and 1 PM, Tue & Sat 7 AM, Mon/Wed/Thu/Fri 8:30 AM, Confessions Wed 1-2 PM and Sat 3-3:45 PM, plus Thursday Adoration 9-11 AM. The Dec 7-8 Immaculate Conception Masses come from the parish website, which matches the bulletin. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+      "fetched_at": "2026-11-15T16:50:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4aff878b8054ac3f129aca26a50ce058bb8cbd4b84d8782d9f347fc5c92e37b2",
+      "fetched_at": "2026-11-08T22:02:19Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+      "bulletins": [
+        "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+        "4aff878b8054ac3f129aca26a50ce058bb8cbd4b84d8782d9f347fc5c92e37b2"
+      ],
+      "cached": false,
+      "cost_usd": 0.004491,
+      "at": "2026-12-02T06:06:59.715620+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Weekend Masses Saturday-4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Weekend Masses Saturday-4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 21, 2026 ... 4:00 pm Joseph & Helen Dudek"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday-4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Liturgical Schedule box of both issues and in the p2 Masses for the Week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 22, 2026 7:00 am ... 9:00 am ... 11:00 am ... 1:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday-7:00, 9:00, 11:00 am & 1:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekend Masses box of both issues and in the p2 Masses for the Week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 22, 2026 7:00 am ... 9:00 am ... 11:00 am ... 1:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday-7:00, 9:00, 11:00 am & 1:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekend Masses box of both issues and in the p2 Masses for the Week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 22, 2026 7:00 am ... 9:00 am ... 11:00 am ... 1:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday-7:00, 9:00, 11:00 am & 1:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekend Masses box of both issues and in the p2 Masses for the Week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 22, 2026 7:00 am ... 9:00 am ... 11:00 am ... 1:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday-7:00, 9:00, 11:00 am & 1:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekend Masses box of both issues and in the p2 Masses for the Week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Weekday Masses Tuesday & Saturday-7:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Weekday Masses Tuesday & Saturday-7:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "TUESDAY, NOVEMBER 17, 2026 7:00 am ... SATURDAY, NOVEMBER 21, 2026 7:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday & Saturday-7:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of both issues; the p2 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Weekday Masses Tuesday & Saturday-7:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Weekday Masses Tuesday & Saturday-7:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "TUESDAY, NOVEMBER 17, 2026 7:00 am ... SATURDAY, NOVEMBER 21, 2026 7:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday & Saturday-7:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of both issues; the p2 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday & Friday-8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday & Friday-8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 16, 2026 8:30 am Multiple Intention Mass ... THURSDAY, NOVEMBER 19, 2026 8:30 am ... FRIDAY, NOVEMBER 20, 2026 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday & Friday-8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of both issues; the p2 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday & Friday-8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday & Friday-8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 16, 2026 8:30 am Multiple Intention Mass ... THURSDAY, NOVEMBER 19, 2026 8:30 am ... FRIDAY, NOVEMBER 20, 2026 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday & Friday-8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of both issues; the p2 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday & Friday-8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday & Friday-8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 16, 2026 8:30 am Multiple Intention Mass ... THURSDAY, NOVEMBER 19, 2026 8:30 am ... FRIDAY, NOVEMBER 20, 2026 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday & Friday-8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of both issues; the p2 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday & Friday-8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday & Friday-8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 16, 2026 8:30 am Multiple Intention Mass ... THURSDAY, NOVEMBER 19, 2026 8:30 am ... FRIDAY, NOVEMBER 20, 2026 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday & Friday-8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of both issues; the p2 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Confessions Wednesdays-1:00-2:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Confessions Wednesdays-1:00-2:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesdays-1:00-2:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confessions box of both issues. The Nov 8 issue's 'No Confessions VETERANS DAY Wednesday, November 11th' (4aff878b p3) is a past one-date exception (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Confessions ... Saturdays-3:00-3:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 1,
+          "said": "Confessions ... Saturdays-3:00-3:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays-3:00-3:45 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confessions box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "9-10 AM prayer and Adoration; 10-11 AM silent Adoration"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 5,
+          "said": "Please join us on Thursdays at 9 am for Adoration of the Blessed Sacrament. Thursday service will include: 9 am - 10 am prayer and Adoration of the Blessed Sacrament & 10 am - 11 am Silent Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4aff878b",
+          "page": 5,
+          "said": "Please join us on Thursdays at 9 am for Adoration of the Blessed Sacrament ... 10 am - 11 am silent adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Please join us on Thursdays at 9 am for Adoration of the Blessed Sacrament Thursday service will include: 9 am – 10 am prayer and Adoration of the Blessed Sacrament & 10 am - 11 am Silent Adoration”"
+        }
+      ],
+      "rationale": "R1, R35: the same weekly Thursday notice in both issues; one continuous Adoration period 9-11 AM in two parts, after the 8:30 AM Thursday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Holy Day Vigil 4:00 pm | Holy Day 7:00, 9:00 & 11:00 am"
+        }
+      ],
+      "rationale": "POLICY, Dates: the generic holy-day box pins no date, so no dated entry is projected from it. The Dec 7-8 holy-day Masses are recorded from the website's dated notice.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c3ecfa68",
+          "page": 1,
+          "said": "Baptisms First Sunday of the month; Weddings Contact parish one year in advance"
+        }
+      ],
+      "rationale": "R24: not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stmaximiliankolbechurch.com/",
+          "said": "Tuesday, December 8th is the Feast of the Immaculate Conception. It is a Holy Day of Obligation. Mass Times: Monday, December 7: 4pm Vigil mass Tuesday, December 8: 7, 9, & 11:00am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T06:05:51Z",
+            "current_because": "Read 2026-12-02: the homepage notice names Tuesday, December 8th (a Tuesday in 2026) and sits beside 2026 items (Volunteer Luncheon 2026, 41st anniversary of the 1985 parish); its weekly Mass and confession times match the Nov 15 bulletin exactly.",
+            "bulletin": "c3ecfa68",
+            "fits_because": "c3ecfa68 p1's generic box gives 'Holy Day Vigil 4:00 pm / Holy Day 7:00, 9:00 & 11:00 am'; the site dates those same times for Dec 7-8. The 7 AM Dec 8 Mass is the weekly Tuesday 7 AM slot (POLICY rule 6), so only 9 and 11 AM are dated."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own current site dates the holy-day Masses after as_of; they fit the bulletin's holy-day box. The 7:00 AM falls on the weekly Tuesday 7 AM Mass and is not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stmaximiliankolbechurch.com/",
+          "said": "Tuesday, December 8th is the Feast of the Immaculate Conception. It is a Holy Day of Obligation. Mass Times: Monday, December 7: 4pm Vigil mass Tuesday, December 8: 7, 9, & 11:00am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T06:05:55Z",
+            "current_because": "Read 2026-12-02: the homepage notice names Tuesday, December 8th (a Tuesday in 2026) and sits beside 2026 items (Volunteer Luncheon 2026, 41st anniversary of the 1985 parish); its weekly Mass and confession times match the Nov 15 bulletin exactly.",
+            "bulletin": "c3ecfa68",
+            "fits_because": "c3ecfa68 p1's generic box gives 'Holy Day Vigil 4:00 pm / Holy Day 7:00, 9:00 & 11:00 am'; the site dates those same times for Dec 7-8. The 7 AM Dec 8 Mass is the weekly Tuesday 7 AM slot (POLICY rule 6), so only 9 and 11 AM are dated."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own current site dates the holy-day Masses after as_of; they fit the bulletin's holy-day box. The 7:00 AM falls on the weekly Tuesday 7 AM Mass and is not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maximilian-kolbe-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stmaximiliankolbechurch.com/",
+          "said": "Tuesday, December 8th is the Feast of the Immaculate Conception. It is a Holy Day of Obligation. Mass Times: Monday, December 7: 4pm Vigil mass Tuesday, December 8: 7, 9, & 11:00am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T06:05:55Z",
+            "current_because": "Read 2026-12-02: the homepage notice names Tuesday, December 8th (a Tuesday in 2026) and sits beside 2026 items (Volunteer Luncheon 2026, 41st anniversary of the 1985 parish); its weekly Mass and confession times match the Nov 15 bulletin exactly.",
+            "bulletin": "c3ecfa68",
+            "fits_because": "c3ecfa68 p1's generic box gives 'Holy Day Vigil 4:00 pm / Holy Day 7:00, 9:00 & 11:00 am'; the site dates those same times for Dec 7-8. The 7 AM Dec 8 Mass is the weekly Tuesday 7 AM slot (POLICY rule 6), so only 9 and 11 AM are dated."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own current site dates the holy-day Masses after as_of; they fit the bulletin's holy-day box. The 7:00 AM falls on the weekly Tuesday 7 AM Mass and is not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0c505616b3f54959a898cc282878bbd2",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T06:06:59.715620+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c3ecfa68bd536703d2849ca0a736192603ec064a1e23f4ac5436c9451e4d0298",
+        "fetched_at": "2026-11-15T16:50:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4aff878b8054ac3f129aca26a50ce058bb8cbd4b84d8782d9f347fc5c92e37b2",
+        "fetched_at": "2026-11-08T22:02:19Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004491,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday & Friday-8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday & Friday-8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday & Saturday-7:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday & Saturday-7:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday & Friday-8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday & Friday-8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday & Friday-8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday & Friday-8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday & Friday-8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday & Friday-8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday & Saturday-7:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday & Saturday-7:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday-4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday-4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday-7:00, 9:00, 11:00 am & 1:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesdays-1:00-2:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesdays-1:00-2:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays-3:00-3:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays-3:00-3:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-maximilian-kolbe-toms-river",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Please join us on Thursdays at 9 am for Adoration of the Blessed Sacrament Thursday service will include: 9 am – 10 am prayer and Adoration of the Blessed Sacrament & 10 am - 11 am Silent Adoration"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us on Thursdays at 9 am for Adoration of the Blessed Sacrament Thursday service will include: 9 am – 10 am prayer and Adoration of the Blessed Sacrament & 10 am - 11 am Silent adoration"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ae319d021db5417f1a856e6991b948927d14c033b6d078b75f9fe410e5f9153c",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-07 16:00 @st-maximilian-kolbe-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 09:00 @st-maximilian-kolbe-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 11:00 @st-maximilian-kolbe-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
