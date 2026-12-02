@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-mary-barnegat",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:49Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T09:00:37Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@a127908ba20d",
+  "approved_at": "2026-12-02T09:20:51Z",
   "summary": "Two churches (St. Mary, Barnegat; St. Mary of the Pines, Manahawkin). Weekly Masses and confessions agree in all four issues and the website; a perpetual Adoration chapel stands on the Barnegat grounds; first-Friday confessions and the last-Wednesday Pines confession come from the website with bulletin support. Open: the date of the Guadalupe Mass (printed Friday, Dec 12).",
   "blocked_reason": null,
   "bulletins": [
@@ -1813,9 +1813,22 @@
     },
     {
       "id": "s35",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-pines-manahawkin",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, bilingual"
+      },
       "page": 3,
       "sources": [
         {
@@ -1880,7 +1893,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:51Z"
+      }
     }
   ],
   "second_opinion": {

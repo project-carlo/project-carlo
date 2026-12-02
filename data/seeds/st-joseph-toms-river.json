@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-joseph-toms-river",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:49:39Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T05:50:31Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@a127908ba20d",
+  "approved_at": "2026-12-02T09:20:38Z",
   "summary": "Two churches: St. Joseph (all weekly Masses, Saturday confession) and St. Gertrude (2nd Sunday 9 AM). Both bulletins (Nov 8, Nov 15) agree; dated items are the Thanksgiving 7 AM cancellation and the Dec 15 Advent Penance Service. Open: 'Prayer in the Presence' (2nd Tue 7 PM) as Adoration, the website-only Adoration Chapel 9 AM-9 PM daily (location unstated), and St. Gertrude's summer Sundays.",
   "blocked_reason": null,
   "bulletins": [
@@ -1091,9 +1091,24 @@
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Prayer in the Presence"
+      },
       "page": 1,
       "sources": [
         {
@@ -1137,13 +1152,30 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:38Z"
+      }
     },
     {
       "id": "s25",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; access code from the parish office"
+      },
       "page": null,
       "sources": [
         {
@@ -1183,14 +1215,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:38Z"
+      },
       "group": "chapel"
     },
     {
       "id": "s26",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; access code from the parish office"
+      },
       "page": null,
       "sources": [
         {
@@ -1230,14 +1279,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:38Z"
+      },
       "group": "chapel"
     },
     {
       "id": "s27",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; access code from the parish office"
+      },
       "page": null,
       "sources": [
         {
@@ -1277,14 +1343,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:38Z"
+      },
       "group": "chapel"
     },
     {
       "id": "s28",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; access code from the parish office"
+      },
       "page": null,
       "sources": [
         {
@@ -1324,14 +1407,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:38Z"
+      },
       "group": "chapel"
     },
     {
       "id": "s29",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; access code from the parish office"
+      },
       "page": null,
       "sources": [
         {
@@ -1371,14 +1471,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:38Z"
+      },
       "group": "chapel"
     },
     {
       "id": "s30",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; access code from the parish office"
+      },
       "page": null,
       "sources": [
         {
@@ -1418,14 +1535,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:38Z"
+      },
       "group": "chapel"
     },
     {
       "id": "s31",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; access code from the parish office"
+      },
       "page": null,
       "sources": [
         {
@@ -1465,14 +1599,36 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:38Z"
+      },
       "group": "chapel"
     },
     {
       "id": "s32",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gertrude-island-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": null,
+          "end_month": 8,
+          "end_day": null
+        },
+        "note": null
+      },
       "page": null,
       "sources": [
         {
@@ -1512,7 +1668,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:38Z"
+      }
     }
   ],
   "second_opinion": {

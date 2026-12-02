@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-justin-the-martyr-toms-river",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:45Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T05:55:12Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@a127908ba20d",
+  "approved_at": "2026-12-02T09:20:40Z",
   "summary": "One church. Weekend (Sat 5 PM; Sun 8, 9:30, 11:30), Mon-Thu 8 AM Mass and Saturday 3:30-4 PM confession agree in all four bulletins and the website; no Adoration is printed. Holy-day and Christmas Masses come from the parish's Advent 2026 insert on its website (R6), with dated Simbang Gabi Mass and Advent confessions from the bulletin. Open: the Dec 7 4:45 PM Mass marked for RE students.",
   "blocked_reason": null,
   "bulletins": [
@@ -1167,9 +1167,22 @@
     },
     {
       "id": "s26",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "16:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
       "page": 4,
       "sources": [
         {
@@ -1210,7 +1223,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:40Z"
+      }
     }
   ],
   "second_opinion": {

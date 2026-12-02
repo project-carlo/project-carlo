@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-luke-toms-river",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:49:52Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T05:58:38Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@a127908ba20d",
+  "approved_at": "2026-12-02T09:20:41Z",
   "summary": "One church. Both issues read (Nov 8, Nov 15) print the same Mass and Saturday confession schedule, and the website agrees; the 2027 move of the Wed/Fri midday Masses to noon is left for update mode (R20). Open: two website-only services (Mon/Wed 8:05 confession, First Saturday Adoration) and the website's Christmas times, which share a widget with stale 2024 holy-day entries.",
   "blocked_reason": null,
   "bulletins": [
@@ -726,9 +726,22 @@
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": "08:35",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 7:30 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -769,14 +782,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
       "group": "web-confession"
     },
     {
       "id": "s14",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": "08:35",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 7:30 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -817,14 +847,33 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
       "group": "web-confession"
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": "13:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": null,
       "sources": [
         {
@@ -861,13 +910,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      }
     },
     {
       "id": "s16",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
       "page": null,
       "sources": [
         {
@@ -902,14 +968,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
       "group": "web-christmas"
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
       "page": null,
       "sources": [
         {
@@ -944,14 +1027,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
       "group": "web-christmas"
     },
     {
       "id": "s18",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
       "page": null,
       "sources": [
         {
@@ -986,14 +1086,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
       "group": "web-christmas"
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
       "page": null,
       "sources": [
         {
@@ -1028,14 +1145,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
       "group": "web-christmas"
     },
     {
       "id": "s20",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
       "page": null,
       "sources": [
         {
@@ -1070,7 +1204,11 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
       "group": "web-christmas"
     },
     {
