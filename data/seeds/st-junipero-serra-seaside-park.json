@@ -1,0 +1,1298 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-junipero-serra-seaside-park",
+  "status": "ready",
+  "as_of": "2026-11-15T16:49:42Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T05:11:58Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches, Our Lady of Perpetual Help (Seaside Heights) and St. Catharine of Siena (Seaside Park). Both issues read (Nov 8 and Nov 15) print the same Parish Liturgy box, and the intentions agree: weekend, weekday, first-Saturday and Saturday confession times. Neither prints Adoration, holy-day, Thanksgiving or Advent times. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+      "fetched_at": "2026-11-15T16:49:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7360ca10fc9d2015b7880641a2d7a5de367008eeb62c6632d309bf7385274cac",
+      "fetched_at": "2026-11-08T22:02:07Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+      "bulletins": [
+        "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+        "7360ca10fc9d2015b7880641a2d7a5de367008eeb62c6632d309bf7385274cac"
+      ],
+      "cached": false,
+      "cost_usd": 0.006423,
+      "at": "2026-12-02T05:14:15.058375+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Saturday: 4:00 PM (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Saturday: 4:00 PM (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "SAT 4:00 pm At OLPH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "SAT 4:00 pm At OLPH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 PM (Vigil Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the OLPH column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Sunday: 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Sunday: 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "9:30 am At OLPH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "9:30 am At OLPH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the OLPH column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Sunday: 9:30 AM 7:00 PM (Misa en Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Sunday: 9:30 AM 7:00 PM (Misa en Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "7:00 pm At OLPH Spanish Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "7:00 pm At OLPH Spanish Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 PM (Misa en Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the OLPH column of the Parish Liturgy box and in the intentions of both issues read; POLICY, Notes: language.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Daily Masses Tuesday, Thursday & First Saturday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Daily Masses Tuesday, Thursday & First Saturday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "TUES 8:00 am At OLPH; THUR 8:00 am At OLPH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "TUES 8:00 am At OLPH; THUR 8:00 am At OLPH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Thursday & First Saturday: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the OLPH column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Daily Masses Tuesday, Thursday & First Saturday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Daily Masses Tuesday, Thursday & First Saturday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "TUES 8:00 am At OLPH; THUR 8:00 am At OLPH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "TUES 8:00 am At OLPH; THUR 8:00 am At OLPH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Thursday & First Saturday: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the OLPH column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Daily Masses Tuesday, Thursday & First Saturday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Daily Masses Tuesday, Thursday & First Saturday: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Thursday & First Saturday: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the OLPH column of the Parish Liturgy box of both issues; POLICY rule 2 makes it a first-Saturday weekly slot. Neither issue's week holds a first Saturday (R11), so its absence from the intentions says nothing.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Sacrament of Reconciliation with Individual Confession Saturday: 3:00 - 3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "Our Lady of Perpetual Help ... Sacrament of Reconciliation with Individual Confession Saturday: 3:00 - 3:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:00 - 3:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the OLPH column of the Parish Liturgy box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catharine-of-siena-seaside-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Saturday: 4:30 PM (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Saturday: 4:30 PM (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "4:30 pm At St. Catharine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "4:30 pm At St. Catharine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:30 PM (Vigil Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Catharine column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catharine-of-siena-seaside-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Sunday: 8:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Sunday: 8:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "8:00 am At St. Catharine; 11:00 am At St. Catharine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "8:00 am At St. Catharine; 11:00 am At St. Catharine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 & 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Catharine column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catharine-of-siena-seaside-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Sunday: 8:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Sunday: 8:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "8:00 am At St. Catharine; 11:00 am At St. Catharine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "8:00 am At St. Catharine; 11:00 am At St. Catharine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 & 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Catharine column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catharine-of-siena-seaside-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Daily Masses Monday, Wednesday & Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Daily Masses Monday, Wednesday & Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "MON/WED/FRI 8:00 am At St. Catharine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "MON/WED/FRI 8:00 am At St. Catharine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday & Friday: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Catharine column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catharine-of-siena-seaside-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Daily Masses Monday, Wednesday & Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Daily Masses Monday, Wednesday & Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "MON/WED/FRI 8:00 am At St. Catharine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "MON/WED/FRI 8:00 am At St. Catharine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday & Friday: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Catharine column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catharine-of-siena-seaside-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Daily Masses Monday, Wednesday & Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Daily Masses Monday, Wednesday & Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 2,
+          "said": "MON/WED/FRI 8:00 am At St. Catharine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 2,
+          "said": "MON/WED/FRI 8:00 am At St. Catharine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday & Friday: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Catharine column of the Parish Liturgy box and in the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catharine-of-siena-seaside-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e867f23",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Sacrament of Reconciliation with Individual Confession Saturday: 1:00 - 2:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7360ca10",
+          "page": 1,
+          "said": "St. Catharine of Siena Church ... Sacrament of Reconciliation with Individual Confession Saturday: 1:00 - 2:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 1:00 - 2:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Catharine column of the Parish Liturgy box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "cb4aff2f3ecf61f0cb2497ffa7da6911",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T05:14:15.058375+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3e867f23474e5f273a6046a42b8c1dd533cc1aea8597ce966b68f110124de53a",
+        "fetched_at": "2026-11-15T16:49:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "7360ca10fc9d2015b7880641a2d7a5de367008eeb62c6632d309bf7385274cac",
+        "fetched_at": "2026-11-08T22:02:07Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006423,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (Vigil Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (Vigil Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 PM (Misa en Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 PM (Misa en Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Thursday & First Saturday: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Thursday & First Saturday: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Thursday & First Saturday: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Thursday & First Saturday: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Thursday & First Saturday: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Thursday & First Saturday: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-catharine-of-siena-seaside-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:30 PM (Vigil Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:30 PM (Vigil Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-catharine-of-siena-seaside-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 & 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 & 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-catharine-of-siena-seaside-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 & 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 & 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-catharine-of-siena-seaside-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday & Friday: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday & Friday: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-catharine-of-siena-seaside-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday & Friday: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday & Friday: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-catharine-of-siena-seaside-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday & Friday: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday & Friday: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-seaside-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:00 - 3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:00 - 3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-catharine-of-siena-seaside-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 1:00 - 2:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 1:00 - 2:00 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8ba52281525faaf4876081a92fcb015c7269a59d86084f35c914f7a3d69877ea",
+    "differences": []
+  }
+}
