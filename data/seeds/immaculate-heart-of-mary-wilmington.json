@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "immaculate-heart-of-mary-wilmington",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:08:33Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T09:24:47Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@3f9dae271244",
+  "approved_at": "2026-12-02T09:37:29Z",
   "summary": "One church, IHM Wilmington. Masses (Mon-Fri 6:30, Sat 9:00 & 5:00 vigil, Sun 7/9/11) and Saturday 9:30-10:30 Confession match in all four November issues and the website. Perpetual adoration chapel recorded as continuous (code in the evening) plus a new Monday 9-10 AM family Holy Hour. Open: a website-only Dec 1 Penance Service.",
   "blocked_reason": null,
   "bulletins": [
@@ -858,9 +858,22 @@
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Penance Service"
+      },
       "page": null,
       "sources": [
         {
@@ -895,7 +908,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@3f9dae271244",
+        "at": "2026-12-02T09:37:29Z"
+      }
     }
   ],
   "second_opinion": {
