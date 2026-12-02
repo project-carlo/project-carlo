@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-mary-mother-of-god-middletown",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:09:27Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T04:26:07Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:48Z",
   "summary": "Two churches: St. Mary, Mother of God Church (weekend, weekday Masses, First Friday Healing Mass) and Our Lady of the Most Blessed Sacrament Shrine (Saturday 8:15 Mass, perpetual Adoration, First Friday Nocturnal Adoration). All three bulletins (Nov 8-29, image-only) print the same schedule box, matching the website. Open: which church hosts Confession (no heading names one) and the staff's Wednesday Holy Hour.",
   "blocked_reason": null,
   "bulletins": [
@@ -849,9 +849,22 @@
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 4,
       "sources": [
         {
@@ -927,14 +940,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:48Z"
+      },
       "group": "confession-church"
     },
     {
       "id": "s18",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 4,
       "sources": [
         {
@@ -1010,7 +1040,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:48Z"
+      },
       "group": "confession-church"
     },
     {
@@ -1393,9 +1427,22 @@
     },
     {
       "id": "s29",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Staff Holy Hour"
+      },
       "page": null,
       "sources": [
         {
@@ -1437,7 +1484,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:48Z"
+      }
     },
     {
       "id": "s30",

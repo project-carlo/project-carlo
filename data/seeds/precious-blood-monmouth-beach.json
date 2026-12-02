@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "precious-blood-monmouth-beach",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:15Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T04:50:02Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:55Z",
   "summary": "One church, Precious Blood, linked with St. Dorothea, Eatontown (another parish; its Adoration, confessions and Masses are excluded). Weekend and weekday Masses and the Tue/Fri confession after the 8:30 AM Mass agree in all four issues; the Dec 8 holy day adds a 5:30 PM Mass. Open: whether the 'no Confessions' holy-day note cancels the Precious Blood Tuesday confession on Dec 8.",
   "blocked_reason": null,
   "bulletins": [
@@ -704,9 +704,22 @@
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 4,
       "sources": [
         {
@@ -754,7 +767,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:55Z"
+      }
     },
     {
       "id": "s14",

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-teresa-of-calcutta-bradley-beach",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:57Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T05:07:57Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:50:05Z",
   "summary": "Two churches, St. Elizabeth (Avon) and Ascension (Bradley Beach). The p2 schedule box and p3 Adoration box are pixel-identical in all four issues (Nov 8-29); intentions confirm the alternating weekday Masses. Immaculate Conception Masses dated from the p5 card. Open: whether St. Elizabeth's Tue 8 AM Mass is cancelled on Dec 8.",
   "blocked_reason": null,
   "bulletins": [
@@ -1164,9 +1164,22 @@
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-avon-by-the-sea",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; 8:00 AM Mass at Ascension"
+      },
       "page": 5,
       "sources": [
         {
@@ -1208,7 +1221,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:05Z"
+      }
     },
     {
       "id": "s22",

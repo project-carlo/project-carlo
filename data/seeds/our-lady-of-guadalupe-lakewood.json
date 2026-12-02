@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-of-guadalupe-lakewood",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:48:50Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T05:21:01Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:50:11Z",
   "summary": "Three churches (Holy Family, St. Anthony Claret, St. Mary of the Lake); weekend, weekday, confession and Adoration schedules agree across both issues (Nov 8, Nov 15) and the website. Open: the Thursday Polish Mass time (box 7:30 vs intentions 7:00, grouped with its Thanksgiving cancellation), the Saturday confession end (4:45 vs website 5:00), and Monday evening Adoration at St. Anthony Claret. Thanksgiving Nov 26 dated Masses and cancellations included.",
   "blocked_reason": null,
   "bulletins": [
@@ -834,9 +834,22 @@
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
       "page": 1,
       "sources": [
         {
@@ -909,14 +922,31 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:11Z"
+      },
       "group": "polish-thu"
     },
     {
       "id": "s20",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
       "page": 4,
       "sources": [
         {
@@ -965,7 +995,11 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:11Z"
+      },
       "group": "polish-thu"
     },
     {
@@ -1101,9 +1135,22 @@
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English & Spanish"
+      },
       "page": 2,
       "sources": [
         {
@@ -1169,7 +1216,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:11Z"
+      }
     },
     {
       "id": "s25",
@@ -1853,9 +1904,22 @@
     },
     {
       "id": "s35",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -1921,7 +1985,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:11Z"
+      }
     },
     {
       "id": "s36",

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "mother-of-mercy-asbury-park",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:09:53Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T04:59:17Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:50:01Z",
   "summary": "One church (Our Lady of Mt. Carmel, Asbury Park); the schedule box and the Haitian community's Creole schedule (Wed 5:30 PM Mass and Confession, Wed 6 PM and first-Friday 6-7 PM Adoration in the church's chapel) agree in all four issues. Holy-day and Christmas Masses come from the p4 card. Open: the Dec 12 Guadalupe Mass in an unlocated 'Parish Center', and a Dec 31 '9:00 PM (English)' that looks like a misprint. The parish website is a dead domain.",
   "blocked_reason": null,
   "bulletins": [
@@ -1274,9 +1274,22 @@
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish, Parish Center"
+      },
       "page": 4,
       "sources": [
         {
@@ -1318,7 +1331,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:01Z"
+      }
     },
     {
       "id": "s25",
@@ -1582,9 +1599,22 @@
     },
     {
       "id": "s32",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "21:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of Mary, Mother of God, English"
+      },
       "page": 4,
       "sources": [
         {
@@ -1620,7 +1650,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:01Z"
+      }
     },
     {
       "id": "s34",

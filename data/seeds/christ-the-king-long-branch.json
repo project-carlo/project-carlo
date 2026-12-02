@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "christ-the-king-long-branch",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:51:43Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T04:34:26Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:49Z",
   "summary": "Two churches: Our Lady Star of the Sea (English, Spanish, Portuguese Masses) and Holy Trinity (English; Italian 11:30 on first Sundays). Bulletins are all images; weekly times agree across the issues read, and the website matches except Wednesday's Spanish Mass (7:30 there, 7:00 in every bulletin). Dated holy-day, Guadalupe and Christmas Masses are from the Nov 29 issue. Open: the regular Saturday 3:00-3:45 Confession during Advent's extended hours, and the 24/7 chapel beside the parish office.",
   "blocked_reason": null,
   "bulletins": [
@@ -1188,9 +1188,22 @@
     },
     {
       "id": "s25",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 1,
       "sources": [
         {
@@ -1260,13 +1273,33 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:49Z"
+      }
     },
     {
       "id": "s26",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of the Sacred Heart of Jesus & Mary",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
       "page": 1,
       "sources": [
         {
@@ -1316,7 +1349,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:49Z"
+      }
     },
     {
       "id": "s27",

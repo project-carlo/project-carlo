@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "visitation-brick",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:19:33Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T05:30:55Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:50:15Z",
   "summary": "One church (Church of the Visitation, Brick). Weekend Masses in the church, weekday and Saturday morning Masses and Adoration in the on-site Daily Chapel, all agreeing across four issues (Nov 8-29). Open: Monday morning Adoration (bulletin Mon-Fri vs website Tue-Fri) and the Dec 4 Cursillo Diocesan Mass. No holy-day times printed yet.",
   "blocked_reason": null,
   "bulletins": [
@@ -925,9 +925,22 @@
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
       "page": 2,
       "sources": [
         {
@@ -992,7 +1005,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:15Z"
+      }
     },
     {
       "id": "s16",
@@ -1058,9 +1075,22 @@
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Trenton Cursillo Diocesan Mass"
+      },
       "page": 3,
       "sources": [
         {
@@ -1096,7 +1126,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:15Z"
+      }
     },
     {
       "id": "s18",

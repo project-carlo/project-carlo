@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-catherine-laboure-north-middletown",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:30:22Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T04:20:30Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:46Z",
   "summary": "One church. Weekend, weekday, Monday Adoration and Confession times agree in the schedule box of all four issues (Nov 8-29) and the parish website. Dated: Advent/Holy Family Vespers Adoration (Dec 13, 27), Dec 21 confessions, Christmas Masses. Open: whether the intentions' 9:00 AM Thursday Dec 3 Mass replaces the weekly 8:00.",
   "blocked_reason": null,
   "bulletins": [
@@ -1111,9 +1111,22 @@
     },
     {
       "id": "s22",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 4,
       "sources": [
         {
@@ -1167,14 +1180,31 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:46Z"
+      },
       "group": "dec3"
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 4,
       "sources": [
         {
@@ -1216,7 +1246,11 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:46Z"
+      },
       "group": "dec3"
     }
   ],

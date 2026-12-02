@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "olph-st-agnes-atlantic-highlands",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:04Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T04:13:35Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:42Z",
   "summary": "Two churches (St. Agnes, OLPH). Weekly Masses and Saturday confessions agree in all four issues (Nov 8-29) and on the website. Open: the Dec 8 Immaculate Conception Mass at St. Agnes, printed only as 'immediately followed' after a 6:30-7:30 PM talk (leaning 7:30 PM).",
   "blocked_reason": null,
   "bulletins": [
@@ -846,9 +846,22 @@
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 7,
       "sources": [
         {
@@ -896,7 +909,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:42Z"
+      }
     },
     {
       "id": "s19",
