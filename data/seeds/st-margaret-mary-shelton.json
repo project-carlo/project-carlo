@@ -1,0 +1,1749 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-margaret-mary-shelton",
+  "status": "ready",
+  "as_of": "2026-11-29T17:16:13Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T19:58:38Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The schedule box (Mon-Thu 8 AM; Sat 4:30 PM; Sun 8:30, 10, 11:30; Sat confession 3:30-4:15; confession and Adoration following weekday Mass) is identical in all three bulletins read (Nov 15, 22, 29). Following-Mass times are worked out per POLICY at 8:30 AM; Immaculate Conception Masses Dec 7 6 PM and Dec 8 noon are dated. No open questions; no history stored.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+      "fetched_at": "2026-11-29T17:16:13Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "95cd3d9dbec3d42fefc09559d577ea341a0e36c7838674ce02918dbdfc738d8b",
+      "fetched_at": "2026-11-24T00:15:46Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "502d791bf84e39e71ad7058ab294d2a66c5c230d152f3dd7a8b302cec227226d",
+      "fetched_at": "2026-11-15T16:33:15Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+      "bulletins": [
+        "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+        "95cd3d9dbec3d42fefc09559d577ea341a0e36c7838674ce02918dbdfc738d8b",
+        "502d791bf84e39e71ad7058ab294d2a66c5c230d152f3dd7a8b302cec227226d"
+      ],
+      "cached": false,
+      "cost_usd": 0.002742,
+      "at": "2026-12-02T20:00:49.378830+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday | 8 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list 8:00 AM Mon-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday | 8 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list 8:00 AM Mon-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday | 8 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list 8:00 AM Mon-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday | 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday | 8 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list 8:00 AM Mon-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "Saturday | 4:30 PM (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "Saturday | 4:30 PM (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "Saturday | 4:30 PM (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 4:30 PM (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:30 AM, 10 AM, 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:30 AM, 10 AM, 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:30 AM, 10 AM, 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "CONFESSION Saturday | 3:30 - 4:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "CONFESSION Saturday | 3:30 - 4:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "CONFESSION Saturday | 3:30 - 4:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 3:30 - 4:15 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immediately following weekday Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: following a weekday Mass is 30 minutes after it starts (8:00 AM Mon-Thu, the only weekday Masses), no end time; printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immediately following weekday Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: following a weekday Mass is 30 minutes after it starts (8:00 AM Mon-Thu, the only weekday Masses), no end time; printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immediately following weekday Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: following a weekday Mass is 30 minutes after it starts (8:00 AM Mon-Thu, the only weekday Masses), no end time; printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "CONFESSION Immediately following weekday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immediately following weekday Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: following a weekday Mass is 30 minutes after it starts (8:00 AM Mon-Thu, the only weekday Masses), no end time; printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immediately following weekday Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: following a weekday Mass is 30 minutes after it starts (8:00 AM Mon-Thu), no end given; printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immediately following weekday Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: following a weekday Mass is 30 minutes after it starts (8:00 AM Mon-Thu), no end given; printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immediately following weekday Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: following a weekday Mass is 30 minutes after it starts (8:00 AM Mon-Thu), no end given; printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95cd3d9d",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "502d791b",
+          "page": 1,
+          "said": "ADORATION Immediately following weekday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immediately following weekday Mass”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: following a weekday Mass is 30 minutes after it starts (8:00 AM Mon-Thu), no end given; printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 3,
+          "said": "HOLY DAY SCHEDULE The Immaculate Conception ... Vigil Mass | Monday, December 7 · 6 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Vigil Mass | Monday, December 7 · 6 PM”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: a holy-day Mass outside the weekly schedule, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-shelton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 3,
+          "said": "Tuesday, December 8 · 8 AM & 12 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday, December 8 · 8 AM & 12 PM”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rules 6-7: the noon holy-day Mass is dated; the 8 AM is the weekly Tuesday Mass and is not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7f978f4a",
+          "page": 2,
+          "said": "SICK/HOMEBOUND/HOSPITALIZED ... would like Anointing of the Sick, Confession, or Holy Communion. Contact the office to arrange a visit"
+        }
+      ],
+      "rationale": "R26: confession for the sick and homebound by arrangement has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "d0f9e70748b6fe3e8faad09bb0170dbd",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T20:00:49.378830+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7f978f4a6bd3565789ac2a4a48d4c080492d966aff090449d81f31970f8282a3",
+        "fetched_at": "2026-11-29T17:16:13Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "95cd3d9dbec3d42fefc09559d577ea341a0e36c7838674ce02918dbdfc738d8b",
+        "fetched_at": "2026-11-24T00:15:46Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "502d791bf84e39e71ad7058ab294d2a66c5c230d152f3dd7a8b302cec227226d",
+        "fetched_at": "2026-11-15T16:33:15Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002742,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Thursday | 8 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 4:30 PM (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 4:30 PM (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 4:30 PM (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:30 AM, 10 AM, 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 3:30 - 4:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 3:30 - 4:15 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 3:30 - 4:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Immediately following weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Vigil Mass | Monday, December 7 · 6 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-margaret-mary-shelton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8 · 8 AM & 12 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "297d8a6e7cbbb0e86677b81520a10bc0fbee229182d6ef867391858676e23377",
+    "differences": []
+  }
+}
