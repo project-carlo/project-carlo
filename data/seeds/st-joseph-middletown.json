@@ -1,0 +1,1553 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-middletown",
+  "status": "ready",
+  "as_of": "2026-11-29T17:46:04Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T11:05:25Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two listed churches: St. Joseph (Middletown) and St. Rose of Lima mission (Chesapeake City). Weekend, weekday and Saturday confession times agree in all four bulletins and the website; Friday 9 AM Adoration takes its 10 AM end from the homepage (R6), and a Spanish Thursday 7 PM Rosary & Holy Hour recurs in three calendars. The St. Francis Xavier Shrine (Warwick, MD), closed for repairs with a Dec 6 Mass, is not on the church list. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+      "fetched_at": "2026-11-29T17:46:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "78939e7b1101fc2481ef092eae77da4207f684a0edf740572a0323c1d273cdff",
+      "fetched_at": "2026-11-24T00:03:53Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "13e73df36a32606d5f24412f4330cf4346a5ca23d40004cc0569be207da5c96f",
+      "fetched_at": "2026-11-15T16:38:20Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "1fda4588de20ca2b0b84bed31c864de7c43c6ed118204d971ea4138234aa2f17",
+      "fetched_at": "2026-11-08T15:52:21Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+      "bulletins": [
+        "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+        "78939e7b1101fc2481ef092eae77da4207f684a0edf740572a0323c1d273cdff",
+        "13e73df36a32606d5f24412f4330cf4346a5ca23d40004cc0569be207da5c96f",
+        "1fda4588de20ca2b0b84bed31c864de7c43c6ed118204d971ea4138234aa2f17"
+      ],
+      "cached": false,
+      "cost_usd": 0.003952,
+      "at": "2026-12-02T11:08:42.973130+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "Saturday, December 5 5:00 PM: Mass in St. Joseph Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "Saturday, November 21 5:00 PM: Mass in St. Joseph Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass: 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Joseph schedule box and weekly calendar of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Sunday Masses: 8:30AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Sunday Masses: 8:30AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Sunday Masses: 8:30AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church / 10:30 AM: Mass in St. Joseph Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 8:30AM, 10:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Joseph schedule box and weekly calendar of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Sunday Masses: 8:30AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Sunday Masses: 8:30AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Sunday Masses: 8:30AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church / 10:30 AM: Mass in St. Joseph Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 8:30AM, 10:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Joseph schedule box and weekly calendar of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Misa Dominical: 1:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Misa Dominical: 1:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Misa Dominical: 1:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "1:00 PM: Misa en Español en St. Joseph Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Misa Dominical: 1:00 PM (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and calendar of all four bulletins read; POLICY, Notes keeps the language.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 30 - Fri Dec 4)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 16 - Fri Nov 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: Monday, to Friday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and calendar of all four bulletins read. The Nov 22 issue's 'NO MASS' on Friday Nov 27 (day after Thanksgiving) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 30 - Fri Dec 4)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 16 - Fri Nov 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: Monday, to Friday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and calendar of all four bulletins read. The Nov 22 issue's 'NO MASS' on Friday Nov 27 (day after Thanksgiving) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 30 - Fri Dec 4)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 16 - Fri Nov 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: Monday, to Friday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and calendar of all four bulletins read. The Nov 22 issue's 'NO MASS' on Friday Nov 27 (day after Thanksgiving) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 30 - Fri Dec 4)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 16 - Fri Nov 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: Monday, to Friday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and calendar of all four bulletins read. The Nov 22 issue's 'NO MASS' on Friday Nov 27 (day after Thanksgiving) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Weekday Masses: Monday, to Friday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 30 - Fri Dec 4)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "8:30 AM: Mass in St. Joseph Church (Mon Nov 16 - Fri Nov 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: Monday, to Friday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and calendar of all four bulletins read. The Nov 22 issue's 'NO MASS' on Friday Nov 27 (day after Thanksgiving) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "Reconciliation: Saturday, 4:00 to 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "Reconciliation: Saturday, 4:00 to 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "Reconciliation: Saturday, 4:00 to 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "4:00 PM: Confession in St. Joseph Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Reconciliation: Saturday, 4:00 to 4:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read; the calendar's 4:00 PM line agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-rose-of-lima-chesapeake-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 1,
+          "said": "St. Rose of Lima Mission: Sunday Masses: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 1,
+          "said": "St. Rose of Lima Mission: Sunday Masses: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 1,
+          "said": "St. Rose of Lima Mission: Sunday Masses: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "9:00 AM: Mass in St. Rose of Lima Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and calendar of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "Friday, December 4 9:00 AM: Adoration & Benediction in St. Joseph Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "9:00 AM: Adoration and Benediction in St. Joseph Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 4,
+          "said": "9:00 AM: Adoration and Benediction in St. Joseph Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78939e7b",
+          "page": 4,
+          "said": "Friday, November 27 9:00 AM: NO ADORATION & BENEDICTION"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjosephmiddletown.com/",
+          "said": "Adoration Friday: 9:00 am - 10:00 am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T11:08:12Z",
+            "current_because": "Homepage checked 2026-12-02; its Mass, weekday and confession times match the Nov 29, 2026 bulletin exactly and it lists the St. Francis Xavier 2027 Mass schedule, so it is maintained.",
+            "bulletin": "2f3813fc",
+            "fits_because": "The Nov 29 bulletin (2f3813fc) calendar prints Friday 9:00 AM Adoration & Benediction with no end time; the site's 9:00-10:00 am gives the same start and only adds the end."
+          }
+        }
+      ],
+      "rationale": "R1, R35: Friday 9:00 AM Adoration & Benediction in the calendar of all four issues (one-date 'NO ADORATION' on the day after Thanksgiving, before as_of, confirms it is regular). R6: the end time 10:00 comes from the parish homepage, which fits the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Rosary & Holy Hour"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "Thursday, December 3 7:00 PM: Spanish Community Rosary & Holy Hour in St. Joseph Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e73df3",
+          "page": 4,
+          "said": "Thursday, November 19 7:00 PM: Spanish Community Rosary & Holy Hour in St. Joseph Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fda4588",
+          "page": 4,
+          "said": "Thursday, November 12 7:00 PM: Spanish Community Rosary & Holy Hour"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “7:00 PM: Spanish Community Rosary & Holy Hour in St. Joseph Church”"
+        }
+      ],
+      "rationale": "R35, POLICY (a Holy Hour is Adoration even with other prayer): the same Thursday 7:00 PM Holy Hour is in the calendar of three issues covering different weeks (not on Thanksgiving week). No end time printed, so none recorded. The website's schedule omits it, which is not a conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At St. Francis Xavier Shrine, Warwick MD"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 6,
+          "said": "Mass of Thanksgiving for the restoration of St. Francis Xavier Church, 1704 Bohemia Church Road, Warwick, MD; Sunday, December 6th, 2 pm - Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjosephmiddletown.com/",
+          "said": "St. Francis Xavier MASS TIME: 2:00 PM MASS SCHEDULE 2027 April 4, May 2, June 6 July 11, August 1, September 5 October 3, November 7, December 5"
+        }
+      ],
+      "rationale": "R23: St. Francis Xavier Shrine (Warwick, MD) is not on the church list (seed church finds no match); listed in church_list_issues. The bulletin says the church is closed for repairs; the website's monthly 2:00 PM Masses start in 2027 and are left out for the same reason.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-rose-of-lima-chesapeake-city",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-30",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Funeral Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "11:30 AM: Funeral Mass for Kathleen Dolde in St. Rose of Lima Church"
+        }
+      ],
+      "rationale": "R24: a funeral Mass for one person is closed under POLICY.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2f3813fc",
+          "page": 4,
+          "said": "6:00 PM: Spanish Community Virgin of Guadalupe Celebration & Novena in St. Joseph Church (Dec 3-6)"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "church_list_issues": [
+    {
+      "church": "St. Francis Xavier Shrine, 1704 Bohemia Church Road, Warwick, MD 21912",
+      "said": "Sunday, December 6th, 2 pm - Mass (Mass of Thanksgiving for the restoration)",
+      "bulletin": "2f3813fc",
+      "page": 6
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "4f0ba0aa209788f774a00034dfcbea85",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T11:08:42.973130+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2f3813fc5e527c31aa4447c1b74ea5095e74c2252d923628ee79349a4b65f67d",
+        "fetched_at": "2026-11-29T17:46:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "78939e7b1101fc2481ef092eae77da4207f684a0edf740572a0323c1d273cdff",
+        "fetched_at": "2026-11-24T00:03:53Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "13e73df36a32606d5f24412f4330cf4346a5ca23d40004cc0569be207da5c96f",
+        "fetched_at": "2026-11-15T16:38:20Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "1fda4588de20ca2b0b84bed31c864de7c43c6ed118204d971ea4138234aa2f17",
+        "fetched_at": "2026-11-08T15:52:21Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003952,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 5:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 8:30AM, 10:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 8:30AM, 10:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses: 8:30AM, 10:30AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Masses: 8:30AM, 10:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 8:30AM, 10:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 8:30AM, 10:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses: 8:30AM, 10:30AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Masses: 8:30AM, 10:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Misa Dominical: 1:00 PM (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Misa Dominical: 1:00 PM (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Misa Dominical: 1:00 PM (Español)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Misa Dominical: 1:00 PM (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Masses: Monday, to Friday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-rose-of-lima-chesapeake-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses: 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Masses: 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Reconciliation: Saturday, 4:00 to 4:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Reconciliation: Saturday, 4:00 to 4:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Reconciliation: Saturday, 4:00 to 4:45 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Reconciliation: Saturday, 4:00 to 4:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish Community",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "7:00 PM: Spanish Community Rosary & Holy Hour in St. Joseph Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "7:00 PM: Spanish Community Rosary & Holy Hour in St. Joseph Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "7:00 PM: Spanish Community Rosary & Holy Hour in St. Joseph Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-middletown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00 AM: Adoration & Benediction in St. Joseph Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "9:00 AM: NO ADORATION & BENEDICTION in St. Joseph Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "9:00 AM: Adoration and Benediction in St. Joseph Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "9:00 AM: Adoration and Benediction in St. Joseph Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "602562ba3b4902195d9850296ea1801d9bdfd70765919ff646c1d9b8379cb4a2",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "adoration Fri 09:00 @st-joseph-middletown",
+        "seed_said": "adoration Fri 09:00-10:00 @st-joseph-middletown",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
