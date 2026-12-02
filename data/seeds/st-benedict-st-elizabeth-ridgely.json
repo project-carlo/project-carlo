@@ -1,0 +1,2405 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-benedict-st-elizabeth-ridgely",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:15:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:16:57Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches (St. Benedict, Ridgely; St. Elizabeth, Denton). Masses, confessions and Adoration agree across the cover box, the four calendars and the website; no Monday Mass. Open: which Mass the First Saturday Exposition follows, and the website-only Christmas Day / Dec 31 holy-day Masses.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+      "fetched_at": "2026-11-29T17:15:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2e5a6d6902599c94c9803ae31720138a78f147475e3adf5a4ed98811ed19e326",
+      "fetched_at": "2026-11-24T00:10:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cb557cb0120b8df117d7dec91ee6332abcedaf9511a230e2614c4e237f41ccc6",
+      "fetched_at": "2026-11-15T15:56:28Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d15bec94912d37115391193e561dac6d07c4f8f10375e9319a4b29deb661d611",
+      "fetched_at": "2026-11-08T15:26:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+      "bulletins": [
+        "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+        "2e5a6d6902599c94c9803ae31720138a78f147475e3adf5a4ed98811ed19e326",
+        "cb557cb0120b8df117d7dec91ee6332abcedaf9511a230e2614c4e237f41ccc6",
+        "d15bec94912d37115391193e561dac6d07c4f8f10375e9319a4b29deb661d611"
+      ],
+      "cached": false,
+      "cost_usd": 0.006072,
+      "at": "2026-12-02T14:21:36.099569+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "St. Benedict Ridgely, MD Masses: Sunday - 8:00a.m"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "8:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "8:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "8:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "8:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:00am”"
+        }
+      ],
+      "rationale": "R1: cover schedule box of the newest issue; Sunday intentions of all four issues agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "St. Benedict ... Tuesday & Thursday - 9:00a.m"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday & Thursday - 9:00am”"
+        }
+      ],
+      "rationale": "R1: cover schedule box of the newest issue; intentions of all four issues agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "St. Benedict ... Tuesday & Thursday - 9:00a.m"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday & Thursday - 9:00am”"
+        }
+      ],
+      "rationale": "R1: cover schedule box of the newest issue; intentions of all four issues agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "St. Benedict ... Wednesday - 6:00p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "6:00p.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "6:00p.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "6:00p.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "6:00p.m. St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday - 6:00pm”"
+        }
+      ],
+      "rationale": "R1: cover schedule box of the newest issue; intentions of all four issues agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-of-hungary-denton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "St. Elizabeth of Hungary Denton, MD Masses: Saturday - 4:00p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "4:00p.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "4:00p.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "4:00p.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "4:00p.m. St. Elizabeth Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 4:00pm”"
+        }
+      ],
+      "rationale": "R1: cover schedule box of the newest issue; intentions of all four issues agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-of-hungary-denton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "St. Elizabeth ... Sunday - 11:15a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "11:15a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "11:15a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "11:15a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "11:15a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 11:15am”"
+        }
+      ],
+      "rationale": "R1: cover schedule box of the newest issue; intentions of all four issues agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-of-hungary-denton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "St. Elizabeth ... Wednesday & Friday - 9:00a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "9:00a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "9:00a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "9:00a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "9:00a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday & Friday - 9:00am”"
+        }
+      ],
+      "rationale": "R1: cover schedule box of the newest issue; intentions of all four issues agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-of-hungary-denton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "St. Elizabeth ... Wednesday & Friday - 9:00a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "9:00a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "9:00a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "9:00a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "9:00a.m. St. Elizabeth Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday & Friday - 9:00am”"
+        }
+      ],
+      "rationale": "R1: cover schedule box of the newest issue; intentions of all four issues agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "FIRST SATURDAY MASS is celebrated at 9:00a.m. at St. Benedict Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Saturday, December 5 FIRST SATURDAY 9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "Saturday, November 7 FIRST SATURDAY 9:00a.m. St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “FIRST SATURDAY 9:00a.m. St. Benedict Church”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Saturday Mass, printed on the cover and in the Dec 5 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "Offered prior to all weekday morning Masses from 8:15-8:45a.m. (locations vary)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church”"
+        }
+      ],
+      "rationale": "R1: the cover gives 8:15-8:45 before every weekday morning Mass; each issue's calendar places Tue/Thu at St. Benedict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "Offered prior to all weekday morning Masses from 8:15-8:45a.m. (locations vary)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church”"
+        }
+      ],
+      "rationale": "R1: the cover gives 8:15-8:45 before every weekday morning Mass; each issue's calendar places Tue/Thu at St. Benedict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-of-hungary-denton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "Offered prior to all weekday morning Masses from 8:15-8:45a.m. (locations vary)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church”"
+        }
+      ],
+      "rationale": "R1: the cover gives 8:15-8:45 before every weekday morning Mass; each issue's calendar places Wed/Fri at St. Elizabeth.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-of-hungary-denton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "Offered prior to all weekday morning Masses from 8:15-8:45a.m. (locations vary)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church”"
+        }
+      ],
+      "rationale": "R1: the cover gives 8:15-8:45 before every weekday morning Mass; each issue's calendar places Wed/Fri at St. Elizabeth.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "Wednesday evenings from 5:00-5:45p.m. (St. Benedict Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church”"
+        }
+      ],
+      "rationale": "R1: cover and every calendar print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-of-hungary-denton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "every Saturday afternoon from 3:00-3:45p.m. (St. Elizabeth Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church”"
+        }
+      ],
+      "rationale": "R1: cover and every calendar print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the First Saturday Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "First Saturdays from 8:15-8:45a.m. (St. Benedict Church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Saturdays from 8:15-8:45am (St. Benedict Church)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the cover names first-Saturday confessions at St. Benedict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament is offered on Tuesday mornings (9:30-10:30a.m.) at St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Adoration – 9:30a.m.-10:30a.m. – St. Benedict"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "Adoration – 9:30a.m.-10:30a.m. – St. Benedict"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "Adoration – 9:30a.m.-10:30a.m. – St. Benedict"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Adoration of the Blessed Sacrament – 9:30-10:30a.m. – St. Benedict”"
+        }
+      ],
+      "rationale": "R1: cover and the calendars print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 1,
+          "said": "and Wednesday evenings (5:00-5:45p.m.) at St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e5a6d69",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb557cb0",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church”"
+        }
+      ],
+      "rationale": "R1: cover and every calendar print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 8:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Sunday, December 6 ... First Sunday Exposition & Benediction after Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "First Sunday Exposition of the Blessed Sacrament & Benediction after all Masses"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Sunday Exposition & Benediction after Mass”"
+        }
+      ],
+      "rationale": "R1, R10: a named first-Sunday Exposition with Benediction; the Nov 8 issue says after all Masses, so one hour after each Sunday Mass (8:00 at St. Benedict). The Nov 8 issue printed it on a second Sunday (Nov 1 was All Saints); the Dec 6 listing is a first Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-of-hungary-denton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 11:15 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Sunday, December 6 ... First Sunday Exposition & Benediction after Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d15bec94",
+          "page": 2,
+          "said": "First Sunday Exposition of the Blessed Sacrament & Benediction after all Masses"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Sunday Exposition & Benediction after Mass”"
+        }
+      ],
+      "rationale": "R1, R10: a named first-Sunday Exposition with Benediction; the Nov 8 issue says after all Masses, so one hour after each Sunday Mass (11:15 at St. Elizabeth).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Saturday, December 5 ... First Saturday Rosary – 3:30p.m. – SE Church • Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church • First Saturday Exposition & Benediction after Mass"
+        }
+      ],
+      "rationale": "R32: the Dec 5 calendar names no Mass or church. Lean St. Elizabeth: the line follows the 4:00 PM St. Elizabeth Mass and the 3:30 First Saturday Rosary there; timed by R10 (Saturday vigil = weekend, +1 h). No other read issue's calendar covers a first Saturday; the cover and website are silent.",
+      "question": "First Saturday Exposition & Benediction 'after Mass': after which Mass?",
+      "options": [
+        {
+          "label": "After the 4:00 PM Mass at St. Elizabeth (5:00 PM)",
+          "entry": {
+            "church_slug": "st-elizabeth-of-hungary-denton",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction; after the 4:00 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "After the 9:00 AM First Saturday Mass at St. Benedict (9:30 AM)",
+          "entry": {
+            "church_slug": "st-benedict-ridgely",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction; after the First Saturday Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-of-hungary-denton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "Masses for the feast will be celebrated at 7pm on Monday, December 7th at St. Elizabeth Church and Tuesday, December 8th at 9am at St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Masses for the feast will be celebrated at 7pm on Monday, December 7th at St. Elizabeth Church”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule; Dec 8 9 AM at St. Benedict is the weekly Tuesday Mass (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-ridgely",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Reconciliation Celebration"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ba7d37",
+          "page": 2,
+          "said": "First Reconciliation Celebration – 10:30a.m. – St. Benedict Church"
+        }
+      ],
+      "rationale": "R24/R25: a children's First Reconciliation celebration for the sacramental prep class, not public confession.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.beparish.com/",
+          "said": "Upcoming Holy Days ... Nativity of Our Lord Jesus Christ December 25 : 10:00 AM English St. Elizabeth Church"
+        }
+      ],
+      "rationale": "R6, leaning per precedent immaculate-heart-of-mary-wilmington s17: website only, no year; no bulletin mentions Christmas times yet (a missing mention is not a conflict). The same widget's Dec 7 7 PM / Dec 8 9 AM match the Nov 29 bulletin and it carries a Nov 27, 2026 notice, so it looks current. Jan 1 9 AM at St. Elizabeth is the weekly Friday Mass. Missing: any Christmas Eve Mass.",
+      "question": "Add the website's holy-day Masses: Christmas Dec 25 10:00 AM at St. Elizabeth and Dec 31 7:00 PM (Mary, Mother of God) at St. Benedict?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-elizabeth-of-hungary-denton",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "holydays"
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.beparish.com/",
+          "said": "Mary, Mother of God December 31 : 7:00 PM English St. Benedict Church, Ridgely MD January 1 : 9:00 AM English St. Elizabeth of Hungary Church, Denton MD"
+        }
+      ],
+      "rationale": "R6, leaning per precedent immaculate-heart-of-mary-wilmington s17: website only, no year; no bulletin mentions Christmas times yet (a missing mention is not a conflict). The same widget's Dec 7 7 PM / Dec 8 9 AM match the Nov 29 bulletin and it carries a Nov 27, 2026 notice, so it looks current. Jan 1 9 AM at St. Elizabeth is the weekly Friday Mass. Missing: any Christmas Eve Mass.",
+      "question": "Add the website's holy-day Masses: Christmas Dec 25 10:00 AM at St. Elizabeth and Dec 31 7:00 PM (Mary, Mother of God) at St. Benedict?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-benedict-ridgely",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-31",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Mary, Mother of God"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "holydays"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "08f8104daf31cfdb726cc17492d429ad",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T14:21:36.099569+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "86ba7d372edfc3f6e4a00ee4a2a287fa8d5cde1fcaf3843ba2414f8299228660",
+        "fetched_at": "2026-11-29T17:15:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "2e5a6d6902599c94c9803ae31720138a78f147475e3adf5a4ed98811ed19e326",
+        "fetched_at": "2026-11-24T00:10:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "cb557cb0120b8df117d7dec91ee6332abcedaf9511a230e2614c4e237f41ccc6",
+        "fetched_at": "2026-11-15T15:56:28Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "d15bec94912d37115391193e561dac6d07c4f8f10375e9319a4b29deb661d611",
+        "fetched_at": "2026-11-08T15:26:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006072,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-28",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-21",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-14",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-07",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday - 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday & Thursday - 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday & Thursday - 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday & Thursday - 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday & Thursday - 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday - 6:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday - 6:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday - 6:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Wednesday - 6:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday & Thursday - 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday & Thursday - 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday & Thursday - 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday & Thursday - 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "FIRST SATURDAY 9:00a.m. St. Benedict Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "FIRST SATURDAY 9:00a.m. St. Benedict Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-elizabeth-of-hungary-denton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday - 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-elizabeth-of-hungary-denton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 11:15am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 11:15am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 11:15am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday - 11:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-elizabeth-of-hungary-denton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday & Friday - 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday & Friday - 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday & Friday - 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Wednesday & Friday - 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-elizabeth-of-hungary-denton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday & Friday - 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday & Friday - 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday & Friday - 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Wednesday & Friday - 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-elizabeth-of-hungary-denton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "17:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass– 9am – St. Benedict Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-elizabeth-of-hungary-denton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confessions – 8:15-8:45a.m.; Rosary-8:30a.m.; Mass – 9:00am - St. Elizabeth Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Saturdays from 8:15-8:45am (St. Benedict Church)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Saturdays from 8:15-8:45am (St. Benedict Church)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Saturdays from 8:15-8:45am (St. Benedict Church)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "First Saturdays from 8:15-8:45am (St. Benedict Church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-elizabeth-of-hungary-denton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confessions – 3:00-3:45p.m./Mass – 4:00p.m. – St. Elizabeth Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament – 9:30-10:30a.m. – St. Benedict"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament – 9:30-10:30a.m. – St. Benedict"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Adoration – 9:30a.m.-10:30a.m. – St. Benedict"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "17:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Adoration of the Blessed Sacrament & Confessions – 5:00-5:45p.m/Mass – 6pm – St. Benedict Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Saturday Exposition & Benediction after Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-benedict-ridgely",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Sunday Exposition & Benediction after Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "First Sunday Exposition of the Blessed Sacrament & Benediction after all Masses"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-elizabeth-of-hungary-denton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Sunday Exposition & Benediction after Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "First Sunday Exposition of the Blessed Sacrament & Benediction after all Masses"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-elizabeth-of-hungary-denton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Masses for the feast will be celebrated at 7pm on Monday, December 7th at St. Elizabeth Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4531398989de3a723a415e99f2316d116692e5f4a2d9df92fceae6f566595b83",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o19"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "adoration Sat 09:30 @st-benedict-ridgely first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
