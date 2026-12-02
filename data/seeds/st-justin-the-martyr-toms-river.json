@@ -1,0 +1,1955 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-justin-the-martyr-toms-river",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:45Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T05:55:12Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend (Sat 5 PM; Sun 8, 9:30, 11:30), Mon-Thu 8 AM Mass and Saturday 3:30-4 PM confession agree in all four bulletins and the website; no Adoration is printed. Holy-day and Christmas Masses come from the parish's Advent 2026 insert on its website (R6), with dated Simbang Gabi Mass and Advent confessions from the bulletin. Open: the Dec 7 4:45 PM Mass marked for RE students.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+      "fetched_at": "2026-11-29T17:52:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "09582d3abfbf8b138c3d2fa11e16f48a56f6336e64365e395969ca4bb5a80394",
+      "fetched_at": "2026-11-24T00:09:29Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "efa0ab98ec4051d34b10bc79b79d8cddb642e1dc8516fd0413dfb39ae7dae546",
+      "fetched_at": "2026-11-15T16:49:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "486a31c453e9eea3cb9426472219c17c2a265831302b5522eff1bc2f4b9134b4",
+      "fetched_at": "2026-11-08T15:58:08Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+      "bulletins": [
+        "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+        "09582d3abfbf8b138c3d2fa11e16f48a56f6336e64365e395969ca4bb5a80394",
+        "efa0ab98ec4051d34b10bc79b79d8cddb642e1dc8516fd0413dfb39ae7dae546",
+        "486a31c453e9eea3cb9426472219c17c2a265831302b5522eff1bc2f4b9134b4"
+      ],
+      "cached": false,
+      "cost_usd": 0.00927,
+      "at": "2026-12-02T05:58:27.389946+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "WEEKEND: Saturday Evening Vigil: 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 2,
+          "said": "WEEKEND: Saturday Evening Vigil: 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 2,
+          "said": "WEEKEND: Saturday Evening Vigil: 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "486a31c4",
+          "page": 3,
+          "said": "WEEKEND: Saturday Evening Vigil: 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKEND: Saturday Evening Vigil: 5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 2,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 2,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "486a31c4",
+          "page": 3,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00AM; 9:30AM; 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 2,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 2,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "486a31c4",
+          "page": 3,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00AM; 9:30AM; 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 2,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 2,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "486a31c4",
+          "page": 3,
+          "said": "Sunday: 8:00AM; 9:30AM; 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00AM; 9:30AM; 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "486a31c4",
+          "page": 3,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKDAY: Monday-Thursday: 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins; the intentions list 8:00am Mon-Thu. The Dec 8 8:00 AM holy-day Mass falls on this weekly Tuesday slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "486a31c4",
+          "page": 3,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKDAY: Monday-Thursday: 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins; the intentions list 8:00am Mon-Thu. The Dec 8 8:00 AM holy-day Mass falls on this weekly Tuesday slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "486a31c4",
+          "page": 3,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKDAY: Monday-Thursday: 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins; the intentions list 8:00am Mon-Thu. The Dec 8 8:00 AM holy-day Mass falls on this weekly Tuesday slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 2,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "486a31c4",
+          "page": 3,
+          "said": "WEEKDAY: Monday-Thursday: 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKDAY: Monday-Thursday: 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins; the intentions list 8:00am Mon-Thu. The Dec 8 8:00 AM holy-day Mass falls on this weekly Tuesday slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "Saturdays from 3:30pm to 4:00pm. Dec. 5, 12, & 19 are in the Confessional in Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 2,
+          "said": "Saturdays from 3:30pm to 4:00pm, outside the door of the church on the side near Religious Ed Building"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 2,
+          "said": "Saturdays from 3:30pm to 4:00pm, outside the door of the church on the side near Religious Ed Building"
+        },
+        {
+          "source": "agent",
+          "bulletin": "486a31c4",
+          "page": 3,
+          "said": "Saturdays from 3:30pm to 4:00pm, outside the door of the church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturdays from 3:30pm to 4:00pm. Dec. 5, 12, & 19 are in the Confessional in Church. No Confessions 11/28 or 12/26. Please arrive at 3:30.”"
+        }
+      ],
+      "rationale": "R1: in all four bulletins; the place (outside the church door or the confessional in church) is at the same church either way.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-26",
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 2,
+          "said": "No Confessions 11/28 or 12/26."
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “No Confessions 11/28 or 12/26.”"
+        }
+      ],
+      "rationale": "R1, R16: the newest bulletin cancels the Saturday confession on Dec 26 (the website says the same); 11/28 is before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-20",
+        "start_time": "16:00",
+        "end_time": "17:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Confessions"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 6,
+          "said": "CONFESSION TIME: SUNDAY: DECEMBER 20, 2026 4:00 pm - 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “CONFESSION TIME: SUNDAY: DECEMBER 20, 2026 4:00 pm - 5:30 pm”"
+        }
+      ],
+      "rationale": "R1: dated Advent confession in the church (website: several priests in private areas in the church).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 4,
+          "said": "On Saturday, Dec. 12th the Mass will be at St. Justin's ... Rosary: 6:30pm Mass: 7:00pm (Simbang Gabi Mass Schedules, December 12-20, 2026)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09582d3a",
+          "page": 6,
+          "said": "Dec. 12th the Mass will be at St. Justin's ... Mass: 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "efa0ab98",
+          "page": 6,
+          "said": "Dec. 12th the Mass will be at St. Justin's ... Mass: 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “On Saturday, Dec. 12th the Mass will be at St. Justin’s Presider: Father Mark Rosary: 6:30pm Mass: 7:00pm”"
+        }
+      ],
+      "rationale": "R1: the diocesan Filipino-American Simbang Gabi Mass at this church, open to all; the Rosary before it is a devotion (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Tuesday, 12/8: 8:00 am; 12 noon; and 7:00 pm",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own current Advent insert on its website gives the holy-day Masses the bulletin leaves to be announced; 8:00 AM is the weekly Tuesday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Tuesday, 12/8: 8:00 am; 12 noon; and 7:00 pm",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own current Advent insert on its website gives the holy-day Masses the bulletin leaves to be announced; 8:00 AM is the weekly Tuesday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Christmas Eve Masses: 4:00 pm 6:00 pm Solemn Mass 9:00 pm",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: Christmas Eve Masses from the parish's current Advent insert.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Christmas Eve Masses: 4:00 pm 6:00 pm Solemn Mass 9:00 pm",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: Christmas Eve Masses from the parish's current Advent insert.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "21:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Solemn Mass with musical prelude"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Christmas Eve Masses: 4:00 pm 6:00 pm Solemn Mass 9:00 pm With Musical Prelude",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: Christmas Eve Solemn Mass from the parish's current Advent insert.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "[note: NO 8 am Christmas EVE]",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the insert cancels the weekly Thursday 8 AM Mass on Dec 24.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Christmas Day Masses: 8:00 am -9:30 am and 11:30 am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: Christmas Day Masses from the parish's current Advent insert (Dec 25 is a Friday, no weekly Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Christmas Day Masses: 8:00 am -9:30 am and 11:30 am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: Christmas Day Masses from the parish's current Advent insert (Dec 25 is a Friday, no weekly Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Christmas Day Masses: 8:00 am -9:30 am and 11:30 am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: Christmas Day Masses from the parish's current Advent insert (Dec 25 is a Friday, no weekly Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "VIGIL: Thursday, 12/31/2026: 5:00 pm",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: New Year's Eve vigil Mass from the parish's current Advent insert.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "[note: NO 8 am Mass on 12/31/2026]",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the insert cancels the weekly Thursday 8 AM Mass on Dec 31.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Friday, January 1, 2027 9:30 am - 11:30 am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: Jan 1 holy-day Masses from the parish's current Advent insert.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-justin-the-martyr-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Friday, January 1, 2027 9:30 am - 11:30 am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T05:57:45Z",
+            "current_because": "The Advent Insert 2026 PDF, linked from the stjustin.org homepage (read 2026-12-02) as All Info regarding Masses/Confessions/Activities, is named 0514-11-29-26 and gives 2026-27 dates (Tuesday 12/8, Thursday 12/31/2026, Friday January 1, 2027).",
+            "bulletin": "32c88201",
+            "fits_because": "32c88201 p2 says Holy Days: Announced and asks ministers to sign up for the Dec 8 Masses; the insert weekly Mass times and Dec 5/12/19 and Dec 20 confessions match 32c88201 p2 and p6."
+          }
+        }
+      ],
+      "rationale": "R6: Jan 1 holy-day Masses from the parish's current Advent insert.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32c88201",
+          "page": 4,
+          "said": "Monday, December 7th 4:45-5:45PM Monday Students will go to classroom and sit with class"
+        },
+        {
+          "source": "website",
+          "url": "https://stjustin.org/wp-content/uploads/0514-11-29-26-Advent-Insert-2026-SJM-Pg-1-and-4.pdf",
+          "said": "Masses for the Immaculate Conception are: Monday, 12/7: 4:45 (RE students)"
+        }
+      ],
+      "rationale": "R30: listed among the parish's holy-day Masses but labelled for Religious Education students, held in their class time. POLICY leaves out a Mass limited to a group; nothing says others are excluded. Leaning per precedent st-james-red-bank s34 (school Masses left out).",
+      "question": "Add the Monday, December 7 4:45 PM Immaculate Conception Mass marked (RE students)?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Dec 7 4:45 PM",
+          "entry": {
+            "church_slug": "st-justin-the-martyr-toms-river",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "16:45",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          }
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0ac34cdad6e4301c1d2a57335765c58e",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T05:58:27.389946+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "32c882012d59f2fc836818f4facfa2ce8a46ca0fa5b3de21baeca58fdd501a4f",
+        "fetched_at": "2026-11-29T17:52:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "09582d3abfbf8b138c3d2fa11e16f48a56f6336e64365e395969ca4bb5a80394",
+        "fetched_at": "2026-11-24T00:09:29Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "efa0ab98ec4051d34b10bc79b79d8cddb642e1dc8516fd0413dfb39ae7dae546",
+        "fetched_at": "2026-11-15T16:49:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "486a31c453e9eea3cb9426472219c17c2a265831302b5522eff1bc2f4b9134b4",
+        "fetched_at": "2026-11-08T15:58:08Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00927,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKEND: Saturday Evening Vigil: 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKEND: Saturday Evening Vigil: 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "WEEKEND: Saturday Evening Vigil: 5:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "WEEKEND: Saturday Evening Vigil: 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sunday: 8:00AM; 9:30AM; 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "WEEKDAY: Monday-Thursday: 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays from 3:30pm to 4:00pm. Dec. 5, 12, & 19 are in the Confessional in Church. No Confessions 11/28 or 12/26. Please arrive at 3:30."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturdays from 3:30pm to 4:00pm, outside the door of the church on the side near Religious Ed Building. Kindly knock on the door, remain outside for Confession. Please arrive at 3:30."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturdays from 3:30pm to 4:00pm, outside the door of the church on the side near Religious Ed Building. Kindly knock on the door, remain outside for Confession. Please arrive at 3:30."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Saturdays from 3:30pm to 4:00pm, outside the door of the church on the side near Religious Ed Building. Kindly knock on the door, remain outside for Confession. Please arrive at 3:30."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "On Saturday, Dec. 12th the Mass will be at St. Justin’s Presider: Father Mark Rosary: 6:30pm Mass: 7:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "On Saturday, Dec. 12th the Mass will be at St. Justin’s Presider: Father Mark Rosary: 6:30pm Mass: 7:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "On Saturday, Dec. 12th the Mass will be at St. Justin’s Presider: Father Mark Rosary: 6:30pm Mass: 7:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-20",
+          "start_time": "16:00",
+          "end_time": "17:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "CONFESSION TIME: SUNDAY: DECEMBER 20, 2026 4:00 pm - 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-justin-the-martyr-toms-river",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-26",
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "No Confessions 11/28 or 12/26."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "e11a29a645d398e97dbd69f5abad7fb99a70a6f8f348d0ef11d30a12a571231f",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 12:00 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 19:00 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:00 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 18:00 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 21:00 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 08:00 cancelled @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 08:00 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 09:30 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 11:30 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d10",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 17:00 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d11",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 08:00 cancelled @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d12",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 09:30 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d13",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s25"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 11:30 @st-justin-the-martyr-toms-river",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
