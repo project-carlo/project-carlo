@@ -1,0 +1,2238 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-spirit-st-peter-the-apostle-new-castle",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:30:27Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T09:52:26Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches (St. Peter the Apostle, Holy Spirit) with a standing schedule box identical in the Nov 8, 22 and 29 issues: weekday, weekend Masses, Monday/Thursday Adoration and confession. Dated Advent/Christmas Masses and the Dec 24 Holy Spirit morning Mass/Adoration cancellations are recorded. Open: the date/time of St. Peter's Midnight Mass, and the Young Adults Dec 6 Exposition (leaning leave out).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+      "fetched_at": "2026-11-29T17:30:27Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4e51e6c365f588c0314b5da74048bd62ce0d9a50ddab8762104453007466bd82",
+      "fetched_at": "2026-11-24T00:07:44Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c22303b772e4e1509cbfb7c63f9499707dc7023009e393515eafe8e3aafbc75e",
+      "fetched_at": "2026-11-15T16:14:25Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "de7e725abad1e81f862c2c493ef1b1cf97f375546834fcf36321d7114cd5e3ad",
+      "fetched_at": "2026-11-08T15:39:42Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+      "bulletins": [
+        "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+        "4e51e6c365f588c0314b5da74048bd62ce0d9a50ddab8762104453007466bd82",
+        "c22303b772e4e1509cbfb7c63f9499707dc7023009e393515eafe8e3aafbc75e",
+        "de7e725abad1e81f862c2c493ef1b1cf97f375546834fcf36321d7114cd5e3ad"
+      ],
+      "cached": false,
+      "cost_usd": 0.004156,
+      "at": "2026-12-02T09:55:41.130010+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH Monday/Wednesday/Friday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH Monday/Wednesday/Friday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH Monday/Wednesday/Friday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 3,
+          "said": "St. Peter the Apostle Weekday Masses celebrated at 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday/Wednesday/Friday Masses 8:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: St. Peter's schedule box on page 1 of three issues read; the newest's intentions list Mon, Wed, Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH Monday/Wednesday/Friday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH Monday/Wednesday/Friday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH Monday/Wednesday/Friday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 3,
+          "said": "St. Peter the Apostle Weekday Masses celebrated at 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday/Wednesday/Friday Masses 8:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: St. Peter's schedule box on page 1 of three issues read; the newest's intentions list Mon, Wed, Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH Monday/Wednesday/Friday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH Monday/Wednesday/Friday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH Monday/Wednesday/Friday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 3,
+          "said": "St. Peter the Apostle Weekday Masses celebrated at 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday/Wednesday/Friday Masses 8:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: St. Peter's schedule box on page 1 of three issues read; the newest's intentions list Mon, Wed, Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH ... Saturday Vigil Mass 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH ... Saturday Vigil Mass 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "ST. PETER THE APOSTLE CHURCH ... Saturday Vigil Mass 5:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass 5:30PM”"
+        }
+      ],
+      "rationale": "R1, R35: St. Peter's schedule box in three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "Sunday Masses 8:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "Sunday Masses 8:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "Sunday Masses 8:00AM and 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses 8:00AM and 11:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: St. Peter's schedule box in three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "Sunday Masses 8:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "Sunday Masses 8:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "Sunday Masses 8:00AM and 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses 8:00AM and 11:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: St. Peter's schedule box in three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "ADORATION—MONDAY'S 8:30AM-7:00PM—Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "ADORATION—MONDAY'S 8:30AM-7:00PM—Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "ADORATION—MONDAY'S 8:30AM-7:00PM—Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 4,
+          "said": "ST. PETER – MONDAY'S Inside the chapel 8:30AM-7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “ADORATION—MONDAY’S 8:30AM-7:00PM—Chapel”"
+        }
+      ],
+      "rationale": "R1: St. Peter's box in three issues; the chapel is inside the church (p4 'Inside the chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Monday's 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Monday's 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Monday's 5:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sacrament of Reconciliation Monday’s 5:30PM”"
+        }
+      ],
+      "rationale": "R1, R35: St. Peter's box in three issues; no end time given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "HOLY SPIRIT CHURCH Tuesday/Thursday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "HOLY SPIRIT CHURCH Tuesday/Thursday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "HOLY SPIRIT CHURCH Tuesday/Thursday Masses 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday/Thursday Masses 8:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: Holy Spirit's schedule box in three issues read. Dec 8's 'HS-TUESDAY, DECEMBER 8-Mass 8:00AM' is this weekly Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "HOLY SPIRIT CHURCH Tuesday/Thursday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "HOLY SPIRIT CHURCH Tuesday/Thursday Masses 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "HOLY SPIRIT CHURCH Tuesday/Thursday Masses 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday/Thursday Masses 8:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: Holy Spirit's schedule box in three issues read. Dec 8's 'HS-TUESDAY, DECEMBER 8-Mass 8:00AM' is this weekly Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "HOLY SPIRIT CHURCH ... Saturday Vigil Mass 4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "HOLY SPIRIT CHURCH ... Saturday Vigil Mass 4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "HOLY SPIRIT CHURCH ... Saturday Vigil Mass 4:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass 4:00PM”"
+        }
+      ],
+      "rationale": "R1, R35: Holy Spirit's box in three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "Sunday Mass 9:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "Sunday Mass 9:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "Sunday Mass 9:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass 9:30AM”"
+        }
+      ],
+      "rationale": "R1, R35: Holy Spirit's box in three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday's 3:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday's 3:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday's 3:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sacrament of Reconciliation Saturday’s 3:00PM”"
+        }
+      ],
+      "rationale": "R1, R35: Holy Spirit's box in three issues; no end time given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "ADORATION—THURSDAY'S 8:30AM—6:00PM—Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "ADORATION—THURSDAY'S 8:30AM—6:00PM—Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "ADORATION—THURSDAY'S 8:30AM—6:00PM—Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 4,
+          "said": "THURSDAY'S Inside the church 8:30AM-6:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “ADORATION—THURSDAY’S 8:30AM—6:00PM—Church”"
+        }
+      ],
+      "rationale": "R1: Holy Spirit's box in three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "StP-TUESDAY, DECEMBER 8 -MASS 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "StP-TUESDAY, DECEMBER 8-VIGIL MASS 5:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “StP-TUESDAY, DECEMBER 8 -MASS 5:30PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy day Mass outside the weekly schedule. The Nov 22 issue called it 'VIGIL MASS'; the newest's page-1 box says Tuesday, December 8, St. Peter 5:30PM Mass, same date and time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe vigil"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "OUR LADY OF GUADALUPE VIGIL MASS HS-FRIDAY, DECEMBER 11- 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "FRIDAY, DECEMBER 11-VIGIL MASS 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de7e725a",
+          "page": 1,
+          "said": "FRIDAY, DECEMBER 11-VIGIL MASS 7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “OUR LADY OF GUADALUPE VIGIL MASS HS-FRIDAY, DECEMBER 11- 7:00PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated feast Mass, printed in all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24 No morning Mass – No Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24 No morning Mass – No Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24\nNo morning Mass”"
+        }
+      ],
+      "rationale": "R1, R16, R18: the bulletin says no morning Mass at Holy Spirit on Thursday Dec 24; the weekly Thu 8:00 AM Mass stays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "08:30",
+        "end_time": "18:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24 No morning Mass – No Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24 No morning Mass – No Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24\nNo morning Mass – No Adoration”"
+        }
+      ],
+      "rationale": "R1, R16, R18: the bulletin says no Adoration at Holy Spirit on Thursday Dec 24; the weekly Thursday Adoration stays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "StP-CHRISTMAS EVE MASS – 6:00PM THURSDAY, DECEMBER 24"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "StP-CHRISTMAS EVE MASS – 6:00PM THURSDAY, DECEMBER 24"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “StP-CHRISTMAS EVE MASS – 6:00PM THURSDAY, DECEMBER 24”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-spirit-new-castle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "HS-CHRISTMAS DAY MASS FRIDAY, DECEMBER 25 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "HS-CHRISTMAS DAY MASS FRIDAY, DECEMBER 25 10:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “HS-CHRISTMAS DAY MASS FRIDAY, DECEMBER 25 10:00AM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass. No Christmas Day Mass is listed for St. Peter; its weekly Friday 8:00 AM Mass is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "St. Peter the Apostle-MIDNIGHT MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e51e6c3",
+          "page": 1,
+          "said": "St. Peter the Apostle-MIDNIGHT MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “St. Peter the Apostle-MIDNIGHT MASS”"
+        }
+      ],
+      "rationale": "R30: listed between the Dec 24 Christmas Eve Masses and the Dec 25 Christmas Day Mass with no printed date or clock time. 'Midnight' reads as 12:00 AM on Christmas Day; leaning include, but some parishes' 'midnight Mass' starts earlier.",
+      "question": "Add St. Peter's Christmas Midnight Mass as Dec 25, 12:00 AM?",
+      "options": [
+        {
+          "label": "Dec 25, 2026 12:00 AM",
+          "entry": {
+            "church_slug": "st-peter-the-apostle-new-castle",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "00:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Midnight Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 5,
+          "said": "YOUNG ADULTS GROUP AGES 20-40 ST. PETER THE APOSTLE CHURCH CHURCH MEETING ROOM Following 11:00AM Mass December 6 Exposition of the Blessed Sacrament Guided Advent Meditation"
+        }
+      ],
+      "rationale": "R30: a gathering for ages 20-40, which POLICY may treat as limited to a group; Exposition is one component of the gathering, which R10 would start at 12:00 PM, with no own time or end (POLICY, Final source checks). Leaning leave out.",
+      "question": "Add the Young Adults Group's Dec 6 Exposition after the 11:00 AM Mass at St. Peter?",
+      "options": [
+        {
+          "label": "Dec 6, 2026 12:00 PM",
+          "entry": {
+            "church_slug": "st-peter-the-apostle-new-castle",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-06",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Young Adults Group, church meeting room"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-the-apostle-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f4b62a19",
+          "page": 1,
+          "said": "ROSARY—TUESDAY EVENINGS 6:30PM-Chapel"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "3c215d964d01c69767ec9ecef0413ccc",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T09:55:41.130010+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "f4b62a19ca1aea307860b3f562fffd7bc2f8b59e5ec4d7e114a1383aa4d9d47b",
+        "fetched_at": "2026-11-29T17:30:27Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4e51e6c365f588c0314b5da74048bd62ce0d9a50ddab8762104453007466bd82",
+        "fetched_at": "2026-11-24T00:07:44Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "c22303b772e4e1509cbfb7c63f9499707dc7023009e393515eafe8e3aafbc75e",
+        "fetched_at": "2026-11-15T16:14:25Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "de7e725abad1e81f862c2c493ef1b1cf97f375546834fcf36321d7114cd5e3ad",
+        "fetched_at": "2026-11-08T15:39:42Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004156,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday/Wednesday/Friday Masses 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 5:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 5:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 5:30PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 5:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses 8:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses 8:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses 8:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Masses 8:00AM and 11:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses 8:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses 8:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses 8:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Masses 8:00AM and 11:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday/Thursday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday/Thursday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday/Thursday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday/Thursday Masses 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday/Thursday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday/Thursday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday/Thursday Masses 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday/Thursday Masses 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 4:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 4:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 4:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 4:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass 9:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass 9:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass 9:30AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Mass 9:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation Monday’s 5:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation Monday’s 5:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation Monday’s 5:30PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation Monday’s 5:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation Saturday’s 3:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation Saturday’s 3:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation Saturday’s 3:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation Saturday’s 3:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION—MONDAY’S 8:30AM-7:00PM—Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION—MONDAY’S 8:30AM-7:00PM—Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "ADORATION—MONDAY’S 8:30AM-7:00PM—Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "ADORATION—MONDAY’S 8:30AM-7:00PM—Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION—THURSDAY’S 8:30AM—6:00PM—Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION—THURSDAY’S 8:30AM—6:00PM—Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "ADORATION—THURSDAY’S 8:30AM—6:00PM—Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "ADORATION—THURSDAY’S 8:30AM—6:00PM—Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "StP-TUESDAY, DECEMBER 8 -MASS 5:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "StP-TUESDAY, DECEMBER 8-VIGIL MASS 5:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "OUR LADY OF GUADALUPE VIGIL MASS HS-FRIDAY, DECEMBER 11- 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HS-FRIDAY, DECEMBER 11-VIGIL MASS 7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "FRIDAY, DECEMBER 11-VIGIL MASS 7:00PM OUR LADY OF GUADALUPE"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "FRIDAY, DECEMBER 11-VIGIL MASS 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "StP-CHRISTMAS EVE MASS – 6:00PM THURSDAY, DECEMBER 24"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "StP-CHRISTMAS EVE MASS – 6:00PM THURSDAY, DECEMBER 24"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Peter the Apostle-MIDNIGHT MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Peter the Apostle-MIDNIGHT MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "HS-CHRISTMAS DAY MASS FRIDAY, DECEMBER 25 10:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HS-CHRISTMAS DAY MASS FRIDAY, DECEMBER 25 10:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-peter-the-apostle-new-castle",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Church meeting room; after the 11:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "December 6\nExposition of the Blessed Sacrament"
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Following 11:00AM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "December 6\nExposition of the Blessed Sacrament"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Following 11:00AM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "December 6\nExposition of the Blessed Sacrament"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Following 11:00AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24\nNo morning Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24\nNo morning Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "holy-spirit-new-castle",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "08:30",
+          "end_time": "18:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24\nNo morning Mass – No Adoration"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HS-CHRISTMAS EVE MASS – 4:00PM THURSDAY, DECEMBER 24\nNo morning Mass – No Adoration"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b6619056215fd327e848c283a5221fa05f45cc5837b7c6da0bb130d3882c7009",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "adoration 2026-12-06 12:00 @st-peter-the-apostle-new-castle",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
