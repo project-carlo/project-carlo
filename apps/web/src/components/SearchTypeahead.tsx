@@ -433,11 +433,9 @@ export function SearchTypeahead({
                         ? FINDING_YOUR_LOCATION
                         : USE_MY_LOCATION}
                     </div>
-                    <div
-                      className={`mt-0.5 text-sm text-ink-soft ${locationError ? "" : "truncate"}`}
-                    >
-                      {locationError ?? "Show churches around you"}
-                    </div>
+                    {locationError ? (
+                      <div className="mt-0.5 text-sm text-ink-soft">{locationError}</div>
+                    ) : null}
                   </div>
                 </CommandItem>
               </CommandGroup>

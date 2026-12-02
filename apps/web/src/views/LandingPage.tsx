@@ -171,9 +171,9 @@ export function LandingPage() {
                 : "text-[16px] md:text-[17px]",
             )}
           >
-            Mass, Confession &amp; Adoration{" "}
+            Catholic parish schedules,{" "}
             <br className="md:hidden" />
-            times near you
+            straight from the bulletin
           </p>
         </div>
 

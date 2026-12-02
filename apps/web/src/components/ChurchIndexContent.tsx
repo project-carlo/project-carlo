@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
-import { type ChurchBase, countChurches, isAdorationChapel } from "@carlo/core";
+import { type ChurchBase, isAdorationChapel } from "@carlo/core";
 import { cityPath, citySlugFor, type City } from "@/lib/cities";
 import { churchPath } from "@/lib/seo";
-import { CHURCH_LIST, SOURCE_PHRASE, UNNAMED_CHURCH } from "@/copy";
+import { CHURCH_LIST, UNNAMED_CHURCH, UPDATED_PHRASE } from "@/copy";
 import { SiteHeader } from "@/components/SiteHeader";
 
 /** What the all-churches index lists for each church. */
@@ -65,8 +65,7 @@ export function ChurchIndexContent({
             {CHURCH_LIST}
           </h1>
           <p className="mt-4 font-serif text-[1rem] text-ink-soft">
-            Mass, Confession, and Adoration times at {countChurches(churches)} Catholic
-            churches, {SOURCE_PHRASE}.
+            Mass, Confession, and Adoration times at Catholic churches, {UPDATED_PHRASE}.
           </p>
         </section>
 
