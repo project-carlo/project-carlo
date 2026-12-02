@@ -1,0 +1,2161 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-isidore-the-farmer-new-egypt",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:40Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:56:09Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Three listed churches: weekend Masses at St. Andrew (Jobstown) and Assumption (Wrightstown), weekday Masses Mon-Thu at Assumption Chapel (New Egypt); every Friday is a Communion Service (intentions of all four issues and the website), so no Friday Mass. Thursday Exposition after the 8 AM Mass, Saturday confessions, and the Dec 8 and Christmas Masses are recorded. Open: whether Assumption's Saturday confession is after the 5:30 Mass (bulletin) or at 5:00 (website).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+      "fetched_at": "2026-11-29T17:52:40Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "caae19b0bfa826029970171760335c3091d3d3ac24929d0bced435af3df69206",
+      "fetched_at": "2026-11-24T00:09:20Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "539db1206db67575376763ad5d237a228ec0c7344c446d785f212c377e993579",
+      "fetched_at": "2026-11-15T16:49:29Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b0f48531e407f80f5ed9250deaec504842d8dff55633639bed05f0a22984615b",
+      "fetched_at": "2026-11-08T15:57:58Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+      "bulletins": [
+        "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+        "caae19b0bfa826029970171760335c3091d3d3ac24929d0bced435af3df69206",
+        "539db1206db67575376763ad5d237a228ec0c7344c446d785f212c377e993579",
+        "b0f48531e407f80f5ed9250deaec504842d8dff55633639bed05f0a22984615b"
+      ],
+      "cached": false,
+      "cost_usd": 0.008273,
+      "at": "2026-12-02T01:00:20.735356+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-jobstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "St. Andrew Worship Site ... Saturday 4:00 pm, Sunday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "4:00 - St Andrew Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "4:00 - St Andrew Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "4:00 - St Andrew Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "4:00 - St Andrew Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box and every week's intentions in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-jobstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "St. Andrew Worship Site ... Saturday 4:00 pm, Sunday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "9:30 - St Andrew Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "9:30 - St Andrew Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "9:30 - St Andrew Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "9:30 - St Andrew Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box and every week's intentions in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Assumption Worship Site ... Saturday 5:30 pm, Sunday 8 & 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "5:30 - Assumption Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "5:30 - Assumption Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "5:30 - Assumption Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "5:30 - Assumption Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box and every week's intentions in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Assumption Worship Site ... Saturday 5:30 pm, Sunday 8 & 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "8:00 - Assumption Church; 11:00 - Assumption Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "8:00 - Assumption Church; 11:00 - Assumption Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "8:00 - Assumption Church; 11:00 - Assumption Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "8:00 - Assumption Church; 11:00 - Assumption Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box and every week's intentions in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Assumption Worship Site ... Saturday 5:30 pm, Sunday 8 & 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "8:00 - Assumption Church; 11:00 - Assumption Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "8:00 - Assumption Church; 11:00 - Assumption Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "8:00 - Assumption Church; 11:00 - Assumption Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "8:00 - Assumption Church; 11:00 - Assumption Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box and every week's intentions in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-chapel-new-egypt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Daily Masses Assumption Chapel 76 Evergreen Road, New Egypt Monday - Friday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the p1 box and every week's chapel intentions (all four issues) give Mass Mon-Thu at 8:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-chapel-new-egypt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Daily Masses Assumption Chapel 76 Evergreen Road, New Egypt Monday - Friday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the p1 box and every week's chapel intentions (all four issues) give Mass Mon-Thu at 8:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-chapel-new-egypt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Daily Masses Assumption Chapel 76 Evergreen Road, New Egypt Monday - Friday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the p1 box and every week's chapel intentions (all four issues) give Mass Mon-Thu at 8:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-chapel-new-egypt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Daily Masses Assumption Chapel 76 Evergreen Road, New Egypt Monday - Friday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "Daily Masses - Assumption Chapel; Monday-Thursday with intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the p1 box and every week's chapel intentions (all four issues) give Mass Mon-Thu at 8:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-chapel-new-egypt",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Daily Masses ... Monday - Friday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 4,
+          "said": "Friday - Communion Service"
+        },
+        {
+          "source": "agent",
+          "bulletin": "caae19b0",
+          "page": 4,
+          "said": "Friday - Communion Service"
+        },
+        {
+          "source": "agent",
+          "bulletin": "539db120",
+          "page": 4,
+          "said": "Friday - Communion Service"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 4,
+          "said": "Friday - Communion Service"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintisidoreparish.church/",
+          "said": "8 am Mass at Assumption Chapel Monday through Thursday, 8 am Communion Service on Friday."
+        }
+      ],
+      "rationale": "POLICY (a Communion Service is not a Mass), R35, R6: every Friday in the intentions of all four issues (Nov 13, 20, 27, Dec 4) is a Communion Service, and the parish homepage gives daily Mass Monday through Thursday with a Friday Communion Service. The p1 box's 'Monday - Friday' is the reused general line (as in jesus-the-good-shepherd s9, where the intentions and website outweighed the box). No Friday Mass is recorded, so no Dec 4 cancellation is needed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-jobstown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "before the 4:00 PM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 2,
+          "said": "Reconciliation - Saturdays 3:30 pm St. Andrew Worship Site"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 2,
+          "said": "Reconciliation - Saturdays 3:30 pm St. Andrew Worship Site"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintisidoreparish.church/",
+          "said": "Saturday 3:30 pm Reconciliation - St. Andrew 4:00 pm Mass - St. Andrew"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock start with no end, running up to the 4:00 PM Mass; the homepage agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 2,
+          "said": "Reconciliation - Saturdays 3:30 pm St. Andrew Worship Site & after 5:30 Mass at Assumption Worship Site"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 2,
+          "said": "& after 5:30 Mass at Assumption Worship Site"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintisidoreparish.church/",
+          "said": "5:00 pm Reconciliation - Assumption 5:30 pm Mass - Assumption"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site”"
+        }
+      ],
+      "rationale": "R28/R6: a real conflict. The bulletin's Sacrament Information (newest and Nov 8 issues) puts it after the 5:30 Mass, which R10 times at 6:30 PM (weekend Mass, one hour after start); the undated homepage lists 5:00 PM before the Mass. Leaning to the current bulletin, printed in every issue read.",
+      "question": "Saturday Reconciliation at Assumption: after the 5:30 PM Mass (bulletin) or 5:00 PM before it (website)?",
+      "options": [
+        {
+          "label": "After the 5:30 PM Mass (6:30 PM)",
+          "entry": {
+            "church_slug": "assumption-wrightstown",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "18:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "after the 5:30 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "5:00 PM, before the Mass",
+          "entry": {
+            "church_slug": "assumption-wrightstown",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "before the 5:30 PM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-chapel-new-egypt",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament Thursdays following 8 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0f48531",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament Thursdays following 8 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Exposition of the Blessed Sacrament\nThursdays following 8 am Mass”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass is 30 minutes after it starts; no end is given. The Thursday 8 AM Mass is at Assumption Chapel (p1, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 2,
+          "said": "Miraculous Medal Novena Mondays following 8 am Mass"
+        }
+      ],
+      "rationale": "R24: a novena, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 2,
+          "said": "Recitation of the Rosary Tuesdays following 8 am Mass"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion POLICY leaves out.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Immaculate Conception, December 8th Holy Day of Obligation 8 am & 7 pm - Assumption Worship Site"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 2,
+          "said": "Immaculate Conception Mass - 8 am & 7 pm Assumption Worship Site"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immaculate Conception, December 8th\nHoly Day of Obligation\n8 am & 7 pm - Assumption Worship Site”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses after as_of. R17: nothing cancels the Tuesday 8 AM chapel Mass that day, so the weekly slot is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Immaculate Conception, December 8th Holy Day of Obligation 8 am & 7 pm - Assumption Worship Site"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 2,
+          "said": "Immaculate Conception Mass - 8 am & 7 pm Assumption Worship Site"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Immaculate Conception, December 8th\nHoly Day of Obligation\n8 am & 7 pm - Assumption Worship Site”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses after as_of. R17: nothing cancels the Tuesday 8 AM chapel Mass that day, so the weekly slot is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-jobstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Christmas Eve Mass, December 24th 4 pm St. Andrew Worship Site"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Christmas Eve Mass, December 24th\n4 Pm St. Andrew Worship Site”"
+        }
+      ],
+      "rationale": "R1, R16: the Holiday Mass Schedule on p1.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve Children's Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "5:30 pm Children's Mass, Assumption Worship Site"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Christmas Eve Mass, December 24th\n5:30 pm Children’s Mass, Assumption Worship Site”"
+        }
+      ],
+      "rationale": "R1, R16: the Holiday Mass Schedule on p1.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "7 pm Assumption Worship Site"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Christmas Eve Mass, December 24th\n7 Pm Assumption Worship Site”"
+        }
+      ],
+      "rationale": "R1, R16: the Holiday Mass Schedule on p1.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Christmas Day Mass, December 25th 8 am Assumption Worship Site ... 11 am Assumption Worship Site"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Christmas Day Mass, December 25th\n8 am Assumption Worship Site”"
+        }
+      ],
+      "rationale": "R1, R16: the Holiday Mass Schedule on p1.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "Christmas Day Mass, December 25th 8 am Assumption Worship Site ... 11 am Assumption Worship Site"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Christmas Day Mass, December 25th\n11 am Assumption Worship Site”"
+        }
+      ],
+      "rationale": "R1, R16: the Holiday Mass Schedule on p1.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-jobstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 1,
+          "said": "9:30 am St. Andrew Worship Site"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Christmas Day Mass, December 25th\n9:30 am St. Andrew Worship Site”"
+        }
+      ],
+      "rationale": "R1, R16: the Holiday Mass Schedule on p1.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-moorestown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mass for persons with disabilities, ringing of handbells"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ff16138b",
+          "page": 7,
+          "said": "Ring In The Season ... 9:00AM Mass with the ringing of handbells ... Where: Our Lady of Good Counsel Parish: 42 West Main Street, Moorestown"
+        }
+      ],
+      "rationale": "R22: held at another parish's church; its events belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "1d20da11fd329b9c93b0216111e98b40",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T01:00:20.735356+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "ff16138b05798a9252a2f029101101370b733fb646d72cd7be8a581ce2ba15ba",
+        "fetched_at": "2026-11-29T17:52:40Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "caae19b0bfa826029970171760335c3091d3d3ac24929d0bced435af3df69206",
+        "fetched_at": "2026-11-24T00:09:20Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "539db1206db67575376763ad5d237a228ec0c7344c446d785f212c377e993579",
+        "fetched_at": "2026-11-15T16:49:29Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "b0f48531e407f80f5ed9250deaec504842d8dff55633639bed05f0a22984615b",
+        "fetched_at": "2026-11-08T15:57:58Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008273,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-andrew-jobstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-andrew-jobstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "St. Andrew Worship Site\n2489 Monmouth Road, Jobstown\nSaturday 4:00 pm, Sunday 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Assumption Worship Site\n28 Monmouth Road, Wrightstown\nSaturday 5:30 pm, Sunday 8 & 11 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "assumption-chapel-new-egypt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "assumption-chapel-new-egypt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "assumption-chapel-new-egypt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "assumption-chapel-new-egypt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "assumption-chapel-new-egypt",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-andrew-jobstown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 5:30 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Reconciliation - Saturdays\n3:30 pm St. Andrew Worship Site & after\n5:30 Mass at Assumption Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "assumption-chapel-new-egypt",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament\nThursdays following 8 am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament\nThursdays following 8 am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament\nThursdays following 8 am Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament\nThursdays following 8 am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immaculate Conception, December 8th\nHoly Day of Obligation\n8 am & 7 pm - Assumption Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Immaculate Conception, December 8th\nHoly Day of Obligation\n8 am & 7 pm - Assumption Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-andrew-jobstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Eve Mass, December 24th\n4 Pm St. Andrew Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Eve Mass, December 24th\n5:30 pm Children’s Mass, Assumption Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Eve Mass, December 24th\n7 Pm Assumption Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Day Mass, December 25th\n8 am Assumption Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-andrew-jobstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Day Mass, December 25th\n9:30 am St. Andrew Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "assumption-wrightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Day Mass, December 25th\n11 am Assumption Worship Site"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "assumption-chapel-new-egypt",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses\nAssumption Chapel\n76 Evergreen Road, New Egypt\nMonday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Masses - Assumption Chapel\nAssumption Chapel - 76 Evergreen Road, New Egypt, NJ\nNovember 30 - December 4, 2026\nFriday - Communion Service"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "935e84958cdf90e1cbf4637b4f723ecfa0141b47c7bcbe71506e9f6f74bbd329",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o10"
+        ],
+        "slots": [
+          "s10"
+        ],
+        "opinion_said": "mass Fri 08:00 @assumption-chapel-new-egypt",
+        "seed_said": "mass Fri 08:00 @assumption-chapel-new-egypt",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "ff16138b",
+              "page": 4,
+              "said": "Daily Masses - Assumption Chapel November 30 - December 4, 2026 ... Friday - Communion Service"
+            }
+          ],
+          "why": "POLICY (a Communion Service is not a Mass), R35, R6: the chapel intentions of all four issues (b0f48531, 539db120, caae19b0, ff16138b p4) list every Friday as a Communion Service with no Mass, and the parish homepage gives '8 am Mass at Assumption Chapel Monday through Thursday, 8 am Communion Service on Friday.' The p1 'Monday - Friday 8:00 am' box line is the reused general line (as in jesus-the-good-shepherd s9).",
+          "at": "2026-12-02T01:00:37Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-04 08:00 cancelled @assumption-chapel-new-egypt",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "ff16138b",
+              "page": 4,
+              "said": "November 30 - December 4, 2026 ... Friday - Communion Service"
+            }
+          ],
+          "why": "POLICY, R17: the Friday 8 AM slot is not a weekly Mass (see s10: a Communion Service every Friday in all four issues and on the website), so Dec 4's Communion Service is the regular Friday pattern, not a one-date cancellation of a Mass.",
+          "at": "2026-12-02T01:00:41Z"
+        }
+      }
+    ]
+  }
+}
