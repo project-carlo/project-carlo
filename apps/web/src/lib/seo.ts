@@ -7,7 +7,7 @@
 // @carlo/core's runtime imports.
 import type { ChurchBase, ChurchDetail } from "@carlo/core";
 import { cityPath, type City, type CityLink } from "./cities";
-import { CHURCH_LIST, SOURCE_NAMES, SOURCE_PHRASE, UNNAMED_CHURCH } from "../copy";
+import { CHURCH_LIST, SOURCE_PHRASE, TAGLINE, UNNAMED_CHURCH, UPDATED_PHRASE } from "../copy";
 
 /** An Adoration chapel at its own address (core's `isAdorationChapel`): no Mass or Confession. */
 function isChapel(place: Pick<ChurchBase, "kind">): boolean {
@@ -21,16 +21,15 @@ export const SITE_ORIGIN = "https://projectcarlo.com";
 export const OG_IMAGE_PATH = "/og-default.png";
 export const OG_IMAGE_WIDTH = 1200;
 export const OG_IMAGE_HEIGHT = 630;
-export const OG_IMAGE_ALT =
-  "Project Carlo — Mass, Confession & Adoration times near you";
+export const OG_IMAGE_ALT = `${SITE_NAME} · ${TAGLINE}`;
 
 /**
  * Homepage title. The brand leads here because the page is the site itself;
  * every other page puts its own subject first and the brand last, so open
  * tabs, which show only the first 20–30 characters, can be told apart.
  */
-export const HOME_TITLE = `${SITE_NAME} · Mass, Confession & Adoration Times`;
-export const HOME_DESCRIPTION = `Find Mass, Confession, and Adoration times at Catholic churches on an interactive map. Times come ${SOURCE_PHRASE}.`;
+export const HOME_TITLE = `${SITE_NAME} · Catholic Mass, Confession & Adoration times`;
+export const HOME_DESCRIPTION = `Find Mass, Confession, and Adoration times at Catholic churches on an interactive map, ${UPDATED_PHRASE}.`;
 
 /** Resolve a site-relative path against an origin into an absolute URL. */
 export function absoluteUrl(origin: string, path: string): string {
@@ -72,20 +71,6 @@ export function buildChurchTitle(church: ChurchDetail): string {
   return `${place ? `${name}, ${place}` : name} · ${times} · ${SITE_NAME}`;
 }
 
-/** SERP-snippet description for a church page (kept under ~155 chars). */
-export function buildChurchDescription(church: ChurchDetail): string {
-  const name = church.name?.trim() || "this church";
-  const loc = churchLocation(church);
-  const where = loc ? ` in ${loc}` : "";
-  const from = church.schedule_source
-    ? SOURCE_NAMES[church.schedule_source]
-    : "the parish’s weekly bulletin";
-  const services = isChapel(church)
-    ? "Adoration times"
-    : "Mass, Confession, and Adoration times";
-  return `${services} for ${name}${where}, from ${from}.`;
-}
-
 /** Canonical path of the prerendered all-churches index page. */
 export const CHURCH_INDEX_PATH = "/churches/";
 
@@ -96,9 +81,7 @@ export function churchPath(slug: string): string {
 
 export const CHURCH_INDEX_TITLE = `Catholic Churches · ${SITE_NAME}`;
 
-export function buildChurchIndexDescription(churchCount: number): string {
-  return `Browse all ${churchCount} Catholic churches on ${SITE_NAME} and find Mass, Confession, and Adoration times ${SOURCE_PHRASE}.`;
-}
+export const CHURCH_INDEX_DESCRIPTION = `Browse the Catholic churches on ${SITE_NAME} and find Mass, Confession, and Adoration times ${SOURCE_PHRASE}.`;
 
 /** schema.org PostalAddress for a church, or null when no address is known. */
 function postalAddress(church: ChurchDetail): Record<string, unknown> | null {
@@ -169,6 +152,7 @@ export function churchWebPageJsonLd(
   church: ChurchDetail,
   canonicalUrl: string,
   dateModified: string | null,
+  description: string,
 ): Record<string, unknown> {
   const node: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -176,7 +160,7 @@ export function churchWebPageJsonLd(
     "@id": `${canonicalUrl}#webpage`,
     url: canonicalUrl,
     name: buildChurchTitle(church),
-    description: buildChurchDescription(church),
+    description,
     about: { "@id": `${canonicalUrl}#church` },
     inLanguage: "en-US",
   };

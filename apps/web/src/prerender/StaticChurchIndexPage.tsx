@@ -1,4 +1,3 @@
-import { countChurches } from "@carlo/core";
 import { MemoryRouter } from "react-router-dom";
 import {
   ChurchIndexContent,
@@ -9,7 +8,7 @@ import {
   CHURCH_INDEX_TITLE,
   SITE_NAME,
   absoluteUrl,
-  buildChurchIndexDescription,
+  CHURCH_INDEX_DESCRIPTION,
 } from "../lib/seo";
 import { CHURCH_LIST } from "../copy";
 import { StaticPageHead } from "./StaticPageHead";
@@ -36,7 +35,7 @@ export function StaticChurchIndexPage({
   lastModified,
 }: StaticChurchIndexPageProps) {
   const title = CHURCH_INDEX_TITLE;
-  const description = buildChurchIndexDescription(countChurches(churches));
+  const description = CHURCH_INDEX_DESCRIPTION;
   const origin = new URL(canonicalUrl).origin;
 
   const jsonLd = [

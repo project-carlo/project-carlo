@@ -16,6 +16,16 @@ import type { ChurchDetail, ScheduleSource } from "@carlo/core";
  */
 export const SOURCE_PHRASE = "from each parish’s bulletin or website";
 
+/**
+ * How often the times are refreshed, as the end of a sentence: "…times at
+ * Catholic churches, updated every week from parish bulletins." The pipeline
+ * runs weekly, though not every parish's bulletin changes every week.
+ */
+export const UPDATED_PHRASE = "updated every week from parish bulletins";
+
+/** The site's tagline: the home masthead, the landing page and the share image. */
+export const TAGLINE = "Catholic parish schedules, straight from the bulletin";
+
 /** The accuracy note at the foot of city pages, whose churches' sources vary. */
 export const DISCLAIMER =
   "Times are read from each parish’s bulletin or website by AI and can contain mistakes. Please check with the parish before you go.";

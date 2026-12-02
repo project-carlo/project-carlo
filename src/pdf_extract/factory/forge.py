@@ -20,6 +20,8 @@ from pdf_extract.factory.config import FactoryError
 MARKER = "<!-- factory -->"
 ACCEPT = "/accept"
 LABEL_COLORS = {"factory": "5319E7", "run": "C5DEF5", "stage": "BFDADC"}
+# GitHub refuses a PR body or comment over 65,536 characters; leave room for the notes.
+PART_LIMIT = 60_000
 
 
 @dataclass
@@ -84,6 +86,37 @@ def issue_body(flag: Any, run: Any, job: Any | None) -> str:
     return "\n".join(lines)
 
 
+def _part_marker(n: int) -> str:
+    return f"<!-- factory part {n} -->"
+
+
+def split_body(body: str, limit: int = PART_LIMIT) -> list[str]:
+    """A PR body cut into parts GitHub takes: the first is the PR's description, the rest
+    its comments. Cuts between lines; a section cut in two repeats its heading."""
+    if len(body) <= limit:
+        return [body]
+    parts: list[list[str]] = [[]]
+    size, heading = 0, None
+    lines = []
+    for line in body.split("\n"):  # a line longer than a part is cut into pieces
+        lines += [line[i:i + limit] for i in range(0, len(line), limit)] or [""]
+    for line in lines:
+        if parts[-1] and size + len(line) + 1 > limit:
+            parts.append([f"{heading} (continued)", ""] if heading and not
+                         line.startswith("#") else [])
+            size = sum(len(x) + 1 for x in parts[-1])
+        if line.startswith("## ") or line.startswith("### "):
+            heading = line
+        parts[-1].append(line)
+        size += len(line) + 1
+    texts = ["\n".join(p).strip("\n") for p in parts]
+    n = len(texts)
+    texts[0] += (f"\n\n_Too long for one description: continued in {n - 1} comment"
+                 f"{'s' if n > 2 else ''} below._")
+    return [texts[0]] + [f"{_part_marker(i)}\n_Part {i + 1} of {n}._\n\n{t}"
+                         for i, t in enumerate(texts[1:], 1)]
+
+
 def _gh(*args: str, cwd: Path | None = None, input: str | None = None) -> str:
     proc = subprocess.run(["gh", *args], cwd=cwd, capture_output=True, text=True, input=input,
                           env={**os.environ, **git.SAFE_ENV})
@@ -136,12 +169,23 @@ class GhForge:
         _gh("issue", "close", str(number), cwd=self.cwd)
 
     def open_pr(self, cwd: Path, branch: str, base: str, title: str, body: str) -> str:
+        """Open the PR, its body past GitHub's limit continued in comments. A retry finds
+        the PR it opened and posts only the parts not yet there."""
+        parts = split_body(body)
         existing = json.loads(_gh("pr", "list", "--head", branch, "--state", "open",
                                   "--json", "url", cwd=cwd))
         if existing:
-            return existing[0]["url"]
-        return _gh("pr", "create", "--head", branch, "--base", base, "--title", title,
-                   "--body-file", "-", cwd=cwd, input=body).strip()
+            url = existing[0]["url"]
+        else:
+            url = _gh("pr", "create", "--head", branch, "--base", base, "--title", title,
+                      "--body-file", "-", cwd=cwd, input=parts[0]).strip()
+        if len(parts) > 1:
+            posted = _gh("pr", "view", url, "--json", "comments", "--jq", ".comments[].body",
+                         cwd=cwd)
+            for n, part in enumerate(parts[1:], 1):
+                if _part_marker(n) not in posted:
+                    _gh("pr", "comment", url, "--body-file", "-", cwd=cwd, input=part)
+        return url
 
     def pr_merged(self, url: str) -> bool:
         return _gh("pr", "view", url, "--json", "state", "--jq", ".state",

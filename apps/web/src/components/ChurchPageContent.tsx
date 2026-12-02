@@ -10,14 +10,12 @@ import {
   EVENT_TYPE_LABELS,
   EVENT_TYPE_ORDER,
   type EventSummary,
-  type EventType,
   formatAddress,
   formatEventDate,
   formatLongDate,
   formatLongMonthDay,
   formatMonthDay,
   formatTimeRange,
-  slotQualifier,
   titleCase,
 } from "@carlo/core";
 import {
@@ -32,6 +30,10 @@ import {
   MapPinIcon,
   PencilIcon,
 } from "@/components/icons";
+import {
+  collectSectionEvents,
+  partitionEventsByType,
+} from "@/components/churchSchedule";
 import { FeedbackTrigger } from "@/components/FeedbackTrigger";
 import { Fleuron } from "@/components/Fleuron";
 import { Breadcrumbs, type Crumb } from "@/components/Breadcrumbs";
@@ -45,68 +47,16 @@ import { LASTMOD_EXEMPT_ATTRIBUTE } from "@/lib/lastmod";
 
 /** Inline annotations on a schedule line — the bulletin page a time came
  *  from, and any qualifier on the slot. One size and one voice for all of
- *  them, so a schedule row doesn't carry three different italics. */
+ *  them, so a schedule row doesn't carry three different italics. Each
+ *  follows a real space, which with its margin makes the gap, so the page's
+ *  text reads "3 p.m. Benediction", not "3 p.m.Benediction", where it is
+ *  quoted without its styles, as in a search result's snippet. */
 const ANNOTATION_CLASS = "font-serif text-[0.9rem] italic";
 const ANNOTATION_LINK_CLASS =
   "text-rubric underline decoration-rubric/40 decoration-from-font underline-offset-[3px] transition-colors hover:text-rubric-deep hover:decoration-rubric-deep";
 
-interface EventsByType {
-  weeklyByDay: Record<string, EventSummary[]>;
-  specificDate: EventSummary[];
-}
-
-function partitionEventsByType(
-  events: EventSummary[],
-): Record<EventType, EventsByType> {
-  const result: Record<EventType, EventsByType> = {
-    mass: { weeklyByDay: {}, specificDate: [] },
-    confession: { weeklyByDay: {}, specificDate: [] },
-    adoration: { weeklyByDay: {}, specificDate: [] },
-  };
-
-  for (const type of EVENT_TYPE_ORDER) {
-    for (const d of DAY_ORDER) {
-      result[type].weeklyByDay[d] = [];
-    }
-  }
-
-  for (const e of events) {
-    const typeData = result[e.type];
-    if (e.kind === "weekly" && e.day_of_week) {
-      const day = e.day_of_week.toLowerCase();
-      if (day in typeData.weeklyByDay) {
-        typeData.weeklyByDay[day].push(e);
-      }
-    } else {
-      typeData.specificDate.push(e);
-    }
-  }
-
-  for (const type of EVENT_TYPE_ORDER) {
-    const typeData = result[type];
-    for (const day of DAY_ORDER) {
-      typeData.weeklyByDay[day].sort((a, b) => a.start_time - b.start_time);
-    }
-    typeData.specificDate.sort((a, b) =>
-      (a.date ?? "").localeCompare(b.date ?? ""),
-    );
-  }
-
-  return result;
-}
-
 function formatTimeValue(event: EventSummary): string {
   return formatTimeRange(event.start_time, event.end_time);
-}
-
-function collectSectionEvents(section: EventsByType): EventSummary[] {
-  const all: EventSummary[] = [];
-  for (const day of DAY_ORDER) {
-    const list = section.weeklyByDay[day];
-    if (list) all.push(...list);
-  }
-  all.push(...section.specificDate);
-  return all;
 }
 
 function mostCommonPageNumber(events: EventSummary[]): number | null {
@@ -159,27 +109,13 @@ function SectionPageRef({
 function EventNote({ note }: { note: string | null }) {
   if (!note) return null;
   return (
-    <span className={`ml-2 ${ANNOTATION_CLASS} text-ink-faint`}>
-      {note}
-    </span>
+    <>
+      {" "}
+      <span className={`ml-1 ${ANNOTATION_CLASS} text-ink-faint`}>
+        {note}
+      </span>
+    </>
   );
-}
-
-/**
- * What qualifies this time beyond its weekday: when the slot only runs part of
- * the year or only on certain weeks of the month, plus whatever the bulletin
- * added.
- *
- * The church page lists a slot whether or not it is running today (someone
- * looking up a parish wants its whole schedule), so the qualifier is what tells
- * them the October-to-June confession slot they can see here is not on offer in
- * September, and why the map did not show it.
- */
-function eventQualifier(event: EventSummary): string | null {
-  const parts = [slotQualifier(event), event.note].filter(
-    (part): part is string => Boolean(part),
-  );
-  return parts.length > 0 ? parts.join(" · ") : null;
 }
 
 function PageRef({
@@ -194,26 +130,62 @@ function PageRef({
   const title = `Open bulletin at page ${event.page_number}`;
   if (bulletinUrl) {
     return (
-      <a
-        href={`${bulletinUrl}#page=${event.page_number}`}
-        target="_blank"
-        rel="noopener noreferrer"
-        data-track="bulletin_page"
-        title={title}
-        className={`ml-2.5 ${ANNOTATION_CLASS} ${ANNOTATION_LINK_CLASS}`}
-      >
-        {label}
-      </a>
+      <>
+        {" "}
+        <a
+          href={`${bulletinUrl}#page=${event.page_number}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-track="bulletin_page"
+          title={title}
+          className={`ml-1.5 ${ANNOTATION_CLASS} ${ANNOTATION_LINK_CLASS}`}
+        >
+          {label}
+        </a>
+      </>
     );
   }
   return (
-    <span
-      className={`ml-2.5 ${ANNOTATION_CLASS} text-ink-soft`}
-      title={title}
-    >
-      {label}
-    </span>
+    <>
+      {" "}
+      <span
+        className={`ml-1.5 ${ANNOTATION_CLASS} text-ink-soft`}
+        title={title}
+      >
+        {label}
+      </span>
+    </>
   );
+}
+
+/** One row's times, dot-separated, each with its note and its bulletin page
+ *  when that isn't the section's. */
+function SlotTimes({
+  events,
+  sectionPage,
+  bulletinUrl,
+}: {
+  events: EventSummary[];
+  sectionPage: number | null;
+  bulletinUrl: string | null;
+}) {
+  return events.map((event, idx) => (
+    <span key={event.id}>
+      {idx > 0 ? (
+        <>
+          {/* No break before the dot: a wrapped line ends on it rather than
+              starting with it. */}
+          {"\u00a0"}
+          <span className="mx-1 text-ink-faint">·</span>{" "}
+        </>
+      ) : null}
+      <span className="tabular-nums">{formatTimeValue(event)}</span>
+      <EventNote note={event.note} />
+      {event.page_number !== sectionPage ? (
+        <PageRef event={event} bulletinUrl={bulletinUrl} />
+      ) : null}
+    </span>
+  ));
 }
 
 /**
@@ -294,22 +266,28 @@ function ChapelPageRef({ page, bulletinUrl }: { page: number; bulletinUrl: strin
   const title = `Open bulletin at page ${page}`;
   if (!bulletinUrl) {
     return (
-      <span className={`ml-2.5 ${ANNOTATION_CLASS} text-ink-soft`} title={title}>
-        page {page}
-      </span>
+      <>
+        {" "}
+        <span className={`ml-1.5 ${ANNOTATION_CLASS} text-ink-soft`} title={title}>
+          page {page}
+        </span>
+      </>
     );
   }
   return (
-    <a
-      href={`${bulletinUrl}#page=${page}`}
-      target="_blank"
-      rel="noopener noreferrer"
-      data-track="bulletin_page"
-      title={title}
-      className={`ml-2.5 ${ANNOTATION_CLASS} ${ANNOTATION_LINK_CLASS}`}
-    >
-      page {page}
-    </a>
+    <>
+      {" "}
+      <a
+        href={`${bulletinUrl}#page=${page}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-track="bulletin_page"
+        title={title}
+        className={`ml-1.5 ${ANNOTATION_CLASS} ${ANNOTATION_LINK_CLASS}`}
+      >
+        page {page}
+      </a>
+    </>
   );
 }
 
@@ -437,12 +415,16 @@ export function ChurchPageContent({
             <div className="rise-in space-y-12" style={{ animationDelay: "80ms" }}>
               {EVENT_TYPE_ORDER.map((eventType) => {
                 const section = byType[eventType];
-                const { weeklyByDay, specificDate } = section;
+                const { weeklyByDay, patterned, specificDate } = section;
                 const hasWeekly = DAY_ORDER.some(
                   (d) => (weeklyByDay[d]?.length ?? 0) > 0,
                 );
                 const chapel = eventType === "adoration" ? continuous : null;
-                const hasAny = hasWeekly || specificDate.length > 0 || chapel !== null;
+                const hasAny =
+                  hasWeekly ||
+                  patterned.length > 0 ||
+                  specificDate.length > 0 ||
+                  chapel !== null;
                 if (!hasAny) return null;
 
                 const sectionEvents = collectSectionEvents(section);
@@ -484,29 +466,41 @@ export function ChurchPageContent({
                               {titleCase(day)}
                             </dt>
                             <dd className="font-serif text-[1.05rem] leading-snug text-ink">
-                              {dayEvents.map((event, idx) => (
-                                <span key={event.id}>
-                                  {idx > 0 ? (
-                                    <span className="mx-2 text-ink-faint">
-                                      ·
-                                    </span>
-                                  ) : null}
-                                  <span className="tabular-nums">
-                                    {formatTimeValue(event)}
-                                  </span>
-                                  <EventNote note={eventQualifier(event)} />
-                                  {event.page_number !== sectionPage ? (
-                                    <PageRef
-                                      event={event}
-                                      bulletinUrl={church.bulletin_url}
-                                    />
-                                  ) : null}
-                                </span>
-                              ))}
+                              <SlotTimes
+                                events={dayEvents}
+                                sectionPage={sectionPage}
+                                bulletinUrl={church.bulletin_url}
+                              />
                             </dd>
                           </div>
                         );
                       })}
+
+                      {patterned.map((row) => (
+                        <div
+                          key={row.key}
+                          className="grid grid-cols-[6rem_1fr] items-baseline gap-4 py-2.5"
+                        >
+                          {/* In the one-off rows' red, so every row that
+                              doesn't come round each week reads apart from
+                              the plain weekday rows above. */}
+                          <dt className="smallcaps text-[0.875rem] leading-tight text-rubric">
+                            {row.label}
+                          </dt>
+                          <dd className="font-serif text-[1.05rem] leading-snug text-ink">
+                            <SlotTimes
+                              events={row.events}
+                              sectionPage={sectionPage}
+                              bulletinUrl={church.bulletin_url}
+                            />
+                            {row.qualifier ? (
+                              <span className={`block ${ANNOTATION_CLASS} text-ink-faint`}>
+                                {row.qualifier}
+                              </span>
+                            ) : null}
+                          </dd>
+                        </div>
+                      ))}
 
                       {specificDate.length > 0 ? (
                         <>
@@ -537,7 +531,7 @@ export function ChurchPageContent({
                                 <span className="tabular-nums">
                                   {formatTimeValue(event)}
                                 </span>
-                                <EventNote note={eventQualifier(event)} />
+                                <EventNote note={event.note} />
                                 {event.page_number !== sectionPage ? (
                                   <PageRef
                                     event={event}

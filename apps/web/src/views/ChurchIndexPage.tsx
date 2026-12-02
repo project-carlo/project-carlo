@@ -1,4 +1,3 @@
-import { countChurches } from "@carlo/core";
 import { useLayoutEffect, useRef } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { ChurchIndexContent } from "@/components/ChurchIndexContent";
@@ -10,7 +9,7 @@ import { churchIndexQuery } from "@/lib/pageQueries";
 import {
   CHURCH_INDEX_PATH,
   CHURCH_INDEX_TITLE,
-  buildChurchIndexDescription,
+  CHURCH_INDEX_DESCRIPTION,
   canonicalForPath,
 } from "@/lib/seo";
 
@@ -24,7 +23,7 @@ export function ChurchIndexPage() {
 
   useDocumentMeta({
     title: CHURCH_INDEX_TITLE,
-    description: data ? buildChurchIndexDescription(countChurches(data.churches)) : undefined,
+    description: data ? CHURCH_INDEX_DESCRIPTION : undefined,
     canonicalUrl: canonicalForPath(CHURCH_INDEX_PATH),
   });
 
