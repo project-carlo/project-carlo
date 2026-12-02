@@ -1,0 +1,1453 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-of-the-assumption-hockessin",
+  "status": "ready",
+  "as_of": "2026-11-29T17:16:17Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:33:57Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The cover's schedule (Sun 7:30, 9:30, 11:30; Mon–Sat 8:30 AM; Sat 5:00 PM; Confession Sat 3:30 PM) is the same in all four bulletins and on the website. Added a dated Immaculate Conception 7:00 PM Mass on Dec 8, and first-Monday Adoration 9:30 AM–6:00 PM from the website (R6), which no bulletin week could show.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+      "fetched_at": "2026-11-29T17:16:17Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cb2a9d9ec16b8d00417b236e7351a4d2cef6655133ed08f9fddf94b3601964fb",
+      "fetched_at": "2026-11-24T00:11:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "41c8b41eb9759803fcd5adc3aba73347ae87c6eff40e02cb30d0e104fcc539f8",
+      "fetched_at": "2026-11-15T15:57:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6edd50cf35ebcfcfec63e29964b988c9098f18d6355cb0bc1e10e46794f4d89a",
+      "fetched_at": "2026-11-08T15:26:38Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+      "bulletins": [
+        "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+        "cb2a9d9ec16b8d00417b236e7351a4d2cef6655133ed08f9fddf94b3601964fb",
+        "41c8b41eb9759803fcd5adc3aba73347ae87c6eff40e02cb30d0e104fcc539f8",
+        "6edd50cf35ebcfcfec63e29964b988c9098f18d6355cb0bc1e10e46794f4d89a"
+      ],
+      "cached": false,
+      "cost_usd": 0.005903,
+      "at": "2026-12-02T10:38:20.273711+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "SUNDAY 7:30 am 9:30 am 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "SUNDAY 7:30 am 9:30 am 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "CELEBRATION OF MASS Sunday 7:30 AM 9:30 AM 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "SUNDAY 7:30 am 9:30 am 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "MONDAY 8:30 am ... FRIDAY 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon–Fri 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "MONDAY 8:30 am ... FRIDAY 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon–Fri 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "MONDAY 8:30 am ... FRIDAY 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon–Fri 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "MONDAY 8:30 am ... FRIDAY 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon–Fri 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "Mon–Fri 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "MONDAY 8:30 am ... FRIDAY 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon–Fri 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "Saturday 8:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "Saturday 8:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "Saturday 8:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "Saturday 8:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "SATURDAY 8:30am 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "Saturday 8:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "Saturday 8:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "Saturday 8:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "Saturday 8:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "SATURDAY 8:30am 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass schedule of all four bulletins read and in the newest's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 1,
+          "said": "CONFESSIONS Saturday 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 1,
+          "said": "CONFESSIONS Saturday 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "41c8b41e",
+          "page": 1,
+          "said": "CONFESSIONS Saturday 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6edd50cf",
+          "page": 1,
+          "said": "CONFESSIONS Saturday 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 6,
+          "said": "RECONCILIATION Saturday 3:30 pm or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 3,
+          "said": "SATURDAY ... 3:30 pm ... Reconciliation (CP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 3:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed on the cover of all four bulletins; no end time in any bulletin (POLICY, Times). The website's 'Saturday 3:30 PM to 5:00 PM' adds an end, left out as the bulletins give none and 5:00 PM is the Vigil's start.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 4,
+          "said": "Feast of the Immaculate Conception Tuesday, December 8, 2026 Mass: 8:30 am and 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday, December 8, 2026 Mass: 8:30 am and 7:00 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: the holy day's 7:00 PM Mass is outside the weekly schedule, so dated; its 8:30 AM Mass is the weekly Tuesday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cb2a9d9e",
+          "page": 2,
+          "said": "Mass on Thanksgiving Day, Thursday November 26, is at 9 a.m."
+        }
+      ],
+      "rationale": "R16: a dated Mass before as_of is out of seed scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0c8ddfc",
+          "page": 6,
+          "said": "RECONCILIATION Saturday 3:30 pm or by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-assumption-hockessin",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.smachurch.com/mass-times",
+          "said": "Adoration Monday 9:30 AM to 6:00 PM Adoration is scheduled on the first Monday of every month.",
+          "schedule_check": {
+            "checked_at": "2026-12-02T10:37:34Z",
+            "current_because": "Checked 2026-12-02: the site's Mass-times widget gives the same Sunday, Saturday Vigil, Mon–Sat 8:30 AM and Saturday 3:30 PM Confession times as the Nov 29, 2026 bulletin; nothing on the page belongs to an earlier period or a former pastor.",
+            "bulletin": "c0c8ddfc",
+            "fits_because": "The newest bulletin (c0c8ddfce823, week Nov 30–Dec 6) holds no first Monday (Nov 30 is the fifth), nor do the three older issues (weeks from Nov 9), so none could print it; no bulletin contradicts it."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own Mass-times page gives a first-Monday Adoration schedule at the church that fits the bulletins' otherwise identical schedule; R11/R12 checked: no read bulletin's week holds a first Monday. A missing mention is not a conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "26822b40ca63cacfec3abd8a4b8c9393",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T10:38:20.273711+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c0c8ddfce82399f9341bf35feae0c3a0676f9f0f0eadff273c27b8f4f87a88f3",
+        "fetched_at": "2026-11-29T17:16:17Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "cb2a9d9ec16b8d00417b236e7351a4d2cef6655133ed08f9fddf94b3601964fb",
+        "fetched_at": "2026-11-24T00:11:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "41c8b41eb9759803fcd5adc3aba73347ae87c6eff40e02cb30d0e104fcc539f8",
+        "fetched_at": "2026-11-15T15:57:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "6edd50cf35ebcfcfec63e29964b988c9098f18d6355cb0bc1e10e46794f4d89a",
+        "fetched_at": "2026-11-08T15:26:38Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005903,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon–Fri 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "9:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 3:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 3:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 3:30 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 3:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-of-the-assumption-hockessin",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday, December 8, 2026 Mass: 8:30 am and 7:00 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "55e428dca9c58c31215c50b03473f6d8829290d06e45389f85d3b04f5da69774",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Mon 09:30-18:00 @st-mary-of-the-assumption-hockessin first",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
