@@ -1,0 +1,1244 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-elizabeth-wilmington",
+  "status": "ready",
+  "as_of": "2026-11-15T15:56:50Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:42:57Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Both issues read (Nov 1 and Nov 15, 2026) print the same schedule box: Sat 4 PM, Sun 7:30 and 10 AM, weekday Masses Mon 12:15, Tue and Wed 7:15, Fri 12:15, Sat 8:15, Saturday Confession at 8:45 AM, Mon and Fri Holy Hours 12:45-1:45 PM, and a fourth-Sunday Filipino Mass at 4 PM; the website agrees. One dated Mass: the Antorcha Guadalupana Mass on Nov 25, 2026 at 6 PM (p6 flyer). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+      "fetched_at": "2026-11-15T15:56:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "eeea36a8791ef89bef847091c6694f1f13093086f9c65a303b18c4d80d155737",
+      "fetched_at": "2026-11-08T15:26:27Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+      "bulletins": [
+        "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+        "eeea36a8791ef89bef847091c6694f1f13093086f9c65a303b18c4d80d155737"
+      ],
+      "cached": false,
+      "cost_usd": 0.003397,
+      "at": "2026-12-02T10:45:44.713568+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "MASS SCHEDULE SATURDAY 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "SAT. VIGIL 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 2,
+          "said": "Mass Intentions 11/14 - 11/22 Saturday 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY\n4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the page 1 Mass schedule box of both issues read (Nov 15 and Nov 1, 2026) and in the intentions; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "SUNDAY 7:30 AM 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "SUNDAY 7:30 AM 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 2,
+          "said": "Mass Intentions Sunday 7:30 am 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY\n7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the page 1 Mass schedule box of both issues and in the intentions; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "SUNDAY 7:30 AM 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "SUNDAY 7:30 AM 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 2,
+          "said": "Mass Intentions Sunday 7:30 am 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the page 1 Mass schedule box of both issues and in the intentions; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "Daily Mass Monday – 12:15 PM with Adoration after Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "Daily Mass Monday – 12:15 PM with Adoration after Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 2,
+          "said": "Mass Intentions Monday 12:15 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – 12:15 PM with Adoration after Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Daily Mass list of both issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "Tuesday – 7:15 AM Wednesday – 7:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "Tuesday – 7:15 AM Wednesday – 7:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 2,
+          "said": "Mass Intentions Tuesday 7:15 am Wednesday 7:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday – 7:15 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Daily Mass list of both issues and in the newest intentions. No Thursday Mass is listed anywhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "Tuesday – 7:15 AM Wednesday – 7:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "Tuesday – 7:15 AM Wednesday – 7:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 2,
+          "said": "Mass Intentions Tuesday 7:15 am Wednesday 7:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday – 7:15 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Daily Mass list of both issues and in the newest intentions. No Thursday Mass is listed anywhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "Friday – 12:15 PM with Adoration after Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "Friday – 12:15 PM with Adoration after Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 2,
+          "said": "Mass Intentions Friday 12:15 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday – 12:15 PM with Adoration after Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Daily Mass list of both issues and in the newest intentions (the Nov 1 issue's intentions skip Friday, which R39 does not treat as no Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "Saturday – 8:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "Saturday – 8:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 2,
+          "said": "Mass Intentions Saturday 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday – 8:15 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Daily Mass list of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Filipino Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "4TH SUNDAY OF THE MONTH FILIPINO MASS AT 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "4TH SUNDAY OF THE MONTH FILIPINO MASS AT 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “4TH SUNDAY OF THE MONTH FILIPINO MASS AT 4:00 PM”"
+        }
+      ],
+      "rationale": "R1; POLICY, Weekly or dated rule 2: the schedule box of both issues names the fourth Sunday, so it is weekly with weeks_of_month fourth.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:15 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "Confession Saturday - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "Confession Saturday - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 3,
+          "said": "The Sacrament of Reconciliation will be offered on Saturday mornings after the 8:15 am Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 3,
+          "said": "The Sacrament of Reconciliation will be offered on Saturday mornings after the 8:15 am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession\nSaturday - 8:45 AM”"
+        }
+      ],
+      "rationale": "R1; POLICY, Times: the box gives the clock time 8:45 AM (which also matches 30 minutes after the weekday 8:15 Mass); no end time is printed, so none.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": "13:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour after the 12:15 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "Holy Hours Mon & Fri - 12:45 - 1:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "Holy Hours Mon & Fri - 12:45 - 1:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "12:15 PM with Adoration after Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "12:15 PM with Adoration after Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hours\nMon & Fri - 12:45 - 1:45 PM”"
+        }
+      ],
+      "rationale": "R1; POLICY, What to extract: a Holy Hour is Adoration. The 'Adoration after Mass' on the Monday and Friday 12:15 Mass lines is the same hour, so one slot per day (R37).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": "13:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour after the 12:15 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "Holy Hours Mon & Fri - 12:45 - 1:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "Holy Hours Mon & Fri - 12:45 - 1:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 1,
+          "said": "12:15 PM with Adoration after Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 1,
+          "said": "12:15 PM with Adoration after Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hours\nMon & Fri - 12:45 - 1:45 PM”"
+        }
+      ],
+      "rationale": "R1; POLICY, What to extract: a Holy Hour is Adoration. The 'Adoration after Mass' on the Monday and Friday 12:15 Mass lines is the same hour, so one slot per day (R37).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Antorcha Guadalupana Mass"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 6,
+          "said": "NOVEMBER 25, 2026 ... 5:00 PM ST. ELIZABETH ROMAN CATHOLIC CHURCH 809 S BROOM ST, WILMINGTON, DE 19805 6:00 PM EUCHARISTIC CELEBRATION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "75f1f875",
+          "page": 6,
+          "said": "Fr. Roger will then invite them to join him for a special Mass. ... If we are at Mass, please come in and show your support. All are encouraged to participate"
+        },
+        {
+          "source": "c1",
+          "bulletin": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “NOVEMBER 25, 2026\n5:00 PM\nST. ELIZABETH ROMAN CATHOLIC CHURCH\n809 S BROOM ST, WILMINGTON, DE 19805\n6:00 PM\nEUCHARISTIC CELEBRATION”"
+        }
+      ],
+      "rationale": "R1, R16; POLICY, Weekly or dated rule 3: the flyer image on p6 (missed in the text layer, read on the second opinion's pointer) dates the torch-relay Mass at St. Elizabeth (809 S Broom St is the parish seal's address) Nov 25, 2026 6:00 PM, after as_of; all are invited.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 4,
+          "said": "last Saturday of the month to pray the Devotion of the Thousand Hail Marys, starting at 9:00 am (after the 8:15 Mass)"
+        }
+      ],
+      "rationale": "R24: a Marian devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.steparish.org/reconciliation",
+          "said": "If this time is not possible for you, please know that you are always welcome to call the parish office"
+        }
+      ],
+      "rationale": "R26: confession by arrangement with the office has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eeea36a8",
+          "page": 3,
+          "said": "Monday, November 2nd, is the Feast Day of All Souls'. Mass will be celebrated at 7:15 AM, 12:15 PM and 6PM"
+        }
+      ],
+      "rationale": "R16: All Souls' Day Masses on Nov 2, 2026 fall before as_of, so they are out of the seed's scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f39d381a31ef550a706f84627fa650a9",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T10:45:44.713568+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "75f1f875942946a90716e8ec9f95fa1e52b14584f6f033613c6084857d50e79d",
+        "fetched_at": "2026-11-15T15:56:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "eeea36a8791ef89bef847091c6694f1f13093086f9c65a303b18c4d80d155737",
+        "fetched_at": "2026-11-08T15:26:27Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003397,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-01",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY\n4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SAT. VIGIL\n4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY\n7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY\n7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – 12:15 PM with Adoration after Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – 12:15 PM with Adoration after Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday – 7:15 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday – 7:15 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday – 7:15 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday – 7:15 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday – 12:15 PM with Adoration after Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday – 12:15 PM with Adoration after Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday – 8:15 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday – 8:15 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "fourth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Filipino",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "4TH SUNDAY OF THE MONTH FILIPINO MASS AT 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "4TH SUNDAY OF THE MONTH FILIPINO MASS AT 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession\nSaturday - 8:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession\nSaturday - 8:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:45",
+          "end_time": "13:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hours\nMon & Fri - 12:45 - 1:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hours\nMon & Fri 12:45 - 1:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:45",
+          "end_time": "13:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hours\nMon & Fri - 12:45 - 1:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hours\nMon & Fri 12:45 - 1:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-elizabeth-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Carrera Antorcha Guadalupana",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "NOVEMBER 25, 2026\n5:00 PM\nST. ELIZABETH ROMAN CATHOLIC CHURCH\n809 S BROOM ST, WILMINGTON, DE 19805\n6:00 PM\nEUCHARISTIC CELEBRATION"
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Fr. Roger will then invite them to join him for a special Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9354346f7f539f73347b3e7c1de79fda377b66d7360960d1bb60cd04cf0b8f7e",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-25 18:00 @st-elizabeth-wilmington",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      }
+    ]
+  }
+}
