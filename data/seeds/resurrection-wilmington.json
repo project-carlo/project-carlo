@@ -1,0 +1,851 @@
+{
+  "schema_version": 1,
+  "parish_slug": "resurrection-wilmington",
+  "status": "ready",
+  "as_of": "2026-11-29T17:45:58Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:19:19Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, Resurrection, Wilmington. The cover's Mass Times box (Sat 5:00 PM, Sun 9:30 AM, Mon & Thu 8:30 AM) is the same in every issue read and matches the intentions and website; confession is by appointment only. Dated: Dec 8 holy-day Masses (bulletin and website) and Christmas Eve/Day Masses from the website's current holy-day list (R6). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+      "fetched_at": "2026-11-29T17:45:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "bbfaf632c15572a52412153f44ff5ef416721e836e20fda267688a4521cc6afc",
+      "fetched_at": "2026-11-24T00:03:46Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5f9231202433504e27a101ae0c0a2182eef50bc48a6f3dcbd41b351d4d6cd593",
+      "fetched_at": "2026-11-15T16:37:13Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b0e623a3c4c0e4a268f0dbc4d814cf67d34c4c015653fb1c037c16b91fbd3012",
+      "fetched_at": "2026-11-08T15:52:13Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+      "bulletins": [
+        "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+        "bbfaf632c15572a52412153f44ff5ef416721e836e20fda267688a4521cc6afc",
+        "5f9231202433504e27a101ae0c0a2182eef50bc48a6f3dcbd41b351d4d6cd593",
+        "b0e623a3c4c0e4a268f0dbc4d814cf67d34c4c015653fb1c037c16b91fbd3012"
+      ],
+      "cached": false,
+      "cost_usd": 0.00226,
+      "at": "2026-12-02T10:22:49.388794+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 1,
+          "said": "Mass Times Saturday 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bbfaf632",
+          "page": 1,
+          "said": "Mass Times Saturday 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0e623a3",
+          "page": 1,
+          "said": "Mass Times Saturday 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 2,
+          "said": "Sat. Dec.5 5:00 p.m. +Jack Sanders"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass Times box of every issue read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 1,
+          "said": "Mass Times Sunday 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bbfaf632",
+          "page": 1,
+          "said": "Mass Times Sunday 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0e623a3",
+          "page": 1,
+          "said": "Mass Times Sunday 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 2,
+          "said": "Sun. Dec.6 9:30 a.m. +Sharon Ann McDermott"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass Times box of every issue read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 1,
+          "said": "Monday & Thursday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bbfaf632",
+          "page": 1,
+          "said": "Monday & Thursday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0e623a3",
+          "page": 1,
+          "said": "Monday & Thursday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 2,
+          "said": "Mon. Dec. 7 8:30 a.m.; Thurs. Dec.3 8:30 a.m. Parish Community"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Thursday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass Times box of every issue read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 1,
+          "said": "Monday & Thursday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bbfaf632",
+          "page": 1,
+          "said": "Monday & Thursday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0e623a3",
+          "page": 1,
+          "said": "Monday & Thursday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 2,
+          "said": "Mon. Dec. 7 8:30 a.m.; Thurs. Dec.3 8:30 a.m. Parish Community"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Thursday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the cover's Mass Times box of every issue read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 2,
+          "said": "Tues. Dec. 8 8:30 a.m. Immaculate Conception Parish Community; Tues. Dec. 8 6:00 p.m. Immaculate Conception +Fr. Bill Graney"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrectionde.org/",
+          "said": "Upcoming Holy Days Immaculate Conception December 8 : 8:30 AM 6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tues. Dec. 8 8:30 a.m. Immaculate Conception Parish Community”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses dated in the newest intentions, after as_of; the parish website's holy-day list gives the same times. Tuesday is not a weekly Mass day, so both are dated (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 2,
+          "said": "Tues. Dec. 8 8:30 a.m. Immaculate Conception Parish Community; Tues. Dec. 8 6:00 p.m. Immaculate Conception +Fr. Bill Graney"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrectionde.org/",
+          "said": "Upcoming Holy Days Immaculate Conception December 8 : 8:30 AM 6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tues. Dec. 8 6:00 p.m. Immaculate Conception +Fr. Bill Graney”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses dated in the newest intentions, after as_of; the parish website's holy-day list gives the same times. Tuesday is not a weekly Mass day, so both are dated (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.resurrectionde.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM 6:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T10:21:52Z",
+            "current_because": "Homepage news is from late Nov 2026 (Advent setup 11/28, Dec 10 Day of Reflection matching the bulletin); the list is headed Upcoming Holy Days and its Dec 8 times match the 2026 bulletin's intentions.",
+            "bulletin": "e6254d6b",
+            "fits_because": "Its weekly Sat 5:00 PM, Sun 9:30 AM, Mon/Thu 8:30 AM and Dec 8 8:30 AM/6:00 PM times match newest bulletin e6254d6b p1-2, which prints no Christmas schedule yet; a missing mention is not a conflict (R6)."
+          }
+        }
+      ],
+      "rationale": "R6: the parish website's Upcoming Holy Days list gives these Christmas Eve Masses; the list is current (its Dec 8 entry matches the 2026 bulletin) and its weekly times match the bulletin, which has not printed Christmas times yet.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.resurrectionde.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM 6:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T10:21:52Z",
+            "current_because": "Homepage news is from late Nov 2026 (Advent setup 11/28, Dec 10 Day of Reflection matching the bulletin); the list is headed Upcoming Holy Days and its Dec 8 times match the 2026 bulletin's intentions.",
+            "bulletin": "e6254d6b",
+            "fits_because": "Its weekly Sat 5:00 PM, Sun 9:30 AM, Mon/Thu 8:30 AM and Dec 8 8:30 AM/6:00 PM times match newest bulletin e6254d6b p1-2, which prints no Christmas schedule yet; a missing mention is not a conflict (R6)."
+          }
+        }
+      ],
+      "rationale": "R6: the parish website's Upcoming Holy Days list gives these Christmas Eve Masses; the list is current (its Dec 8 entry matches the 2026 bulletin) and its weekly times match the bulletin, which has not printed Christmas times yet.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.resurrectionde.org/",
+          "said": "December 25 : 9:30 AM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T10:21:52Z",
+            "current_because": "Homepage news is from late Nov 2026 (Advent setup 11/28, Dec 10 Day of Reflection matching the bulletin); the list is headed Upcoming Holy Days and its Dec 8 times match the 2026 bulletin's intentions.",
+            "bulletin": "e6254d6b",
+            "fits_because": "Its weekly Sat 5:00 PM, Sun 9:30 AM, Mon/Thu 8:30 AM and Dec 8 8:30 AM/6:00 PM times match newest bulletin e6254d6b p1-2, which prints no Christmas schedule yet; a missing mention is not a conflict (R6)."
+          }
+        }
+      ],
+      "rationale": "R6: the parish website's Upcoming Holy Days list gives the Christmas Day Mass; current and fitting as for the Christmas Eve slots. Dec 25, 2026 is a Friday, so it is dated, not the Sunday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e6254d6b",
+          "page": 1,
+          "said": "Confessions By Appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bbfaf632",
+          "page": 1,
+          "said": "Confessions By Appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0e623a3",
+          "page": 1,
+          "said": "Confessions By Appointment"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrectionde.org/",
+          "said": "Confession Available by appointment only."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "be1b16b64c9efb671557dfc8f7d38207",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T10:22:49.388794+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "e6254d6bcd647ee20214742ccc78a6cbcad547930818d3e3bea4832aaaa5bb17",
+        "fetched_at": "2026-11-29T17:45:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "bbfaf632c15572a52412153f44ff5ef416721e836e20fda267688a4521cc6afc",
+        "fetched_at": "2026-11-24T00:03:46Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "5f9231202433504e27a101ae0c0a2182eef50bc48a6f3dcbd41b351d4d6cd593",
+        "fetched_at": "2026-11-15T16:37:13Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "b0e623a3c4c0e4a268f0dbc4d814cf67d34c4c015653fb1c037c16b91fbd3012",
+        "fetched_at": "2026-11-08T15:52:13Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00226,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "resurrection-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 5:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 5:00 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "resurrection-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 9:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 9:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 9:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "resurrection-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Thursday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Thursday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Thursday 8:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday & Thursday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "resurrection-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Thursday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Thursday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Thursday 8:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday & Thursday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "resurrection-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tues. Dec. 8 8:30 a.m. Immaculate Conception Parish Community"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "resurrection-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tues. Dec. 8 6:00 p.m. Immaculate Conception +Fr. Bill Graney"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "daaaf873588e858774d882860538021bfbb2405940c042c2f001a982ba67891b",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s7"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:00 @resurrection-wilmington",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s8"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 18:00 @resurrection-wilmington",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s9"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 09:30 @resurrection-wilmington",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
