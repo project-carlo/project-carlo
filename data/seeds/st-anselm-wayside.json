@@ -1,0 +1,1506 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-anselm-wayside",
+  "status": "ready",
+  "as_of": "2026-11-29T17:10:05Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T04:52:23Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. Anselm. The weekend (Sat 4:30, Sun 9 and 11), Mon/Wed/Fri 9 AM and Saturday 3-4 PM confession schedule is the same in all four issues and on the website. New this issue: a First Friday Holy Hour 8-9 AM with Benediction, starting Dec 4; plus the Christmas Eve/Day and New Year Masses. No source prints a Dec 8 Mass, so none is recorded.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+      "fetched_at": "2026-11-29T17:10:05Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0e7dd34b47ba5bd9690bccdcf14c14c2f374cdb896046c449bdfb0b251496c8a",
+      "fetched_at": "2026-11-24T00:09:18Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6f041e483831abf5567e287ffba052eabce97cb6089d59375636246b6e7f9a4f",
+      "fetched_at": "2026-11-15T16:18:23Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0c490853798b797df38f15a4ee56e5b8e309b8b4519b7582f5bcb999103369ec",
+      "fetched_at": "2026-11-08T15:43:29Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+      "bulletins": [
+        "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+        "0e7dd34b47ba5bd9690bccdcf14c14c2f374cdb896046c449bdfb0b251496c8a",
+        "6f041e483831abf5567e287ffba052eabce97cb6089d59375636246b6e7f9a4f",
+        "0c490853798b797df38f15a4ee56e5b8e309b8b4519b7582f5bcb999103369ec"
+      ],
+      "cached": false,
+      "cost_usd": 0.00358,
+      "at": "2026-12-02T04:55:19.372863+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday | 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday | 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f041e48",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday | 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c490853",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday | 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 3,
+          "said": "Saturday, December 5 – 4:30pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 4:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues and in the p3 intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f041e48",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c490853",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 3,
+          "said": "Sunday, December 6 – 9:00am Mass / Sunday, December 6 – 11:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 9:00am & 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues and in the p3 intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f041e48",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c490853",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 3,
+          "said": "Sunday, December 6 – 9:00am Mass / Sunday, December 6 – 11:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 9:00am & 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues and in the p3 intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f041e48",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c490853",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 3,
+          "said": "Monday, November 30 – 9:00am Mass; Wednesday, December 2 – 9:00am Mass; Friday, December 4 – 9:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 weekday box of all four issues and in each week's p3 intentions; the website gives Monday, Wednesday, Friday 9:00 am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f041e48",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c490853",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 3,
+          "said": "Monday, November 30 – 9:00am Mass; Wednesday, December 2 – 9:00am Mass; Friday, December 4 – 9:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 weekday box of all four issues and in each week's p3 intentions; the website gives Monday, Wednesday, Friday 9:00 am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f041e48",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c490853",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Wednesday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 3,
+          "said": "Monday, November 30 – 9:00am Mass; Wednesday, December 2 – 9:00am Mass; Friday, December 4 – 9:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 weekday box of all four issues and in each week's p3 intentions; the website gives Monday, Wednesday, Friday 9:00 am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 1,
+          "said": "RECONCILIATION Saturday |3:00-4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 1,
+          "said": "RECONCILIATION Saturday |3:00-4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f041e48",
+          "page": 1,
+          "said": "RECONCILIATION Saturday |3:00-4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c490853",
+          "page": 1,
+          "said": "RECONCILIATION Saturday |3:00-4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 2,
+          "said": "The sacrament of Penance/Reconciliation is offered every Saturday 3:00-4:00pm or by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday |3:00-4:00pm”"
+        }
+      ],
+      "rationale": "R1: printed on p1 and p2 of all four issues; the website gives Saturday 3:00 pm–4:00 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 1,
+          "said": "Other | By Appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction before the 9:00 AM Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 4,
+          "said": "Join us for Holy Hour of Eucharistic Adoration every First Friday, beginning December 4 at 8:00am, with Benediction before the 9:00am Daily Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 3,
+          "said": "FRIDAY, DECEMBER 4 8:00am Eucharistic Adoration 9:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Join us for Holy Hour of Eucharistic Adoration every First Friday, beginning December 4 at 8:00am, with Benediction before the 9:00am Daily Mass.”"
+        }
+      ],
+      "rationale": "R1; POLICY, Weekly or dated rule 2: a named First Friday Holy Hour is weekly with weeks_of_month first, even with this month's date. 'Holy Hour' and 'spend an hour' give the one-hour end. Not R20: its first occurrence (Dec 4) falls in the newest issue's own week and its calendar lists it. New this issue, so no older issue prints it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve Children's Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 5,
+          "said": "Christmas Eve 3:00pm Mass – Children’s Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 5,
+          "said": "Christmas Eve 3:00pm Mass – Children’s Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “3:00pm Mass – Children’s Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass after as_of, in the parish's Christmas schedule of the two newest issues; open to all ('All are welcome').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 5,
+          "said": "Christmas Eve 5:00pm, 7:00pm & 11:00pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 5,
+          "said": "Christmas Eve 5:00pm, 7:00pm & 11:00pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “5:00pm, 7:00pm & 11:00pm Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Masses in the Christmas schedule of the two newest issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 5,
+          "said": "Christmas Eve 5:00pm, 7:00pm & 11:00pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 5,
+          "said": "Christmas Eve 5:00pm, 7:00pm & 11:00pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “5:00pm, 7:00pm & 11:00pm Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Masses in the Christmas schedule of the two newest issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 5,
+          "said": "Christmas Eve 5:00pm, 7:00pm & 11:00pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 5,
+          "said": "Christmas Eve 5:00pm, 7:00pm & 11:00pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “5:00pm, 7:00pm & 11:00pm Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Masses in the Christmas schedule of the two newest issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 5,
+          "said": "Christmas Day 9:00am & 11:00am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e7dd34b",
+          "page": 5,
+          "said": "Christmas Day 9:00am & 11:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “9:00am & 11:00am Mass”"
+        }
+      ],
+      "rationale": "R1, R16: Dec 25 is a Friday; the 9:00 AM is the weekly Friday Mass (POLICY rule 6, not duplicated), the 11:00 AM is dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 5,
+          "said": "Solemnity of Mary, Mother of God New Year’s Eve 4:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “New Year’s Eve 4:30pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated New Year's Eve (Thursday) Mass for the holy day, outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-wayside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 5,
+          "said": "New Year’s Day 9:00am & 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “New Year’s Day 9:00am & 11:00am”"
+        }
+      ],
+      "rationale": "R1, R16: Jan 1 is a Friday; the 9:00 AM is the weekly Friday Mass (POLICY rule 6, not duplicated), the 11:00 AM is dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72291f3b",
+          "page": 5,
+          "said": "The Knights of Columbus Council 816 will be hosting a Liturgical Rosary service on December 12 at 9:30 am"
+        }
+      ],
+      "rationale": "R24: a Rosary service, not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0a1ec62e968af682b860ff9dbbdc751d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T04:55:19.372863+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "72291f3ba752202079f9b4388e9a6dccd87ca2e39ba4184c36025a33a699b19b",
+        "fetched_at": "2026-11-29T17:10:05Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "0e7dd34b47ba5bd9690bccdcf14c14c2f374cdb896046c449bdfb0b251496c8a",
+        "fetched_at": "2026-11-24T00:09:18Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "6f041e483831abf5567e287ffba052eabce97cb6089d59375636246b6e7f9a4f",
+        "fetched_at": "2026-11-15T16:18:23Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "0c490853798b797df38f15a4ee56e5b8e309b8b4519b7582f5bcb999103369ec",
+        "fetched_at": "2026-11-08T15:43:29Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00358,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 4:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 4:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 4:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday | 4:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday | 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Wednesday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday |3:00-4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday |3:00-4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday |3:00-4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday |3:00-4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Join us for Holy Hour of Eucharistic Adoration every First Friday, beginning December 4 at 8:00am, with Benediction before the 9:00am Daily Mass."
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Come, spend an hour with the Lord, and leave filled with His peace and joy!"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "8:00am Eucharistic Adoration"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Children’s Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "3:00pm Mass – Children’s Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "3:00pm Mass – Children’s Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "5:00pm, 7:00pm & 11:00pm Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "5:00pm, 7:00pm & 11:00pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "5:00pm, 7:00pm & 11:00pm Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "5:00pm, 7:00pm & 11:00pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "5:00pm, 7:00pm & 11:00pm Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "5:00pm, 7:00pm & 11:00pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "9:00am & 11:00am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "9:00am & 11:00am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year’s Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "New Year’s Eve 4:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "New Year’s Eve 4:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-anselm-wayside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "New Year’s Day 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "New Year’s Day 9:00am & 11:00am"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "69b8e8e54802ff1709417f8ab2b473aaa8d8e50dc51ac89266033a2bdf53beff",
+    "differences": []
+  }
+}
