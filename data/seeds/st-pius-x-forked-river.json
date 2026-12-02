@@ -1,0 +1,1569 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-pius-x-forked-river",
+  "status": "ready",
+  "as_of": "2026-11-29T17:52:55Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T06:12:14Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend (Sat 4 PM; Sun 8, 10, 12), weekday 8 AM, Saturday 3-3:30 Confession and Thursday chapel Adoration 8:30-11:30 agree in all three text issues read; the newest issue is image-only and was rendered. Adds the first-Saturday 8 AM chapel Mass and the dated Dec 8 7 PM, Dec 17 Advent Holy Hour/Confessions and Christmas Eve 4 PM. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+      "fetched_at": "2026-11-29T17:52:55Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "073f5b745ed13897edadd735d2a59c04439797dc0851aac713682348d5be9f38",
+      "fetched_at": "2026-11-24T00:09:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "dc6202f4bb477fb53eeb063ad5e2200c0412097a32ca37772628c8b53f392e6b",
+      "fetched_at": "2026-11-15T16:50:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "27de050097731a18864cc5f22f5fbe0561147f04da5cfce2812d033f255a1cfe",
+      "fetched_at": "2026-11-08T15:58:37Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+      "bulletins": [
+        "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+        "073f5b745ed13897edadd735d2a59c04439797dc0851aac713682348d5be9f38",
+        "dc6202f4bb477fb53eeb063ad5e2200c0412097a32ca37772628c8b53f392e6b",
+        "27de050097731a18864cc5f22f5fbe0561147f04da5cfce2812d033f255a1cfe"
+      ],
+      "cached": false,
+      "cost_usd": 0.004538,
+      "at": "2026-12-02T06:15:32.331395+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship & Parish Schedule box of all three issues read; the p3 intentions list each Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship & Parish Schedule box of all three issues read; the p3 intentions list each Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship & Parish Schedule box of all three issues read; the p3 intentions list each Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Weekend Mass Schedule Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the Worship & Parish Schedule box of all three issues read; the p3 intentions list each Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 3,
+          "said": "Monday November 30 8:00am ... Friday December 4 8:00am Novena"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday - Friday: 8:00am.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 3,
+          "said": "Monday November 30 8:00am ... Friday December 4 8:00am Novena"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday - Friday: 8:00am.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 3,
+          "said": "Monday November 30 8:00am ... Friday December 4 8:00am Novena"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday - Friday: 8:00am.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 3,
+          "said": "Monday November 30 8:00am ... Friday December 4 8:00am Novena"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday - Friday: 8:00am.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Daily Mass Schedule Monday - Friday: 8:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 3,
+          "said": "Monday November 30 8:00am ... Friday December 4 8:00am Novena"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday - Friday: 8:00am.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Confessions are heard Saturdays: 3:00pm-3:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Confessions are heard Saturdays: 3:00pm-3:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Confessions are heard Saturdays: 3:00pm-3:30pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Confessions are heard Saturdays: 3:00pm-3:30pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel; Benediction"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 4,
+          "said": "Adoration is held every Thursday following daily Mass until 11:30am followed by Benediction."
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 4,
+          "said": "Adoration is held every Thursday following daily Mass until 11:30am followed by Benediction."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 4,
+          "said": "Adoration is held every Thursday following daily Mass until 11:30am followed by Benediction."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 5,
+          "said": "Thursday December 3, 2026 8:30am Adoration - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Adoration is held every Thursday following daily Mass until 11:30am followed by Benediction.”"
+        }
+      ],
+      "rationale": "R1, R10: 'following daily Mass' after the 8:00 AM weekday Mass gives 8:30, which the p5 calendar prints ('8:30am Adoration - Chapel', also Dec 10 and dc6202f4 Nov 19); ends 11:30 with Benediction. The Chapel is one of the parish's own rooms listed in the calendar's key alongside the Meeting Room and Parish Hall.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel; Immaculate Heart of Mary"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 6,
+          "said": "The First Saturday of each month, Mass will be celebrated at 8:00 AM in the Chapel in honor of the Immaculate Heart of Mary. All are warmly invited"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 5,
+          "said": "Saturday December 5, 2026 8:00am Immaculate Heart of Mary Monthly Mass - Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 5,
+          "said": "Saturday December 5, 2026 8:00am Immaculate Heart of Mary Monthly Mass - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “The First Saturday of each month, Mass will be celebrated at 8:00 AM in the Chapel in honor of the Immaculate Heart of Mary.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Saturday Mass, open to all, in the parish's chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 5,
+          "said": "ST. PIUS X CHURCH Feast of The Immaculate Conception HOLY DAY OF OBLIGATION Tuesday - December 8, 2026 Masses: 8:00AM & 7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday - December 8, 2026 Masses: 8:00AM & 7:00PM”"
+        }
+      ],
+      "rationale": "R1, R16: the holy day's 7 PM Mass is outside the weekly schedule; its 8:00 AM Mass is the weekly Tuesday 8 AM slot (POLICY rule 6), so it is not repeated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Family Holy Hour"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 6,
+          "said": "Join us for St. Pius X Advent Confessions & Family Holy Hour on Thursday, December 17, from 7-8 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 7,
+          "said": "Family Holy Hour is Thursday, December 17th"
+        }
+      ],
+      "rationale": "R1, POLICY What to extract: a Holy Hour is Adoration; dated, public invitation. The Family Holy Hour is held in the main Church (dc6202f4 p7, Nov 19). Printed with a date only (Nov 19, Dec 17), so dated (POLICY rule 3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Confessions; During Adoration"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 6,
+          "said": "Join us for St. Pius X Advent Confessions & Family Holy Hour on Thursday, December 17, from 7-8 PM"
+        }
+      ],
+      "rationale": "R1, R10: confessions offered during the dated Holy Hour take its 7-8 PM times (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-forked-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; Living Nativity"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2aaf29f8",
+          "page": 7,
+          "said": "Living Nativity celebration on Christmas Eve at 4:00 p.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "073f5b74",
+          "page": 7,
+          "said": "celebration on Christmas Eve at 4:00 p.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc6202f4",
+          "page": 7,
+          "said": "celebration on Christmas Eve at 4:00 p.m. Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “All children of the parish are invited to be part of the parish “Living Nativity” celebration on Christmas Eve at 4:00 p.m. Mass.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Christmas Eve Mass printed in all three issues read. The practice schedule's 'Wednesday, December 24th' is a weekday slip (Dec 24, 2026 is a Thursday); 'Christmas Eve' fixes the date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "461eb18e1daa57dc2929a6a5d944f7b7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T06:15:32.331395+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2aaf29f8327b8edcbe328fd743204427d28ecb1dd60b4ed68c8825e0ef7ddf52",
+        "fetched_at": "2026-11-29T17:52:55Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "073f5b745ed13897edadd735d2a59c04439797dc0851aac713682348d5be9f38",
+        "fetched_at": "2026-11-24T00:09:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "dc6202f4bb477fb53eeb063ad5e2200c0412097a32ca37772628c8b53f392e6b",
+        "fetched_at": "2026-11-15T16:50:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "27de050097731a18864cc5f22f5fbe0561147f04da5cfce2812d033f255a1cfe",
+        "fetched_at": "2026-11-08T15:58:37Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004538,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Saturday, 4:00pm, Sunday: 8:00am, 10:00am & 12:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday - Friday: 8:00am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "The First Saturday of each month, Mass will be celebrated at 8:00 AM in the Chapel in honor of the Immaculate Heart of Mary."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Saturday December 5, 2026 8:00am Immaculate Heart of Mary Monthly Mass - Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "The First Saturday of each month, Mass will be celebrated at 8:00am in the Chapel in honor of the Immaculate Heart of Mary."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Confessions are heard Saturdays: 3:00pm-3:30pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Confessions are heard Saturdays: 3:00pm-3:30pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Confessions are heard Saturdays: 3:00pm-3:30pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Confessions are heard Saturdays: 3:00pm-3:30pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "11:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Adoration is held every Thursday following daily Mass until 11:30am followed by Benediction."
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "8:30am Adoration - Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Adoration is held every Thursday following daily Mass until 11:30am followed by Benediction."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "8:30am Adoration - Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Adoration is held every Thursday following daily Mass until 11:30am followed by Benediction."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "8:30am Adoration - Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Adoration is held every Thursday following daily Mass until 11:30am followed by Benediction."
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "8:30am Adoration - Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday - December 8, 2026 Masses: 8:00AM & 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-pius-x-forked-river",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve Living Nativity",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "All children of the parish are invited to be part of the parish “Living Nativity” celebration on Christmas Eve at 4:00 p.m. Mass."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "All children of the parish are invited to be part of the parish “Living Nativity” celebration on Christmas Eve at 4:00 p.m. Mass."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "All children of the parish are invited to be part of the parish “Living Nativity” celebration on Christmas Eve at 4:00 p.m. Mass."
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "All children of the parish are invited to be part of the parish “Living Nativity” celebration on Christmas Eve at 4:00 p.m. Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "13ffcf38ef7f395bff40b5c455a228ce198ba171f832698a31405b9a471d16c5",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-12-17 19:00-20:00 @st-pius-x-forked-river",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "2aaf29f8",
+              "page": 6,
+              "said": "Join us for St. Pius X Advent Confessions & Family Holy Hour on Thursday, December 17, from 7-8 PM"
+            }
+          ],
+          "why": "R1, POLICY What to extract: the newest issue's p6 poster (an image, likely missed by the second reader) prints a public Holy Hour, which is Adoration, dated Dec 17 7-8 PM; p7 repeats 'Family Holy Hour is Thursday, December 17th'.",
+          "at": "2026-12-02T06:15:55Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-17 19:00-20:00 @st-pius-x-forked-river",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "2aaf29f8",
+              "page": 6,
+              "said": "Join us for St. Pius X Advent Confessions & Family Holy Hour on Thursday, December 17, from 7-8 PM"
+            }
+          ],
+          "why": "R1, R10: the same p6 poster offers Advent Confessions with the Holy Hour, so they take its 7-8 PM times (POLICY, Times).",
+          "at": "2026-12-02T06:15:59Z"
+        }
+      }
+    ]
+  }
+}
