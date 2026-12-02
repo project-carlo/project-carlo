@@ -1,0 +1,1817 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-peace-stratford",
+  "status": "ready",
+  "as_of": "2026-11-29T17:15:16Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T19:48:24Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (Our Lady of Peace, Stratford). Mass, Confession and Adoration schedules are identical in all three issues read (Nov 15, 22, 29), all image-only pages read from renders. Dated: Immaculate Conception 5:30 PM, and the Christmas Eve 4:30 PM and Christmas Day 10:00 AM Masses announced in the choir notice. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+      "fetched_at": "2026-11-29T17:15:16Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f3cfb8da5f40831104a9138ab6e1b10ea86fc84029c7bd261a276120a4bdf8b1",
+      "fetched_at": "2026-11-24T00:15:09Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "18f09140f7cf08154894b82457d2697e0e490aa4cd47fa7e438e2eacd6b2eedb",
+      "fetched_at": "2026-11-15T16:31:48Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+      "bulletins": [
+        "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+        "f3cfb8da5f40831104a9138ab6e1b10ea86fc84029c7bd261a276120a4bdf8b1",
+        "18f09140f7cf08154894b82457d2697e0e490aa4cd47fa7e438e2eacd6b2eedb"
+      ],
+      "cached": false,
+      "cost_usd": 0.005775,
+      "at": "2026-12-02T19:51:30.676369+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 4:30 pm (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 4:30 pm (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 4:30 pm (Vigil Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:30 pm (Vigil Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 Mass schedule of all three issues read; the intentions list it each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "First Saturday of the Month: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "First Saturday of the Month: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "First Saturday of the Month: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 8:30 AM Holy Souls"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Saturday of the Month: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: named first-Saturday Mass in the schedule of all three issues; the newest issue's intentions show it on Saturday December 5, a first Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 am - 11:00 am - 4:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 Mass schedule of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 am - 11:00 am - 4:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 Mass schedule of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 am - 11:00 am - 4:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 Mass schedule of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule of all three issues read; the intentions list 8:30 AM Tuesday to Friday and 'No Mass' on Monday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule of all three issues read; the intentions list 8:30 AM Tuesday to Friday and 'No Mass' on Monday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule of all three issues read; the intentions list 8:30 AM Tuesday to Friday and 'No Mass' on Monday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday ... Mass: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule of all three issues read; the intentions list 8:30 AM Tuesday to Friday and 'No Mass' on Monday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "RECONCILIATION: Saturday: 3:30 to 4:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "RECONCILIATION: Saturday: 3:30 to 4:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "RECONCILIATION: Saturday: 3:30 to 4:15 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:30 to 4:15 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": "08:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "RECONCILIATION: ... Sunday: 7:45 to 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "RECONCILIATION: ... Sunday: 7:45 to 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "RECONCILIATION: ... Sunday: 7:45 to 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:45 to 8:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule of all three issues read (every Sunday, unlike the first-Sunday Adoration).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 3,
+          "said": "EUCHARISTIC ADORATION Saturday: 3:30 to 4:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 3,
+          "said": "EUCHARISTIC ADORATION Saturday: 3:30 to 4:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 3,
+          "said": "EUCHARISTIC ADORATION Saturday: 3:30 to 4:15 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday: 3:30 to 4:15 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the page-3 Eucharistic Adoration box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": "08:15",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 3,
+          "said": "First Sunday of the month: 7:45 to 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 3,
+          "said": "First Sunday of the month: 7:45 to 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 3,
+          "said": "First Sunday of the month: 7:45 to 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “First Sunday of the month: 7:45 to 8:15 am”"
+        }
+      ],
+      "rationale": "R1: named first-Sunday Adoration in the page-3 box of all three issues; the newest issue's week holds Sunday December 6, a first Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 3,
+          "said": "First Friday of the month: 9:00 am - 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 3,
+          "said": "First Friday of the month: 9:00 am - 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 3,
+          "said": "First Friday of the month: 9:00 am - 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “First Friday of the month: 9:00 am to 12:00 noon”"
+        }
+      ],
+      "rationale": "R1: named first-Friday Adoration in the page-3 box of all three issues; the newest issue's week holds Friday December 4, a first Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 2,
+          "said": "The Immaculate Conception of the Blessed Virgin Mary Tuesday, December 8 A Holy Day of Obligation Mass will be celebrated at 8:30 am and 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "Holy Days: 8:30 am - 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The Immaculate Conception of the Blessed Virgin Mary Tuesday, December 8 A Holy Day of Obligation Mass will be celebrated at 8:30 am and 5:30 pm”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule, dated after as_of. The 8:30 AM Mass that day is the weekly Tuesday Mass and is not duplicated (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 3,
+          "said": "Thursday, December 24 Christmas Eve 4:30 pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 3,
+          "said": "Thursday, December 24 Christmas Eve 4:30 pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f3cfb8da5f40831104a9138ab6e1b10ea86fc84029c7bd261a276120a4bdf8b1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Thursday, December 24 Christmas Eve 4:30 pm Mass”"
+        }
+      ],
+      "rationale": "R19: the Christmas choir notice in the Nov 15 and Nov 22 issues announces this dated Mass; nothing newer contradicts it. Other Christmas Masses may be announced later; update mode will read them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 3,
+          "said": "Friday, Christmas Day, December 25, 10:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 3,
+          "said": "Friday, Christmas Day, December 25, 10:00 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f3cfb8da5f40831104a9138ab6e1b10ea86fc84029c7bd261a276120a4bdf8b1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Friday, Christmas Day, December 25, 10:00 am Mass”"
+        }
+      ],
+      "rationale": "R19: the Christmas choir notice in the Nov 15 and Nov 22 issues announces this dated Mass; nothing newer contradicts it. The weekly Friday 8:30 AM slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "Other times by appointment by calling the Parish Office."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 1,
+          "said": "WEEKDAY: Tuesday through Friday Rosary: 7:45 am"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-peace-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Chaplet"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ec0286c9",
+          "page": 3,
+          "said": "DIVINE MERCY CHAPLET AND LITANY TO DIVINE MERCY: EVERY FRIDAY - 3:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3cfb8da",
+          "page": 3,
+          "said": "DIVINE MERCY CHAPLET AND LITANY TO DIVINE MERCY: EVERY FRIDAY - 3:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f09140",
+          "page": 3,
+          "said": "DIVINE MERCY CHAPLET AND LITANY TO DIVINE MERCY: EVERY FRIDAY - 3:00 PM"
+        }
+      ],
+      "rationale": "R24: a chaplet and litany is a devotion; the bulletin does not call it Adoration or say the Sacrament is exposed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f5e8a59119c8e305418d2ec61c34a11f",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T19:51:30.676369+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "ec0286c95f70cab6096e78f08db2057c178929e32cb0fe3f04aa741e6150a6dc",
+        "fetched_at": "2026-11-29T17:15:16Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f3cfb8da5f40831104a9138ab6e1b10ea86fc84029c7bd261a276120a4bdf8b1",
+        "fetched_at": "2026-11-24T00:15:09Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "18f09140f7cf08154894b82457d2697e0e490aa4cd47fa7e438e2eacd6b2eedb",
+        "fetched_at": "2026-11-15T16:31:48Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005775,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:30 pm (Vigil Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:30 pm (Vigil Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:30 pm (Vigil Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Saturday of the Month: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Saturday of the Month: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Saturday of the Month: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 11:00 am - 4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY: Tuesday through Friday\nRosary: 7:45 am\nMass: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:30 to 4:15 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:30 to 4:15 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 3:30 to 4:15 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": "08:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:45 to 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:45 to 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:45 to 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday: 3:30 to 4:15 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday: 3:30 to 4:15 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Saturday: 3:30 to 4:15 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": "08:15",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "First Sunday of the month: 7:45 to 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "First Sunday of the month: 7:45 to 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "First Sunday of the month: 7:45 to 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "First Friday of the month: 9:00 am to 12:00 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "First Friday of the month: 9:00 am to 12:00 noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "First Friday of the month: 9:00 am to 12:00 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The Immaculate Conception of the Blessed Virgin Mary Tuesday, December 8 A Holy Day of Obligation Mass will be celebrated at 8:30 am and 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Thursday, December 24 Christmas Eve 4:30 pm Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Thursday, December 24 Christmas Eve 4:30 pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-peace-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Friday, Christmas Day, December 25, 10:00 am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Friday, Christmas Day, December 25, 10:00 am Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a3d276e7f89eede6243e9def07f0e7b16c4c03a6f5291397d01c861b7445ce3c",
+    "differences": []
+  }
+}
