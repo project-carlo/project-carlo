@@ -1,0 +1,2126 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-the-beloved-wilmington",
+  "status": "approved",
+  "as_of": "2026-11-29T17:08:51Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:04:10Z",
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:05Z",
+  "summary": "One church. The weekend (Sat 5 PM; Sun 7:30, 9:30, 11:30, 5 PM), Mon-Sat 8 AM Masses, Saturday 8:45-10 AM confession and Friday Adoration after the 8 AM Mass until 10 AM agree in all four bulletins (Nov 8-29). Dated: the Dec 7 Immaculate Conception vigil, Dec 16 Advent confessions, Christmas Eve/Day Masses, the Dec 31 vigil and the Jan 1 daily Mass moved from 8 to 9 AM. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+      "fetched_at": "2026-11-29T17:08:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cfd15c206fd5da312705f107efbba1988031fdc0fba701cbc3bb920a435f997d",
+      "fetched_at": "2026-11-24T00:08:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "84e118aebc7e7a67ce8736d36dbeac71589d40dd254829c9ce28a5e8bc79cf70",
+      "fetched_at": "2026-11-15T16:15:13Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "312891bf75cf4343c6bbaaf136e44dd31f10e5227493e752e75ea0e333c7e306",
+      "fetched_at": "2026-11-08T15:40:31Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+      "bulletins": [
+        "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+        "cfd15c206fd5da312705f107efbba1988031fdc0fba701cbc3bb920a435f997d",
+        "84e118aebc7e7a67ce8736d36dbeac71589d40dd254829c9ce28a5e8bc79cf70",
+        "312891bf75cf4343c6bbaaf136e44dd31f10e5227493e752e75ea0e333c7e306"
+      ],
+      "cached": false,
+      "cost_usd": 0.003364,
+      "at": "2026-12-02T10:08:57.813211+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday | 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday | 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday | 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday | 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKEND MASS Saturday | 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read (Nov 8-29); the Nov 29 intentions (p3) list Sat Dec 5 5:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:30am, 9:30am, 11:30am, 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:30am, 9:30am, 11:30am, 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:30am, 9:30am, 11:30am, 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:30am, 9:30am, 11:30am, 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS Monday-Saturday 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list 8:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS Monday-Saturday 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list 8:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS Monday-Saturday 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list 8:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS Monday-Saturday 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list 8:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS Monday-Saturday 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list 8:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday-Saturday 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS Monday-Saturday 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four bulletins read; the p3 intentions list 8:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "EXPOSITION & ADORATION OF THE BLESSED SACRAMENT Fridays after 8am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "EXPOSITION & ADORATION OF THE BLESSED SACRAMENT Fridays after 8am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "EXPOSITION & ADORATION OF THE BLESSED SACRAMENT Fridays after 8am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "EXPOSITION & ADORATION OF THE BLESSED SACRAMENT Fridays after 8am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 3,
+          "said": "EXPOSITION/ADORATION OF THE BLESSED SACRAMENT is every Friday after 8 a.m. Mass through 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 3,
+          "said": "EXPOSITION/ADORATION OF THE BLESSED SACRAMENT is every Friday after 8 a.m. Mass through 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 3,
+          "said": "EXPOSITION/ADORATION OF THE BLESSED SACRAMENT is every Friday after 8 a.m. Mass through 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 3,
+          "said": "EXPOSITION/ADORATION OF THE BLESSED SACRAMENT is every Friday after 8 a.m. Mass through 10 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “EXPOSITION/ADORATION OF THE BLESSED SACRAMENT is every Friday after 8 a.m. Mass through 10 a.m.”"
+        }
+      ],
+      "rationale": "R1, R10: every Friday after the 8:00 AM weekday Mass, which POLICY starts 30 minutes after the Mass (8:30); p3 gives the end, 10 a.m. Same in all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 1,
+          "said": "RECONCILIATION Saturday | 8:45 - 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfd15c20",
+          "page": 1,
+          "said": "RECONCILIATION Saturday | 8:45 - 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84e118ae",
+          "page": 1,
+          "said": "RECONCILIATION Saturday | 8:45 - 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "312891bf",
+          "page": 1,
+          "said": "RECONCILIATION Saturday | 8:45 - 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 3,
+          "said": "Confessions are held each Saturday from 8:45 - 10 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SACRAMENT OF PENANCE - Confessions are held each Saturday from 8:45 - 10 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box and the p3 Sacraments list of all four bulletins read, and again on Nov 29 p5.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "There will be a Vigil Mass on Monday, December 7th at 6pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “There will be a Vigil Mass on Monday, December 7th at 6pm.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day vigil outside the weekly schedule. The Dec 8 Mass 'at 8am' is the regular Tuesday 8:00 AM weekly Mass, not recorded separately (POLICY, Weekly or dated, rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "11:00",
+        "end_time": "12:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions before Christmas"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "Additional Confession opportunities in preparation for Christmas are on Wednesday, December 16 from 11-12:30 and 6-7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Additional Confession opportunities in preparation for Christmas are on Wednesday, December 16 from 11-12:30 and 6-7pm.”"
+        }
+      ],
+      "rationale": "R1, R16: dated extra confession times after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions before Christmas"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "Additional Confession opportunities in preparation for Christmas are on Wednesday, December 16 from 11-12:30 and 6-7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Additional Confession opportunities in preparation for Christmas are on Wednesday, December 16 from 11-12:30 and 6-7pm.”"
+        }
+      ],
+      "rationale": "R1, R16: dated extra confession times after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "Christmas Eve Masses Thursday, December 24 4pm, 7pm, and 11pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Eve Masses Thursday, December 24 4pm, 7pm, and 11pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses outside the weekly schedule. The Dec 24 '8am (Daily Mass)' is the weekly Thursday 8:00 AM slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "Christmas Eve Masses Thursday, December 24 4pm, 7pm, and 11pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Eve Masses Thursday, December 24 4pm, 7pm, and 11pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses outside the weekly schedule. The Dec 24 '8am (Daily Mass)' is the weekly Thursday 8:00 AM slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "Christmas Eve Masses Thursday, December 24 4pm, 7pm, and 11pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Eve Masses Thursday, December 24 4pm, 7pm, and 11pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses outside the weekly schedule. The Dec 24 '8am (Daily Mass)' is the weekly Thursday 8:00 AM slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "Christmas Day Masses Friday, December 25 8am and 10am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Day Masses Friday, December 25 8am and 10am”"
+        }
+      ],
+      "rationale": "R1, R16: the 10am Christmas Mass is outside the weekly schedule; the 8am falls on the weekly Friday 8:00 AM slot (POLICY rule 7). Holy Family weekend Dec 26-27 lists only the usual weekend times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of Mary, Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "Solemnity of the Blessed Virgin Mary, Mother of God (Holy Day of Obligation) Vigil Mass: Thursday, December 31 5pm"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day vigil outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God; moved to 9:00 AM"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "Friday, January 1 Daily Mass moved to 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Friday, January 1 Daily Mass moved to 9am”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY (Weekly or dated): a moved Mass is a cancellation of the original date and time plus a dated Mass at the new time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-beloved-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 5,
+          "said": "Friday, January 1 Daily Mass moved to 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Friday, January 1 Daily Mass moved to 9am”"
+        }
+      ],
+      "rationale": "R1, R16: the new time of the moved Jan 1 daily Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 3,
+          "said": "FIRST SATURDAY DEVOTIONS WITH THE BLUE ARMY are held every first Saturday of the month starting at 8 a.m."
+        }
+      ],
+      "rationale": "R24, R25: a devotion the bulletin does not call Mass, Confession or Adoration; the first-Saturday 8:00 AM Mass is already the weekly Saturday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1861d502",
+          "page": 3,
+          "said": "SACRAMENT OF ANOINTING OF THE SICK - ... please call the parish office to make arrangements."
+        }
+      ],
+      "rationale": "R24, R26: not Mass, Confession or Adoration, and by arrangement with no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "4cfc9ae24e20334bbf905065dfbadd06",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T10:08:57.813211+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1861d502c1a76a1a0b427580416a35b1b2a65845f4cf088c6b3330655ca299a2",
+        "fetched_at": "2026-11-29T17:08:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "cfd15c206fd5da312705f107efbba1988031fdc0fba701cbc3bb920a435f997d",
+        "fetched_at": "2026-11-24T00:08:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "84e118aebc7e7a67ce8736d36dbeac71589d40dd254829c9ce28a5e8bc79cf70",
+        "fetched_at": "2026-11-15T16:15:13Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "312891bf75cf4343c6bbaaf136e44dd31f10e5227493e752e75ea0e333c7e306",
+        "fetched_at": "2026-11-08T15:40:31Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003364,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKEND MASS Saturday | 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKEND MASS Saturday | 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKEND MASS Saturday | 5:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "WEEKEND MASS Saturday | 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 9:30am, 11:30am, 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "WEEKDAY MASS Monday-Saturday 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SACRAMENT OF PENANCE - Confessions are held each Saturday from 8:45 - 10 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SACRAMENT OF PENANCE - Confessions are held each Saturday from 8:45 - 10 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "SACRAMENT OF PENANCE - Confessions are held each Saturday from 8:45 - 10 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "SACRAMENT OF PENANCE - Confessions are held each Saturday from 8:45 - 10 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "EXPOSITION/ADORATION OF THE BLESSED SACRAMENT is every Friday after 8 a.m. Mass through 10 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "EXPOSITION/ADORATION OF THE BLESSED SACRAMENT is every Friday after 8 a.m. Mass through 10 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "EXPOSITION/ADORATION OF THE BLESSED SACRAMENT is every Friday after 8 a.m. Mass through 10 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "EXPOSITION/ADORATION OF THE BLESSED SACRAMENT is every Friday after 8 a.m. Mass through 10 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "There will be a Vigil Mass on Monday, December 7th at 6pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve Masses Thursday, December 24 4pm, 7pm, and 11pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve Masses Thursday, December 24 4pm, 7pm, and 11pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve Masses Thursday, December 24 4pm, 7pm, and 11pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Day Masses Friday, December 25 8am and 10am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Mass moved",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Friday, January 1 Daily Mass moved to 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "11:00",
+          "end_time": "12:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Additional Confession opportunities in preparation for Christmas are on Wednesday, December 16 from 11-12:30 and 6-7pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Additional Confession opportunities in preparation for Christmas are on Wednesday, December 16 from 11-12:30 and 6-7pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-john-the-beloved-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Friday, January 1 Daily Mass moved to 9am"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4714a949c84deafd9a7c501c4fc4398d7fb4afd76dac8e6bfaed6f5f20f7ae01",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 17:00 @st-john-the-beloved-wilmington",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "1861d502",
+              "page": 5,
+              "said": "Solemnity of the Blessed Virgin Mary, Mother of God (Holy Day of Obligation) Vigil Mass: Thursday, December 31 5pm"
+            }
+          ],
+          "why": "R1, R16: the Nov 29 bulletin's 'Mass Schedules for December 24th through January 1st' (p5) prints this dated vigil Mass; Thursday has no weekly 5 PM Mass, so it is a dated holy-day Mass after as_of.",
+          "at": "2026-12-02T10:09:16Z"
+        }
+      }
+    ]
+  }
+}

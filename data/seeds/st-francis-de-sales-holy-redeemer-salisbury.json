@@ -1,0 +1,3809 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-francis-de-sales-holy-redeemer-salisbury",
+  "status": "approved",
+  "as_of": "2026-11-24T00:07:57Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T19:02:57Z",
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:37Z",
+  "summary": "Two churches: St. Francis de Sales (Salisbury, with the St. Francis Chapel) and Holy Redeemer (Delmar). The weekly schedule box is identical in the Nov 8, Nov 22 and Nov 29 issues (all image-only); dated Thanksgiving, Advent reconciliation, Immaculate Conception, Guadalupe, Holy Hour and Christmas times added. Open: the Korean Mass time (bulletins 6 PM vs website 7 PM).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+      "fetched_at": "2026-11-24T00:07:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0401aef0412cd4b69890cd3c79f1d1091a4d9c8a24421da54eff680897e92adb",
+      "fetched_at": "2026-11-15T16:14:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ca6660f796d68074086ee8b6f886b1ab0e9a4f9a60529f938fcb2d356b40222e",
+      "fetched_at": "2026-11-08T15:40:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+      "bulletins": [
+        "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+        "0401aef0412cd4b69890cd3c79f1d1091a4d9c8a24421da54eff680897e92adb",
+        "ca6660f796d68074086ee8b6f886b1ab0e9a4f9a60529f938fcb2d356b40222e"
+      ],
+      "cached": false,
+      "cost_usd": 0.005985,
+      "at": "2026-12-02T19:10:56.664300+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday 7:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday 7:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday 7:00 a.m. church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday 7:00 a.m. church”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all three issues read; 'church' is St. Francis de Sales (website: St. Francis Church Mon. & Fri. 7:00 am).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday 7:00 a.m. and 11:00 a.m. church”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all three issues read; matches the intentions (latest p9).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday 7:00 a.m. and 11:00 a.m. church”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all three issues read; matches the intentions (latest p9).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday 7:00 a.m. and 11:00 a.m. church”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all three issues read; matches the intentions (latest p9).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Tuesday 7:00 a.m. and 11:00 a.m. church; Thursday 7:00 a.m. and 11:00 a.m. church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday 7:00 a.m. and 11:00 a.m. church”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all three issues read; matches the intentions (latest p9).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesdays 8:30 a.m. church and 5:30 p.m. chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Francis Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.visitstfrancis.org/mass-times-popup",
+          "said": "Wed. 8:30 am, 5:30 pm Mass is held in the St. Francis Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesdays 8:30 a.m. church and 5:30 p.m. chapel”"
+        }
+      ],
+      "rationale": "R1: printed in all three issues; POLICY, Churches and chapels: the website places the chapel at St. Francis de Sales.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Friday 7:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Friday 7:00 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Friday 7:00 a.m. church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday 7:00 a.m. church”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Saturday 8:30 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Saturday 8:30 a.m. church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Saturday 8:30 a.m. church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:30 a.m. church”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "St. Francis de Sales Church: Saturday 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "St. Francis de Sales Church: Saturday 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "St. Francis de Sales Church: Saturday 5:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "St. Francis de Sales Church: Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "St. Francis de Sales Church: Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "St. Francis de Sales Church: Sunday 7:30 a.m., 10:30 a.m."
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "St. Francis de Sales Church: Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "St. Francis de Sales Church: Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "St. Francis de Sales Church: Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Sunday ... 12:00 noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Sunday ... 12:00 noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Sunday ... 12:00 noon (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Sunday ... 4:30 p.m. (Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Sunday ... 4:30 p.m. (Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Sunday ... 4:30 p.m. (Creole)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-redeemer-delmar",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Holy Redeemer: Saturday 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Holy Redeemer: Saturday 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Holy Redeemer: Saturday 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-redeemer-delmar",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Holy Redeemer: Sunday 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Holy Redeemer: Sunday 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Holy Redeemer: Sunday 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-redeemer-delmar",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Korean"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Holy Redeemer: ... Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Holy Redeemer: ... Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Holy Redeemer: ... Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 9,
+          "said": "Saturday, November 28 ... 6:00 p.m. Korean Community Mass, Holy Redeemer"
+        },
+        {
+          "source": "website",
+          "url": "https://www.visitstfrancis.org/mass-times-popup",
+          "said": "Holy Redeemer Church Sat. 4:00 pm; Sun. 9:00 am; Korean Masses 2nd & 4th Sat. at 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R6/R28: the website conflicts with the bulletins. Leaning 6:00 PM, per precedent our-lady-of-fatima-new-castle s4: all three issues' schedule boxes print 6:00 p.m., and the Nov 22 issue's calendar lists the Nov 28 (4th Saturday) Korean Community Mass at 6:00 p.m.; only the undated website page gives 7:00.",
+      "question": "Korean Mass at Holy Redeemer on 2nd and 4th Saturdays: 6:00 PM (bulletins) or 7:00 PM (website)?",
+      "options": [
+        {
+          "label": "2nd & 4th Saturdays 6:00 PM",
+          "entry": {
+            "church_slug": "holy-redeemer-delmar",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "second",
+              "fourth"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Korean"
+          },
+          "leaning": true
+        },
+        {
+          "label": "2nd & 4th Saturdays 7:00 PM",
+          "entry": {
+            "church_slug": "holy-redeemer-delmar",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "second",
+              "fourth"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Korean"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:37Z"
+      }
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "17:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Francis Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 9,
+          "said": "Wednesday, December 2 9:15 a.m. Adoration until 5:15 p.m. Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.visitstfrancis.org/mass-times-popup",
+          "said": "St. Francis Chapel Wed. 9:15 am-5:15 pm, 3:30-4:00 pm Family Time, 6:30 pm-7:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel”"
+        }
+      ],
+      "rationale": "R1: printed in all three issues and the calendar; the website places the chapel at St. Francis de Sales.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Francis Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Wednesday ... and 6:30 until 7:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Wednesday ... and 6:30 until 7:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Wednesday ... and 6:30 until 7:30 p.m. chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 9,
+          "said": "6:30 p.m Evening Adoration until 7:30 p.m. Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel”"
+        }
+      ],
+      "rationale": "R1: printed in all three issues and the calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "The sacrament of reconciliation is available at St. Francis de Sales Church Saturday's at 9:15 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "The sacrament of reconciliation is available at St. Francis de Sales Church Saturday's at 9:15 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "The sacrament of reconciliation is available at St. Francis de Sales Church Saturday's at 9:15 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 2,
+          "said": "Weekly Confession ... Saturday from 9:15 a.m. - 10:00 a.m. at St. Francis de Sales Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “The sacrament of reconciliation is available at St. Francis de Sales Church Saturday's at 9:15 a.m.”"
+        }
+      ],
+      "rationale": "R1, R3: start printed in all three issues; the Nov 8 issue's Weekly Confession notice gives the 10:00 end (POLICY: a clock time wins over the website's 'after the 8:30 am Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-redeemer-delmar",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 4:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "The sacrament of reconciliation is available at St. Francis de Sales Church Saturday's at 9:15 a.m., at Holy Redeemer Church at 3:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 1,
+          "said": "The sacrament of reconciliation is available at St. Francis de Sales Church Saturday's at 9:15 a.m., at Holy Redeemer Church at 3:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 1,
+          "said": "The sacrament of reconciliation is available at St. Francis de Sales Church Saturday's at 9:15 a.m., at Holy Redeemer Church at 3:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 2,
+          "said": "Weekly Confession ... Saturday ... from 3:30 p.m. - 3:45 p.m. at Holy Redeemer Church"
+        },
+        {
+          "source": "website",
+          "url": "https://www.visitstfrancis.org/reconciliation/confession",
+          "said": "it is available at 3:30 p.m. on Saturdays before the 4:00 p.m. Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “at Holy Redeemer Church at 3:30 p.m. or by appointment.”"
+        }
+      ],
+      "rationale": "R1, R3: printed in all three issues; the Nov 8 Weekly Confession notice names Saturday and the 3:45 end, and the website agrees on Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 1,
+          "said": "or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.visitstfrancis.org/mass-times-popup",
+          "said": "Confessions in Spanish before the noon Mass on Sundays."
+        }
+      ],
+      "rationale": "R26, POLICY Times: 'before the noon Mass' gives no clock time or minutes, so no definite start; no bulletin prints it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Scarborough Student Leadership Center, Salisbury University"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 4,
+          "said": "Catholic Campus Ministry ... Masses are held at the Scarborough Student Leadership Center on Sundays at 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 4,
+          "said": "Due to Thanksgiving break, there will be no Masses at Scarborough on Sunday, November 29"
+        }
+      ],
+      "rationale": "R22: the campus ministry's Mass is at a university building, not at either parish church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 6,
+          "said": "Our Parish Celebrations: January 19 Adoration For Life; March 16 Lenten Penance Service; March 22 Reconciliation Monday; April 4 Divine Mercy Adoration with Sung Prayer"
+        }
+      ],
+      "rationale": "R24/R26: the calendar of celebrations gives no times; update mode will read them when printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation Service"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 2,
+          "said": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 9,
+          "said": "Tuesday, December 1 4:00 p.m. Advent Reconciliation Service SFdS Church; 7:00 p.m. Advent Reconciliation Service SFdS Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church.”"
+        }
+      ],
+      "rationale": "R1, R16: dated services after as_of; no end is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation Service"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 2,
+          "said": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 9,
+          "said": "Tuesday, December 1 4:00 p.m. Advent Reconciliation Service SFdS Church; 7:00 p.m. Advent Reconciliation Service SFdS Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church.”"
+        }
+      ],
+      "rationale": "R1, R16: dated services after as_of; no end is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "Our Thanksgiving Day Mass will be on Thursday, November 26th at 9:00 a.m. in the St. Francis de Sales Church. There will be no other Masses celebrated that day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 2,
+          "said": "Our Thanksgiving Day Mass will be on Thursday, November 26th at 9:00 a.m. in the St. Francis de Sales Church. There will be no other Masses celebrated that day."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0401aef0412cd4b69890cd3c79f1d1091a4d9c8a24421da54eff680897e92adb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “Our Thanksgiving Day Mass will be on Thursday, November 26th at 9:00 a.m. in the St. Francis de Sales Church.”"
+        }
+      ],
+      "rationale": "R19, R16: announced in both older issues for a date after as_of (fetched Nov 24); the newest issue, dated Nov 29, comes after it and doesn't contradict it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "There will be no other Masses celebrated that day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 2,
+          "said": "There will be no other Masses celebrated that day."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0401aef0412cd4b69890cd3c79f1d1091a4d9c8a24421da54eff680897e92adb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “There will be no other Masses celebrated that day.”"
+        }
+      ],
+      "rationale": "R19, R16: the notice says no other Masses on Thanksgiving, so the weekly Thursday 7:00 and 11:00 Masses are cancelled on Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "There will be no other Masses celebrated that day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca6660f7",
+          "page": 2,
+          "said": "There will be no other Masses celebrated that day."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0401aef0412cd4b69890cd3c79f1d1091a4d9c8a24421da54eff680897e92adb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “There will be no other Masses celebrated that day.”"
+        }
+      ],
+      "rationale": "R19, R16: the notice says no other Masses on Thanksgiving, so the weekly Thursday 7:00 and 11:00 Masses are cancelled on Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception (anticipated)"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "celebrated with an anticipated Mass at St. Francis de Sales on Monday, December 7th at 5:30 p.m. (livestream) and 7:00 p.m. (in Creole)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "celebrated with an anticipated Mass at St. Francis de Sales on Monday, December 7th at 5:30 p.m. (livestream) and 7:00 p.m. (in Creole)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Mary, as patroness of the United States of America, will be celebrated with an anticipated Mass at St. Francis de Sales on Monday, December 7th at 5:30 p.m. (livestream)”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception (anticipated), Haitian Creole"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "Monday, December 7th at 5:30 p.m. (livestream) and 7:00 p.m. (in Creole)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "Monday, December 7th at 5:30 p.m. (livestream) and 7:00 p.m. (in Creole)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “and 7:00 p.m. (in Creole).”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "On Tuesday, December 8th we will have Masses at St. Francis de Sales at 7:00 a.m., 8:30 a.m. with the School, 11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "On Tuesday, December 8th we will have Masses at St. Francis de Sales at 7:00 a.m., 8:30 a.m. with the School, 11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “On Tuesday, December 8th we will have Masses at St. Francis de Sales Church at 7:00 a.m., 8:30 a.m. with the School”"
+        }
+      ],
+      "rationale": "R1, R16; POLICY rule 6: the 7:00 and 11:00 are the weekly Tuesday Masses and aren't duplicated; the 8:30 'with the School' is open (POLICY).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "On Tuesday, December 8th we will have Masses at St. Francis de Sales at 7:00 a.m., 8:30 a.m. with the School, 11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "On Tuesday, December 8th we will have Masses at St. Francis de Sales at 7:00 a.m., 8:30 a.m. with the School, 11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream).”"
+        }
+      ],
+      "rationale": "R1, R16; POLICY rule 6: the 7:00 and 11:00 are the weekly Tuesday Masses and aren't duplicated; the 8:30 'with the School' is open (POLICY).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "... and 7:00 p.m. (Spanish-livestream)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "... and 7:00 p.m. (Spanish-livestream)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream).”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-redeemer-delmar",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "We will have a Mass at Holy Redeemer on Tuesday at 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "We will have a Mass at Holy Redeemer on Tuesday at 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “We will have a Mass at Holy Redeemer on Tuesday at 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Las Mañanitas (midnight)"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "There will be a Mass celebrated at midnight December 11th as the feast day begins. All are welcome to celebrate this special time with our Hispanic community at St. Francis de Sales Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0401aef0",
+          "page": 2,
+          "said": "There will be a Mass celebrated at midnight December 11th as the feast day begins. All are welcome to celebrate this special time with our Hispanic community at St. Francis de Sales Church."
+        }
+      ],
+      "rationale": "R1, R16: midnight 'as the feast day [Dec 12] begins' is 00:00 on Dec 12, recorded as the Midnight Mass was in holy-spirit-st-peter-the-apostle-new-castle s22.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sacred Heart of Jesus Holy Hour"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 5,
+          "said": "December 14th 6:30 p.m. St. Francis de Sales Church ... Sacred Heart of Jesus Holy Hour"
+        }
+      ],
+      "rationale": "R1, R16; POLICY: a Holy Hour is Adoration unless the bulletin says the Sacrament is not exposed; no end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "Christmas Eve - Thursday, December 24th St. Francis de Sales Church: 4:00 p.m. (livestream), 5:30 p.m., 8:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Francis de Sales Church: 4:00 p.m. (livestream), 5:30 p.m., 8:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses. R17: the weekly Thursday Masses that day aren't cancelled by the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "Christmas Eve - Thursday, December 24th St. Francis de Sales Church: 4:00 p.m. (livestream), 5:30 p.m., 8:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Francis de Sales Church: 4:00 p.m. (livestream), 5:30 p.m., 8:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses. R17: the weekly Thursday Masses that day aren't cancelled by the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "Christmas Eve - Thursday, December 24th St. Francis de Sales Church: 4:00 p.m. (livestream), 5:30 p.m., 8:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Francis de Sales Church: 4:00 p.m. (livestream), 5:30 p.m., 8:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses. R17: the weekly Thursday Masses that day aren't cancelled by the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "7:00 p.m. (Spanish/livestream)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “7:00 p.m. (Spanish/livestream),”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s43",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Haitian Creole"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "10:30 p.m. (Haitian-Creole)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:30 p.m. (Haitian-Creole)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s44",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-redeemer-delmar",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "Holy Redeemer Church: 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Redeemer Church: 4:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s45",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "Christmas Day - Friday, December 25th St. Francis de Sales Church 10:30 a.m., 4:30 p.m. (Haitian-Creole)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Francis de Sales Church 10:30 a.m.; 4:30 p.m. (Haitian-Creole)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass. R17: the bulletin doesn't cancel the weekly Friday 7:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s46",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-salisbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day, Haitian Creole"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eb2a48db",
+          "page": 2,
+          "said": "4:30 p.m. (Haitian-Creole)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Francis de Sales Church 10:30 a.m.; 4:30 p.m. (Haitian-Creole)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "fe33e30731bdfa01d3e456f9beba6b46",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T19:10:56.664300+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "eb2a48db2abd63284488ab0eea323fccf02b1e151e769959bde0d7a1f69a8870",
+        "fetched_at": "2026-11-24T00:07:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "0401aef0412cd4b69890cd3c79f1d1091a4d9c8a24421da54eff680897e92adb",
+        "fetched_at": "2026-11-15T16:14:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "ca6660f796d68074086ee8b6f886b1ab0e9a4f9a60529f938fcb2d356b40222e",
+        "fetched_at": "2026-11-08T15:40:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005985,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday 7:00 a.m. church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday 7:00 a.m. church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday 7:00 a.m. church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday 7:00 a.m. and 11:00 a.m. church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday 7:00 a.m. and 11:00 a.m. church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday 7:00 a.m. and 11:00 a.m. church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday 7:00 a.m. and 11:00 a.m. church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday 7:00 a.m. and 11:00 a.m. church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday 7:00 a.m. and 11:00 a.m. church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesdays 8:30 a.m. church and 5:30 p.m. chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday 7:00 a.m. and 11:00 a.m. church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday 7:00 a.m. and 11:00 a.m. church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday 7:00 a.m. and 11:00 a.m. church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday 7:00 a.m. and 11:00 a.m. church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday 7:00 a.m. and 11:00 a.m. church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday 7:00 a.m. and 11:00 a.m. church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday 7:00 a.m. church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday 7:00 a.m. church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday 7:00 a.m. church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30 a.m. church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:30 a.m. church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:30 a.m. church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:00 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "holy-redeemer-delmar",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-redeemer-delmar",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "holy-redeemer-delmar",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "fourth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Korean",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Redeemer: Saturday 4:00 p.m., Sunday 9:00 a.m., Korean Mass 2nd and 4th Saturday at 6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The sacrament of reconciliation is available at St. Francis de Sales Church Saturday's at 9:15 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "The sacrament of reconciliation is available at St. Francis de Sales Church Saturday's at 9:15 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday from 9:15 a.m. - 10:00 a.m. at St. Francis de Sales Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "holy-redeemer-delmar",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "at Holy Redeemer Church at 3:30 p.m. or by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "at Holy Redeemer Church at 3:30 p.m. or by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "from 3:30 p.m. - 3:45 p.m. at Holy Redeemer Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "17:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Wednesday 9:15 a.m. until 5:15 p.m. and 6:30 until 7:30 p.m. chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Our Thanksgiving Day Mass will be on Thursday, November 26th at 9:00 a.m. in the St. Francis de Sales Church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Our Thanksgiving Day Mass will be on Thursday, November 26th at 9:00 a.m. in the St. Francis de Sales Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Mary, as patroness of the United States of America, will be celebrated with an anticipated Mass at St. Francis de Sales on Monday, December 7th at 5:30 p.m. (livestream)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mary, as patroness of the United States of America, will be celebrated with an anticipated Mass at St. Francis de Sales Church on Monday, December 7th at 5:30 p.m. (livestream)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "and 7:00 p.m. (in Creole)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "and 7:00 p.m. (Creole)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "On Tuesday, December 8th we will have Masses at St. Francis de Sales Church at 7:00 a.m., 8:30 a.m. with the School"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "On Tuesday, December 8th we will have Masses at St. Francis de Sales Church at 7:00 a.m., 8:30 a.m. with the School"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:00 a.m., 5:30 p.m., and 7:00 p.m. (Spanish-livestream)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "holy-redeemer-delmar",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "We will have a Mass at Holy Redeemer on Tuesday at 7:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "We will have a Mass at Holy Redeemer on Tuesday at 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "There will be a Mass celebrated at midnight December 11th as the feast day begins."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "There will be a Mass celebrated at midnight December 11th as the feast day begins."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Francis de Sales Church: 4:00 p.m. (livestream), 5:30 p.m., 8:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Francis de Sales Church: 4:00 p.m. (livestream), 5:30 p.m., 8:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "7:00 p.m. (Spanish/livestream),"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "20:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Francis de Sales Church: 4:00 p.m. (livestream), 5:30 p.m., 8:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian-Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:30 p.m. (Haitian-Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "holy-redeemer-delmar",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Redeemer Church: 4:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Francis de Sales Church 10:30 a.m.; 4:30 p.m. (Haitian-Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian-Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Francis de Sales Church 10:30 a.m.; 4:30 p.m. (Haitian-Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Our parish Advent Reconciliation Services will be held on Tuesday, December 1st at 4:00 p.m. and 7:00 p.m. in the St. Francis de Sales Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o40",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Sacred Heart of Jesus Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "December 11th 6:30 p.m. St. Francis de Sales Church The Knights of Columbus will host the Icon of the Sacred Heart of Jesus as part of their pilgrimage program!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o41",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "There will be no other Masses celebrated that day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "There will be no other Masses celebrated that day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o42",
+        "entry": {
+          "church_slug": "st-francis-de-sales-salisbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "There will be no other Masses celebrated that day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "There will be no other Masses celebrated that day."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ea523f7275530b54b304fa12d5f2cffbf1d7dcb83a7ef7129aacc7ea0db4d820",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "start time"
+        ],
+        "opinion": [
+          "o11"
+        ],
+        "slots": [
+          "s11"
+        ],
+        "opinion_said": "mass Sun 07:00 @st-francis-de-sales-salisbury",
+        "seed_said": "mass Sun 07:30 @st-francis-de-sales-salisbury",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "eb2a48db",
+              "page": 1,
+              "said": "St. Francis de Sales Church: Saturday 5:30 p.m., Sunday 7:30 a.m., 10:30 a.m., 12:00 noon (Spanish), 4:30 p.m. (Creole)"
+            }
+          ],
+          "why": "R1: zoomed at 300 dpi, the weekend box of all three issues (eb2a48db, 0401aef0, ca6660f7 p1) prints 7:30 a.m.; the Dec 6 intentions (eb2a48db p9) list 'Sunday Dec. 6 7:30 a.m.', and the website says Sun. 7:30 am.",
+          "at": "2026-12-02T19:12:21Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o29"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-11 00:00 @st-francis-de-sales-salisbury",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "eb2a48db",
+              "page": 2,
+              "said": "The feast day of our Lady of Guadalupe is celebrated on December 12th ... There will be a Mass celebrated at midnight December 11th as the feast day begins."
+            }
+          ],
+          "why": "R1, POLICY Dates: the feast is Dec 12, and midnight 'as the feast day begins' is the night of Dec 11-12, 00:00 on Dec 12 (slot s37), as in precedent holy-spirit-st-peter-the-apostle-new-castle s22. 00:00 on Dec 11 would be the night before Dec 11, a day before the feast.",
+          "at": "2026-12-02T19:12:25Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o40"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-11 18:30 @st-francis-de-sales-salisbury",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "eb2a48db",
+              "page": 5,
+              "said": "December 14th 6:30 p.m. St. Francis de Sales Church ... Sacred Heart of Jesus Holy Hour"
+            }
+          ],
+          "why": "R1: zoomed at 300 dpi, the flyer's old-style numerals read '14th', not '11th'. The Holy Hour is on Dec 14 (slot s38), and no Dec 11 Holy Hour is printed.",
+          "at": "2026-12-02T19:12:33Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s37"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-12 00:00 @st-francis-de-sales-salisbury",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "eb2a48db",
+              "page": 2,
+              "said": "The feast day of our Lady of Guadalupe is celebrated on December 12th ... There will be a Mass celebrated at midnight December 11th as the feast day begins."
+            }
+          ],
+          "why": "R1, POLICY Dates: midnight at the start of the Dec 12 feast is 00:00 on Dec 12; same difference as d2.",
+          "at": "2026-12-02T19:12:29Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s38"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-12-14 18:30 @st-francis-de-sales-salisbury",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "eb2a48db",
+              "page": 5,
+              "said": "December 14th 6:30 p.m. St. Francis de Sales Church ... Sacred Heart of Jesus Holy Hour"
+            }
+          ],
+          "why": "R1, POLICY (a Holy Hour is Adoration): the flyer gives Dec 14 at 6:30 p.m.; gpt-6-luna read the date as Dec 11 (d3).",
+          "at": "2026-12-02T19:12:37Z"
+        }
+      }
+    ]
+  }
+}

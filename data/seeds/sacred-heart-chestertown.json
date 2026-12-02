@@ -1,0 +1,1512 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sacred-heart-chestertown",
+  "status": "approved",
+  "as_of": "2026-11-15T16:37:21Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T11:24:49Z",
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:09Z",
+  "summary": "Two churches (Sacred Heart, St. John Rock Hall); both Nov 2026 issues print the same Mass box. Open: the seasonal Mon/Sat 8:30 Masses (Nov-Advent-Lent), Saturday Confession time (bulletin vs website), cancelling St. John's Thu Mass on Thanksgiving, and two website-only Adoration times (first vs third Thursday; Friday 9:00 vs 9:30).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+      "fetched_at": "2026-11-15T16:37:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "077eea20254aff5f4e415521027a7c6e515020468ae2bacc0cacdd0852d2293c",
+      "fetched_at": "2026-11-08T22:01:19Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+      "bulletins": [
+        "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+        "077eea20254aff5f4e415521027a7c6e515020468ae2bacc0cacdd0852d2293c"
+      ],
+      "cached": false,
+      "cost_usd": 0.002526,
+      "at": "2026-12-02T11:28:36.940080+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "SACRED HEART Saturday ... Mass ---- 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "SACRED HEART Saturday ... Mass ---- 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass ---------------------------- 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues, with 4:00 p.m. intentions each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "SACRED HEART ... Sunday ... Mass ---- 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "SACRED HEART ... Sunday ... Mass ---- 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass ---------------------- 10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-rock-hall",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "ST. JOHN Sunday ... Mass ---- 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "ST. JOHN Sunday ... Mass ---- 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass ---------------------------- 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-rock-hall",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "ST. JOHN ... Thursday Mass ---- 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "ST. JOHN ... Thursday Mass ---- 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 2,
+          "said": "Thursday, November 19th (SJ) 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday Mass ---------------------------- 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed under ST. JOHN in the p1 box of both issues; the intentions mark Thursday (SJ).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Tuesday : 8:30 AM English Sacred Heart - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )”"
+        }
+      ],
+      "rationale": "R1: printed under SACRED HEART in the p1 box of both issues and in each week's intentions; the website's daily schedule places them in the Sacred Heart chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Tuesday : 8:30 AM English Sacred Heart - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )”"
+        }
+      ],
+      "rationale": "R1: printed under SACRED HEART in the p1 box of both issues and in each week's intentions; the website's daily schedule places them in the Sacred Heart chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Tuesday : 8:30 AM English Sacred Heart - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )”"
+        }
+      ],
+      "rationale": "R1: printed under SACRED HEART in the p1 box of both issues and in each week's intentions; the website's daily schedule places them in the Sacred Heart chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 1,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 2,
+          "said": "Monday, November 16th 8:30 a.m. ... Saturday, November 21st 8:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Daily Mass Schedule Tuesday : 8:30 AM ... Wednesday ... Thursday ... Friday : 8:30 AM (no Monday or Saturday)"
+        }
+      ],
+      "rationale": "R33/R30: November and Advent are always Nov 1 to Dec 24, so that season is true every year; Lent moves and the format can't express it, so Lent Masses are missed (update mode would read them). The website's daily schedule omits Mon/Sat, which fits a seasonal Mass. Leaning to the partial season: never shows a Mass that isn't held.",
+      "question": "Mon & Sat 8:30 AM Masses at Sacred Heart run 'only during November, Advent and Lent'. Record them with season Nov 1-Dec 24 (Lent can't be expressed)?",
+      "options": [
+        {
+          "label": "Season Nov 1-Dec 24",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 1,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Every week, all year",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:09Z"
+      },
+      "group": "monsat"
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 1,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 2,
+          "said": "Monday, November 16th 8:30 a.m. ... Saturday, November 21st 8:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Daily Mass Schedule Tuesday : 8:30 AM ... Wednesday ... Thursday ... Friday : 8:30 AM (no Monday or Saturday)"
+        }
+      ],
+      "rationale": "R33/R30: November and Advent are always Nov 1 to Dec 24, so that season is true every year; Lent moves and the format can't express it, so Lent Masses are missed (update mode would read them). The website's daily schedule omits Mon/Sat, which fits a seasonal Mass. Leaning to the partial season: never shows a Mass that isn't held.",
+      "question": "Mon & Sat 8:30 AM Masses at Sacred Heart run 'only during November, Advent and Lent'. Record them with season Nov 1-Dec 24 (Lent can't be expressed)?",
+      "options": [
+        {
+          "label": "Season Nov 1-Dec 24",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 1,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Every week, all year",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:09Z"
+      },
+      "group": "monsat"
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "Saturday Confession -------- 3:15 pm- 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 1,
+          "said": "Saturday Confession -------- 3:15 pm- 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 5,
+          "said": "The Sacrament of Reconciliation is celebrated at 3:15 p.m. on Saturday afternoons at Sacred Heart Church."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Saturday 3:30 PM to 4:00 PM Sacred Heart - Chestertown"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Saturday Confession-------- 3:15 pm- 3:45pm”"
+        }
+      ],
+      "rationale": "R6: a real conflict with the website is asked. Leaning per precedent st-matthew-corpus-christi-wilmington s17 and downtown-catholic-wilmington s23 (bulletin over website): both issues print 3:15-3:45 in the box and the Reconciliation notice repeats 3:15.",
+      "question": "Saturday Confession at Sacred Heart: the bulletins' 3:15-3:45 PM or the website's 3:30-4:00 PM?",
+      "options": [
+        {
+          "label": "Sat 3:15-3:45 PM",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:15",
+            "end_time": "15:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sat 3:30-4:00 PM",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:09Z"
+      }
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Confession is always available by calling the office for an appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 5,
+          "said": "You may also contact the parish office to make an"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "077eea20",
+          "page": 4,
+          "said": "Washington College Mass - 14"
+        }
+      ],
+      "rationale": "R24/R22: an attendance line only; no time, day or place, and Washington College is not a listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 4,
+          "said": "THANKSGIVING MASS ON THURSDAY NOVEMBER 26TH WILL BE AT 8:30 A.M. AT SACRED HEART."
+        },
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 3,
+          "said": "Thanksgiving Mass at Sacred Heart 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “THANKSGIVING MASS ON THURSDAY NOVEMBER 26TH WILL BE AT 8:30 A.M. AT SACRED HEART.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day Mass on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-rock-hall",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Mass at Sacred Heart"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 4,
+          "said": "THANKSGIVING MASS ON THURSDAY NOVEMBER 26TH WILL BE AT 8:30 A.M. AT SACRED HEART."
+        },
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "ST. JOHN ... Thursday Mass ---- 8:30 am"
+        }
+      ],
+      "rationale": "R40/R17: 'will be at Sacred Heart' at the same 8:30 hour reads as moving the Thursday Mass from St. John for that day, a move under R40, but the bulletin doesn't say St. John's Mass is cancelled. Leaning per precedent st-john-the-baptist-holy-angels-newark s16 (replacement counts under R17).",
+      "question": "Thanksgiving Mass 'will be at 8:30 A.M. at Sacred Heart'. Cancel St. John's usual Thursday 8:30 AM Mass on Nov 26?",
+      "options": [
+        {
+          "label": "Cancel Nov 26 at St. John",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-rock-hall",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving Mass at Sacred Heart"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave it",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:09Z"
+      }
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-rock-hall",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Adoration and Benediction are available every First Friday at Saint John in Rock Hall (5:30 - 6:30 PM)",
+          "schedule_check": {
+            "checked_at": "2026-12-02T11:27:59Z",
+            "current_because": "Checked 2026-12-02: the homepage calendar lists 'First Friday Adoration at Saint John, Friday, December 4, 5:30 PM - 6:30 PM' for 2026, and the same page's Mass times and Thanksgiving 2026 notice match the bulletin.",
+            "bulletin": "78875e74",
+            "fits_because": "The Nov 15 bulletin (78875e74) prints no Adoration schedule, so nothing contradicts it (R6, missing mention is not a conflict); St. John is a listed church of this parish."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/events/first-friday-adoration-at-saint-john/20261204",
+          "said": "First Friday Adoration at Saint John Friday , December 4 , 5:30 PM - 6:30 PM Join us for Adoration and Benediction.",
+          "schedule_check": {
+            "checked_at": "2026-12-02T11:27:59Z",
+            "current_because": "Checked 2026-12-02: the homepage calendar lists 'First Friday Adoration at Saint John, Friday, December 4, 5:30 PM - 6:30 PM' for 2026, and the same page's Mass times and Thanksgiving 2026 notice match the bulletin.",
+            "bulletin": "78875e74",
+            "fits_because": "The Nov 15 bulletin (78875e74) prints no Adoration schedule, so nothing contradicts it (R6, missing mention is not a conflict); St. John is a listed church of this parish."
+          }
+        }
+      ],
+      "rationale": "R6: the parish website states it in two places and its calendar has the Dec 4, 2026 occurrence; the bulletins are silent. Neither read week holds a first Friday (R11).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Adoration and Benediction is available every First Thursday at Sacred Heart (5:30 - 6:30 PM)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Thursday 5:30 PM to 6:30 PM FIRST THURSDAY OF EACH MONTH - at Sacred Heart"
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "The Third-Thursday adoration is always at Sacred Heart Church"
+        }
+      ],
+      "rationale": "R6/R28: website only (bulletins silent), and the page contradicts itself: the widget and the prose say First Thursday, the footnote says Third-Thursday. Leaning first (two statements of three). The Nov 15 issue covers the third Thursday (Nov 19) and prints no Adoration, which slightly weakens 'third'. Precedent downtown-catholic-wilmington s24 included website-only Adoration.",
+      "question": "Monthly Thursday 5:30-6:30 PM Adoration with Benediction at Sacred Heart: first Thursday or third Thursday?",
+      "options": [
+        {
+          "label": "First Thursdays 5:30-6:30 PM",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "17:30",
+            "end_time": "18:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Third Thursdays 5:30-6:30 PM",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "17:30",
+            "end_time": "18:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "third"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 2,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:09Z"
+      }
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-chestertown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel; after Mass, except holidays"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "The Blessed Sacrament is exposed on the altar in the chapel at Sacred Heart every Friday after Mass from 9:30 AM until around Noon."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sacredparish.org/sunday-mass-schedule",
+          "said": "Friday 9:00 AM to 12:00 PM Adoration is available every Friday following the weekday Mass (except Holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78875e74",
+          "page": 1,
+          "said": "Rosary and Divine Mercy Chaplet following daily masses"
+        }
+      ],
+      "rationale": "R6: website only; bulletins silent (not a conflict). The page gives two starts. Leaning 9:30: the prose is specific ('exposed on the altar in the chapel'), and the bulletin's Rosary and Chaplet after the 8:30 Mass fill the time to 9:30. End 12:00 from the widget ('until around Noon' in prose). Precedent downtown-catholic-wilmington s24 included website-only Friday Adoration.",
+      "question": "Friday morning Adoration in the Sacred Heart chapel after the 8:30 AM Mass: 9:30 AM-12 noon or 9:00 AM-12 noon?",
+      "options": [
+        {
+          "label": "Fridays 9:30 AM-12 noon",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel; after Mass, except holidays"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Fridays 9:00 AM-12 noon",
+          "entry": {
+            "church_slug": "sacred-heart-chestertown",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel; after Mass, except holidays"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:09Z"
+      },
+      "group": "friadore"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "5dfbd78a3ced297b03281066e4a1cead",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T11:28:36.940080+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "78875e747fb5d392791609c3e07ec104f77af57023c7008004a5d6669b512ce8",
+        "fetched_at": "2026-11-15T16:37:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "077eea20254aff5f4e415521027a7c6e515020468ae2bacc0cacdd0852d2293c",
+        "fetched_at": "2026-11-08T22:01:19Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002526,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sacred-heart-chestertown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass ---------------------------- 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass ---------------------------- 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sacred-heart-chestertown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass ---------------------- 10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass ---------------------- 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sacred-heart-chestertown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sacred-heart-chestertown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sacred-heart-chestertown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon., Tues., Wed., Fri. and Sat. Mass at 8:30 am (Monday & Saturday only during November, Advent and Lent )"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-rock-hall",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass ---------------------------- 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass ---------------------------- 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-rock-hall",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday Mass ---------------------------- 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday Mass ---------------------------- 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sacred-heart-chestertown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Confession-------- 3:15 pm- 3:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Confession-------- 3:15 pm- 3:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sacred-heart-chestertown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-16",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, November 16th 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "sacred-heart-chestertown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-21",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, November 21st 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "sacred-heart-chestertown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "THANKSGIVING MASS ON THURSDAY NOVEMBER 26TH WILL BE AT 8:30 A.M. AT SACRED HEART."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9888a067d82a5b28a40641c671c3dc01201a8524f0305087ed27215c642ff8f1",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-16 08:30 @sacred-heart-chestertown",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "78875e74",
+              "page": 2,
+              "said": "Monday, November 16th 8:30 a.m. Joan Macloed"
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 6: these are dated intentions of the Monday 8:30 AM Mass that the p1 box lists as recurring ('Monday & Saturday only during November, Advent and Lent'). That weekly slot is open as question s8/s9 (season Nov 1-Dec 24 leaning), which covers Nov 16; a dated duplicate would be redundant.",
+          "at": "2026-12-02T11:28:50Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o10"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-21 08:30 @sacred-heart-chestertown",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "78875e74",
+              "page": 2,
+              "said": "Saturday, November 21st 8:30 a.m. For Our Parishioners"
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 6: these are dated intentions of the Saturday 8:30 AM Mass that the p1 box lists as recurring ('Monday & Saturday only during November, Advent and Lent'). That weekly slot is open as question s8/s9 (season Nov 1-Dec 24 leaning), which covers Nov 21; a dated duplicate would be redundant.",
+          "at": "2026-12-02T11:28:54Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Fri 17:30-18:30 @st-john-the-evangelist-rock-hall first",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

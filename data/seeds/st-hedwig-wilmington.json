@@ -1,0 +1,2697 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-hedwig-wilmington",
+  "status": "approved",
+  "as_of": "2026-11-29T17:46:02Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:47:26Z",
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:22Z",
+  "summary": "One church, St. Hedwig; weekday Masses, Adoration and weeknight Confession are in its Pope Saint John Paul II Chapel. Weekend, weekday, Adoration and Confession times agree in all four bulletins (Nov 8 to Nov 29) and on the website; the Dec 8 holy-day Masses are dated. Open: Sunday Confession half an hour before each Mass, given only by the website.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+      "fetched_at": "2026-11-29T17:46:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4e5e0d7fcd7348bdd31203e9900c6d04b4939f164b6188b3f0a78a2bd809f22e",
+      "fetched_at": "2026-11-24T00:03:49Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2ee84c4f0031d9fbd4257f9a85f1d17eeb059009c6be87b657a7183c6b3b19d2",
+      "fetched_at": "2026-11-15T16:38:14Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "726328e591e48a9f4b347ccae3893bc4d3a23116d54a63ce12557c31ff507c91",
+      "fetched_at": "2026-11-08T15:52:18Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+      "bulletins": [
+        "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+        "4e5e0d7fcd7348bdd31203e9900c6d04b4939f164b6188b3f0a78a2bd809f22e",
+        "2ee84c4f0031d9fbd4257f9a85f1d17eeb059009c6be87b657a7183c6b3b19d2",
+        "726328e591e48a9f4b347ccae3893bc4d3a23116d54a63ce12557c31ff507c91"
+      ],
+      "cached": false,
+      "cost_usd": 0.005287,
+      "at": "2026-12-02T10:49:57.414460+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. 11:30 a.m. (Polish) 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. 11:30 a.m. (Polish) 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. 11:30 a.m. (Polish) 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. 11:30 a.m. (Polish) 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. 11:30 a.m. (Polish) 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. 11:30 a.m. (Polish) 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. 11:30 a.m. (Polish) 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. 11:30 a.m. (Polish) 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “4:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Sunday: 11:30 a.m. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Sunday: 11:30 a.m. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Sunday: 11:30 a.m. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Sunday: 11:30 a.m. (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 a.m. (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all four bulletins, and the intentions list a 6:30pm Mass each weekday. The First Friday 6:30 p.m. Purgatorial Society Mass is the weekly Friday Mass on first Fridays (POLICY, Weekly or dated rule 7), so it gets no slot of its own. The chapel is at St. Hedwig Church (p4: 'at St. Hedwig Church ... in the Chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all four bulletins, and the intentions list a 6:30pm Mass each weekday. The First Friday 6:30 p.m. Purgatorial Society Mass is the weekly Friday Mass on first Fridays (POLICY, Weekly or dated rule 7), so it gets no slot of its own. The chapel is at St. Hedwig Church (p4: 'at St. Hedwig Church ... in the Chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all four bulletins, and the intentions list a 6:30pm Mass each weekday. The First Friday 6:30 p.m. Purgatorial Society Mass is the weekly Friday Mass on first Fridays (POLICY, Weekly or dated rule 7), so it gets no slot of its own. The chapel is at St. Hedwig Church (p4: 'at St. Hedwig Church ... in the Chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all four bulletins, and the intentions list a 6:30pm Mass each weekday. The First Friday 6:30 p.m. Purgatorial Society Mass is the weekly Friday Mass on first Fridays (POLICY, Weekly or dated rule 7), so it gets no slot of its own. The chapel is at St. Hedwig Church (p4: 'at St. Hedwig Church ... in the Chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all four bulletins, and the intentions list a 6:30pm Mass each weekday. The First Friday 6:30 p.m. Purgatorial Society Mass is the weekly Friday Mass on first Fridays (POLICY, Weekly or dated rule 7), so it gets no slot of its own. The chapel is at St. Hedwig Church (p4: 'at St. Hedwig Church ... in the Chapel').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) ... Saturday 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) ... Saturday 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) ... Saturday 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) ... Saturday 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday      8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule box of all four bulletins; the intentions list Saturday 8am Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "(Adoration 5:30-6:30pm each evening)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm.”"
+        }
+      ],
+      "rationale": "R1: printed on p1 and p3 of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "(Adoration 5:30-6:30pm each evening)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm.”"
+        }
+      ],
+      "rationale": "R1: printed on p1 and p3 of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "(Adoration 5:30-6:30pm each evening)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm.”"
+        }
+      ],
+      "rationale": "R1: printed on p1 and p3 of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "(Adoration 5:30-6:30pm each evening)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm.”"
+        }
+      ],
+      "rationale": "R1: printed on p1 and p3 of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Pope Saint John Paul II Chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 3,
+          "said": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "(Adoration 5:30-6:30pm each evening)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm.”"
+        }
+      ],
+      "rationale": "R1: printed on p1 and p3 of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration, in the chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "Confessions are heard during Adoration."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel”"
+        }
+      ],
+      "rationale": "R1, R10: the reminder and the Adoration notice give 5:30-6:30pm during Adoration in all four bulletins; the website says the same. The standing p4 sacraments text ('One-half hour before daily Mass') lies inside that window, and the clock time stated wins (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration, in the chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "Confessions are heard during Adoration."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel”"
+        }
+      ],
+      "rationale": "R1, R10: the reminder and the Adoration notice give 5:30-6:30pm during Adoration in all four bulletins; the website says the same. The standing p4 sacraments text ('One-half hour before daily Mass') lies inside that window, and the clock time stated wins (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration, in the chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "Confessions are heard during Adoration."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel”"
+        }
+      ],
+      "rationale": "R1, R10: the reminder and the Adoration notice give 5:30-6:30pm during Adoration in all four bulletins; the website says the same. The standing p4 sacraments text ('One-half hour before daily Mass') lies inside that window, and the clock time stated wins (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration, in the chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "Confessions are heard during Adoration."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel”"
+        }
+      ],
+      "rationale": "R1, R10: the reminder and the Adoration notice give 5:30-6:30pm during Adoration in all four bulletins; the website says the same. The standing p4 sacraments text ('One-half hour before daily Mass') lies inside that window, and the clock time stated wins (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration, in the chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is offered at St. Hedwig Church - Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "Confessions are heard during Adoration."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel”"
+        }
+      ],
+      "rationale": "R1, R10: the reminder and the Adoration notice give 5:30-6:30pm during Adoration in all four bulletins; the website says the same. The standing p4 sacraments text ('One-half hour before daily Mass') lies inside that window, and the clock time stated wins (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Confession on Saturday: 3:00-3:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Confession on Saturday: 3:00-3:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Confession on Saturday: 3:00-3:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Confession on Saturday: 3:00-3:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 4,
+          "said": "on Saturday from 3-3:45pm before the 4pm Mass in the church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “on Saturday from 3-3:45pm before the 4pm Mass in the church.”"
+        }
+      ],
+      "rationale": "R1: printed in all four bulletins. The website's 'one-half hour before each weekend Mass' (3:30-4:00 for Saturday) is covered by this window apart from the last 15 minutes; the bulletin's explicit 3:00-3:45 is kept.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 1,
+          "said": "Adoration: Sunday 3-4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e5e0d7f",
+          "page": 1,
+          "said": "Adoration: Sunday 3-4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ee84c4f",
+          "page": 1,
+          "said": "Adoration: Sunday 3-4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "726328e5",
+          "page": 1,
+          "said": "Adoration: Sunday 3-4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration: Sunday 3-4:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins; the website adds 'in Church'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "Tuesday, December 8: 5:30pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday, December 8: 5:30pm (English)”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass printed in the newest bulletin, after as_of; the website's holy-day schedule gives the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Polish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "Tuesday, December 8: 7:00pm (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “7:00pm (Polish)”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass printed in the newest bulletin, after as_of; the website's holy-day schedule gives the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "858db32d",
+          "page": 3,
+          "said": "***No 12pm Mass on December 8th***"
+        },
+        {
+          "source": "website",
+          "url": "https://www.sthedwigde.org/",
+          "said": "on the Holy Day: 12:00PM & 5:30PM (English) & 7:00PM (Polish)"
+        }
+      ],
+      "rationale": "R17, R6: the website's usual holy-day 12:00 PM Mass is not held this year, as the bulletin says; there is no weekly noon Mass to cancel, so nothing is recorded. The December 7 6:30pm Vigil Mass is the weekly Monday 6:30 PM Mass (POLICY rule 7). The regular Tuesday 6:30 PM Mass and 5:30 Adoration on December 8 are left alone: the bulletin does not cancel them (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.sthedwigde.org/",
+          "said": "Reconciliation ... *One-half hour before each weekend Mass."
+        }
+      ],
+      "rationale": "R6, R29: only the website gives it; the four bulletins list Saturday 3:00-3:45 and weeknights only, never Sunday. The website's Mass, weekday, Adoration and Confession times all match the Nov 29 bulletin, and a missing mention is not a conflict (R6), so I lean include, as precedent immaculate-heart-of-mary-wilmington s17 did for a website-only item. Doubt: the bulletin's detailed sacraments section omits it every week.",
+      "question": "Add Sunday Confession a half hour before each Sunday Mass (website only)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-hedwig-wilmington",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": "09:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:22Z"
+      },
+      "group": "sunday-confession"
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 11:30 AM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.sthedwigde.org/",
+          "said": "Reconciliation ... *One-half hour before each weekend Mass."
+        }
+      ],
+      "rationale": "R6, R29: only the website gives it; the four bulletins list Saturday 3:00-3:45 and weeknights only, never Sunday. The website's Mass, weekday, Adoration and Confession times all match the Nov 29 bulletin, and a missing mention is not a conflict (R6), so I lean include, as precedent immaculate-heart-of-mary-wilmington s17 did for a website-only item. Doubt: the bulletin's detailed sacraments section omits it every week.",
+      "question": "Add Sunday Confession a half hour before each Sunday Mass (website only)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-hedwig-wilmington",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": "11:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 11:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:22Z"
+      },
+      "group": "sunday-confession"
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 4:00 PM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.sthedwigde.org/",
+          "said": "Reconciliation ... *One-half hour before each weekend Mass."
+        }
+      ],
+      "rationale": "R6, R29: only the website gives it; the four bulletins list Saturday 3:00-3:45 and weeknights only, never Sunday. The website's Mass, weekday, Adoration and Confession times all match the Nov 29 bulletin, and a missing mention is not a conflict (R6), so I lean include, as precedent immaculate-heart-of-mary-wilmington s17 did for a website-only item. Doubt: the bulletin's detailed sacraments section omits it every week.",
+      "question": "Add Sunday Confession a half hour before each Sunday Mass (website only)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-hedwig-wilmington",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 4:00 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:22Z"
+      },
+      "group": "sunday-confession"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "4dec40ee4569770b8894f6603650840a",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T10:49:57.414460+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "858db32d90494f335cb56dc6d7c96daaa14b695d5c389816b3422c913b5b55db",
+        "fetched_at": "2026-11-29T17:46:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4e5e0d7fcd7348bdd31203e9900c6d04b4939f164b6188b3f0a78a2bd809f22e",
+        "fetched_at": "2026-11-24T00:03:49Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "2ee84c4f0031d9fbd4257f9a85f1d17eeb059009c6be87b657a7183c6b3b19d2",
+        "fetched_at": "2026-11-15T16:38:14Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "726328e591e48a9f4b347ccae3893bc4d3a23116d54a63ce12557c31ff507c91",
+        "fetched_at": "2026-11-08T15:52:18Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005287,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 4:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday      8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday      8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday      8:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday      8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 a.m. (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 a.m. (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:30 a.m. (Polish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "11:30 a.m. (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "4:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "4:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "4:00 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "4:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday Mass Schedule (in Pope Saint John Paul II Chapel) Monday - Friday 6:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "on Saturday from 3-3:45pm before the 4pm Mass in the church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "on Saturday from 3-3:45pm before the 4pm Mass in the church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "on Saturday from 3-3:45pm before the 4pm Mass in the church."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "on Saturday from 3-3:45pm before the 4pm Mass in the church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel; During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel; During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel; During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel; During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel; During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday – Friday between 5:30-6:30pm (during Eucharistic Adoration) in the Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration: Sunday 3-4:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration: Sunday 3-4:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration: Sunday 3-4:00 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Adoration: Sunday 3-4:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Pope Saint John Paul II Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "We invite you for Adoration of the Blessed Sacrament in Pope Saint John Paul II Chapel Monday-Friday evenings from 5:30-6:30pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8: 5:30pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-hedwig-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "7:00pm (Polish)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "e1091d25c3fb3c13594d3619ccf4816fee5703ea9d3aed033bddd12b15fb987a",
+    "differences": []
+  }
+}

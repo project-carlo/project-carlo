@@ -1,0 +1,1497 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-lourdes-seaford",
+  "status": "approved",
+  "as_of": "2026-11-15T16:37:15Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:48:19Z",
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:33Z",
+  "summary": "One church. Both issues read (Nov 1 and Nov 8, 2026) print the same schedule box, which matches the website: weekend Masses incl. first-Saturday 9 AM and Spanish Sat 7 PM/Sun noon, weekday Masses Tue/Wed/Fri 9 AM and Thu 7 PM Spanish, Adoration Tue/Wed/Fri 8:20 AM and Fri 2-7 PM, Confession first Fri 9:30 AM, Fri 5:30-6:30 PM Spanish, Sat 4-4:45 PM. No open questions; no Advent/Christmas times printed yet. Left out before as_of: a Nov 14 2 PM Mass at Manor House (off-site) and a Nov 7 quinceañera.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+      "fetched_at": "2026-11-15T16:37:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "aa570354fdc77f8c60abdf9496a1d79b13a4a97e5bdcff5539ca306ed535bd30",
+      "fetched_at": "2026-11-08T22:01:15Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+      "bulletins": [
+        "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+        "aa570354fdc77f8c60abdf9496a1d79b13a4a97e5bdcff5539ca306ed535bd30"
+      ],
+      "cached": false,
+      "cost_usd": 0.002394,
+      "at": "2026-12-02T14:50:44.232402+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Weekend Masses 1st Saturday Only 9:00 am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Weekend Masses 1st Saturday Only 9:00 am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 2,
+          "said": "Saturday 9:00 am November 7 All Souls Novena"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 2,
+          "said": "Saturday, November 7 9:00 am First Saturday Mass Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st Saturday Only 9:00 am – English”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the schedule box of both issues names the first-Saturday Mass; the Nov 7 intentions and calendar confirm it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Saturday Vigil 5:00 pm – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Saturday Vigil 5:00 pm – English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil 5:00 pm – English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Saturday Vigil ... 7:00 pm – Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Saturday Vigil ... 7:00 pm – Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 pm – Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Sunday 7:30 am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Sunday 7:30 am – English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 am – English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Sunday ... 9:00 am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Sunday ... 9:00 am – English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 am – English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Sunday ... 12:00 pm – Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Sunday ... 12:00 pm – Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00 pm – Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Weekday Masses Tue, Wed, Fri at 9:00 am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Weekday Masses Tue, Wed, Fri at 9:00 am – English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tue, Wed, Fri at 9:00 am – English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the intentions list Tue, Wed and Fri 9:00 am. Monday: 'No Mass'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Weekday Masses Tue, Wed, Fri at 9:00 am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Weekday Masses Tue, Wed, Fri at 9:00 am – English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tue, Wed, Fri at 9:00 am – English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the intentions list Tue, Wed and Fri 9:00 am. Monday: 'No Mass'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Weekday Masses Tue, Wed, Fri at 9:00 am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Weekday Masses Tue, Wed, Fri at 9:00 am – English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tue, Wed, Fri at 9:00 am – English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the intentions list Tue, Wed and Fri 9:00 am. Monday: 'No Mass'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Thursday at 7:00 pm – Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Thursday at 7:00 pm – Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday at 7:00 pm – Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions (Thursday 7:00 pm).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:20",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Tue, Wed, Fri 8:20 am (before Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Tue, Wed, Fri 8:20 am (before Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tue, Wed, Fri 8:20 am (before Mass)”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock time that runs until a Mass, so no end time, with a note naming the Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:20",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Tue, Wed, Fri 8:20 am (before Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Tue, Wed, Fri 8:20 am (before Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tue, Wed, Fri 8:20 am (before Mass)”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock time that runs until a Mass, so no end time, with a note naming the Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:20",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Tue, Wed, Fri 8:20 am (before Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Tue, Wed, Fri 8:20 am (before Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tue, Wed, Fri 8:20 am (before Mass)”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock time that runs until a Mass, so no end time, with a note naming the Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Friday 2:00 pm – 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Friday 2:00 pm – 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 2,
+          "said": "Friday, November 13 2-7:00 pm Adoration Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday 2:00 pm – 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and both weekly calendars.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Sacrament of Reconciliation 1st Friday Only 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Sacrament of Reconciliation 1st Friday Only 9:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://ollseaford.org/",
+          "said": "CONFESSION ... *1st Friday Only - 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st Friday Only 9:30 am”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the Reconciliation box of both issues names it (no end time printed). The Nov 1 issue's calendar for first Friday Nov 6 doesn't list it, but that calendar is not a full schedule (it omits the Masses), and the website gives the same time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Friday 5:30 pm – 6:30 pm - Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Friday 5:30 pm – 6:30 pm - Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 2,
+          "said": "5:30 pm confesión en español Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday 5:30 pm – 6:30 pm - Spanish”"
+        }
+      ],
+      "rationale": "R1: Reconciliation box of both issues and both calendars. It has its own clock times inside the Friday Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-seaford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 1,
+          "said": "Saturday 4:00 pm – 4:45 pm - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 1,
+          "said": "Saturday 4:00 pm – 4:45 pm - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 2,
+          "said": "Saturday, November 14 4:00 pm Confession Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:00 pm – 4:45 pm - English”"
+        }
+      ],
+      "rationale": "R1: Reconciliation box of both issues and both calendars.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "266699c5",
+          "page": 2,
+          "said": "12:00 pm Cry/Overflow Mass Parish Hall"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa570354",
+          "page": 2,
+          "said": "12:00 pm Cry/Overflow Mass Parish Hall"
+        }
+      ],
+      "rationale": "R25: the Sunday 12:00 pm overflow/cry room in the Parish Hall is overflow space for the 12:00 Spanish Mass, not another Mass; it is already covered by the Sunday 12:00 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://ollseaford.org/",
+          "said": "The St. John Neumann Chapel is open for private prayer during Office Hours: Monday- Thursday 9am - 5pm."
+        }
+      ],
+      "rationale": "R38: a chapel open for private prayer does not establish Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://ollseaford.org/",
+          "said": "* Or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "afce4fd0648085d003a9cc4dffc69fd0",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T14:50:44.232402+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "266699c5c2a3857399ffcf9c2a3bcdf1c487f8283829a89eb9e4cd4bcf9a6319",
+        "fetched_at": "2026-11-15T16:37:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "aa570354fdc77f8c60abdf9496a1d79b13a4a97e5bdcff5539ca306ed535bd30",
+        "fetched_at": "2026-11-08T22:01:15Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002394,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-01",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st Saturday Only 9:00 am – English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1st Saturday Only 9:00 am – English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil 5:00 pm – English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil 5:00 pm – English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 pm – Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 pm – Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 am – English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 am – English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 am – English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 am – English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00 pm – Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00 pm – Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tue, Wed, Fri at 9:00 am – English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tue, Wed, Fri at 9:00 am – English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tue, Wed, Fri at 9:00 am – English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tue, Wed, Fri at 9:00 am – English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tue, Wed, Fri at 9:00 am – English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tue, Wed, Fri at 9:00 am – English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday at 7:00 pm – Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday at 7:00 pm – Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st Friday Only 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1st Friday Only 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday 5:30 pm – 6:30 pm - Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday 5:30 pm – 6:30 pm - Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:00 pm – 4:45 pm - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:00 pm – 4:45 pm - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:20",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tue, Wed, Fri 8:20 am (before Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tue, Wed, Fri 8:20 am (before Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:20",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tue, Wed, Fri 8:20 am (before Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tue, Wed, Fri 8:20 am (before Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:20",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tue, Wed, Fri 8:20 am (before Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tue, Wed, Fri 8:20 am (before Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-seaford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday 2:00 pm – 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday 2:00 pm – 7:00 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b567920ab1c98654edcf07f19bab797375bf98ef3d3c1b76d7f7cd830c6a5f5f",
+    "differences": []
+  }
+}

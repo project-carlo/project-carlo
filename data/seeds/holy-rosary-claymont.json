@@ -1,0 +1,1036 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-rosary-claymont",
+  "status": "approved",
+  "as_of": "2026-11-15T16:36:55Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T09:21:38Z",
+  "reviewer": "agent:seed-review@3f9dae271244",
+  "approved_at": "2026-12-02T09:37:27Z",
+  "summary": "One church, Holy Rosary. Saturday 4:30 PM vigil, Sunday 8, 10 and 12:30 (Spanish), Tuesday-Saturday 8 AM Mass in the Chapel of St. John Neumann, and Saturday 3:30-4 PM Confession agree in both bulletins (Nov 8 and Nov 15) and the website. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+      "fetched_at": "2026-11-15T16:36:55Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "09489e1485f0e2818d3fa6ce87a23214afee1a2143c9b39f04235b860e1c3aac",
+      "fetched_at": "2026-11-08T22:01:15Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+      "bulletins": [
+        "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+        "09489e1485f0e2818d3fa6ce87a23214afee1a2143c9b39f04235b860e1c3aac"
+      ],
+      "cached": false,
+      "cost_usd": 0.002449,
+      "at": "2026-12-02T09:24:27.271099+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Sunday Obligation Saturday: 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Sunday Obligation Saturday: 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "4:30–5:30pm Sunday Vigil Mass (Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "4:30–5:30pm Sunday Vigil Mass (Church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box (p1) and the weekly calendar (p3) of both bulletins; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "Sunday Mass (Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "Sunday Mass (Church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box (p1) and the weekly calendar (p3) of both bulletins; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "Sunday Mass (Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "Sunday Mass (Church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box (p1) and the weekly calendar (p3) of both bulletins; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "12:30–2:00pm Misa Santa (Iglesia)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "12:30–2:00pm Misa Santa (Iglesia)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box (p1) and the weekly calendar (p3) of both bulletins; POLICY, Notes keeps the language.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of St. John Neumann"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “TUESDAY, NOVEMBER 17\n8:00–8:30am Mass (Chapel of St. John Neumann)”"
+        }
+      ],
+      "rationale": "R1, R35: the schedule box gives weekdays 8:00 am with no Monday Mass, and the weekly calendar and intentions of both bulletins list 8:00 Mass Tuesday through Saturday in the Chapel of St. John Neumann, among the parish's own on-site rooms (POLICY, Churches and chapels); the website says 'Tuesday - Saturday: 8am'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of St. John Neumann"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “WEDNESDAY, NOVEMBER 18\n8:00–8:30am Mass (Chapel of St. John Neumann)”"
+        }
+      ],
+      "rationale": "R1, R35: the schedule box gives weekdays 8:00 am with no Monday Mass, and the weekly calendar and intentions of both bulletins list 8:00 Mass Tuesday through Saturday in the Chapel of St. John Neumann, among the parish's own on-site rooms (POLICY, Churches and chapels); the website says 'Tuesday - Saturday: 8am'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of St. John Neumann"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “THURSDAY, NOVEMBER 19\n8:00–8:30am Mass (Chapel of St. John Neumann)”"
+        }
+      ],
+      "rationale": "R1, R35: the schedule box gives weekdays 8:00 am with no Monday Mass, and the weekly calendar and intentions of both bulletins list 8:00 Mass Tuesday through Saturday in the Chapel of St. John Neumann, among the parish's own on-site rooms (POLICY, Churches and chapels); the website says 'Tuesday - Saturday: 8am'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of St. John Neumann"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “FRIDAY, NOVEMBER 20\n8:00–8:30am Mass (Chapel of St. John Neumann)”"
+        }
+      ],
+      "rationale": "R1, R35: the schedule box gives weekdays 8:00 am with no Monday Mass, and the weekly calendar and intentions of both bulletins list 8:00 Mass Tuesday through Saturday in the Chapel of St. John Neumann, among the parish's own on-site rooms (POLICY, Churches and chapels); the website says 'Tuesday - Saturday: 8am'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of St. John Neumann"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Weekdays 8:00 am (No Monday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "8:00–8:30am Mass (Chapel of St. John Neumann)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SATURDAY, NOVEMBER 21\n8:00–8:30am Mass (Chapel of St. John Neumann)”"
+        }
+      ],
+      "rationale": "R1, R35: the schedule box gives weekdays 8:00 am with no Monday Mass, and the weekly calendar and intentions of both bulletins list 8:00 Mass Tuesday through Saturday in the Chapel of St. John Neumann, among the parish's own on-site rooms (POLICY, Churches and chapels); the website says 'Tuesday - Saturday: 8am'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-rosary-claymont",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Room"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Saturdays 3:30 pm, or T-F by prearranged appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 1,
+          "said": "Saturdays 3:30 pm, or T-F by prearranged appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 3,
+          "said": "3:30–4:00pm Confession (Reconciliation Room)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09489e14",
+          "page": 3,
+          "said": "3:30–4:00pm Confession (Reconciliation Room)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.hrparish.com/",
+          "said": "Saturday, 3:30 - 4PM in Daily Mass Chapel or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “3:30–4:00pm Confession (Reconciliation Room)”"
+        }
+      ],
+      "rationale": "R1, R35: the schedule box gives Saturdays 3:30 pm and the weekly calendar of both bulletins gives 3:30–4:00pm; the website gives the same 3:30-4 PM end.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "or T-F by prearranged appointment. Please call the office"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 1,
+          "said": "Holy Days: check the bulletin or call the office for details."
+        }
+      ],
+      "rationale": "R26: no holy day times are printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ffe1136",
+          "page": 5,
+          "said": "Claymont Ecumenical Thanksgiving Service Tuesday, November 24 • 7:00 pm"
+        }
+      ],
+      "rationale": "R24, R25: an ecumenical prayer service is not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e2fcc1464d391af81debee91c7e9bdd3",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T09:24:27.271099+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "0ffe11367e945cebfca3b1870db0cf51a986c1e26b948676784c69abbc04e0e9",
+        "fetched_at": "2026-11-15T16:36:55Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "09489e1485f0e2818d3fa6ce87a23214afee1a2143c9b39f04235b860e1c3aac",
+        "fetched_at": "2026-11-08T22:01:15Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002449,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of St. John Neumann",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "TUESDAY, NOVEMBER 17\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "TUESDAY, NOVEMBER 10\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of St. John Neumann",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "WEDNESDAY, NOVEMBER 18\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "WEDNESDAY, NOVEMBER 11 • VETERANS DAY\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of St. John Neumann",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "THURSDAY, NOVEMBER 19\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "THURSDAY, NOVEMBER 12\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of St. John Neumann",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "FRIDAY, NOVEMBER 20\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "FRIDAY, NOVEMBER 13\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of St. John Neumann",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SATURDAY, NOVEMBER 21\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SATURDAY, NOVEMBER 14\n8:00–8:30am Mass (Chapel of St. John Neumann)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12:30 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-rosary-claymont",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Reconciliation Room",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "3:30–4:00pm Confession (Reconciliation Room)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "3:30–4:00pm Confession (Reconciliation Room)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5ee0cbea198a28b20e92993408dd55806f56028f509e70ed4c27ac914fa8ed47",
+    "differences": []
+  }
+}

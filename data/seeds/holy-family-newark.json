@@ -1,0 +1,1338 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-family-newark",
+  "status": "approved",
+  "as_of": "2026-11-29T17:45:48Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:14:10Z",
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:09Z",
+  "summary": "One church, Holy Family on Gender Road. The p1 Mass Schedule (Sat 5 PM; Sun 8, 10, noon; Mon-Fri 8:30 AM; Friday Adoration 9 AM; Saturday Confession 3:30 PM) is identical in the three issues read, matches each week's intentions and the parish website. Adds the Dec 8 6 PM holy-day Mass; no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+      "fetched_at": "2026-11-29T17:45:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3293c2d8a274029501686d69ee3617242dc609c2c05c5eb2ecf12b598fa29a70",
+      "fetched_at": "2026-11-24T00:03:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cbda2df136451e7e469ad08cd302a2f0b8cb9b64a0cebc97d066dc6616bf04e7",
+      "fetched_at": "2026-11-15T16:36:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f1f632e0290657d7425cf035efd29edf6528e01bfedd625b792af6693a56b99c",
+      "fetched_at": "2026-11-08T15:52:02Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+      "bulletins": [
+        "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+        "3293c2d8a274029501686d69ee3617242dc609c2c05c5eb2ecf12b598fa29a70",
+        "cbda2df136451e7e469ad08cd302a2f0b8cb9b64a0cebc97d066dc6616bf04e7",
+        "f1f632e0290657d7425cf035efd29edf6528e01bfedd625b792af6693a56b99c"
+      ],
+      "cached": false,
+      "cost_usd": 0.002903,
+      "at": "2026-12-02T10:19:03.971756+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Evenings: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Evenings: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Evenings: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 3,
+          "said": "Saturday - December 5th 5pm - For Our Parishioners"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Evenings: 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule of all three issues read; the intentions list it each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 3,
+          "said": "Sunday - December 6th 8:00am ... 10:00am ... 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 8:00am, 10:00am & 12:00pm (noon)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 3,
+          "said": "Sunday - December 6th 8:00am ... 10:00am ... 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 8:00am, 10:00am & 12:00pm (noon)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 3,
+          "said": "Sunday - December 6th 8:00am ... 10:00am ... 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 8:00am, 10:00am & 12:00pm (noon)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 3,
+          "said": "Monday - November 30th 8:30am ... Friday - December 4th 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule of all three issues read; every weekday in the intentions has 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 3,
+          "said": "Monday - November 30th 8:30am ... Friday - December 4th 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule of all three issues read; every weekday in the intentions has 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 3,
+          "said": "Monday - November 30th 8:30am ... Friday - December 4th 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule of all three issues read; every weekday in the intentions has 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 3,
+          "said": "Monday - November 30th 8:30am ... Friday - December 4th 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule of all three issues read; every weekday in the intentions has 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 3,
+          "said": "Monday - November 30th 8:30am ... Friday - December 4th 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule of all three issues read; every weekday in the intentions has 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Adoration: Fridays at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Adoration: Fridays at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Adoration: Fridays at 9:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://holyfamilynewark.org/adoration/",
+          "said": "weekly Eucharistic Adoration, following Daily Mass on Fridays"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration: Fridays at 9:00am”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: the bulletin's clock time (9:00am) wins over the website's 'following Daily Mass'; no end time is given, so none is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Reconciliation (Confession): Saturdays at 3:30pm or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3293c2d8",
+          "page": 1,
+          "said": "Reconciliation (Confession): Saturdays at 3:30pm or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "cbda2df1",
+          "page": 1,
+          "said": "Reconciliation (Confession): Saturdays at 3:30pm or by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Reconciliation (Confession): Saturdays at 3:30pm or by appointment.”"
+        }
+      ],
+      "rationale": "R1: printed under Sacraments in all three issues read; the website agrees ('Saturday 3:30pm or by appointment'). No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 1,
+          "said": "Reconciliation (Confession): ... or by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-newark",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 2,
+          "said": "Holy Day of Obligation Feast of the Immaculate Conception December 8th Mass Times: 8:30am & 6pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 8th\nMass Times:\n8:30am & 6pm”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: a holy-day Mass outside the weekly schedule, on or after as_of. Its 8:30am Mass is the weekly Tuesday 8:30 Mass (Dec 8, 2026 is a Tuesday), so it gets no dated slot (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-of-scotland-newark",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christ the Teacher School Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 4,
+          "said": "December 8th - Feast of the Immaculate Conception Mass at St Margaret of Scotland at 10AM"
+        }
+      ],
+      "rationale": "R22: held at St. Margaret of Scotland, another parish's listed church; its events belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fa02da2",
+          "page": 5,
+          "said": "Tours will take place from 12 PM to 1:30 PM followed by a Mass celebrated by Bishop William E. Koenig ... Sunday, December 6, 2026 ... St. Francis Xavier Church"
+        }
+      ],
+      "rationale": "R22, R24: at Old Bohemia's St. Francis Xavier Shrine, not one of this parish's churches (not on the church list; another parish/place), and the Mass has no clock time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c39ee9b969b08f076d654febca34d0c7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T10:19:03.971756+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3fa02da2084d5129e800d77cb52444ad8ab5da675ea8bddc2e4a16f9195760b6",
+        "fetched_at": "2026-11-29T17:45:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3293c2d8a274029501686d69ee3617242dc609c2c05c5eb2ecf12b598fa29a70",
+        "fetched_at": "2026-11-24T00:03:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "cbda2df136451e7e469ad08cd302a2f0b8cb9b64a0cebc97d066dc6616bf04e7",
+        "fetched_at": "2026-11-15T16:36:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "f1f632e0290657d7425cf035efd29edf6528e01bfedd625b792af6693a56b99c",
+        "fetched_at": "2026-11-08T15:52:02Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002903,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Evenings: 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Evenings: 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Evenings: 5:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Evenings: 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sundays: 8:00am, 10:00am & 12:00pm (noon)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Reconciliation (Confession): Saturdays at 3:30pm or by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Reconciliation (Confession): Saturdays at 3:30pm or by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Reconciliation (Confession): Saturdays at 3:30pm or by appointment."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Reconciliation (Confession): Saturdays at 3:30pm or by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration: Fridays at 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration: Fridays at 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration: Fridays at 9:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Adoration: Fridays at 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-family-newark",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 8th\nMass Times:\n8:30am & 6pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9c2be4993a16ed28b523a1d63186e2baea9c8f68c75acd1ddcc95b9a2da36bd1",
+    "differences": []
+  }
+}

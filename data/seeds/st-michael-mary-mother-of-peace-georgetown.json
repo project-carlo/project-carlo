@@ -1,0 +1,4224 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-michael-mary-mother-of-peace-georgetown",
+  "status": "approved",
+  "as_of": "2026-11-24T00:08:24Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:50:56Z",
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:35Z",
+  "summary": "Two churches: St. Michael the Archangel (Georgetown, English and Spanish) and Mary Mother of Peace (Millsboro, English). The weekly Masses, confessions, first-Friday Adoration and the Hispanic first-Sunday/third-Thursday Holy Hours are the same in all three issues' p2 box (Nov 8, 15, 29). Dated: Thanksgiving, Immaculate Conception, Dec 20 Advent confessions, Christmas and New Year. Open: the Advent Sunday Adoration season, and whether 'Regular scheduled times exclude Holy Days' cancels the Friday 9 AM Mass at Mary Mother of Peace (Dec 25, Jan 1), the Jan 1 first-Friday Adoration and Confession, and St. Michael's Dec 24 7 PM Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+      "fetched_at": "2026-11-24T00:08:24Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "632e0e60333576b89848a0f92c36e7e716362d8088954a4c6f9282a043ff0552",
+      "fetched_at": "2026-11-15T16:15:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c7f05a983c4b78dab2cf1491b845883a70ca10c2e8390fdcf01e9211d7ec4341",
+      "fetched_at": "2026-11-08T15:41:12Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+      "bulletins": [
+        "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+        "632e0e60333576b89848a0f92c36e7e716362d8088954a4c6f9282a043ff0552",
+        "c7f05a983c4b78dab2cf1491b845883a70ca10c2e8390fdcf01e9211d7ec4341"
+      ],
+      "cached": false,
+      "cost_usd": 0.00752,
+      "at": "2026-12-02T14:57:00.599176+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Mary Mother of Peace Wednesday & Friday 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Mary Mother of Peace Wednesday & Friday 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Mary Mother of Peace Wednesday & Friday 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday & Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Celebration of the Eucharist box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Mary Mother of Peace Wednesday & Friday 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Mary Mother of Peace Wednesday & Friday 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Mary Mother of Peace Wednesday & Friday 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday & Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Celebration of the Eucharist box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Mary Mother of Peace Saturday: 4:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Mary Mother of Peace Saturday: 4:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Mary Mother of Peace Saturday: 4:00 PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 4:00 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Mary Mother of Peace Sunday: 7:30 AM (English) 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Mary Mother of Peace Sunday: 7:30 AM (English) 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Mary Mother of Peace Sunday: 7:30 AM (English) 11:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM (English); 11:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Mary Mother of Peace Sunday: 7:30 AM (English) 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Mary Mother of Peace Sunday: 7:30 AM (English) 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Mary Mother of Peace Sunday: 7:30 AM (English) 11:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM (English); 11:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "St. Michael The Archangel Monday & Tuesday 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "St. Michael The Archangel Monday & Tuesday 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "St. Michael The Archangel Monday & Tuesday 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday & Tuesday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "St. Michael The Archangel Monday & Tuesday 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "St. Michael The Archangel Monday & Tuesday 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "St. Michael The Archangel Monday & Tuesday 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday & Tuesday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Tuesday & Thursday 7:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Tuesday & Thursday 7:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Tuesday & Thursday 7:00 PM (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday & Thursday: 7:00 PM (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Tuesday & Thursday 7:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Tuesday & Thursday 7:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Tuesday & Thursday 7:00 PM (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday & Thursday: 7:00 PM (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Saturday: 4:30 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Saturday: 4:30 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Saturday: 4:30 PM (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 4:30 PM (Español); 7:00 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Saturday: 7:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Saturday: 7:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Saturday: 7:00 PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 4:30 PM (Español); 7:00 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Sunday: 7:00 AM & 12:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Sunday: 7:00 AM & 12:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Sunday: 7:00 AM & 12:00 PM (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Sunday: 7:00 AM & 12:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Sunday: 7:00 AM & 12:00 PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Sunday: 7:00 AM & 12:00 PM (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Sunday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Sunday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Sunday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "ENGLISH CONFESSIONS: Mary Mother of Peace Saturdays: Regular Schedule 3:00pm - 3:45pm only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "ENGLISH CONFESSIONS: Mary Mother of Peace Saturdays: Regular Schedule 3:00pm - 3:45pm only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "ENGLISH CONFESSIONS: Mary Mother of Peace Saturdays: Regular Schedule 3:00pm - 3:45pm only"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Mary Mother of Peace Saturdays: Regular Schedule 3:00pm - 3:45pm only”"
+        }
+      ],
+      "rationale": "R1: Confessions box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:15",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "St. Michael the Archangel Saturdays: Regular Schedule 6:15pm - 6:45pm only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "St. Michael the Archangel Saturdays: Regular Schedule 6:15pm - 6:45pm only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "St. Michael the Archangel Saturdays: Regular Schedule 6:15pm - 6:45pm only"
+        }
+      ],
+      "rationale": "R1: Confessions (continued) box of all three issues, under English confessions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:45",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "SPANISH CONFESSIONS: ... St. Michael the Archangel Saturdays: 3:45pm - 4:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "SPANISH CONFESSIONS: ... St. Michael the Archangel Saturdays: 3:45pm - 4:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "SPANISH CONFESSIONS: ... St. Michael the Archangel Saturdays: 3:45pm - 4:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Michael the Archangel Saturdays: Regular Schedule 3:45pm - 4:15pm only”"
+        }
+      ],
+      "rationale": "R1: Spanish confessions in the box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "06:15",
+        "end_time": "06:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "SPANISH CONFESSIONS: St. Michael the Archangel ... Sundays: 6:15am - 6:45am 11:15am - 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "SPANISH CONFESSIONS: St. Michael the Archangel ... Sundays: 6:15am - 6:45am 11:15am - 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "SPANISH CONFESSIONS: St. Michael the Archangel ... Sundays: 6:15am - 6:45am 11:15am - 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sundays: 6:15am - 6:45am”"
+        }
+      ],
+      "rationale": "R1: Spanish confessions in the box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": "11:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "SPANISH CONFESSIONS: St. Michael the Archangel ... Sundays: 6:15am - 6:45am 11:15am - 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "SPANISH CONFESSIONS: St. Michael the Archangel ... Sundays: 6:15am - 6:45am 11:15am - 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "SPANISH CONFESSIONS: St. Michael the Archangel ... Sundays: 6:15am - 6:45am 11:15am - 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:15am - 11:45am”"
+        }
+      ],
+      "rationale": "R1: Spanish confessions in the box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Eucharistic Adoration Mary Mother of Peace first Friday of every month following the 9 am Mass; ... Benediction at 10:30 am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Eucharistic Adoration Mary Mother of Peace first Friday of every month following the 9 am Mass; ... Benediction at 10:30 am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Eucharistic Adoration Mary Mother of Peace first Friday of every month following the 9 am Mass; ... Benediction at 10:30 am."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration Mary Mother of Peace first Friday of every month following the 9 am Mass; Confessions will be heard only between 9:30 am—10:00 am; Benediction at 10:30 am.”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all three issues; 'following the 9 am Mass' (weekday) starts at 9:30, Benediction at 10:30 ends it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During first-Friday Adoration"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Confessions will be heard only between 9:30 am—10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Confessions will be heard only between 9:30 am—10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Confessions will be heard only between 9:30 am—10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions will be heard only between 9:30 am—10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the first-Friday Adoration notice of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour (Hispanic ministry)"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Holy Hour - HSP St. Michael The Archangel every first Sunday of the month at 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Holy Hour - HSP St. Michael The Archangel every first Sunday of the month at 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Holy Hour - HSP St. Michael The Archangel every first Sunday of the month at 6:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Hour - HSP St. Michael the Archangel every first Sunday of the month and third Thursday of the month at 6:00pm.”"
+        }
+      ],
+      "rationale": "R1: printed in all three issues; a Holy Hour is Adoration (POLICY). No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour (Hispanic ministry)"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Holy Hour - HSP ... and third Thursday of the month at 6:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 2,
+          "said": "Holy Hour - HSP ... and third Thursday of the month at 6:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 2,
+          "said": "Holy Hour - HSP ... and third Thursday of the month at 6:00pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Hour - HSP St. Michael the Archangel every first Sunday of the month and third Thursday of the month at 6:00pm.”"
+        }
+      ],
+      "rationale": "R1: printed in all three issues; a Holy Hour is Adoration (POLICY). No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Advent"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 4,
+          "said": "Advent of Adoration Sundays from 2:00 PM to 7:00 PM at Saint Michael the Archangel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 10,
+          "said": "SUNDAY, NOVEMBER 29, 2026 2:00 PM SMA Advent of Adoration ... SUNDAY, DECEMBER 6, 2026 2:00 PM SMA Advent of Adoration"
+        }
+      ],
+      "rationale": "R30: the p4 flyer gives 'Sundays from 2:00 PM to 7:00 PM' under 'Advent of Adoration', and the p10 Weekly Event Calendar lists it on both Sundays it covers (Nov 29, Dec 6), so under POLICY rule 4 it is weekly, but only for Advent. The format can only express that as a fixed-date season; Advent 2026 runs Nov 29 to Dec 24, so the season would be slightly off in later years (update mode can correct). Leaning to include because the parish prints it plainly in the newest issue.",
+      "question": "Add the Advent Sunday Adoration, 2-7 PM at St. Michael, as a seasonal weekly slot (Nov 29-Dec 24)?",
+      "options": [
+        {
+          "label": "Advent Sundays 2-7 PM (season 11/29-12/24)",
+          "entry": {
+            "church_slug": "st-michael-the-archangel-georgetown",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "14:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "Advent"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:35Z"
+      }
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving, English"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 4,
+          "said": "THANKSGIVING MASSES THURSDAY, NOVEMBER 26, 2026 MARY MOTHER OF PEACE 11:00 AM - ENGLISH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 4,
+          "said": "THANKSGIVING MASSES THURSDAY, NOVEMBER 26, 2026 MARY MOTHER OF PEACE 11:00 AM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "632e0e60333576b89848a0f92c36e7e716362d8088954a4c6f9282a043ff0552",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B2 p4 “MARY MOTHER OF PEACE 11:00 AM - ENGLISH”"
+        }
+      ],
+      "rationale": "R19, R16: announced in the Nov 8 and Nov 15 issues; Nov 26 is after as_of, nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving, Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "632e0e60",
+          "page": 4,
+          "said": "ST. MICHAEL THE ARCHANGEL 12:00 PM - SPANISH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7f05a98",
+          "page": 4,
+          "said": "ST. MICHAEL THE ARCHANGEL 12:00 PM - SPANISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "632e0e60333576b89848a0f92c36e7e716362d8088954a4c6f9282a043ff0552",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B2 p4 “ST. MICHAEL THE ARCHANGEL 12:00 PM - SPANISH”"
+        }
+      ],
+      "rationale": "R19, R16: announced in the Nov 8 and Nov 15 issues under Thanksgiving Masses, Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 4,
+          "said": "SAINT MICHAEL THE ARCHANGEL VIGIL MASS, MONDAY, DECEMBER 7 7:00 PM | SPANISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “SAINT MICHAEL THE ARCHANGEL VIGIL MASS, MONDAY, DECEMBER 7 7:00 PM / SPANISH”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a holy-day vigil outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, English"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 4,
+          "said": "MARY MOTHER OF PEACE TUESDAY, DECEMBER 8 9:00 AM | ENGLISH 7:00 PM | ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “MARY MOTHER OF PEACE TUESDAY, DECEMBER 8 9:00 AM / ENGLISH”"
+        }
+      ],
+      "rationale": "R1: holy-day Masses at Mary Mother of Peace, which has no weekly Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, English"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 4,
+          "said": "MARY MOTHER OF PEACE TUESDAY, DECEMBER 8 9:00 AM | ENGLISH 7:00 PM | ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “MARY MOTHER OF PEACE TUESDAY, DECEMBER 8 7:00 PM / ENGLISH”"
+        }
+      ],
+      "rationale": "R1: holy-day Masses at Mary Mother of Peace, which has no weekly Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 4,
+          "said": "SAINT MICHAEL THE ARCHANGEL TUESDAY, DECEMBER 8 9:00 AM | ENGLISH 7:00 PM | SPANISH"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 6: same church and times as the weekly Tuesday 9 AM and 7 PM Masses, so not duplicated as dated entries.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 4,
+          "said": "SAINT MICHAEL THE ARCHANGEL TUESDAY, DECEMBER 8 9:00 AM | ENGLISH 7:00 PM | SPANISH"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 6: same church and times as the weekly Tuesday 9 AM and 7 PM Masses, so not duplicated as dated entries.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-20",
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual Advent Confessions, English & Spanish"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "BILINGUAL ADVENT CONFESSIONS SUNDAY DECEMBER 20, 2026 2:00 PM - 4:00PM ENGLISH & SPANISH MARY MOTHER OF PEACE"
+        }
+      ],
+      "rationale": "R1: a dated Advent penance service.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS EVE MASSES ST. MICHAEL THE ARCHANGEL ... 6:00 PM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 6:00 PM - ENGLISH”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Eve Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Spanish"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS EVE MASSES ST. MICHAEL THE ARCHANGEL ... 8:00 PM - SPANISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 PM - SPANISH”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Eve Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS EVE MASSES ... MARY MOTHER OF PEACE ... 4:00 PM & 8:00 PM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 4:00 PM & 8:00 PM - ENGLISH”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Eve Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS EVE MASSES ... MARY MOTHER OF PEACE ... 4:00 PM & 8:00 PM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 4:00 PM & 8:00 PM - ENGLISH”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Eve Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS DAY MASSES ST. MICHAEL THE ARCHANGEL ... 8:00 AM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 AM - ENGLISH 10:30 AM - SPANISH”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Spanish"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS DAY MASSES ST. MICHAEL THE ARCHANGEL ... 10:30 AM - SPANISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 AM - ENGLISH 10:30 AM - SPANISH”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS DAY MASSES ... MARY MOTHER OF PEACE ... 7:30 AM & 11:00 AM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 7:30 AM & 11:00 AM - ENGLISH”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Day Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS DAY MASSES ... MARY MOTHER OF PEACE ... 7:30 AM & 11:00 AM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 7:30 AM & 11:00 AM - ENGLISH”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Day Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "NEW YEAR'S EVE MASSES ST. MICHAEL THE ARCHANGEL ... 7:00 PM - ENGLISH"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 6: same church and time as the weekly Thursday 7 PM Mass (that night in English), so not duplicated as a dated entry.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "20:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve, Spanish"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "NEW YEAR'S EVE MASSES ST. MICHAEL THE ARCHANGEL ... 8:30 PM - SPANISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 7:00 PM - ENGLISH 8:30 PM - SPANISH”"
+        }
+      ],
+      "rationale": "R1: dated vigil Mass of Mary, Mother of God.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s43",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "NEW YEAR'S EVE MASSES ... MARY MOTHER OF PEACE ... 4:00 PM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 4:00 PM - ENGLISH”"
+        }
+      ],
+      "rationale": "R1: dated vigil Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s44",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "NEW YEAR'S DAY MASSES ST. MICHAEL THE ARCHANGEL ... 8:00 AM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 AM - ENGLISH 10:30 AM - SPANISH”"
+        }
+      ],
+      "rationale": "R1: dated holy-day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s45",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day, Spanish"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "NEW YEAR'S DAY MASSES ST. MICHAEL THE ARCHANGEL ... 10:30 AM - SPANISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 AM - ENGLISH 10:30 AM - SPANISH”"
+        }
+      ],
+      "rationale": "R1: dated holy-day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s46",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day, English"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "NEW YEAR'S DAY MASSES ... MARY MOTHER OF PEACE ... 11:00 AM - ENGLISH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 11:00 AM - ENGLISH”"
+        }
+      ],
+      "rationale": "R1: dated holy-day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s47",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; regular times exclude Holy Days"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Regular scheduled times exclude Holy Days."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS DAY MASSES ... MARY MOTHER OF PEACE ... 7:30 AM & 11:00 AM - ENGLISH"
+        }
+      ],
+      "rationale": "R17 vs R30: the parish says its regular times do not apply on holy days and prints the holy-day Masses instead, which reads as a replacement (as in precedent st-elizabeth-ann-seton-bear s24), but no line names the 9 AM as cancelled.",
+      "question": "The schedule box says 'Regular scheduled times exclude Holy Days'. Cancel Mary Mother of Peace's Friday 9 AM Mass on the Friday holy days, Dec 25 and Jan 1, whose holy-day lists give other times?",
+      "options": [
+        {
+          "label": "Cancel",
+          "entry": {
+            "church_slug": "mary-mother-of-peace-millsboro",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas; regular times exclude Holy Days"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the weekly Mass alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:35Z"
+      },
+      "group": "holyday-fri"
+    },
+    {
+      "id": "s48",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day; regular times exclude Holy Days"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Regular scheduled times exclude Holy Days."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "NEW YEAR'S DAY MASSES ... MARY MOTHER OF PEACE ... 11:00 AM - ENGLISH"
+        }
+      ],
+      "rationale": "Same question for Jan 1, 2027 (a holy day and a first Friday): the list gives only 11 AM at Mary Mother of Peace. Leaning per precedent st-elizabeth-ann-seton-bear s24.",
+      "question": "The schedule box says 'Regular scheduled times exclude Holy Days'. Cancel Mary Mother of Peace's Friday 9 AM Mass on the Friday holy days, Dec 25 and Jan 1, whose holy-day lists give other times?",
+      "options": [
+        {
+          "label": "Cancel",
+          "entry": {
+            "church_slug": "mary-mother-of-peace-millsboro",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2027-01-01",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "New Year's Day; regular times exclude Holy Days"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the weekly Mass alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:35Z"
+      },
+      "group": "holyday-fri"
+    },
+    {
+      "id": "s49",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "first Friday of every month following the 9 am Mass; Confessions will be heard only between 9:30 am—10:00 am; Benediction at 10:30 am. Regular scheduled times exclude Holy Days."
+        }
+      ],
+      "rationale": "R30: Adoration is tied to the 9 AM Mass ('following the 9 am Mass'), which Jan 1's holy-day list omits; but nothing says Adoration is off that day. Lean cancel, consistent with the holyday-fri question.",
+      "question": "Cancel the first-Friday Adoration (9:30-10:30) and Confession (9:30-10:00) at Mary Mother of Peace on Jan 1, 2027, since both follow the 9 AM Mass that the holy-day schedule leaves out?",
+      "options": [
+        {
+          "label": "Cancel Jan 1",
+          "entry": {
+            "church_slug": "mary-mother-of-peace-millsboro",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2027-01-01",
+            "start_time": "09:30",
+            "end_time": "10:30",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "New Year's Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:35Z"
+      },
+      "group": "jan1-firstfri"
+    },
+    {
+      "id": "s50",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-mother-of-peace-millsboro",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Confessions will be heard only between 9:30 am—10:00 am. Regular scheduled times exclude Holy Days."
+        }
+      ],
+      "rationale": "Same decision as the first-Friday Adoration on Jan 1.",
+      "question": "Cancel the first-Friday Adoration (9:30-10:30) and Confession (9:30-10:00) at Mary Mother of Peace on Jan 1, 2027, since both follow the 9 AM Mass that the holy-day schedule leaves out?",
+      "options": [
+        {
+          "label": "Cancel Jan 1",
+          "entry": {
+            "church_slug": "mary-mother-of-peace-millsboro",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2027-01-01",
+            "start_time": "09:30",
+            "end_time": "10:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "New Year's Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:35Z"
+      },
+      "group": "jan1-firstfri"
+    },
+    {
+      "id": "s51",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-the-archangel-georgetown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 9,
+          "said": "CHRISTMAS EVE MASSES ST. MICHAEL THE ARCHANGEL ... 6:00 PM - ENGLISH 8:00 PM - SPANISH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 2,
+          "said": "Regular scheduled times exclude Holy Days."
+        }
+      ],
+      "rationale": "R17 vs R30: no line cancels it, but the 8 PM Spanish Christmas Mass takes the Spanish evening slot, and the Christmas vigil falls under 'regular times exclude Holy Days'. Leaning per precedent st-john-the-baptist-holy-angels-newark s16 (Christmas Eve schedule replaces the Thursday evening Mass).",
+      "question": "Cancel St. Michael's Thursday 7 PM Spanish Mass on Christmas Eve (Dec 24), when the parish lists 6 PM English and 8 PM Spanish Christmas Eve Masses there?",
+      "options": [
+        {
+          "label": "Cancel Dec 24 7 PM",
+          "entry": {
+            "church_slug": "st-michael-the-archangel-georgetown",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the weekly Mass alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:35Z"
+      }
+    },
+    {
+      "id": "s52",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 5,
+          "said": "A LIGHT THE DARKNESS CANNOT OVERCOME ... SUNDAY, DECEMBER 13, 2026 | 4:00 PM MARY MOTHER OF PEACE"
+        }
+      ],
+      "rationale": "R24: Lessons and Carols is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s53",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0ae5d824",
+          "page": 4,
+          "said": "Posadas ... DECEMBER 15-23 Tuesday, Thursday & Saturday 8:00 pm; Monday, Wednesday, Friday & Sunday 7:00 pm"
+        }
+      ],
+      "rationale": "R24: Posadas are a devotion, not Mass, Confession or Adoration; no church given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "359a83ea3050a0caf1ec53a002ae6031",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T14:57:00.599176+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "0ae5d824ab2defa301f6180844683259cfc64422387dff0a662b3c774d6e0eeb",
+        "fetched_at": "2026-11-24T00:08:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "632e0e60333576b89848a0f92c36e7e716362d8088954a4c6f9282a043ff0552",
+        "fetched_at": "2026-11-15T16:15:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "c7f05a983c4b78dab2cf1491b845883a70ca10c2e8390fdcf01e9211d7ec4341",
+        "fetched_at": "2026-11-08T15:41:12Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00752,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday & Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday & Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday & Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday & Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday & Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday & Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 4:00 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 4:00 PM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 4:00 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM (English); 11:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM (English); 11:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM (English); 11:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM (English); 11:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM (English); 11:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM (English); 11:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday & Tuesday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday & Tuesday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday & Tuesday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday & Tuesday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday & Tuesday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday & Tuesday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday & Thursday: 7:00 PM (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday & Thursday: 7:00 PM (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday & Thursday: 7:00 PM (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday & Thursday: 7:00 PM (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday & Thursday: 7:00 PM (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday & Thursday: 7:00 PM (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 4:30 PM (Español); 7:00 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 4:30 PM (Español); 7:00 PM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 4:30 PM (Español); 7:00 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 4:30 PM (Español); 7:00 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 4:30 PM (Español); 7:00 PM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 4:30 PM (Español); 7:00 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 7:00 AM & 12:00 PM (Español); 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Mary Mother of Peace Saturdays: Regular Schedule 3:00pm - 3:45pm only"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mary Mother of Peace Saturdays: Regular Schedule 3:00pm - 3:45pm only"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Mary Mother of Peace Saturdays: Regular Schedule 3:00pm - 3:45pm only"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:45",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English and Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Michael the Archangel Saturdays: Regular Schedule 3:45pm - 4:15pm only"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Michael the Archangel Saturdays: 3:45pm - 4:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Michael the Archangel Saturdays: Regular Schedule 3:45pm - 4:15pm only"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Michael the Archangel Saturdays: 3:45pm - 4:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Michael the Archangel Saturdays: Regular Schedule 3:45pm - 4:15pm only"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Michael the Archangel Saturdays: 3:45pm - 4:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "06:15",
+          "end_time": "06:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English and Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sundays: 6:15am - 6:45am"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sundays: 6:15am - 6:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sundays: 6:15am - 6:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sundays: 6:15am - 6:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sundays: 6:15am - 6:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sundays: 6:15am - 6:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": "11:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English and Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:15am - 11:45am"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:15am - 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:15am - 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:15am - 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11:15am - 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11:15am - 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions will be heard only between 9:30 am—10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions will be heard only between 9:30 am—10:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions will be heard only between 9:30 am—10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration Mary Mother of Peace first Friday of every month following the 9 am Mass; Confessions will be heard only between 9:30 am—10:00 am; Benediction at 10:30 am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration Mary Mother of Peace first Friday of every month following the 9 am Mass; Confessions will be heard only between 9:30 am—10:00 am; Benediction at 10:30 am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration Mary Mother of Peace first Friday of every month following the 9 am Mass; Confessions will be heard only between 9:30 am—10:00 am; Benediction at 10:30 am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Hour - HSP St. Michael the Archangel every first Sunday of the month and third Thursday of the month at 6:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Holy Hour - HSP St. Michael the Archangel every first Sunday of the month and third Thursday of the month at 6:00pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Holy Hour - HSP St. Michael the Archangel every first Sunday of the month and third Thursday of the month at 6:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Hour - HSP St. Michael the Archangel every first Sunday of the month and third Thursday of the month at 6:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Holy Hour - HSP St. Michael the Archangel every first Sunday of the month and third Thursday of the month at 6:00pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Holy Hour - HSP St. Michael the Archangel every first Sunday of the month and third Thursday of the month at 6:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "MARY MOTHER OF PEACE 11:00 AM - ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "ST. MICHAEL THE ARCHANGEL 12:00 PM - SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-29",
+          "start_time": "14:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sundays from 2:00 PM to 7:00 PM at Saint Michael the Archangel"
+          },
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "SUNDAY, NOVEMBER 29, 2026 2:00 PM SMA Advent of Adoration"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "MARY MOTHER OF PEACE TUESDAY, DECEMBER 8 9:00 AM / ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "MARY MOTHER OF PEACE TUESDAY, DECEMBER 8 7:00 PM / ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception vigil; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "SAINT MICHAEL THE ARCHANGEL VIGIL MASS, MONDAY, DECEMBER 7 7:00 PM / SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "SAINT MICHAEL THE ARCHANGEL TUESDAY, DECEMBER 8 9:00 AM / ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "SAINT MICHAEL THE ARCHANGEL TUESDAY, DECEMBER 8 7:00 PM / SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "14:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Includes the regular 6:00 PM Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sundays from 2:00 PM to 7:00 PM at Saint Michael the Archangel"
+          },
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "SUNDAY, DECEMBER 6, 2026 2:00 PM SMA Advent of Adoration"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-20",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English and Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "BILINGUAL ADVENT CONFESSIONS Sunday December 20, 2026 2:00 PM - 4:00pm English & Spanish Mary Mother of Peace"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 6:00 PM - ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 PM - SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 4:00 PM & 8:00 PM - ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 4:00 PM & 8:00 PM - ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 AM - ENGLISH 10:30 AM - SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 AM - ENGLISH 10:30 AM - SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 7:30 AM & 11:00 AM - ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o40",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 7:30 AM & 11:00 AM - ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o41",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "20:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 7:00 PM - ENGLISH 8:30 PM - SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o42",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 4:00 PM - ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o43",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 AM - ENGLISH 10:30 AM - SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o44",
+        "entry": {
+          "church_slug": "st-michael-the-archangel-georgetown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "ST. MICHAEL THE ARCHANGEL 202 EDWARD ST, GEORGETOWN, DE 8:00 AM - ENGLISH 10:30 AM - SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o45",
+        "entry": {
+          "church_slug": "mary-mother-of-peace-millsboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "MARY MOTHER OF PEACE 30839 MT. JOY RD, MILLSBORO, DE 11:00 AM - ENGLISH"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "6126a1daff9c069bc6a0325980a73eff592f673530522ff7b122ef2c80d26d79",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o29"
+        ],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "mass 2026-12-08 09:00 @st-michael-the-archangel-georgetown",
+        "seed_said": "mass 2026-12-08 09:00 @st-michael-the-archangel-georgetown",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0ae5d824",
+              "page": 2,
+              "said": "St. Michael The Archangel Monday & Tuesday 9:00 AM (English)"
+            }
+          ],
+          "why": "POLICY Weekly or dated rule 6: the Dec 8 9:00 AM Mass at St. Michael is the weekly Tuesday 9 AM Mass, so it is not duplicated as a dated entry (s30 excluded for that reason).",
+          "at": "2026-12-02T19:01:27Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o30"
+        ],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "mass 2026-12-08 19:00 @st-michael-the-archangel-georgetown",
+        "seed_said": "mass 2026-12-08 19:00 @st-michael-the-archangel-georgetown",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0ae5d824",
+              "page": 2,
+              "said": "Tuesday & Thursday 7:00 PM (Español)"
+            }
+          ],
+          "why": "POLICY Weekly or dated rule 6: the Dec 8 7:00 PM Spanish Mass at St. Michael is the weekly Tuesday 7 PM Spanish Mass, so it is not duplicated as a dated entry.",
+          "at": "2026-12-02T19:01:31Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o25"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-29 14:00 @st-michael-the-archangel-georgetown",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0ae5d824",
+              "page": 4,
+              "said": "Advent of Adoration Sundays from 2:00 PM to 7:00 PM at Saint Michael the Archangel"
+            }
+          ],
+          "why": "POLICY, What to extract: this is Adoration, not a Mass. It is asked as the seasonal Sunday 2-7 PM Adoration in s24, which now cites the p10 calendar.",
+          "at": "2026-12-02T19:01:35Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o31"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-06 14:00 @st-michael-the-archangel-georgetown",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0ae5d824",
+              "page": 10,
+              "said": "SUNDAY, DECEMBER 6, 2026 2:00 PM SMA Advent of Adoration"
+            }
+          ],
+          "why": "POLICY, What to extract: this is Adoration, not a Mass; s24 asks about the Advent Sunday Adoration, 2-7 PM, covering Dec 6.",
+          "at": "2026-12-02T19:01:39Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o32"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-20 14:00 @mary-mother-of-peace-millsboro",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0ae5d824",
+              "page": 9,
+              "said": "BILINGUAL ADVENT CONFESSIONS SUNDAY DECEMBER 20, 2026 2:00 PM - 4:00PM ENGLISH & SPANISH MARY MOTHER OF PEACE"
+            }
+          ],
+          "why": "R1: it is a Confession service, not a Mass, and s32 records it as Confession 2:00-4:00 PM on Dec 20.",
+          "at": "2026-12-02T19:01:43Z"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sat 18:15-18:45 @st-michael-the-archangel-georgetown",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0ae5d824",
+              "page": 2,
+              "said": "CONFESSIONS (CONTINUED) St. Michael the Archangel Saturdays: Regular Schedule 6:15pm - 6:45pm only Sundays No scheduled confessions"
+            }
+          ],
+          "why": "R1: the English Confessions list carries on in the 'Confessions (continued)' column with St. Michael's Saturday 6:15-6:45 PM; printed in all three issues (632e0e60, c7f05a98 p2).",
+          "at": "2026-12-02T19:01:47Z"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s32"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-20 14:00-16:00 @mary-mother-of-peace-millsboro",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0ae5d824",
+              "page": 9,
+              "said": "BILINGUAL ADVENT CONFESSIONS SUNDAY DECEMBER 20, 2026 2:00 PM - 4:00PM ENGLISH & SPANISH MARY MOTHER OF PEACE"
+            }
+          ],
+          "why": "R1: a dated Confession on Dec 20 at Mary Mother of Peace, after as_of; the second opinion read the same item as a Mass (d5).",
+          "at": "2026-12-02T19:01:51Z"
+        }
+      }
+    ]
+  }
+}

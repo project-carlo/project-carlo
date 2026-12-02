@@ -1,0 +1,2885 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-the-baptist-holy-angels-newark",
+  "status": "approved",
+  "as_of": "2026-11-15T16:38:20Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:23:10Z",
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:12Z",
+  "summary": "Two churches: St. John the Baptist (weekday 8 AM, Sunday 7:30/10:30, Thursday Nights 6 PM Adoration + 7 PM Mass with dated cancellations, Friday Adoration) and Holy Angels (English and Spanish Masses, a 24-hour Adoration chapel). Two image-only bulletins (Nov 8, Nov 15) agree on the p1 schedule boxes; website has no schedule. Open: Dec 24 Thursday Nights cancellation, Sunday confession during Mass, chapel access, a Saturday 6 PM Mass seen only in intentions, Thursday Holy Angels Adoration, and First Friday Mass/overnight Adoration from an older flyer.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+      "fetched_at": "2026-11-15T16:38:20Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "64f90be56d587ecc930adf02bced93c16e76a1c0b62f093ad22c50866836cb8d",
+      "fetched_at": "2026-11-08T22:01:24Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+      "bulletins": [
+        "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+        "64f90be56d587ecc930adf02bced93c16e76a1c0b62f093ad22c50866836cb8d"
+      ],
+      "cached": false,
+      "cost_usd": 0.0079,
+      "at": "2026-12-02T10:28:45.011661+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in St. John's schedule box on p1 of both bulletins; the Mass intentions list these weekday 8:00 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in St. John's schedule box on p1 of both bulletins; the Mass intentions list these weekday 8:00 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in St. John's schedule box on p1 of both bulletins; the Mass intentions list these weekday 8:00 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in St. John's schedule box on p1 of both bulletins; the Mass intentions list these weekday 8:00 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "St. John Church MASS: Monday, Tuesday, Thursday, Friday, Saturday 8:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in St. John's schedule box on p1 of both bulletins; the Mass intentions list these weekday 8:00 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "St. John Church MASS: Sunday 7:30 & 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "St. John Church MASS: Sunday 7:30 & 10:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday — 7:30 & 10:30 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in St. John's schedule box on p1 of both bulletins and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "St. John Church MASS: Sunday 7:30 & 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "St. John Church MASS: Sunday 7:30 & 10:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday — 7:30 & 10:30 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in St. John's schedule box on p1 of both bulletins and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "St. John Church CONFESSIONS: Saturday 8:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "St. John Church CONFESSIONS: Saturday 8:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday — 8:30 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in St. John's schedule box on p1 of both bulletins; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 3,
+          "said": "Friday/Viernes, November 20 8:45 AM - 10:00 AM Eucharistic Adoration - St. John's Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 3,
+          "said": "Friday/Viernes, November 13 8:45 AM - 10:00 AM Eucharistic Adoration - St. John's Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 6,
+          "said": "Adoration ... Fridays after 8am Mass St. John the Baptist Church, 200 E. Main Street (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “8:45 AM – 10:00 AM Eucharistic Adoration – St. John’s Church”"
+        }
+      ],
+      "rationale": "R35: the same Friday 8:45-10:00 AM Adoration at St. John's is in the calendar of both weeks, and the older issue's Adoration flyer calls it weekly (Fridays after 8am Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 7:00 PM Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 5,
+          "said": "Thursday Nights Adoration 6:00 pm and Mass 7:00 pm St. John the Baptist, 200 E. Main Street ... 2026 SCHEDULE October 1 ... November 19, November 26 - canceled, December 3 - canceled, December 10, December 17, December 24 - regular holiday Masses, December 31"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 6,
+          "said": "Adoration ... Thursdays at 6pm St. John the Baptist Church, 200 E. Main Street (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Thursday Nights\nAdoration 6:00 pm and Mass 7:00 pm”"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 4 and R35: the Thursday Nights schedule (in both issues) dates the same Thursday 6 PM Adoration for many weeks with only some dates canceled, and the older issue's Adoration flyer gives 'Thursdays at 6pm' as weekly. It runs until the 7 PM Mass with no end of its own (POLICY, Times). The listed schedule runs through December 31; update mode will read what follows.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 5,
+          "said": "Thursday Nights Adoration 6:00 pm and Mass 7:00 pm St. John the Baptist ... 2026 SCHEDULE"
+        },
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 2,
+          "said": "St. John's Church Nov. 19 7:00 PM Dec'd Members of Holy Angels Council, Knights of Columbus"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 4 and R35: the Thursday Nights schedule dates the same Thursday 7 PM Mass at St. John's for many weeks, printed in both issues; the newest intentions list the Nov 19 7:00 PM Mass. Not in the p1 schedule box, but the parish's own dated series makes it a regular weekly service through 2026.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 5,
+          "said": "Thursday Nights ... November 26 - canceled"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Adoration 6:00 pm and Mass 7:00 pm\nNovember 26 - canceled”"
+        }
+      ],
+      "rationale": "R1, R16: the Thursday Nights schedule cancels this date, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 5,
+          "said": "Thursday Nights ... November 26 - canceled"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Adoration 6:00 pm and Mass 7:00 pm\nNovember 26 - canceled”"
+        }
+      ],
+      "rationale": "R1, R16: the Thursday Nights schedule cancels this date, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 5,
+          "said": "Thursday Nights ... December 3 - canceled"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Adoration 6:00 pm and Mass 7:00 pm\nDecember 3 - canceled”"
+        }
+      ],
+      "rationale": "R1, R16: the Thursday Nights schedule cancels this date, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 5,
+          "said": "Thursday Nights ... December 3 - canceled"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Adoration 6:00 pm and Mass 7:00 pm\nDecember 3 - canceled”"
+        }
+      ],
+      "rationale": "R1, R16: the Thursday Nights schedule cancels this date, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 5,
+          "said": "Thursday Nights ... December 24 - regular holiday Masses"
+        }
+      ],
+      "rationale": "R17 records a cancellation only when the bulletin says a service is cancelled, moved or replaced; 'regular holiday Masses' reads as the Thursday Nights program being replaced by the Christmas Eve schedule, not yet printed. Leaning to cancel so the weekly Thursday slots don't show on Christmas Eve; update mode will add the holiday Masses from later issues. Risk: a Christmas Eve Mass could happen to be at 7 PM at St. John's.",
+      "question": "Christmas Eve (Thu Dec 24): the Thursday Nights list says 'regular holiday Masses'. Cancel that night's 6 PM Adoration and 7 PM Mass at St. John's?",
+      "options": [
+        {
+          "label": "Cancel on Dec 24",
+          "entry": {
+            "church_slug": "st-john-the-baptist-newark",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Record nothing",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      },
+      "group": "dec24"
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 5,
+          "said": "Thursday Nights ... December 24 - regular holiday Masses"
+        }
+      ],
+      "rationale": "R17 records a cancellation only when the bulletin says a service is cancelled, moved or replaced; 'regular holiday Masses' reads as the Thursday Nights program being replaced by the Christmas Eve schedule, not yet printed. Leaning to cancel so the weekly Thursday slots don't show on Christmas Eve; update mode will add the holiday Masses from later issues. Risk: a Christmas Eve Mass could happen to be at 7 PM at St. John's.",
+      "question": "Christmas Eve (Thu Dec 24): the Thursday Nights list says 'regular holiday Masses'. Cancel that night's 6 PM Adoration and 7 PM Mass at St. John's?",
+      "options": [
+        {
+          "label": "Cancel on Dec 24",
+          "entry": {
+            "church_slug": "st-john-the-baptist-newark",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Record nothing",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      },
+      "group": "dec24"
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church MASS - MISA Martes 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church MASS - MISA Martes 7:00 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Martes — 7:00 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins; intentions list Tuesday 7:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church Wednesday 8:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church Wednesday 8:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday — 8:30 am (English)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins; intentions list Wednesday 8:30 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church Jueves 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church Jueves 7:00 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Jueves — 7:00 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins; intentions and the newest calendar ('Misa de espigas (español) - Holy Angels Church') list Thursday 7:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church Saturday 4:00 pm (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church Saturday 4:00 pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday — 4:00 pm (English)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins and every Saturday in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "last"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Children's Mass, bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church Last Saturday of the month... Children's Mass 6:00 pm (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church Last Saturday of the month... Children's Mass 6:00 pm (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Last Saturday of the month... Children’s Mass — 6:00 pm (Bilingual)”"
+        }
+      ],
+      "rationale": "R1/R12: a named last-Saturday Mass printed in the Holy Angels schedule box of both bulletins; neither issue's week holds a last Saturday, but the newest prints the line on p1.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church Sunday 9:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church Sunday 9:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday — 9:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church Domingo 7:00 & 11:00 am (Español) 1:00 & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church Domingo 7:00 & 11:00 am (Español) 1:00 & 7:00 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Domingo — 7:00 & 11:00 am (Español)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins; the intentions list all four Sunday times both weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church Domingo 7:00 & 11:00 am (Español) 1:00 & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church Domingo 7:00 & 11:00 am (Español) 1:00 & 7:00 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Domingo — 7:00 & 11:00 am (Español)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins; the intentions list all four Sunday times both weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church Domingo 7:00 & 11:00 am (Español) 1:00 & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church Domingo 7:00 & 11:00 am (Español) 1:00 & 7:00 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:00 & 7:00 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins; the intentions list all four Sunday times both weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Church Domingo 7:00 & 11:00 am (Español) 1:00 & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Church Domingo 7:00 & 11:00 am (Español) 1:00 & 7:00 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:00 & 7:00 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins; the intentions list all four Sunday times both weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels CONFESSIONS Saturday-Sábado 2:30-3:30 pm (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels CONFESSIONS Saturday-Sábado 2:30-3:30 pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday-Sábado — 2:30-3:30 pm (English)”"
+        }
+      ],
+      "rationale": "R1: Holy Angels schedule box on p1 of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Mass (Spanish)"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "CONFESSIONS Sunday-Domingo----- durante las misas a 11AM y 1PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "CONFESSIONS Sunday-Domingo----- durante las misas a 11AM y 1PM (Español)"
+        }
+      ],
+      "rationale": "R30: POLICY has no rule for confession heard during a Mass. The clock times are the Masses' start times; there is no end time. Leaning include with a note, since the times are printed and the service is regular (both issues); the alternative is that 'during Mass' gives no definite start.",
+      "question": "Holy Angels Sunday confession is 'durante las misas a 11AM y 1PM' (during the 11 AM and 1 PM Spanish Masses). Record it at those Masses' start times with no end?",
+      "options": [
+        {
+          "label": "At 11:00 AM and 1:00 PM, no end",
+          "entry": {
+            "church_slug": "holy-angels-newark",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Mass (Spanish)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      },
+      "group": "sunconf"
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Mass (Spanish)"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "CONFESSIONS Sunday-Domingo----- durante las misas a 11AM y 1PM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "CONFESSIONS Sunday-Domingo----- durante las misas a 11AM y 1PM (Español)"
+        }
+      ],
+      "rationale": "R30: POLICY has no rule for confession heard during a Mass. The clock times are the Masses' start times; there is no end time. Leaning include with a note, since the times are printed and the service is regular (both issues); the alternative is that 'during Mass' gives no definite start.",
+      "question": "Holy Angels Sunday confession is 'durante las misas a 11AM y 1PM' (during the 11 AM and 1 PM Spanish Masses). Record it at those Masses' start times with no end?",
+      "options": [
+        {
+          "label": "At 11:00 AM and 1:00 PM, no end",
+          "entry": {
+            "church_slug": "holy-angels-newark",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "13:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Mass (Spanish)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      },
+      "group": "sunconf"
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Angels Eucharistic Adoration Chapel, far end of the Parish Center; overnight ring doorbell",
+        "access": "code_after_hours",
+        "open_from": "07:00",
+        "open_until": "21:00"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 1,
+          "said": "Holy Angels Eucharistic Adoration Chapel Chapel now open 24 hours. Chapel located at far end of Parish center Building. Enter by St. Francis statue. Doors unlocked 7 AM-9 PM. Overnight: Please ring doorbell for admittance."
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 1,
+          "said": "Holy Angels Eucharistic Adoration Chapel Chapel now open 24 hours. Chapel located at far end of Parish center Building. Enter by St. Francis statue. Doors unlocked 7 AM-9 PM. Overnight: Please ring doorbell for admittance."
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 6,
+          "said": "Adoration Daily - 24 hours a day Perpetual Adoration Chapel Parish Office Building, 82 Possum Park Road (Silent)"
+        }
+      ],
+      "rationale": "R46: a standing chapel open around the clock, on the Holy Angels grounds (Parish Center, 82 Possum Park Road, the church's address), so it is included either way. Only access is unclear: the overnight restriction is a doorbell, not a code, and none of the four access values fits exactly. Leaning code-after-hours with the unlocked hours, since entry is restricted overnight; the note says how.",
+      "question": "Holy Angels' Adoration chapel is open 24 hours, doors unlocked 7 AM-9 PM, 'Overnight: Please ring doorbell for admittance.' Which access?",
+      "options": [
+        {
+          "label": "Code after hours, unlocked 7 AM-9 PM",
+          "entry": {
+            "church_slug": "holy-angels-newark",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Angels Eucharistic Adoration Chapel, far end of the Parish Center; overnight ring doorbell",
+            "access": "code_after_hours",
+            "open_from": "07:00",
+            "open_until": "21:00"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Not stated",
+          "entry": {
+            "church_slug": "holy-angels-newark",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Angels Eucharistic Adoration Chapel, far end of the Parish Center; overnight ring doorbell",
+            "access": "not_stated",
+            "open_from": null,
+            "open_until": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 2,
+          "said": "Holy Angels Nov. 7 4:00 PM Paul & Tina Reach / 6:00 PM Intenciones Comunitarias"
+        },
+        {
+          "source": "agent",
+          "bulletin": "44453a43",
+          "page": 2,
+          "said": "Holy Angels Nov. 14 4:00 PM ... / 6:00 PM Intenciones Comunitarias; Nov. 21 4:00 PM Richard Stout (no 6:00 PM)"
+        }
+      ],
+      "rationale": "Leaning per C1: a 6 PM Saturday Mass appears only in the intentions for Nov 7 and 14 (not last Saturdays), while both schedule boxes give 6 PM only on the last Saturday and the Nov 21 intentions list no 6 PM. The older issue's own Nov 14 listing also has no 6 PM. Nov 7 and Nov 14 are before as_of.",
+      "question": "Add a weekly Saturday 6:00 PM Mass at Holy Angels (beyond the last-Saturday Children's Mass)?",
+      "options": [
+        {
+          "label": "Every Saturday 6 PM",
+          "entry": {
+            "church_slug": "holy-angels-newark",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual, after the 7:00 PM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 6,
+          "said": "Adoration ... Thursdays at 7pm Holy Angels Church, 82 Possum Park Road (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 3,
+          "said": "Thursday/Jueves, November 12 7:30 PM Bilingual Adoration - Holy Angels Church"
+        }
+      ],
+      "rationale": "R29/R28: printed only in the older issue: its flyer says 'Thursdays at 7pm' (the time of the Thursday Spanish Mass there) and its calendar gives 7:30 PM. The newest calendar for Nov 19 lists the 7 PM Mass and 8:30 PM groups but no Adoration, and the newest has no flyer. Leaning 7:30, the calendar's clock time, which is also POLICY's time after a 7 PM weekday Mass.",
+      "question": "Add Thursday Spanish/bilingual Adoration at Holy Angels after the 7 PM Mass?",
+      "options": [
+        {
+          "label": "Thursdays 7:30 PM",
+          "entry": {
+            "church_slug": "holy-angels-newark",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Bilingual, after the 7:00 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Thursdays 7:00 PM",
+          "entry": {
+            "church_slug": "holy-angels-newark",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "21:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 6,
+          "said": "First Friday of Month After the 9 pm Spanish Mass until 6 am Spanish Mass Holy Angels Church and then St. Michael Chapel 82 Possum Park Road (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "64f90be56d587ecc930adf02bced93c16e76a1c0b62f093ad22c50866836cb8d",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p6 “First Friday of Month\nAfter the 9 pm Spanish Mass until 6 am Spanish Mass\nHoly Angels Church\nSt. Michael Chapel”"
+        }
+      ],
+      "rationale": "R12 would settle a named monthly service from an older issue (neither read week holds a first Friday), but this Mass is named only in passing in the older issue's Adoration flyer, not in either schedule box. Leaning include per R12; asking because the schedule boxes are silent.",
+      "question": "Add the First Friday 9:00 PM Spanish Mass at Holy Angels?",
+      "options": [
+        {
+          "label": "First Fridays 9 PM",
+          "entry": {
+            "church_slug": "holy-angels-newark",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "21:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "21:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Overnight after the 9:00 PM Spanish Mass, until the 6:00 AM Mass; church then St. Michael Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 6,
+          "said": "First Friday of Month After the 9 pm Spanish Mass until 6 am Spanish Mass Holy Angels Church and then St. Michael Chapel 82 Possum Park Road (Spanish)"
+        }
+      ],
+      "rationale": "R12, R10: a named monthly Adoration from the older issue's flyer; the start is POLICY's 30 minutes after a weekday Mass. It ends at 6 AM the next day, which the file can't express as an end time (R33), so no end. Asking because it rests on the same passing mention as the 9 PM Mass.",
+      "question": "Add First Friday overnight Adoration at Holy Angels, from after the 9 PM Spanish Mass until the 6 AM Mass?",
+      "options": [
+        {
+          "label": "First Fridays from 9:30 PM, no end",
+          "entry": {
+            "church_slug": "holy-angels-newark",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "21:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Overnight after the 9:00 PM Spanish Mass, until the 6:00 AM Mass; church then St. Michael Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
+    },
+    {
+      "id": "s36",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, after First Friday overnight Adoration"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "64f90be5",
+          "page": 6,
+          "said": "First Friday of Month After the 9 pm Spanish Mass until 6 am Spanish Mass"
+        }
+      ],
+      "rationale": "R33: the 6 AM Mass follows a first Friday, so it falls on the Saturday after first Friday, which is not always the first Saturday; the format can't express it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0b64848866e090245cc1ac759f8f4cad",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T10:28:45.011661+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "44453a4372c346655678177290fd2e5f9175bd46e649fe8a3a4fe4007da308c5",
+        "fetched_at": "2026-11-15T16:38:20Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "64f90be56d587ecc930adf02bced93c16e76a1c0b62f093ad22c50866836cb8d",
+        "fetched_at": "2026-11-08T22:01:24Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.0079,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday --------------- 8:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday --------------- 8:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday --------------- 8:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday --------------- 8:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday — 8:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday, Saturday --------------- 8:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday — 7:30 & 10:30 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday ------------------------------------------------------- 7:30 & 10:30 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday — 7:30 & 10:30 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday ------------------------------------------------------- 7:30 & 10:30 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Martes — 7:00 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Martes----------------------------------- 7:00 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday — 8:30 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday----------------------------- 8:30 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Jueves — 7:00 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Jueves ----------------------------------- 7:00 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday — 4:00 pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday --------------------------------- 4:00 pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "last"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Last Saturday of the month... Children’s Mass — 6:00 pm (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Last Saturday of the month... Children’s Mass — 6:00 pm (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday — 9:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday ----------------------------------- 9:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Domingo — 7:00 & 11:00 am (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Domingo --------------------- 7:00 & 11:00 am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Domingo — 7:00 & 11:00 am (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Domingo --------------------- 7:00 & 11:00 am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00 & 7:00 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00 & 7:00 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00 & 7:00 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00 & 7:00 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "21:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; St. Michael Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "First Friday of Month\nAfter the 9 pm Spanish Mass until 6 am Spanish Mass\nHoly Angels Church\nSt. Michael Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday — 8:30 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday ----------------------------------------------------------------- 8:30 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday-Sábado — 2:30-3:30 pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday-Sábado ---------------- 2:30-3:30 pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Thursday Nights\nAdoration 6:00 pm and Mass 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Thursdays at 6pm\nSt. John the Baptist Church, 200 E. Main Street (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "holy-angels-newark",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Thursdays at 7pm\nHoly Angels Church (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "8:45 AM – 10:00 AM Eucharistic Adoration – St. John’s Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "8:45 AM – 10:00 AM Eucharistic Adoration – St. John’s Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Fridays after 8am Mass\nSt. John the Baptist Church, 200 E. Main Street (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-19",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Adoration 6:00 pm and Mass 7:00 pm\nSt. John the Baptist, 200 E. Main Street, Newark, DE 19711\nNovember 19"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Adoration 6:00 pm and Mass 7:00 pm\nSt. John the Baptist, 200 E. Main Street, Newark, DE 19711\nDecember 10"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Adoration 6:00 pm and Mass 7:00 pm\nSt. John the Baptist, 200 E. Main Street, Newark, DE 19711\nDecember 17"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Adoration 6:00 pm and Mass 7:00 pm\nSt. John the Baptist, 200 E. Main Street, Newark, DE 19711\nDecember 31"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Adoration 6:00 pm and Mass 7:00 pm\nNovember 26 - canceled"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Adoration 6:00 pm and Mass 7:00 pm\nDecember 3 - canceled"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Adoration 6:00 pm and Mass 7:00 pm\nNovember 26 - canceled"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-john-the-baptist-newark",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Adoration 6:00 pm and Mass 7:00 pm\nDecember 3 - canceled"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0225add913a14b452e3e1141f4fa012dad5ad6971437304235c93abdf09c9433",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [
+          "s33"
+        ],
+        "opinion_said": "adoration Thu 19:00 @holy-angels-newark",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s11"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Thu 19:00 @st-john-the-baptist-newark",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "44453a43",
+              "page": 5,
+              "said": "Thursday Nights Adoration 6:00 pm and Mass 7:00 pm St. John the Baptist, 200 E. Main Street 2026 SCHEDULE October 1, October 8, October 15, October 22, October 29 - canceled, November 5, November 12 - canceled, November 19, November 26 - canceled, December 3 - canceled, December 10, December 17, December 24 - regular holiday Masses, December 31"
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 4: one bulletin dates the same Thursday 7 PM Mass at St. John's for many weeks, not marked one-off, so it is weekly with the canceled dates recorded as cancellations (s12-s15); the same flyer's 6 PM Adoration, which the second reader itself recorded as weekly, is the same series. The Nov 19 7:00 PM intention at St. John's (44453a4372c3 p2) confirms it.",
+          "at": "2026-12-02T10:29:04Z"
+        }
+      }
+    ]
+  }
+}

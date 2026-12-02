@@ -1,0 +1,1370 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-magdalen-wilmington",
+  "status": "approved",
+  "as_of": "2026-11-29T17:46:07Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T09:48:01Z",
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:23:57Z",
+  "summary": "One church. The schedule box on p1 is the same in all four issues read (Nov 8 to Nov 29, 2026), and the website matches it: Sat 4:30 PM vigil, Sun 8:30 and 10:30 AM, Tue/Wed/Thu/Sat 8:30 AM, first Friday 8:30 AM, Saturday confession at 9:00 AM. Christmas Eve and Christmas Day Masses come from the newest issue. No source gives Immaculate Conception (Dec 8) Mass times, so none were added. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+      "fetched_at": "2026-11-29T17:46:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "40ac16486582cbd67ff9c2458f23f2bdc9d45d206747ee0e68b12c78f9cd916d",
+      "fetched_at": "2026-11-24T00:03:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c9fcb18a6ddef24809d638d67115d3fd9f13a09499a4173753f525ae7c7e7069",
+      "fetched_at": "2026-11-15T16:38:25Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ae0d42c9fd9dbac855696ad13e338d7af2eaa5b4bc2a505311f1bb134149624f",
+      "fetched_at": "2026-11-08T15:52:23Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+      "bulletins": [
+        "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+        "40ac16486582cbd67ff9c2458f23f2bdc9d45d206747ee0e68b12c78f9cd916d",
+        "c9fcb18a6ddef24809d638d67115d3fd9f13a09499a4173753f525ae7c7e7069",
+        "ae0d42c9fd9dbac855696ad13e338d7af2eaa5b4bc2a505311f1bb134149624f"
+      ],
+      "cached": false,
+      "cost_usd": 0.002718,
+      "at": "2026-12-02T09:52:13.355088+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "Sunday Mass Saturday - 4:30pm Vigil Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ac1648",
+          "page": 1,
+          "said": "Sunday Mass Saturday - 4:30pm Vigil Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9fcb18a",
+          "page": 1,
+          "said": "Sunday Mass Saturday - 4:30pm Vigil Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ae0d42c9",
+          "page": 1,
+          "said": "Sunday Mass Saturday - 4:30pm Vigil Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 2,
+          "said": "Saturday, December 5 4:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 4:30pm (Vigil Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "Sunday - 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ac1648",
+          "page": 1,
+          "said": "Sunday - 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9fcb18a",
+          "page": 1,
+          "said": "Sunday - 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ae0d42c9",
+          "page": 1,
+          "said": "Sunday - 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 2,
+          "said": "Sunday, December 6 8:30 AM ... 10:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:30am & 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "Sunday - 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ac1648",
+          "page": 1,
+          "said": "Sunday - 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9fcb18a",
+          "page": 1,
+          "said": "Sunday - 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ae0d42c9",
+          "page": 1,
+          "said": "Sunday - 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 2,
+          "said": "Sunday, December 6 8:30 AM ... 10:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:30am & 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ac1648",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9fcb18a",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ae0d42c9",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 2,
+          "said": "Tuesday, December 1 8:30 AM; Wednesday, December 2 8:30 AM; Thursday, December 3 8:30 AM; Saturday, December 5 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Thursday, Saturday - 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; every week's intentions list these 8:30 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ac1648",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9fcb18a",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ae0d42c9",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 2,
+          "said": "Tuesday, December 1 8:30 AM; Wednesday, December 2 8:30 AM; Thursday, December 3 8:30 AM; Saturday, December 5 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Thursday, Saturday - 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; every week's intentions list these 8:30 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ac1648",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9fcb18a",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ae0d42c9",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 2,
+          "said": "Tuesday, December 1 8:30 AM; Wednesday, December 2 8:30 AM; Thursday, December 3 8:30 AM; Saturday, December 5 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Thursday, Saturday - 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; every week's intentions list these 8:30 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ac1648",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9fcb18a",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ae0d42c9",
+          "page": 1,
+          "said": "Weekday Mass Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 2,
+          "said": "Tuesday, December 1 8:30 AM; Wednesday, December 2 8:30 AM; Thursday, December 3 8:30 AM; Saturday, December 5 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Thursday, Saturday - 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; every week's intentions list these 8:30 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "First Friday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ac1648",
+          "page": 1,
+          "said": "First Friday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9fcb18a",
+          "page": 1,
+          "said": "First Friday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ae0d42c9",
+          "page": 1,
+          "said": "First Friday - 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 2,
+          "said": "Friday, December 4 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday - 8:30am”"
+        }
+      ],
+      "rationale": "R1, POLICY weekly rule 2: the schedule box names First Friday; the newest week holds the first Friday (Dec 4), listed in its intentions. The older intentions list no Friday Mass on other Fridays (Nov 13, 20, 27).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "CONFESSIONS Saturdays - 9:00am or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ac1648",
+          "page": 1,
+          "said": "CONFESSIONS Saturdays - 9:00am or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9fcb18a",
+          "page": 1,
+          "said": "CONFESSIONS Saturdays - 9:00am or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ae0d42c9",
+          "page": 1,
+          "said": "CONFESSIONS Saturdays - 9:00am or by appointment."
+        },
+        {
+          "source": "website",
+          "url": "https://www.smmchurch.org/reconciliation",
+          "said": "Confessions are held on Saturday mornings at 9:00am, following daily Mass or by appointment if requested."
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays – 9:00am\nor by appointment.”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock start with no end, so end_time is null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 5,
+          "said": "Christmas Mass Schedule Christmas Eve Thursday, Dec. 24 4PM - 7PM - 10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Eve\nThursday, Dec. 24\n4PM - 7PM - 10PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses in the newest issue, after as_of. Not in the older issues, which predate the announcement; nothing contradicts them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 5,
+          "said": "Christmas Mass Schedule Christmas Eve Thursday, Dec. 24 4PM - 7PM - 10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Eve\nThursday, Dec. 24\n4PM - 7PM - 10PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses in the newest issue, after as_of. Not in the older issues, which predate the announcement; nothing contradicts them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 5,
+          "said": "Christmas Mass Schedule Christmas Eve Thursday, Dec. 24 4PM - 7PM - 10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Eve\nThursday, Dec. 24\n4PM - 7PM - 10PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses in the newest issue, after as_of. Not in the older issues, which predate the announcement; nothing contradicts them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 5,
+          "said": "Christmas Day Friday, Dec. 25 10:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Day\nFriday, Dec. 25 10:30AM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass in the newest issue, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 1,
+          "said": "Saturdays - 9:00am or by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "492107cd",
+          "page": 4,
+          "said": "Candlelight Vespers Service ... Thursday, December 17 ... Evening Prayer"
+        }
+      ],
+      "rationale": "R24: Vespers (Evening Prayer, Dec 17 7:00 PM) is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e859da17a65868664ae9433870241fca",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T09:52:13.355088+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "492107cd12eab457320f163e0da870587410695e352d604481c9ae6c59f2f2e3",
+        "fetched_at": "2026-11-29T17:46:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "40ac16486582cbd67ff9c2458f23f2bdc9d45d206747ee0e68b12c78f9cd916d",
+        "fetched_at": "2026-11-24T00:03:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "c9fcb18a6ddef24809d638d67115d3fd9f13a09499a4173753f525ae7c7e7069",
+        "fetched_at": "2026-11-15T16:38:25Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "ae0d42c9fd9dbac855696ad13e338d7af2eaa5b4bc2a505311f1bb134149624f",
+        "fetched_at": "2026-11-08T15:52:23Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002718,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 4:30pm (Vigil Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 4:30pm (Vigil Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - 4:30pm (Vigil Mass)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday - 4:30pm (Vigil Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday - 8:30am & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday - 8:30am & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Thursday, Saturday - 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday - 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday - 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday - 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "First Friday - 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays – 9:00am\nor by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays – 9:00am\nor by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays – 9:00am\nor by appointment."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturdays – 9:00am\nor by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve\nThursday, Dec. 24\n4PM - 7PM - 10PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve\nThursday, Dec. 24\n4PM - 7PM - 10PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve\nThursday, Dec. 24\n4PM - 7PM - 10PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-magdalen-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Day\nFriday, Dec. 25 10:30AM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ce9d1203a42496029a0b5c36f666950a74b3e7b8e67a377ba34baaa5a6ae755a",
+    "differences": []
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-refuge-of-sinners-cambridge",
+  "status": "approved",
+  "as_of": "2026-11-29T17:08:57Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:27:29Z",
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:26Z",
+  "summary": "Two churches. Refuge of Sinners (Cambridge): Sun 9 AM English and 6 PM Spanish Mass, Thu 8:30 AM chapel Mass, Sun 8:15-8:45 confession, identical in all four Nov 2026 issues and the website; first-Saturday Adoration 8-10 AM from the website, confirmed by the bulletin's Dec 5 notice; Dec 11 10 PM Guadalupe Mass. Open: when Star of the Sea's summer-only Sunday 9 AM Mass season ends (bulletin: Labor Day; website: last Sunday of September).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a849f7aa8a8c354035d4dc46fe10d47a0fbfc98f754ef74e191e3c67433d1dc8",
+      "fetched_at": "2026-11-29T17:08:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "bd0208e546b47a0b5549f13416933abdfd4577795d0b1e025e179abe5e991bf1",
+      "fetched_at": "2026-11-24T00:08:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cb87eca2694575a8d4c76c62cba5cccd9120b809e71c19bb5653ba11e144952a",
+      "fetched_at": "2026-11-15T16:15:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cf2a2ce4768e7de9895be180d29d1d98dd3c6b84a987c00c4ffbcc74bf4b562b",
+      "fetched_at": "2026-11-08T15:40:56Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a849f7aa8a8c354035d4dc46fe10d47a0fbfc98f754ef74e191e3c67433d1dc8",
+      "bulletins": [
+        "a849f7aa8a8c354035d4dc46fe10d47a0fbfc98f754ef74e191e3c67433d1dc8",
+        "bd0208e546b47a0b5549f13416933abdfd4577795d0b1e025e179abe5e991bf1",
+        "cb87eca2694575a8d4c76c62cba5cccd9120b809e71c19bb5653ba11e144952a",
+        "cf2a2ce4768e7de9895be180d29d1d98dd3c6b84a987c00c4ffbcc74bf4b562b"
+      ],
+      "cached": false,
+      "cost_usd": 0.005007,
+      "at": "2026-12-02T14:31:08.394043+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-refuge-of-sinners-cambridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 1,
+          "said": "MASSES Sunday: 9:00am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bd0208e5",
+          "page": 1,
+          "said": "MASSES Sunday: 9:00am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb87eca2",
+          "page": 1,
+          "said": "MASSES Sunday: 9:00am – English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf2a2ce4",
+          "page": 1,
+          "said": "MASSES Sunday: 9:00am – English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a849f7aa8a8c354035d4dc46fe10d47a0fbfc98f754ef74e191e3c67433d1dc8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00am – English”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 Masses box of all four issues read; the website's Mass Schedule page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-refuge-of-sinners-cambridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 1,
+          "said": "Domingo: 6:00pm – Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bd0208e5",
+          "page": 1,
+          "said": "Domingo: 6:00pm – Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb87eca2",
+          "page": 1,
+          "said": "Domingo: 6:00pm – Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf2a2ce4",
+          "page": 1,
+          "said": "Domingo: 6:00pm – Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a849f7aa8a8c354035d4dc46fe10d47a0fbfc98f754ef74e191e3c67433d1dc8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Domingo: 6:00pm – Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 Masses box of all four issues read; the website agrees (Sunday 6:00pm Spanish Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-refuge-of-sinners-cambridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the chapel on the side of the church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 1,
+          "said": "Thursday: 8:30am - English (in the Chapel on the side of Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bd0208e5",
+          "page": 1,
+          "said": "Thursday: 8:30am - English (in the Chapel on the side of Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb87eca2",
+          "page": 1,
+          "said": "Thursday: 8:30am - English (in the Chapel on the side of Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf2a2ce4",
+          "page": 1,
+          "said": "Thursday: 8:30am - English (in the Chapel on the side of Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb87eca2",
+          "page": 2,
+          "said": "11/19, 11/12 Morning Mass at 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf2a2ce4",
+          "page": 2,
+          "said": "11/19, 11/12 Morning Mass at 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a849f7aa8a8c354035d4dc46fe10d47a0fbfc98f754ef74e191e3c67433d1dc8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday: 8:30am - English (in the Chapel on the side of Church)”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 Masses box of all four issues; the Nov 8 and Nov 15 calendars list Thursday Morning Mass at 8:30am. The chapel is at the church (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-refuge-of-sinners-cambridge",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 1,
+          "said": "RECONCILATION Sunday: 8:15 – 8:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bd0208e5",
+          "page": 1,
+          "said": "RECONCILATION Sunday: 8:15 – 8:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb87eca2",
+          "page": 1,
+          "said": "RECONCILATION Sunday: 8:15 – 8:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf2a2ce4",
+          "page": 1,
+          "said": "RECONCILATION Sunday: 8:15 – 8:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a849f7aa8a8c354035d4dc46fe10d47a0fbfc98f754ef74e191e3c67433d1dc8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:15 – 8:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 box of all four issues under the Refuge of Sinners heading; the website's Sacraments page agrees ('8:15 - 8:45 Sunday mornings before Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-refuge-of-sinners-cambridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 2,
+          "said": "Update to The Feast Day of Our Lady of Guadalupe that will be held at St. Marys over December 11th and 12th ... Friday, December 11: 9:00pm Holy Rosary; 10:00pm Holy Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a849f7aa8a8c354035d4dc46fe10d47a0fbfc98f754ef74e191e3c67433d1dc8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday, December 11: 9:00pm Holy Rosary; 10:00pm Holy Mass; 11:00pm Virgin’s Coronation; 11:30pm Mananitas”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass at St. Mary's after as_of; 'St. Marys' is Refuge of Sinners, the parish's Cambridge church where the procession goes 'from Church to Hall'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-refuge-of-sinners-cambridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd0208e5",
+          "page": 2,
+          "said": "The Feast Day of Our Lady of Guadalupe will be held at St. Marys on December 12th beginning at 4:00pm. There will be a Mass first followed by a Procession"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 2,
+          "said": "Saturday, December 12: ... 4:00pm Procession with Virgin's image from Church to Hall; 4:30pm Religious and Cultural Feast"
+        }
+      ],
+      "rationale": "R40: the newest issue's 'Update' moves the feast Mass to Friday Dec 11 at 10:00pm and gives Dec 12 at 4:00pm as the procession, with no Mass; the Nov 22 issue's Dec 12 4 PM Mass is superseded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 2,
+          "said": "Saturday, December 12th at 5:00pm – the 50th Anniversary of Fr. Lonek's Ordination to the Priesthood! Mass at Our Lady of Good Counsel will begin at 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bd0208e5",
+          "page": 2,
+          "said": "Saturday, December 12th at 5:00pm – the 50th Anniversary of Fr. Lonek's Ordination to the Priesthood! Mass at Our Lady of Good Counsel will begin at 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb87eca2",
+          "page": 2,
+          "said": "Saturday, December 12th at 5:00pm – the 50th Anniversary of Fr. Lonek's Ordination to the Priesthood! Mass at Our Lady of Good Counsel will begin at 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf2a2ce4",
+          "page": 2,
+          "said": "Saturday, December 12th at 5:00pm – the 50th Anniversary of Fr. Lonek's Ordination to the Priesthood! Mass at Our Lady of Good Counsel will begin at 5:00pm"
+        }
+      ],
+      "rationale": "R22: the anniversary Mass is at Our Lady of Good Counsel, another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 2,
+          "said": "Rosary in Church 7:15pm; Rosary in Parish Hall 9:00am; 12/11 9:00pm Holy Rosary"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-refuge-of-sinners-cambridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stmarycambridgemd.org/mass-schedule",
+          "said": "Eucharistic Adoration First Saturday of each month: 8:00 AM - 10:00am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T14:30:20Z",
+            "current_because": "Checked 2026-12-02: the page gives the current 2026 Mass times, which match all four Nov 2026 bulletins (Sun 9 English, Sun 6 PM Spanish, Thu 8:30, Sun 8:15-8:45 confession); footer (c) 2026.",
+            "bulletin": "a849f7aa",
+            "fits_because": "The newest bulletin (a849f7aa p2) announces 'Eucharistic Adoration will be held Saturday, December 5th from 8:00am – 10:00am', and Dec 5 is the first Saturday of December, so the bulletin prints this month's occurrence of the website's monthly slot."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 2,
+          "said": "Eucharistic Adoration will be held Saturday, December 5th from 8:00am – 10:00am. All are welcome."
+        }
+      ],
+      "rationale": "R6, R12: the website's Mass Schedule page gives first-Saturday Adoration 8-10 AM and the newest bulletin prints exactly that on Sat Dec 5, a first Saturday (so no separate dated slot, POLICY Weekly or dated rule 6). No other read issue's week holds a first Saturday (the Nov 1 issue is not stored). Church: Refuge of Sinners, the parish's only church in use outside summer (Star of the Sea has only a summer Sunday Mass); the page lists it after 'Weekday @ Refuge of Sinners'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-church-creek",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 5,
+          "start_day": 24,
+          "end_month": 9,
+          "end_day": 30
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a849f7aa",
+          "page": 1,
+          "said": "St. Mary Star of the Sea ... Mass: Sundays @ 9:00am Memorial Day Weekend though Labor Day Weekend"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bd0208e5",
+          "page": 1,
+          "said": "St. Mary Star of the Sea ... Mass: Sundays @ 9:00am Memorial Day Weekend though Labor Day Weekend"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cb87eca2",
+          "page": 1,
+          "said": "St. Mary Star of the Sea ... Mass: Sundays @ 9:00am Memorial Day Weekend though Labor Day Weekend"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf2a2ce4",
+          "page": 1,
+          "said": "St. Mary Star of the Sea ... Mass: Sundays @ 9:00am Memorial Day Weekend though Labor Day Weekend"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmarycambridgemd.org/mass-schedule",
+          "said": "Star of the Sea: Sundays 9:00am (From Memorial Day to the last Sunday in September.)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmarycambridgemd.org/",
+          "said": "Star of the Sea - Golden Hill, MD Sunday: 9:00 AM (Memorial Day weekend through September 27, 2026.)"
+        }
+      ],
+      "rationale": "R28/C8: all four bulletins end the summer Mass at Labor Day weekend; both website pages end it at the last Sunday in September (homepage: Sept 27, 2026). Both seasons are exact as dates: the first Sunday on or after 5/24 is always Memorial Day weekend's Sunday, the last Sunday on or before 9/6 is always Labor Day weekend's, and 9/30 bounds the last Sunday of September. Leaning to the bulletin as printed weekly in every issue (as precedents st-matthew-corpus-christi s17 and downtown-catholic s23 leaned bulletin over website), though the homepage's 2026 date suggests the 2026 season ran to Sept 27. The 'SOS' lines in the Nov/Dec intentions and lay-minister lists are blank template rows (R39), not winter Masses.",
+      "question": "Star of the Sea summer Sunday 9 AM Mass: season ends Labor Day weekend (bulletin) or the last Sunday in September (website)?",
+      "options": [
+        {
+          "label": "Memorial Day wknd - Labor Day wknd (5/24-9/6)",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-church-creek",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 5,
+              "start_day": 24,
+              "end_month": 9,
+              "end_day": 6
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Memorial Day wknd - last Sunday of Sept (5/24-9/30)",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-church-creek",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 5,
+              "start_day": 24,
+              "end_month": 9,
+              "end_day": 30
+            },
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:26Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "5bd862df90e5e31261914181227a5da0",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T14:31:08.394043+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a849f7aa8a8c354035d4dc46fe10d47a0fbfc98f754ef74e191e3c67433d1dc8",
+        "fetched_at": "2026-11-29T17:08:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "bd0208e546b47a0b5549f13416933abdfd4577795d0b1e025e179abe5e991bf1",
+        "fetched_at": "2026-11-24T00:08:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "cb87eca2694575a8d4c76c62cba5cccd9120b809e71c19bb5653ba11e144952a",
+        "fetched_at": "2026-11-15T16:15:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "cf2a2ce4768e7de9895be180d29d1d98dd3c6b84a987c00c4ffbcc74bf4b562b",
+        "fetched_at": "2026-11-08T15:40:56Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005007,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-refuge-of-sinners-cambridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00am – English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00am – English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00am – English"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 9:00am – English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-refuge-of-sinners-cambridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Domingo: 6:00pm – Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Domingo: 6:00pm – Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Domingo: 6:00pm – Spanish"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Domingo: 6:00pm – Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-refuge-of-sinners-cambridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; side chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday: 8:30am - English (in the Chapel on the side of Church)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday: 8:30am - English (in the Chapel on the side of Church)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday: 8:30am - English (in the Chapel on the side of Church)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Thursday: 8:30am - English (in the Chapel on the side of Church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-refuge-of-sinners-cambridge",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:15 – 8:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:15 – 8:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:15 – 8:45am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 8:15 – 8:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-refuge-of-sinners-cambridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, December 11: 9:00pm Holy Rosary; 10:00pm Holy Mass; 11:00pm Virgin’s Coronation; 11:30pm Mananitas"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-refuge-of-sinners-cambridge",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "08:00",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration will be held Saturday, December 5th from 8:00am – 10:00am."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "55d1c6f4507593b1734f9e9b3a987deb3bfd4c71a0eb8d93988107e7ee48b8df",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s9"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Sat 08:00-10:00 @st-mary-refuge-of-sinners-cambridge first",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

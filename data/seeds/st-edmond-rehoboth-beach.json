@@ -1,0 +1,1750 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-edmond-rehoboth-beach",
+  "status": "approved",
+  "as_of": "2026-11-29T17:08:36Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:34:38Z",
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:29Z",
+  "summary": "One church (the parish hall and Rehoboth Elementary School are listed but no bulletin or website page gives them times). All four image-only issues and the website agree: Sat 4 PM, Sun 7:30/9/10:30/4:30, daily Mass Mon-Sat 8:30, confession Sat 9:15-10. Adds first-Friday Adoration with Benediction, Dec 8 holy-day Masses and the Dec 14 Advent Penance Service. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+      "fetched_at": "2026-11-29T17:08:36Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c178f5e0146d8ac183aaeeffa7d03cad0b0c20ce5da87518cb8e53d12bf2313b",
+      "fetched_at": "2026-11-24T00:07:55Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5432e4f0c079fbe2b1d05af7000eca1a58bfaca751e5e42f0c8faaab3de963c3",
+      "fetched_at": "2026-11-15T16:14:46Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "824a2adda0522b75f9b5ea5faef129b5c8e58837356643f29e8df262c6b4f0c3",
+      "fetched_at": "2026-11-08T15:40:05Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+      "bulletins": [
+        "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+        "c178f5e0146d8ac183aaeeffa7d03cad0b0c20ce5da87518cb8e53d12bf2313b",
+        "5432e4f0c079fbe2b1d05af7000eca1a58bfaca751e5e42f0c8faaab3de963c3",
+        "824a2adda0522b75f9b5ea5faef129b5c8e58837356643f29e8df262c6b4f0c3"
+      ],
+      "cached": false,
+      "cost_usd": 0.003786,
+      "at": "2026-12-02T14:43:12.231623+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Saturday Vigil (Church): 4:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Saturday Vigil (Church): 4:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Saturday Vigil (Church): 4:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Saturday Vigil (Church): 4:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "Saturday - 12/06 04:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil (Church): 4:00”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four issues and in the newest intentions; the website's Mass Times page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "Sunday - 12/07 07:30am / 09:00am / 10:30am / 04:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four issues and in each issue's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "Sunday - 12/07 07:30am / 09:00am / 10:30am / 04:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four issues and in each issue's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "Sunday - 12/07 07:30am / 09:00am / 10:30am / 04:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four issues and in each issue's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "Sunday - 12/07 07:30am / 09:00am / 10:30am / 04:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all four issues and in each issue's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "This Week's Daily Mass Schedule Monday - 11/30 08:30am ... Saturday - 12/05 08:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stedmond.org/mass-times-popup",
+          "said": "Daily Mass: Monday - Saturday | 8:30 a.m. (year-round)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass (Church): 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the p1 box gives Daily Mass 8:30 a.m. and the intentions of all four issues list 8:30am Monday through Saturday each week; the website says Monday - Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "This Week's Daily Mass Schedule Monday - 11/30 08:30am ... Saturday - 12/05 08:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stedmond.org/mass-times-popup",
+          "said": "Daily Mass: Monday - Saturday | 8:30 a.m. (year-round)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass (Church): 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the p1 box gives Daily Mass 8:30 a.m. and the intentions of all four issues list 8:30am Monday through Saturday each week; the website says Monday - Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "This Week's Daily Mass Schedule Monday - 11/30 08:30am ... Saturday - 12/05 08:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stedmond.org/mass-times-popup",
+          "said": "Daily Mass: Monday - Saturday | 8:30 a.m. (year-round)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass (Church): 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the p1 box gives Daily Mass 8:30 a.m. and the intentions of all four issues list 8:30am Monday through Saturday each week; the website says Monday - Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "This Week's Daily Mass Schedule Monday - 11/30 08:30am ... Saturday - 12/05 08:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stedmond.org/mass-times-popup",
+          "said": "Daily Mass: Monday - Saturday | 8:30 a.m. (year-round)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass (Church): 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the p1 box gives Daily Mass 8:30 a.m. and the intentions of all four issues list 8:30am Monday through Saturday each week; the website says Monday - Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "This Week's Daily Mass Schedule Monday - 11/30 08:30am ... Saturday - 12/05 08:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stedmond.org/mass-times-popup",
+          "said": "Daily Mass: Monday - Saturday | 8:30 a.m. (year-round)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass (Church): 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the p1 box gives Daily Mass 8:30 a.m. and the intentions of all four issues list 8:30am Monday through Saturday each week; the website says Monday - Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Daily Mass (Church): 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 2,
+          "said": "This Week's Daily Mass Schedule Monday - 11/30 08:30am ... Saturday - 12/05 08:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stedmond.org/mass-times-popup",
+          "said": "Daily Mass: Monday - Saturday | 8:30 a.m. (year-round)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday - 12/05\n08:30am † Bruce Buckley”"
+        }
+      ],
+      "rationale": "R1: the p1 box gives Daily Mass 8:30 a.m. and the intentions of all four issues list 8:30am Monday through Saturday each week; the website says Monday - Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "Confessions: Every Saturday at 9:15-10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 1,
+          "said": "Confessions: Every Saturday at 9:15-10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5432e4f0",
+          "page": 1,
+          "said": "Confessions: Every Saturday at 9:15-10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "824a2add",
+          "page": 1,
+          "said": "Confessions: Every Saturday at 9:15-10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 3,
+          "said": "Saturday, December 05 ... Confession, Church, 9:15-10:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: Every Saturday at 9:15-10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all four issues and in the newest calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 1,
+          "said": "You may also call the Parish Office to arrange a time."
+        }
+      ],
+      "rationale": "R26: confession by arrangement has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "08:15",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 3,
+          "said": "Friday, December 04 - First Friday Adoration and Benediction, Church, 7:30-8:15 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “First Friday Adoration and Benediction, Church, 7:30-8:15 a.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: named First Friday in the newest calendar (Dec 4 is the first Friday), so weekly on first Fridays; the older issues' weeks hold no first Friday (R11).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 3,
+          "said": "Upcoming Holy Day Mass Schedule The Feast of the Immaculate Conception Tuesday, December 8 8:30 a.m. 12:00 p.m. 6:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “The Feast of the Immaculate Conception\nTuesday, December 8\n8:30 a.m.\n12:00 p.m.\n6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: holy-day Masses outside the weekly schedule are dated; the 8:30 a.m. is the weekly Tuesday Mass and is not duplicated (rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 3,
+          "said": "Upcoming Holy Day Mass Schedule The Feast of the Immaculate Conception Tuesday, December 8 8:30 a.m. 12:00 p.m. 6:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “The Feast of the Immaculate Conception\nTuesday, December 8\n8:30 a.m.\n12:00 p.m.\n6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: holy-day Masses outside the weekly schedule are dated; the 8:30 a.m. is the weekly Tuesday Mass and is not duplicated (rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Penance Service"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c178f5e0",
+          "page": 5,
+          "said": "Advent Penance Service Monday, December 14 from 6:00-8:00 p.m. - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c178f5e0146d8ac183aaeeffa7d03cad0b0c20ce5da87518cb8e53d12bf2313b",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B2 p5 “Advent Penance Service\nMonday, December 14 from 6:00-8:00 p.m. - Church”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue announces it; the newest issue does not repeat or contradict it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-rehoboth-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Saturday Reparation"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 3,
+          "said": "First Saturday Reparation to Our Lady of Fatima, Church, 9:00-10:00 a.m."
+        }
+      ],
+      "rationale": "R24: a Marian devotion the bulletin does not call Adoration or Mass; also overlaps the 8:30 Mass. Chaplet of Divine Mercy and Rosary for World Peace (p3) are devotions left out for the same reason.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b64d940f",
+          "page": 5,
+          "said": "Diocese of Wilmington's priestly discernment meetings ... Eucharistic Adoration ... The Newman Center 45 Lovett Ave. Newark, DE"
+        }
+      ],
+      "rationale": "R22: a diocesan program for young men at the Newman Center in Newark, not at a parish church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "8229270e656376932b22a1ade2387650",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T14:43:12.231623+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "b64d940fd5af5fc75740eb9326f1b4084dca033e6c5450cd08ba90b894d54b56",
+        "fetched_at": "2026-11-29T17:08:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c178f5e0146d8ac183aaeeffa7d03cad0b0c20ce5da87518cb8e53d12bf2313b",
+        "fetched_at": "2026-11-24T00:07:55Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "5432e4f0c079fbe2b1d05af7000eca1a58bfaca751e5e42f0c8faaab3de963c3",
+        "fetched_at": "2026-11-15T16:14:46Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "824a2adda0522b75f9b5ea5faef129b5c8e58837356643f29e8df262c6b4f0c3",
+        "fetched_at": "2026-11-08T15:40:05Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003786,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass (Church): 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday - 12/05\n08:30am † Bruce Buckley"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday - 11/28\n08:30am † Ingrid Torres"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday - 11/21\n08:30am † Jose Casas"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday - 11/14\n08:30am † Modestino Lucarelli"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil (Church): 4:00"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil (Church): 4:00"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil (Church): 4:00"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Vigil (Church): 4:00"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday (Church): 7:30, 9:00, 10:30 a.m. & 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 9:15-10:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 9:15-10:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 9:15-10:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 9:15-10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "08:15",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "First Friday Adoration and Benediction, Church, 7:30-8:15 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "The Feast of the Immaculate Conception\nTuesday, December 8\n8:30 a.m.\n12:00 p.m.\n6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "The Feast of the Immaculate Conception\nTuesday, December 8\n8:30 a.m.\n12:00 p.m.\n6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-edmond-rehoboth-beach",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "18:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Penance Service",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Advent Penance Service\nMonday, December 14 from 6:00-8:00 p.m. - Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8e43fdee04fd2a70b3d44ea4bfd8cf7df20c201fde4d7e89b3544d311edcecfc",
+    "differences": []
+  }
+}

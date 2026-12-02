@@ -1,0 +1,1613 @@
+{
+  "schema_version": 1,
+  "parish_slug": "immaculate-conception-st-jude-elkton",
+  "status": "approved",
+  "as_of": "2026-11-24T00:03:41Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:54:11Z",
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:26Z",
+  "summary": "Two churches: Immaculate Conception, Elkton (Sat 5 PM, Sun 7 & 11 AM, Mon-Sat 8:30 AM, Sat confession 9:15-10:15, Friday 6:30-7:30 PM Holy Hour in the IC Chapel) and St. Jude, North East (Sun 9 AM with confession 8:20-8:50). The page-1 schedule is identical in all three bulletins read (Nov 8, 15, 29). Dated: Dec 4 Holy Hour cancelled, Immaculate Conception vigil (Dec 7, 6:30 PM, St. Jude) and 12:30 PM feast Mass, Dec 16 Penance Service, Christmas Eve 4 PM at St. Jude. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+      "fetched_at": "2026-11-24T00:03:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5f17652f973786841642924691afa76ff1f3f3ec0643286aebac141448299853",
+      "fetched_at": "2026-11-15T16:36:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "658939dbaaa6efa6db56c504be07d427f76ee5c48079ec2359c47c8ee7c66754",
+      "fetched_at": "2026-11-08T15:52:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+      "bulletins": [
+        "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+        "5f17652f973786841642924691afa76ff1f3f3ec0643286aebac141448299853",
+        "658939dbaaa6efa6db56c504be07d427f76ee5c48079ec2359c47c8ee7c66754"
+      ],
+      "cached": false,
+      "cost_usd": 0.003722,
+      "at": "2026-12-02T10:57:01.349810+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception, 454 Bow Street: MASSES Saturday Evening: 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception, 454 Bow Street: MASSES Saturday Evening: 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception, 454 Bow Street: MASSES Saturday Evening: 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Evening: 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of the page-1 schedule in all three bulletins read; the calendar lists 5:00 pm Mass - IC.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception, 454 Bow Street: Sundays: 7:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception, 454 Bow Street: Sundays: 7:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception, 454 Bow Street: Sundays: 7:00 & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 7:00 & 11:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of the page-1 schedule in all three bulletins; the calendar lists 7:00 am and 11:00 am Masses - IC.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception, 454 Bow Street: Sundays: 7:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception, 454 Bow Street: Sundays: 7:00 & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception, 454 Bow Street: Sundays: 7:00 & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 7:00 & 11:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of the page-1 schedule in all three bulletins; the calendar lists 7:00 am and 11:00 am Masses - IC.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Mon. - Sat., 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of the page-1 schedule in all three bulletins; the page-2 intentions list 8:30 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Mon. - Sat., 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of the page-1 schedule in all three bulletins; the page-2 intentions list 8:30 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Mon. - Sat., 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of the page-1 schedule in all three bulletins; the page-2 intentions list 8:30 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Mon. - Sat., 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of the page-1 schedule in all three bulletins; the page-2 intentions list 8:30 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Mon. - Sat., 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of the page-1 schedule in all three bulletins; the page-2 intentions list 8:30 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception: Weekdays: Mon. - Sat., 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Mon. - Sat., 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of the page-1 schedule in all three bulletins; the page-2 intentions list 8:30 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "10:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "Immaculate Conception: CONFESSIONS Saturday, 9:15 - 10:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "Immaculate Conception: CONFESSIONS Saturday, 9:15 - 10:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "Immaculate Conception: CONFESSIONS Saturday, 9:15 - 10:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday, 9:15 - 10:15 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Immaculate Conception column of all three bulletins; the calendar lists 9:15 am Reconciliation - IC.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "IC Chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 4,
+          "said": "Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 4,
+          "said": "Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 4,
+          "said": "Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 2,
+          "said": "6:30 pm Adoration - IC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 2,
+          "said": "6:30 pm Adoration - IC Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel – No Adoration on December 4th”"
+        }
+      ],
+      "rationale": "R1: a standing weekly Holy Hour (POLICY: Holy Hour is Adoration) in the chapel of Immaculate Conception, printed in all three bulletins; older calendars call it Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Blessing of the Creche"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 4,
+          "said": "Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel – No Adoration on December 4th"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel – No Adoration on December 4th”"
+        }
+      ],
+      "rationale": "R1, R16: the newest bulletin cancels one date of the weekly Friday Holy Hour (that evening's Blessing of the Creche at 6:30); on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-north-east",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "928 Turkey Point Rd., North East: MASSES Sundays: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "928 Turkey Point Rd., North East: MASSES Sundays: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "928 Turkey Point Rd., North East: MASSES Sundays: 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Jude column of the page-1 schedule in all three bulletins; the calendar lists 9:00 am Mass – SJ.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-north-east",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:20",
+        "end_time": "08:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 1,
+          "said": "St. Jude: CONFESSIONS Before Sunday Mass, 8:20 - 8:50 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 1,
+          "said": "St. Jude: CONFESSIONS Before Sunday Mass, 8:20 - 8:50 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "658939db",
+          "page": 1,
+          "said": "St. Jude: CONFESSIONS Before Sunday Mass, 8:20 - 8:50 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Before Sunday Mass, 8:20 - 8:50 am”"
+        }
+      ],
+      "rationale": "R1: printed with clock times in the St. Jude column of all three bulletins (POLICY, Times: a stated clock time wins).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-north-east",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 3,
+          "said": "Feast Day of The Immaculate Conception (Holy Day of Obligation): Vigil Mass on Monday, December 7th at 6:30pm at St. Jude Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Vigil Mass on Monday, December 7th at 6:30pm at St. Jude Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day Mass outside the weekly schedule (POLICY, Weekly or dated 7), after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 3,
+          "said": "Feast Mass on Tuesday, December 8th at 8:30am and 12:30pm at Immaculate Conception Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Feast Mass on Tuesday, December 8th at 8:30am and 12:30pm at Immaculate Conception Church.”"
+        }
+      ],
+      "rationale": "R1, R16: the 12:30 pm holy-day Mass is outside the weekly schedule, so dated; the 8:30 am Mass is the weekly Tuesday Mass and is not recorded separately (POLICY, Weekly or dated 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-elkton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parish Penance Service"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 3,
+          "said": "The Parish Penance Service will be on Wednesday, December 16th at 6:30pm at Immaculate Conception Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “The Parish Penance Service will be on Wednesday, December 16th at 6:30pm at Immaculate Conception Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Penance Service (Confession) with date, time and church printed; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-north-east",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 3,
+          "said": "Christmas Eve celebration at St. Jude Mission Church ... performed right before the 4:00pm Christmas Eve Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f17652f",
+          "page": 3,
+          "said": "The pageant is performed prior to 4pm Christmas Eve Mass at St. Jude Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “For the past 35 years, Ms. Dottie has helped make our Christmas Eve celebration at St. Jude Mission Church extra special with our annual Children’s Nativity Pageant, performed right before the 4:00pm Christmas Eve Mass!”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Christmas Eve Mass at St. Jude, with time and church printed in the newest and the Nov 15 bulletins. The full Christmas schedule is not yet printed; update mode will add the rest.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c188107c",
+          "page": 2,
+          "said": "Friday, December 4th 9:00 am Devotions of the Sacred Heart - IC"
+        }
+      ],
+      "rationale": "R24: a devotion the bulletin does not call Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "570a22b0d09a133276449f4e3b6e374a",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T10:57:01.349810+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c188107cf3da7346dc86006ac3ac92ee7528ac222b5038951c24dcd11634f04f",
+        "fetched_at": "2026-11-24T00:03:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5f17652f973786841642924691afa76ff1f3f3ec0643286aebac141448299853",
+        "fetched_at": "2026-11-15T16:36:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "658939dbaaa6efa6db56c504be07d427f76ee5c48079ec2359c47c8ee7c66754",
+        "fetched_at": "2026-11-08T15:52:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003722,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Mon. - Sat., 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Evening: 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Evening: 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Evening: 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 7:00 & 11:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 7:00 & 11:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sundays: 7:00 & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 7:00 & 11:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 7:00 & 11:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sundays: 7:00 & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-jude-north-east",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sundays: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "10:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday, 9:15 - 10:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday, 9:15 - 10:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday, 9:15 - 10:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-jude-north-east",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:20",
+          "end_time": "08:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Before Sunday Mass, 8:20 - 8:50 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Before Sunday Mass, 8:20 - 8:50 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Before Sunday Mass, 8:20 - 8:50 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "IC Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel – No Adoration on December 4th"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-jude-north-east",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Vigil Mass on Monday, December 7th at 6:30pm at St. Jude Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Feast Mass on Tuesday, December 8th at 8:30am and 12:30pm at Immaculate Conception Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-jude-north-east",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "For the past 35 years, Ms. Dottie has helped make our Christmas Eve celebration at St. Jude Mission Church extra special with our annual Children’s Nativity Pageant, performed right before the 4:00pm Christmas Eve Mass!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Parish Penance Service",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "The Parish Penance Service will be on Wednesday, December 16th at 6:30pm at Immaculate Conception Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "immaculate-conception-elkton",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "IC Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Holy Hour: Fridays from 6:30 to 7:30pm in the IC Chapel – No Adoration on December 4th"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8216f80c3e1abf5651fb24d29939d3120d1cf46cd24c25525cb3d52957beb45a",
+    "differences": []
+  }
+}

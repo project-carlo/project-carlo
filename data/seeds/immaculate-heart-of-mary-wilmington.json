@@ -1,0 +1,1622 @@
+{
+  "schema_version": 1,
+  "parish_slug": "immaculate-heart-of-mary-wilmington",
+  "status": "approved",
+  "as_of": "2026-11-29T17:08:33Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T09:24:47Z",
+  "reviewer": "agent:seed-review@3f9dae271244",
+  "approved_at": "2026-12-02T09:37:29Z",
+  "summary": "One church, IHM Wilmington. Masses (Mon-Fri 6:30, Sat 9:00 & 5:00 vigil, Sun 7/9/11) and Saturday 9:30-10:30 Confession match in all four November issues and the website. Perpetual adoration chapel recorded as continuous (code in the evening) plus a new Monday 9-10 AM family Holy Hour. Open: a website-only Dec 1 Penance Service.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+      "fetched_at": "2026-11-29T17:08:33Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3fec4c50c8758126daf8d786dd8647cecc8869682a39d6b4b1cb2d601aa14bf5",
+      "fetched_at": "2026-11-24T00:07:46Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "87a7d6adda1d0a06d4fb435d234848d042ab36444ed35881cd825b38e3d2e41d",
+      "fetched_at": "2026-11-15T16:14:31Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "21b7f959bb459eaa561b90df9fe48970c2101639c6cdc5afa63bd9da30d72f83",
+      "fetched_at": "2026-11-08T15:39:47Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+      "bulletins": [
+        "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+        "3fec4c50c8758126daf8d786dd8647cecc8869682a39d6b4b1cb2d601aa14bf5",
+        "87a7d6adda1d0a06d4fb435d234848d042ab36444ed35881cd825b38e3d2e41d",
+        "21b7f959bb459eaa561b90df9fe48970c2101639c6cdc5afa63bd9da30d72f83"
+      ],
+      "cached": false,
+      "cost_usd": 0.004715,
+      "at": "2026-12-02T09:28:36.763925+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 6:30 am”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all four issues read; the dated intentions list 6:30 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 6:30 am”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all four issues read; the dated intentions list 6:30 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 6:30 am”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all four issues read; the dated intentions list 6:30 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 6:30 am”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all four issues read; the dated intentions list 6:30 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 6:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 6:30 am”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all four issues read; the dated intentions list 6:30 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Saturday: 9:00 am, 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Saturday: 9:00 am, 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Saturday: 9:00 am, 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Saturday: 9:00 am, 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 9:00 am, 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Saturday: 9:00 am, 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Saturday: 9:00 am, 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Saturday: 9:00 am, 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Saturday: 9:00 am, 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 9:00 am, 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 am, 9:00 am, 11:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 am, 9:00 am, 11:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 am, 9:00 am, 11:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 1,
+          "said": "Confessions Saturday: 9:30 am - 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 1,
+          "said": "Confessions Saturday: 9:30 am - 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 1,
+          "said": "Confessions Saturday: 9:30 am - 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 1,
+          "said": "Confessions Saturday: 9:30 am - 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 7,
+          "said": "Every Saturday confessions will take place between 9:30 - 10:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Every Saturday confessions will take place between 9:30 - 10:30 am.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and on p7 of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 7,
+          "said": "You may also call the parish office to arrange a time."
+        }
+      ],
+      "rationale": "R26: confession by arrangement has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Perpetual Eucharistic Adoration Chapel",
+        "access": "code_after_hours",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 3,
+          "said": "Perpetual Eucharistic Adoration in Chapel ... IHM Perpetual Eucharistic Adoration Established March 9, 1997 ... The chapel will be opened. Enter the chapel by the side entrance. Contact ihmadoration@ihm.org for the code."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 3,
+          "said": "When Adoration is canceled, entry to the chapel Is always available with the code. ... ring the bell. If you want to enter in the evening, call/text ... for the code"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87a7d6ad",
+          "page": 3,
+          "said": "When Adoration is canceled, entry to the chapel Is always available with the code. ... ring the bell. If you want to enter in the evening, call/text ... for the code"
+        },
+        {
+          "source": "agent",
+          "bulletin": "21b7f959",
+          "page": 3,
+          "said": "When Adoration is canceled, entry to the chapel Is always available with the code. ... ring the bell. If you want to enter in the evening, call/text ... for the code"
+        }
+      ],
+      "rationale": "R46, R38: the parish's own perpetual adoration chapel, printed in every issue, entered by a side entrance of the parish campus (no other address given; the parish has one church). A code is needed in the evening (older issues), unlocked hours not stated, so code-after-hours without open hours. The OPEN HOURS list is adorer sign-up gaps, not closures.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Eucharistic Adoration for Families, Adoration Chapel"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 7,
+          "said": "Eucharistic Adoration for Families ... Starting in Advent: Mon, November 30th & continuing weekly throughout 2027 Mondays 9:00AM - 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 7,
+          "said": "Eucharistic Adoration for Families Starting in Advent: Mon, November 30th & continuing weekly throughout 2027 Mondays 9:00AM - 10:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Starting in Advent: Mon, November 30th & continuing weekly through 2027\nMondays\n9:00AM - 10:00AM”"
+        }
+      ],
+      "rationale": "R1, R46 (not R37): a weekly family Holy Hour in the 24-hour chapel keeps its own weekly slot. Announced in the Nov 24 issue and printed again in the newest; it began Nov 30 and runs weekly through 2027, so the older issues' silence is expected (R3 checked).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-29",
+        "start_time": "12:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving hours"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2905e6c",
+          "page": 3,
+          "said": "Thanksgiving Adoration Schedule for 2026 Saturday, November 28 - Adoration from 7am to 7pm Sunday, November 29 - Adoration from 12pm to 7pm Monday, November 20 [sic] - Adoration resumes at 7am"
+        }
+      ],
+      "rationale": "R16, R33: reduced Thanksgiving-weekend hours of the 24-hour chapel, ending the morning of Nov 30; the file cannot express a partial closure of a continuous chapel, and the only in-scope day (Nov 29, the as_of date) is already over. Nov 28 is before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3fec4c50",
+          "page": 3,
+          "said": "Thur. November 26 6:30a.m. ... 9:00a.m."
+        }
+      ],
+      "rationale": "R16: dated Thanksgiving Mass before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-wilmington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Penance Service"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ihm.org/",
+          "said": "Penance Service will be December 1st at 6:00p.m."
+        }
+      ],
+      "rationale": "R29, R6: only the homepage banner (checked 2026-12-02) gives it; the Nov 29 bulletin does not mention it and the banner names no year. Leaning include: the homepage's Mass and Reconciliation times match the bulletin exactly, and an Advent penance service fits the season. The date falls after as_of (R16).",
+      "question": "Add the website's December 1 Penance Service at 6:00 PM?",
+      "options": [
+        {
+          "label": "Dec 1, 2026 6:00 PM",
+          "entry": {
+            "church_slug": "immaculate-heart-of-mary-wilmington",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-01",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Penance Service"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@3f9dae271244",
+        "at": "2026-12-02T09:37:29Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c41192365f8840182923d630b8c72ceb",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T09:28:36.763925+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a2905e6ccb5f5f625a70aff05953e6fd04238a5f1f3548c990533573a8173b3c",
+        "fetched_at": "2026-11-29T17:08:33Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3fec4c50c8758126daf8d786dd8647cecc8869682a39d6b4b1cb2d601aa14bf5",
+        "fetched_at": "2026-11-24T00:07:46Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "87a7d6adda1d0a06d4fb435d234848d042ab36444ed35881cd825b38e3d2e41d",
+        "fetched_at": "2026-11-15T16:14:31Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "21b7f959bb459eaa561b90df9fe48970c2101639c6cdc5afa63bd9da30d72f83",
+        "fetched_at": "2026-11-08T15:39:47Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004715,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday - Friday: 6:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 9:00 am, 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 9:00 am, 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 9:00 am, 5:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 9:00 am, 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 9:00 am, 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 9:00 am, 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 9:00 am, 5:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 9:00 am, 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:00 am, 9:00 am, 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Every Saturday confessions will take place between 9:30 - 10:30 am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Every Saturday confessions will take place between 9:30 - 10:30 am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Every Saturday confessions will take place between 9:30 - 10:30 am."
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "Every Saturday confessions will take place between 9:30 - 10:30 am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Eucharistic Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Starting in Advent: Mon, November 30th & continuing weekly through 2027\nMondays\n9:00AM - 10:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-29",
+          "start_time": "12:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday, November 29 – Adoration from 12pm to 7pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Sunday, November 29 – Adoration from 12pm to 7pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Sunday, November 29 – Adoration from 12pm to 7pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-wilmington",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-30",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday, November 30 – Adoration resumes at 7am"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "edf4f325c98b2973b06319ba46fd71c82e1ea425d46799154f8fcb8ef84631ee",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "adoration 2026-11-29 12:00-19:00 @immaculate-heart-of-mary-wilmington",
+        "seed_said": "adoration 2026-11-29 12:00-19:00 @immaculate-heart-of-mary-wilmington",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "a2905e6c",
+              "page": 3,
+              "said": "Thanksgiving Adoration Schedule for 2026 ... Sunday, November 29 – Adoration from 12pm to 7pm"
+            }
+          ],
+          "why": "R33, R16: this is a shortened-hours exception to the 24-hour perpetual chapel (s13), not an extra service. The file can't show a continuous chapel closing for part of one day, and Nov 29 (the as_of date) was already over; a dated 12-7 PM entry would wrongly read as added Adoration.",
+          "at": "2026-12-02T09:28:54Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-11-30 07:00 @immaculate-heart-of-mary-wilmington",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "a2905e6c",
+              "page": 3,
+              "said": "Monday, November 20 [sic, Nov 30] – Adoration resumes at 7am"
+            }
+          ],
+          "why": "R46, R33: 'resumes' marks the end of the Thanksgiving closure, after which the perpetual chapel (s13) runs around the clock again. It is not a dated service starting at 7 AM, and it has no end time.",
+          "at": "2026-12-02T09:28:58Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration None None @immaculate-heart-of-mary-wilmington",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "a2905e6c",
+              "page": 3,
+              "said": "Perpetual Eucharistic Adoration in Chapel ... IHM Perpetual Eucharistic Adoration Established March 9, 1997 ... Enter the chapel by the side entrance. Contact ihmadoration@ihm.org for the code."
+            }
+          ],
+          "why": "R46: a standing perpetual adoration chapel printed in all four issues. Older issues (3fec4c50 p3) add that entry is always available with the code and a code is needed in the evening. One continuous slot, never weekly ones; the OPEN HOURS list is adorer sign-up gaps.",
+          "at": "2026-12-02T09:29:02Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1365 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-christopher-chester",
+  "status": "approved",
+  "as_of": "2026-11-29T17:15:54Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:21:54Z",
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:22Z",
+  "summary": "One church. Mass (Sat 5 PM; Sun 8 and 10:30 AM; Mon-Sat 8 AM), Saturday 4-4:45 PM confession and Thursday 3-7 PM Adoration in the chapel agree in all four issues' p1 box. Adds the Dec 8 holy-day 7 PM Mass. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+      "fetched_at": "2026-11-29T17:15:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "dadd394545431be4a1df7da306087207a6ae14840666394edd862100da975f89",
+      "fetched_at": "2026-11-24T00:10:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "06e9715e77f2aaced9b9f1d308a39c41e436dcae35e82e8fcf7eef7454e16e0c",
+      "fetched_at": "2026-11-15T15:56:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f96a0417e770e6cd02ff895a7f738869ff8478042e4c0a51627a703ce10aad54",
+      "fetched_at": "2026-11-08T15:26:16Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+      "bulletins": [
+        "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+        "dadd394545431be4a1df7da306087207a6ae14840666394edd862100da975f89",
+        "06e9715e77f2aaced9b9f1d308a39c41e436dcae35e82e8fcf7eef7454e16e0c",
+        "f96a0417e770e6cd02ff895a7f738869ff8478042e4c0a51627a703ce10aad54"
+      ],
+      "cached": false,
+      "cost_usd": 0.002582,
+      "at": "2026-12-02T14:24:30.183827+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Mass Schedule: Saturday 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Mass Schedule: Saturday 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Mass Schedule: Saturday 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Mass Schedule: Saturday 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 4,
+          "said": "Vigil for the Second Sunday of Advent 5 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Sunday 8:00 AM & 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Sunday 8:00 AM & 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Sunday 8:00 AM & 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Sunday 8:00 AM & 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 4,
+          "said": "SUNDAY DECEMBER 6 ... 8 AM ... 10:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 AM & 10:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Sunday 8:00 AM & 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Sunday 8:00 AM & 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Sunday 8:00 AM & 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Sunday 8:00 AM & 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 4,
+          "said": "SUNDAY DECEMBER 6 ... 8 AM ... 10:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 AM & 10:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 4,
+          "said": "MONDAY NOVEMBER 30 ... 8 AM; SATURDAY DECEMBER 5 ... 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass 8:00 AM Mondays—Saturdays”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues; the newest intentions list 8 AM each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 4,
+          "said": "MONDAY NOVEMBER 30 ... 8 AM; SATURDAY DECEMBER 5 ... 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass 8:00 AM Mondays—Saturdays”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues; the newest intentions list 8 AM each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 4,
+          "said": "MONDAY NOVEMBER 30 ... 8 AM; SATURDAY DECEMBER 5 ... 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass 8:00 AM Mondays—Saturdays”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues; the newest intentions list 8 AM each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 4,
+          "said": "MONDAY NOVEMBER 30 ... 8 AM; SATURDAY DECEMBER 5 ... 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass 8:00 AM Mondays—Saturdays”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues; the newest intentions list 8 AM each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 4,
+          "said": "MONDAY NOVEMBER 30 ... 8 AM; SATURDAY DECEMBER 5 ... 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass 8:00 AM Mondays—Saturdays”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues; the newest intentions list 8 AM each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Daily Mass 8:00 AM Mondays—Saturdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 4,
+          "said": "MONDAY NOVEMBER 30 ... 8 AM; SATURDAY DECEMBER 5 ... 8 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass 8:00 AM Mondays—Saturdays”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues; the newest intentions list 8 AM each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Sacrament of Reconciliation: Saturday 4:00 - 4:45 PM and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Sacrament of Reconciliation: Saturday 4:00 - 4:45 PM and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Sacrament of Reconciliation: Saturday 4:00 - 4:45 PM and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Sacrament of Reconciliation: Saturday 4:00 - 4:45 PM and by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sacrament of Reconciliation: Saturday 4:00 - 4:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Sacrament of Reconciliation ... and by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 1,
+          "said": "Eucharistic Adoration: Thursday 3 PM - 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dadd3945",
+          "page": 1,
+          "said": "Eucharistic Adoration: Thursday 3 PM - 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 1,
+          "said": "Eucharistic Adoration: Thursday 3 PM - 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 1,
+          "said": "Eucharistic Adoration: Thursday 3 PM - 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "06e9715e",
+          "page": 2,
+          "said": "ADORATION Pray for others in the Chapel. Every Thursday 3-7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f96a0417",
+          "page": 2,
+          "said": "ADORATION Pray for others in the Chapel. Every Thursday 3-7pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Eucharistic Adoration: Thursday 3 PM - 7 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues; the older youth flyer places it in the church's chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-christopher-chester",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Holy Day of Obligation"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "12b143d0",
+          "page": 3,
+          "said": "The Immaculate Conception MASS TIMES December 8th 8 AM 7 PM Holy Day of Obligation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “THE IMMACULATE CONCEPTION MASS TIMES December 8th 8 AM 7 PM Holy Day of Obligation”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: the holy-day 7 PM Mass is outside the weekly schedule; the 8 AM is the weekly Tuesday Mass and is not duplicated (rule 6). Graphic also in dadd3945 p3.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "7959a91319798b28de69ec579cb332d6",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T14:24:30.183827+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "12b143d02b4d57e290d71f4210d6b5774d811c4bdfaced183485b5df8dcce014",
+        "fetched_at": "2026-11-29T17:15:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "dadd394545431be4a1df7da306087207a6ae14840666394edd862100da975f89",
+        "fetched_at": "2026-11-24T00:10:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "06e9715e77f2aaced9b9f1d308a39c41e436dcae35e82e8fcf7eef7454e16e0c",
+        "fetched_at": "2026-11-15T15:56:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "f96a0417e770e6cd02ff895a7f738869ff8478042e4c0a51627a703ce10aad54",
+        "fetched_at": "2026-11-08T15:26:16Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002582,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass 8:00 AM Mondays—Saturdays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 5:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 AM & 10:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 AM & 10:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 AM & 10:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 8:00 AM & 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 AM & 10:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 AM & 10:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 AM & 10:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 8:00 AM & 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation: Saturday 4:00 - 4:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation: Saturday 4:00 - 4:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation: Saturday 4:00 - 4:45 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation: Saturday 4:00 - 4:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Thursday 3 PM - 7 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Thursday 3 PM - 7 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Thursday 3 PM - 7 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Thursday 3 PM - 7 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-christopher-chester",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "THE IMMACULATE CONCEPTION MASS TIMES December 8th 8 AM 7 PM Holy Day of Obligation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "THE IMMACULATE CONCEPTION MASS TIMES December 8th 8 AM 7 PM Holy Day of Obligation"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "fa23052f210a79d584309f427e5d9cf7862704480a62f58489e17a4385671b5b",
+    "differences": []
+  }
+}

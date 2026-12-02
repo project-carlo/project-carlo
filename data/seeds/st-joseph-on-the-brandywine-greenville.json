@@ -1,0 +1,1486 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-on-the-brandywine-greenville",
+  "status": "approved",
+  "as_of": "2026-11-29T17:30:17Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T09:42:37Z",
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:23:56Z",
+  "summary": "One church. The weekly schedule (Sat 5 PM Vigil; Sun 7:30 and 10; Mon/Wed 7 AM; Tue/Thu 12:05; First Saturday 8 AM; Sat 4 PM confession) is the same in all four bulletins (Nov 8-29). The website adds First Saturday Adoration and the Dec 8, Christmas and Mary, Mother of God Masses (bulletin: Holy Days as announced), settled under R6. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+      "fetched_at": "2026-11-29T17:30:17Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5eac85379763d04b92805903be8bf9978a1297c9adacd3ea5ead425e6acd6d36",
+      "fetched_at": "2026-11-24T00:08:06Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8c309446e2f14d839dbd5b5497872871f08d48b90d623155f919a4bbb10a0e36",
+      "fetched_at": "2026-11-15T16:15:23Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9e0f5df22b60f0757b71fa3cb59dacd90c9c730668daeb8efab46a36fe5acf2b",
+      "fetched_at": "2026-11-08T15:40:38Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+      "bulletins": [
+        "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+        "5eac85379763d04b92805903be8bf9978a1297c9adacd3ea5ead425e6acd6d36",
+        "8c309446e2f14d839dbd5b5497872871f08d48b90d623155f919a4bbb10a0e36",
+        "9e0f5df22b60f0757b71fa3cb59dacd90c9c730668daeb8efab46a36fe5acf2b"
+      ],
+      "cached": false,
+      "cost_usd": 0.002733,
+      "at": "2026-12-02T09:46:44.916463+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "Saturday Vigil – 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eac8537",
+          "page": 1,
+          "said": "Saturday Vigil – 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c309446",
+          "page": 1,
+          "said": "Saturday Vigil – 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e0f5df2",
+          "page": 1,
+          "said": "Saturday Vigil – 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil – 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all four bulletins read (Nov 8-29) and in their Mass intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "Sunday – 7:30 a.m. & 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eac8537",
+          "page": 1,
+          "said": "Sunday – 7:30 a.m. & 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c309446",
+          "page": 1,
+          "said": "Sunday – 7:30 a.m. & 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e0f5df2",
+          "page": 1,
+          "said": "Sunday – 7:30 a.m. & 10:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday – 7:30 a.m. & 10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all four bulletins read and in their Mass intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "Sunday – 7:30 a.m. & 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eac8537",
+          "page": 1,
+          "said": "Sunday – 7:30 a.m. & 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c309446",
+          "page": 1,
+          "said": "Sunday – 7:30 a.m. & 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e0f5df2",
+          "page": 1,
+          "said": "Sunday – 7:30 a.m. & 10:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday – 7:30 a.m. & 10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all four bulletins read and in their Mass intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "Monday & Wednesday – 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eac8537",
+          "page": 1,
+          "said": "Monday & Wednesday – 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c309446",
+          "page": 1,
+          "said": "Monday & Wednesday – 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e0f5df2",
+          "page": 1,
+          "said": "Monday & Wednesday – 7:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Wednesday – 7:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all four bulletins read and in their Mass intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "Monday & Wednesday – 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eac8537",
+          "page": 1,
+          "said": "Monday & Wednesday – 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c309446",
+          "page": 1,
+          "said": "Monday & Wednesday – 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e0f5df2",
+          "page": 1,
+          "said": "Monday & Wednesday – 7:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Wednesday – 7:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all four bulletins read and in their Mass intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "Tuesday & Thursday – 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eac8537",
+          "page": 1,
+          "said": "Tuesday & Thursday – 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c309446",
+          "page": 1,
+          "said": "Tuesday & Thursday – 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e0f5df2",
+          "page": 1,
+          "said": "Tuesday & Thursday – 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday & Thursday – 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all four bulletins read and in their Mass intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "Tuesday & Thursday – 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eac8537",
+          "page": 1,
+          "said": "Tuesday & Thursday – 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c309446",
+          "page": 1,
+          "said": "Tuesday & Thursday – 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e0f5df2",
+          "page": 1,
+          "said": "Tuesday & Thursday – 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday & Thursday – 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all four bulletins read and in their Mass intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "First Saturday – 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eac8537",
+          "page": 1,
+          "said": "First Saturday – 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c309446",
+          "page": 1,
+          "said": "First Saturday – 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e0f5df2",
+          "page": 1,
+          "said": "First Saturday – 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 3,
+          "said": "Saturday, Dec. 5th 8:00 a.m. John T. Struskowski"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Saturday – 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1, R11: the schedule box names First Saturday 8:00 a.m. in all four issues; the newest issue's week holds a first Saturday (Dec 5) and its intentions list the 8:00 a.m. Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "Reconciliation Saturday – 4:00 p.m. & by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eac8537",
+          "page": 1,
+          "said": "Reconciliation Saturday – 4:00 p.m. & by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c309446",
+          "page": 1,
+          "said": "Reconciliation Saturday – 4:00 p.m. & by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e0f5df2",
+          "page": 1,
+          "said": "Reconciliation Saturday – 4:00 p.m. & by appointment."
+        }
+      ],
+      "rationale": "R1: printed in all four bulletins; no end time given (POLICY, Times), the 5:00 p.m. Vigil follows.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9c68cb00",
+          "page": 1,
+          "said": "Reconciliation ... & by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM First Saturday Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephonthebrandywine.org/mass-times",
+          "said": "Adoration 1st Saturday : 8:30 AM Begins Immediately After 8am Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-02T09:46:09Z",
+            "current_because": "Browsed 2026-12-02: the page shows that day's Gospel (Matthew 15:29-37, Wednesday of the 1st week of Advent) and lists Upcoming Holy Days from December 8; its note for December 31, No 12:05pm Mass Today, fits only 2026, when December 31 is a Thursday (the Tue/Thu 12:05 Mass); its weekly Mass and confession times match the bulletin exactly.",
+            "bulletin": "9c68cb00",
+            "fits_because": "The newest bulletin (9c68cb00, Nov 29) prints the same weekly schedule and says Holy Days as announced; it announces none yet, so nothing in it conflicts (R6: a missing mention is not a conflict)."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's Mass-times page gives First Saturday Adoration at 8:30 AM right after the 8:00 AM First Saturday Mass, which the bulletin prints; the bulletin mentions only the Rosary after that Mass, a missing mention rather than a conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephonthebrandywine.org/mass-times",
+          "said": "Immaculate Conception December 8 : 12:05 PM 7:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T09:46:09Z",
+            "current_because": "Browsed 2026-12-02: the page shows that day's Gospel (Matthew 15:29-37, Wednesday of the 1st week of Advent) and lists Upcoming Holy Days from December 8; its note for December 31, No 12:05pm Mass Today, fits only 2026, when December 31 is a Thursday (the Tue/Thu 12:05 Mass); its weekly Mass and confession times match the bulletin exactly.",
+            "bulletin": "9c68cb00",
+            "fits_because": "The newest bulletin (9c68cb00, Nov 29) prints the same weekly schedule and says Holy Days as announced; it announces none yet, so nothing in it conflicts (R6: a missing mention is not a conflict)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: holy day Mass from the parish's Upcoming Holy Days list. The 12:05 PM Mass falls on the weekly Tuesday 12:05 slot, so POLICY (Weekly or dated, rule 7) records only the extra 7:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephonthebrandywine.org/mass-times",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM 6:00 PM 10:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T09:46:09Z",
+            "current_because": "Browsed 2026-12-02: the page shows that day's Gospel (Matthew 15:29-37, Wednesday of the 1st week of Advent) and lists Upcoming Holy Days from December 8; its note for December 31, No 12:05pm Mass Today, fits only 2026, when December 31 is a Thursday (the Tue/Thu 12:05 Mass); its weekly Mass and confession times match the bulletin exactly.",
+            "bulletin": "9c68cb00",
+            "fits_because": "The newest bulletin (9c68cb00, Nov 29) prints the same weekly schedule and says Holy Days as announced; it announces none yet, so nothing in it conflicts (R6: a missing mention is not a conflict)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Eve Masses from the parish's Upcoming Holy Days list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephonthebrandywine.org/mass-times",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM 6:00 PM 10:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T09:46:09Z",
+            "current_because": "Browsed 2026-12-02: the page shows that day's Gospel (Matthew 15:29-37, Wednesday of the 1st week of Advent) and lists Upcoming Holy Days from December 8; its note for December 31, No 12:05pm Mass Today, fits only 2026, when December 31 is a Thursday (the Tue/Thu 12:05 Mass); its weekly Mass and confession times match the bulletin exactly.",
+            "bulletin": "9c68cb00",
+            "fits_because": "The newest bulletin (9c68cb00, Nov 29) prints the same weekly schedule and says Holy Days as announced; it announces none yet, so nothing in it conflicts (R6: a missing mention is not a conflict)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Eve Masses from the parish's Upcoming Holy Days list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephonthebrandywine.org/mass-times",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM 6:00 PM 10:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T09:46:09Z",
+            "current_because": "Browsed 2026-12-02: the page shows that day's Gospel (Matthew 15:29-37, Wednesday of the 1st week of Advent) and lists Upcoming Holy Days from December 8; its note for December 31, No 12:05pm Mass Today, fits only 2026, when December 31 is a Thursday (the Tue/Thu 12:05 Mass); its weekly Mass and confession times match the bulletin exactly.",
+            "bulletin": "9c68cb00",
+            "fits_because": "The newest bulletin (9c68cb00, Nov 29) prints the same weekly schedule and says Holy Days as announced; it announces none yet, so nothing in it conflicts (R6: a missing mention is not a conflict)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Eve Masses from the parish's Upcoming Holy Days list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephonthebrandywine.org/mass-times",
+          "said": "December 25 : 9:00 AM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T09:46:09Z",
+            "current_because": "Browsed 2026-12-02: the page shows that day's Gospel (Matthew 15:29-37, Wednesday of the 1st week of Advent) and lists Upcoming Holy Days from December 8; its note for December 31, No 12:05pm Mass Today, fits only 2026, when December 31 is a Thursday (the Tue/Thu 12:05 Mass); its weekly Mass and confession times match the bulletin exactly.",
+            "bulletin": "9c68cb00",
+            "fits_because": "The newest bulletin (9c68cb00, Nov 29) prints the same weekly schedule and says Holy Days as announced; it announces none yet, so nothing in it conflicts (R6: a missing mention is not a conflict)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Day Mass from the parish's Upcoming Holy Days list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephonthebrandywine.org/mass-times",
+          "said": "Mary, Mother of God December 31 : 5:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T09:46:09Z",
+            "current_because": "Browsed 2026-12-02: the page shows that day's Gospel (Matthew 15:29-37, Wednesday of the 1st week of Advent) and lists Upcoming Holy Days from December 8; its note for December 31, No 12:05pm Mass Today, fits only 2026, when December 31 is a Thursday (the Tue/Thu 12:05 Mass); its weekly Mass and confession times match the bulletin exactly.",
+            "bulletin": "9c68cb00",
+            "fits_because": "The newest bulletin (9c68cb00, Nov 29) prints the same weekly schedule and says Holy Days as announced; it announces none yet, so nothing in it conflicts (R6: a missing mention is not a conflict)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: vigil Mass of the holy day from the parish's Upcoming Holy Days list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God vigil"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephonthebrandywine.org/mass-times",
+          "said": "December 31 : 5:00 PM Note: No 12:05pm Mass Today",
+          "schedule_check": {
+            "checked_at": "2026-12-02T09:46:09Z",
+            "current_because": "Browsed 2026-12-02: the page shows that day's Gospel (Matthew 15:29-37, Wednesday of the 1st week of Advent) and lists Upcoming Holy Days from December 8; its note for December 31, No 12:05pm Mass Today, fits only 2026, when December 31 is a Thursday (the Tue/Thu 12:05 Mass); its weekly Mass and confession times match the bulletin exactly.",
+            "bulletin": "9c68cb00",
+            "fits_because": "The newest bulletin (9c68cb00, Nov 29) prints the same weekly schedule and says Holy Days as announced; it announces none yet, so nothing in it conflicts (R6: a missing mention is not a conflict)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the site cancels the weekly Thursday 12:05 PM Mass on December 31, 2026 (a Thursday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-on-the-brandywine-greenville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephonthebrandywine.org/mass-times",
+          "said": "January 1 : 9:00 AM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T09:46:09Z",
+            "current_because": "Browsed 2026-12-02: the page shows that day's Gospel (Matthew 15:29-37, Wednesday of the 1st week of Advent) and lists Upcoming Holy Days from December 8; its note for December 31, No 12:05pm Mass Today, fits only 2026, when December 31 is a Thursday (the Tue/Thu 12:05 Mass); its weekly Mass and confession times match the bulletin exactly.",
+            "bulletin": "9c68cb00",
+            "fits_because": "The newest bulletin (9c68cb00, Nov 29) prints the same weekly schedule and says Holy Days as announced; it announces none yet, so nothing in it conflicts (R6: a missing mention is not a conflict)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: holy day Mass from the parish's Upcoming Holy Days list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "a0fb40eb2db446cecb578d8b8c957b16",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T09:46:44.916463+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "9c68cb00af63511e12ca611029701b90b104771cfc8f484077c8dbf5d5700fae",
+        "fetched_at": "2026-11-29T17:30:17Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5eac85379763d04b92805903be8bf9978a1297c9adacd3ea5ead425e6acd6d36",
+        "fetched_at": "2026-11-24T00:08:06Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "8c309446e2f14d839dbd5b5497872871f08d48b90d623155f919a4bbb10a0e36",
+        "fetched_at": "2026-11-15T16:15:23Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "9e0f5df22b60f0757b71fa3cb59dacd90c9c730668daeb8efab46a36fe5acf2b",
+        "fetched_at": "2026-11-08T15:40:38Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002733,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-on-the-brandywine-greenville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil – 5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil – 5:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil – 5:00 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Vigil – 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-on-the-brandywine-greenville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday – 7:30 a.m. & 10:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday – 7:30 a.m. & 10:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday – 7:30 a.m. & 10:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday – 7:30 a.m. & 10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-on-the-brandywine-greenville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday – 7:30 a.m. & 10:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday – 7:30 a.m. & 10:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday – 7:30 a.m. & 10:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday – 7:30 a.m. & 10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-on-the-brandywine-greenville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Wednesday – 7:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Wednesday – 7:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Wednesday – 7:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday & Wednesday – 7:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-on-the-brandywine-greenville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Wednesday – 7:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Wednesday – 7:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Wednesday – 7:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday & Wednesday – 7:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-on-the-brandywine-greenville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday & Thursday – 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday & Thursday – 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday & Thursday – 12:05 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday & Thursday – 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-on-the-brandywine-greenville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday & Thursday – 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday & Thursday – 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday & Thursday – 12:05 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday & Thursday – 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-on-the-brandywine-greenville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Saturday – 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Saturday – 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Saturday – 8:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "First Saturday – 8:00 a.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "53a7cd999f937c06abe684c7301739561dd28df519a553bebfb4e6b44b07d9ff",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s9"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sat 16:00 @st-joseph-on-the-brandywine-greenville",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9c68cb00",
+              "page": 1,
+              "said": "Reconciliation Saturday – 4:00 p.m. & by appointment."
+            }
+          ],
+          "why": "R1: the Reconciliation box on page 1 prints Saturday 4:00 p.m. in the newest issue and in all three older ones (5eac8537, 8c309446, 9e0f5df2 p1); the website's Confession tab agrees. A clear weekly time, no end given (POLICY, Times).",
+          "at": "2026-12-02T09:47:17Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s11"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Sat 08:30 @st-joseph-on-the-brandywine-greenville first",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 19:00 @st-joseph-on-the-brandywine-greenville",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:00 @st-joseph-on-the-brandywine-greenville",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 18:00 @st-joseph-on-the-brandywine-greenville",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 22:00 @st-joseph-on-the-brandywine-greenville",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 09:00 @st-joseph-on-the-brandywine-greenville",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 17:00 @st-joseph-on-the-brandywine-greenville",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 12:05 cancelled @st-joseph-on-the-brandywine-greenville",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d10",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 09:00 @st-joseph-on-the-brandywine-greenville",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

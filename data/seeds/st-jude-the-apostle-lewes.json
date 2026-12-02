@@ -1,0 +1,2769 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-jude-the-apostle-lewes",
+  "status": "approved",
+  "as_of": "2026-11-29T17:08:53Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:43:25Z",
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:31Z",
+  "summary": "One church. Weekend, daily and confession times agree in all four issues and on the website; the Adoration Chapel has exposition around the clock except Saturday 11 PM to Sunday 3 AM (website). Dated Advent/Christmas Masses, the Dec 17 penance service and two Byzantine Divine Liturgies are included. Open: whether the Friday 8 AM Mass is cancelled on Dec 25 and Jan 1, which have a 9 AM holiday Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+      "fetched_at": "2026-11-29T17:08:53Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3bce5c7aedc8808604355f5c5be30436a10718dac1510e82e73a75bc8c1a8f6b",
+      "fetched_at": "2026-11-24T00:08:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a507b5db704f8507dab76b764f4981dfc14ba5880fe554d43602ff0f6c2af5ec",
+      "fetched_at": "2026-11-15T16:15:30Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ef13c4b4c853e7488e2160dc8b963798cb69f481cca48d3c48d37bc5f14cb883",
+      "fetched_at": "2026-11-08T15:40:47Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+      "bulletins": [
+        "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+        "3bce5c7aedc8808604355f5c5be30436a10718dac1510e82e73a75bc8c1a8f6b",
+        "a507b5db704f8507dab76b764f4981dfc14ba5880fe554d43602ff0f6c2af5ec",
+        "ef13c4b4c853e7488e2160dc8b963798cb69f481cca48d3c48d37bc5f14cb883"
+      ],
+      "cached": false,
+      "cost_usd": 0.006414,
+      "at": "2026-12-02T14:47:02.448022+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Sacraments box of all four issues; the intentions list Saturday 4:00 PM every week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7, 8:30 & 10:30”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Sacraments box of all four issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7, 8:30 & 10:30”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Sacraments box of all four issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Mass schedule is as follows Saturday: 4pm Sunday: 7, 8:30 & 10:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7, 8:30 & 10:30”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Sacraments box of all four issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass is Monday through Saturday 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all four issues; the intentions give 8:00 AM daily (9:00 only on Veterans Day and Thanksgiving).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass is Monday through Saturday 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all four issues; the intentions give 8:00 AM daily (9:00 only on Veterans Day and Thanksgiving).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass is Monday through Saturday 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all four issues; the intentions give 8:00 AM daily (9:00 only on Veterans Day and Thanksgiving).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass is Monday through Saturday 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all four issues; the intentions give 8:00 AM daily (9:00 only on Veterans Day and Thanksgiving).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass is Monday through Saturday 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all four issues; the intentions give 8:00 AM daily (9:00 only on Veterans Day and Thanksgiving).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Daily Mass is Monday through Saturday 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass is Monday through Saturday 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all four issues; the intentions give 8:00 AM daily (9:00 only on Veterans Day and Thanksgiving).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": "09:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christian Formation Center"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m. Saturday 8:45 a.m. to 9:15 a.m. or longer as needed."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m. Saturday 8:45 a.m. to 9:15 a.m. or longer as needed."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m. Saturday 8:45 a.m. to 9:15 a.m. or longer as needed."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m. Saturday 8:45 a.m. to 9:15 a.m. or longer as needed."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:45 a.m. to 9:15 a.m. or longer as needed.”"
+        }
+      ],
+      "rationale": "R1: all four issues. The Christian Formation Center is on the parish campus (p7: CFC 31 sessions 'held on our parish campus'), so it belongs to the church (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christian Formation Center"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 1,
+          "said": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a507b5db",
+          "page": 1,
+          "said": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 1,
+          "said": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Confession Times Fri., Dec. 4 6:00 - 7:00 p.m. CFC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Friday slot, printed in all four issues; the newest week holds first Friday Dec 4, which the Christmas box also lists.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel; closed Saturday 11 PM to Sunday 3 AM",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 9,
+          "said": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock ... Adorers can be with Our Eucharistic Lord 24/7"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 9,
+          "said": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock ... Adorers can be with Our Eucharistic Lord 24/7"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjudelewes.org/eucharistic-adoration",
+          "said": "The Adoration Chapel is open from Sunday, 3 am, through Saturday, 11 pm, uninterruptedly around the clock."
+        }
+      ],
+      "rationale": "R46: a standing chapel with exposition around the clock. The website gives the one weekly closure (Sat 11 PM-Sun 3 AM), kept as the note's short exception; the bulletin's appeal for Sunday early-morning adorers fits it. Nothing says how to get in, so access is not stated (signing up is for regular adorers, not entry).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Patriotic Rosary in the Adoration Chapel"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 6,
+          "said": "Every Sunday at 1 pm a 'Patriotic Rosary' will be prayed aloud before the exposed Blessed Sacrament in our adoration chapel."
+        }
+      ],
+      "rationale": "R24, R37: a Rosary, prayed during the chapel's round-the-clock exposition already recorded (R46); no Adoration period of its own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Reconciliation is also available by appointment at any time."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Solemnity, Immaculate Conception Holy Day of Obligation December 8: 8:00 a.m., Noon. & 6:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “December 8: 8:00 a.m., Noon. & 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: holy-day Masses outside the weekly schedule; the 8:00 a.m. is the weekly Tuesday Mass and is not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Solemnity, Immaculate Conception Holy Day of Obligation December 8: 8:00 a.m., Noon. & 6:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “December 8: 8:00 a.m., Noon. & 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: holy-day Masses outside the weekly schedule; the 8:00 a.m. is the weekly Tuesday Mass and is not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parish Reconciliation Service (Church, PLC and CFC)"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Parish Reconciliation Service - Church, PLC & CFC Thursday, December 17 5:00 p.m."
+        }
+      ],
+      "rationale": "R1: a dated Advent penance service on the parish campus; no end time is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "December 24 4:00 p.m. & 7:00 p.m. - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “December 24 4:00 p.m. & 7:00 p.m. - Church”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Eve Masses in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "December 24 4:00 p.m. & 7:00 p.m. - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “December 24 4:00 p.m. & 7:00 p.m. - Church”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Eve Masses in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, in the PLC"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "December 24 ... 4:15 p.m. - PLC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “4:15 p.m. - PLC”"
+        }
+      ],
+      "rationale": "R1: a dated Christmas Eve Mass in the parish's PLC, a building on the campus (p9: SVDP meets 'in the PLC'; the Dec 17 service runs in Church, PLC & CFC at once), so it belongs to the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Christmas Day, December 25 9:00 a.m. - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Christmas Day, December 25 9:00 a.m. - Church”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Solemnity of Mary Mother of God Holy Day of Obligation December 31: 4:00 p.m. & 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “December 31: 4:00 p.m. & 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: dated vigil Masses for the Jan 1 holy day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Solemnity of Mary Mother of God Holy Day of Obligation December 31: 4:00 p.m. & 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “December 31: 4:00 p.m. & 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: dated vigil Masses for the Jan 1 holy day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "January 1: 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “January 1: 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: dated holy-day Mass. Jan 2-3 and Jan 9-10 are the weekly weekend times and are not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-29",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Byzantine Divine Liturgy (Ukrainian Catholic)"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 8,
+          "said": "Byzantine Liturgy ... will celebrate the Divine Liturgy of St. John Chrysostom here at St. Jude the Apostle Roman Catholic Church at 4:00 PM Sunday November 29 & December 27. This Liturgy fulfills the Sunday obligation for Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 3,
+          "said": "4:00 PM Byzantine Rite Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Rev. Volovymyr Klanichka Pastor of St. Nicholas Ukrainian Catholic Church will celebrate the Divine Liturgy of St. John Chrysostom here at St. Jude the Apostle Roman Catholic Church at 4:00 PM Sunday November 29 & December 27.”"
+        }
+      ],
+      "rationale": "R1, R16: dated public Eastern Catholic Masses at St. Jude (the intentions call it 'Byzantine Rite Mass'); only two dates are printed, so no recurrence. Nov 29 is as_of's date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-27",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Byzantine Divine Liturgy (Ukrainian Catholic)"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 8,
+          "said": "Byzantine Liturgy ... will celebrate the Divine Liturgy of St. John Chrysostom here at St. Jude the Apostle Roman Catholic Church at 4:00 PM Sunday November 29 & December 27. This Liturgy fulfills the Sunday obligation for Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 3,
+          "said": "4:00 PM Byzantine Rite Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Rev. Volovymyr Klanichka Pastor of St. Nicholas Ukrainian Catholic Church will celebrate the Divine Liturgy of St. John Chrysostom here at St. Jude the Apostle Roman Catholic Church at 4:00 PM Sunday November 29 & December 27.”"
+        }
+      ],
+      "rationale": "R1, R16: dated public Eastern Catholic Masses at St. Jude (the intentions call it 'Byzantine Rite Mass'); only two dates are printed, so no recurrence. Nov 29 is as_of's date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holiday Mass at 9:00 AM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "Christmas Day, December 25 9:00 a.m. - Church ... January 1: 9:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjudelewes.org/",
+          "said": "Please note that Daily Masses which fall on a national holiday will be celebrated at 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bce5c7a",
+          "page": 3,
+          "said": "Thursday. Thanksgiving Day 9:00 AM"
+        }
+      ],
+      "rationale": "R17 records a cancellation only when a Mass is said to be moved or replaced. The homepage says weekday Masses on a national holiday move to 9:00 AM, and the Thanksgiving and Veterans Day intentions (3bce5c7a, ef13c4b4 p3) show only 9:00, so the 9:00 replaces the 8:00. Leaning cancel, as precedent st-elizabeth-ann-seton-bear s24 cancelled a replaced Mass.",
+      "question": "Cancel the weekly Friday 8:00 AM Mass on Christmas Day and New Year's Day, when the 9:00 AM holiday Mass is printed?",
+      "options": [
+        {
+          "label": "Cancel 8:00 AM on Dec 25 and Jan 1",
+          "entry": {
+            "church_slug": "st-jude-the-apostle-lewes",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holiday Mass at 9:00 AM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the weekly slot alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:31Z"
+      },
+      "group": "holiday-8am"
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holiday Mass at 9:00 AM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e31ada27",
+          "page": 1,
+          "said": "January 1: 9:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjudelewes.org/",
+          "said": "Please note that Daily Masses which fall on a national holiday will be celebrated at 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ef13c4b4",
+          "page": 3,
+          "said": "Wednesday, St. Martin of Tours - Veterans' Day 9:00 AM"
+        }
+      ],
+      "rationale": "R17 records a cancellation only when a Mass is said to be moved or replaced. The homepage says weekday Masses on a national holiday move to 9:00 AM, and the Thanksgiving and Veterans Day intentions (3bce5c7a, ef13c4b4 p3) show only 9:00, so the 9:00 replaces the 8:00. Leaning cancel, as precedent st-elizabeth-ann-seton-bear s24 cancelled a replaced Mass.",
+      "question": "Cancel the weekly Friday 8:00 AM Mass on Christmas Day and New Year's Day, when the 9:00 AM holiday Mass is printed?",
+      "options": [
+        {
+          "label": "Cancel 8:00 AM on Dec 25 and Jan 1",
+          "entry": {
+            "church_slug": "st-jude-the-apostle-lewes",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2027-01-01",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holiday Mass at 9:00 AM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the weekly slot alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:31Z"
+      },
+      "group": "holiday-8am"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b29d53bb92155b76c75cec7c4da0c784",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T14:47:02.448022+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "e31ada2737b7905a5495b41c1640c3eaba2ead4fb84511c4738746cf3ddafe4f",
+        "fetched_at": "2026-11-29T17:08:53Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3bce5c7aedc8808604355f5c5be30436a10718dac1510e82e73a75bc8c1a8f6b",
+        "fetched_at": "2026-11-24T00:08:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "a507b5db704f8507dab76b764f4981dfc14ba5880fe554d43602ff0f6c2af5ec",
+        "fetched_at": "2026-11-15T16:15:30Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "ef13c4b4c853e7488e2160dc8b963798cb69f481cca48d3c48d37bc5f14cb883",
+        "fetched_at": "2026-11-08T15:40:47Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006414,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass is Monday through Saturday 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 4pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7, 8:30 & 10:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christian Formation Building",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Reconciliation: in the Christian Formation Building First Friday 6:00 p.m. to 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": "09:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christian Formation Building",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:45 a.m. to 9:15 a.m. or longer as needed."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:45 a.m. to 9:15 a.m. or longer as needed."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:45 a.m. to 9:15 a.m. or longer as needed."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 8:45 a.m. to 9:15 a.m. or longer as needed."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-29",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Byzantine Rite",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Rev. Volovymyr Klanichka Pastor of St. Nicholas Ukrainian Catholic Church will celebrate the Divine Liturgy of St. John Chrysostom here at St. Jude the Apostle Roman Catholic Church at 4:00 PM Sunday November 29 & December 27."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Rev, Volovymyr Klanichka Pastor of St. Nicholas Ukrainian Catholic Church will celebrate the Divine Liturgy of St. John Chrysostom here at St. Jude the Apostle Roman Catholic Church at 4:00 PM Sunday November 29 & December 27."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "December 8: 8:00 a.m., Noon. & 6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "December 8: 8:00 a.m., Noon. & 6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Church, PLC & CFC",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Parish Reconciliation Service - Church, PLC & CFC Thursday, December 17 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "December 24 4:00 p.m. & 7:00 p.m. - Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "December 24 4:00 p.m. & 7:00 p.m. - Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Parish Life Center (PLC)",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "4:15 p.m. - PLC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Day, December 25 9:00 a.m. - Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-27",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Byzantine Rite",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Rev. Volovymyr Klanichka Pastor of St. Nicholas Ukrainian Catholic Church will celebrate the Divine Liturgy of St. John Chrysostom here at St. Jude the Apostle Roman Catholic Church at 4:00 PM Sunday November 29 & December 27."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Rev, Volovymyr Klanichka Pastor of St. Nicholas Ukrainian Catholic Church will celebrate the Divine Liturgy of St. John Chrysostom here at St. Jude the Apostle Roman Catholic Church at 4:00 PM Sunday November 29 & December 27."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "December 31: 4:00 p.m. & 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "December 31: 4:00 p.m. & 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-jude-the-apostle-lewes",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "January 1: 9:00 a.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5de72f4f9a4a2ff9f4ce206289f8a6b79de15d8f9fb42daa62432c78ace6b7a3",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o13",
+          "o14",
+          "o15",
+          "o16",
+          "o17",
+          "o18",
+          "o19"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Sun,Mon,Tue,Wed,Thu,Fri,Sat 00:00-23:59 @st-jude-the-apostle-lewes",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "e31ada27",
+              "page": 9,
+              "said": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock ... Adorers can be with Our Eucharistic Lord 24/7"
+            }
+          ],
+          "why": "R46: a standing chapel open around the clock is one 'adoration 24h' slot (s13), never seven 00:00-23:59 weekly slots; s13 already records it.",
+          "at": "2026-12-02T14:47:19Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o23"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-17 17:00 @st-jude-the-apostle-lewes",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "e31ada27",
+              "page": 1,
+              "said": "Confession Times ... Parish Reconciliation Service - Church, PLC & CFC Thursday, December 17 5:00 p.m."
+            }
+          ],
+          "why": "POLICY, What to extract: a Reconciliation (Penance) service is Confession, not Mass; it is printed under the Confession Times heading, before the separate Masses heading. s18 records it as a dated confession.",
+          "at": "2026-12-02T14:47:27Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration None None @st-jude-the-apostle-lewes",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "e31ada27",
+              "page": 9,
+              "said": "exposed at our Adoration Chapel from Sunday through Saturday, around the clock ... Adorers can be with Our Eucharistic Lord 24/7"
+            }
+          ],
+          "why": "R46: this is the same chapel gpt-6-luna recorded as seven daily 00:00-23:59 slots (d1); the rule records it once as continuous Adoration.",
+          "at": "2026-12-02T14:47:23Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-17 17:00 @st-jude-the-apostle-lewes",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "e31ada27",
+              "page": 1,
+              "said": "Confession Times ... Parish Reconciliation Service - Church, PLC & CFC Thursday, December 17 5:00 p.m."
+            }
+          ],
+          "why": "R1, POLICY What to extract: a dated penance service listed under Confession Times; gpt-6-luna read the same line as a Mass (d2).",
+          "at": "2026-12-02T14:47:31Z"
+        }
+      }
+    ]
+  }
+}

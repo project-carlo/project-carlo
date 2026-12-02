@@ -1,0 +1,2297 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-elizabeth-ann-seton-bear",
+  "status": "approved",
+  "as_of": "2026-11-29T17:16:00Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T11:02:20Z",
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:29Z",
+  "summary": "One church. Weekend, weekday, Saturday confession and Wednesday Adoration times agree in all four bulletins (Nov 8-29) and the parish's Mass times page, which also gives the 1st Friday 9:00 AM Mass, the 3:45 PM confession end and Dec 8. Christmas and New Year Masses are dated. Open: confession on request after daily Mass (C5) and whether Jan 1's 10:00 AM Mass replaces the 1st Friday 9:00 AM.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+      "fetched_at": "2026-11-29T17:16:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b910fb4a06e9d919104909ec8fef62533df15b52eeabaefb9916d46684ddcc5b",
+      "fetched_at": "2026-11-24T00:11:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4b48b85fa0a940bd0f0eb8d7896a3079612d149db11c6bd01e5abf408f7eecaa",
+      "fetched_at": "2026-11-15T15:56:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e1cdf1f4b0e2087d1b511aacea726adc821f8c9d47b7c65611bb649040802e8b",
+      "fetched_at": "2026-11-08T15:26:19Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+      "bulletins": [
+        "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+        "b910fb4a06e9d919104909ec8fef62533df15b52eeabaefb9916d46684ddcc5b",
+        "4b48b85fa0a940bd0f0eb8d7896a3079612d149db11c6bd01e5abf408f7eecaa",
+        "e1cdf1f4b0e2087d1b511aacea726adc821f8c9d47b7c65611bb649040802e8b"
+      ],
+      "cached": false,
+      "cost_usd": 0.003928,
+      "at": "2026-12-02T11:05:14.627174+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sat: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sat: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sat: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sat: 4:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sat: 4:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read; intentions list it each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sun: 8:00am 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sun: 8:00am 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sun: 8:00am 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sun: 8:00am 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sun: 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sun: 8:00am 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sun: 8:00am 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sun: 8:00am 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "MASS SCHEDULE: Sun: 8:00am 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon, Wed & Thu: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon, Wed & Thu: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "Mon, Wed & Thu: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon, Wed & Thu: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "Tue: 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "Tue: 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "Tue: 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "Tue: 6:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tue: 6:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 2,
+          "said": "Friday Dec, 4 9:00am 1st Friday Intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 2,
+          "said": "Friday January 1 at 10:00am. This will also be our 1st Friday Mass with multiple intentions."
+        },
+        {
+          "source": "website",
+          "url": "https://setonparish.net/mass-times",
+          "said": "1st Friday : 9:00 AM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T11:04:42Z",
+            "current_because": "Checked 2026-12-02: the mass-times page lists Advent/Christmas 2026 holy days (Dec 8, Dec 24-25, Dec 31, Jan 1, Jan 4) and the homepage carries Dec 2026 events; its weekend, weekday and Adoration times match the Nov 29 bulletin exactly.",
+            "bulletin": "c21f751e",
+            "fits_because": "Fits c21f751e: the bulletin schedule box gives the same Mass, Saturday 3:15pm confession and Wednesday Adoration times."
+          }
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the newest intentions name the 1st Friday 9:00am Mass and the parish's Mass times page lists '1st Friday: 9:00 AM' (R6). R11: none of the three older issues' weeks (Nov 8-28) holds a first Friday, and none lists a Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "RECONCILIATION/CONFESSIONS: Sat. 3:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "RECONCILIATION/CONFESSIONS: Sat. 3:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "RECONCILIATION/CONFESSIONS: Sat. 3:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "RECONCILIATION/CONFESSIONS: Sat. 3:15pm"
+        },
+        {
+          "source": "website",
+          "url": "https://setonparish.net/mass-times",
+          "said": "Saturday 3:15 PM to 3:45 PM Confessions end promptly at 3:45pm to allow time for the priest to prepare for 4pm Mass.",
+          "schedule_check": {
+            "checked_at": "2026-12-02T11:04:42Z",
+            "current_because": "Checked 2026-12-02: the mass-times page lists Advent/Christmas 2026 holy days (Dec 8, Dec 24-25, Dec 31, Jan 1, Jan 4) and the homepage carries Dec 2026 events; its weekend, weekday and Adoration times match the Nov 29 bulletin exactly.",
+            "bulletin": "c21f751e",
+            "fits_because": "Fits c21f751e: the bulletin schedule box gives the same Mass, Saturday 3:15pm confession and Wednesday Adoration times."
+          }
+        }
+      ],
+      "rationale": "R1 for the 3:15pm start, printed in all four bulletins; R6: the parish's Mass times page gives the 3:45 PM end.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "On request after the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://setonparish.net/mass-times",
+          "said": "Confessions are also available upon request after Daily Mass."
+        }
+      ],
+      "rationale": "Leaning per C5: confession after Mass on request; R10 times it 30 minutes after a weekday Mass starts.",
+      "question": "Add confession on request after each weekday Mass (30 min after it starts)?",
+      "options": [
+        {
+          "label": "After each daily Mass",
+          "entry": {
+            "church_slug": "st-elizabeth-ann-seton-bear",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "On request after the 8:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:29Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "On request after the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://setonparish.net/mass-times",
+          "said": "Confessions are also available upon request after Daily Mass."
+        }
+      ],
+      "rationale": "Leaning per C5: confession after Mass on request; R10 times it 30 minutes after a weekday Mass starts.",
+      "question": "Add confession on request after each weekday Mass (30 min after it starts)?",
+      "options": [
+        {
+          "label": "After each daily Mass",
+          "entry": {
+            "church_slug": "st-elizabeth-ann-seton-bear",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "On request after the 8:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:29Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "On request after the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://setonparish.net/mass-times",
+          "said": "Confessions are also available upon request after Daily Mass."
+        }
+      ],
+      "rationale": "Leaning per C5: confession after Mass on request; R10 times it 30 minutes after a weekday Mass starts.",
+      "question": "Add confession on request after each weekday Mass (30 min after it starts)?",
+      "options": [
+        {
+          "label": "After each daily Mass",
+          "entry": {
+            "church_slug": "st-elizabeth-ann-seton-bear",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "On request after the 8:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:29Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "On request after the 6:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        }
+      ],
+      "rationale": "Leaning per C5: confession after Mass on request; R10 times it 30 minutes after a weekday Mass starts.",
+      "question": "Add confession on request after each weekday Mass (30 min after it starts)?",
+      "options": [
+        {
+          "label": "After each daily Mass",
+          "entry": {
+            "church_slug": "st-elizabeth-ann-seton-bear",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "On request after the 6:30 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:29Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "On request after the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "Sat. 3:15pm or upon request after daily Mass"
+        }
+      ],
+      "rationale": "Leaning per C5: confession after Mass on request; R10 times it 30 minutes after a weekday Mass starts (here the 1st Friday Mass).",
+      "question": "Add confession on request after each weekday Mass (30 min after it starts)?",
+      "options": [
+        {
+          "label": "After each daily Mass",
+          "entry": {
+            "church_slug": "st-elizabeth-ann-seton-bear",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "On request after the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:29Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION: Wed. 9-10am & 7-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION: Wed. 9-10am & 7-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION: Wed. 9-10am & 7-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION: Wed. 9-10am & 7-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 3,
+          "said": "Wed, Dec 2 9-10:00am Adoration ~ Chapel; 7-9:00pm Adoration ~ Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “9-10:00am Adoration ~ Chapel”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four bulletins; the weekly calendar places it in the Chapel, which the website says is at the church ('Use the Chapel Entrance').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION: Wed. 9-10am & 7-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION: Wed. 9-10am & 7-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION: Wed. 9-10am & 7-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION: Wed. 9-10am & 7-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 3,
+          "said": "Wed, Dec 2 9-10:00am Adoration ~ Chapel; 7-9:00pm Adoration ~ Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “7-9:00pm Adoration ~ Chapel”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four bulletins; the weekly calendar places it in the Chapel, which the website says is at the church ('Use the Chapel Entrance').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://setonparish.net/mass-times",
+          "said": "Immaculate Conception December 8 : 8:30 AM 6:30 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-02T11:04:42Z",
+            "current_because": "Checked 2026-12-02: the mass-times page lists Advent/Christmas 2026 holy days (Dec 8, Dec 24-25, Dec 31, Jan 1, Jan 4) and the homepage carries Dec 2026 events; its weekend, weekday and Adoration times match the Nov 29 bulletin exactly.",
+            "bulletin": "c21f751e",
+            "fits_because": "Fits c21f751e: the bulletin schedule box gives the same Mass, Saturday 3:15pm confession and Wednesday Adoration times."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's current Mass times page lists the holy day; the Nov 29 bulletin's week ends Dec 6, so its silence is no conflict. Dec 8 is a Tuesday: the 6:30 PM holy-day Mass is the weekly Tuesday Mass (POLICY Weekly or dated rule 6/7), so only 8:30 AM is dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 2,
+          "said": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 2,
+          "said": "Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 2,
+          "said": "Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 2,
+          "said": "Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses after as_of, printed in all four bulletins and on the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 2,
+          "said": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 2,
+          "said": "Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 2,
+          "said": "Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 2,
+          "said": "Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses after as_of, printed in all four bulletins and on the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 2,
+          "said": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b910fb4a",
+          "page": 2,
+          "said": "Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b48b85f",
+          "page": 2,
+          "said": "Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1cdf1f4",
+          "page": 2,
+          "said": "Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses after as_of, printed in all four bulletins and on the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 2,
+          "said": "and 10:00am on Friday, Christmas Day."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Mass, printed in all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God (vigil)"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 2,
+          "said": "we will have a vigil Mass on Thursday, December 31 at 6:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am.”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day vigil, printed in all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 2,
+          "said": "and Friday January 1 at 10:00am. This will also be our 1st Friday Mass with multiple intentions."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am.”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass, printed in all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "1st Friday Mass is the 10:00 AM holy-day Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 2,
+          "said": "Friday January 1 at 10:00am. This will also be our 1st Friday Mass with multiple intentions."
+        }
+      ],
+      "rationale": "R17 records a cancellation only when the bulletin says a Mass is moved or replaced; this line says the 10:00 AM Mass serves as the 1st Friday Mass, which reads as a move, but it doesn't say 'no 9:00'. Leaning to cancel.",
+      "question": "Cancel the 1st Friday 9:00 AM Mass on Jan 1, 2027, since the 10:00 AM holy-day Mass 'will also be our 1st Friday Mass'?",
+      "options": [
+        {
+          "label": "Cancel Jan 1 9:00 AM",
+          "entry": {
+            "church_slug": "st-elizabeth-ann-seton-bear",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2027-01-01",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "1st Friday Mass is the 10:00 AM holy-day Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:29Z"
+      }
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ann-seton-bear",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "RE Class Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c21f751e",
+          "page": 3,
+          "said": "Wed, Dec 2 ... 6:30pm RE Class Mass ~ FC/Church"
+        }
+      ],
+      "rationale": "R24/R25, POLICY What to extract: a Mass for the religious-education classes, listed only in the room-use calendar during class time (older issues list '6:30pm RE Classes ~ FC'), not on the Mass schedule or website; limited to a group.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0850a5b3522a3644bc943ae2d8e62ffe",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T11:05:14.627174+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c21f751e4d6e2c757e6f66239ccd966632d442a59630101ecb4c6b923dda9d6f",
+        "fetched_at": "2026-11-29T17:16:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b910fb4a06e9d919104909ec8fef62533df15b52eeabaefb9916d46684ddcc5b",
+        "fetched_at": "2026-11-24T00:11:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "4b48b85fa0a940bd0f0eb8d7896a3079612d149db11c6bd01e5abf408f7eecaa",
+        "fetched_at": "2026-11-15T15:56:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "e1cdf1f4b0e2087d1b511aacea726adc821f8c9d47b7c65611bb649040802e8b",
+        "fetched_at": "2026-11-08T15:26:19Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003928,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tue: 6:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tue: 6:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tue: 6:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tue: 6:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon, Wed & Thu: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sat: 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sat: 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sat: 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sat: 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sun: 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun: 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sun: 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sun: 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sat. 3:15pm or upon request after daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sat. 3:15pm or upon request after daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sat. 3:15pm or upon request after daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sat. 3:15pm or upon request after daily Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "9-10:00am Adoration ~ Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "9-10:00am Adoration ~ Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "9-10:00am Adoration ~ Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "9-10:00am Adoration ~ Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "7-9:00pm Adoration ~ Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "7-9:00pm Adoration ~ Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "7-9:00pm Adoration ~ Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "7-9:00pm Adoration ~ Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "First Friday",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday Dec, 4 9:00am 1st Friday Intentions"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "We will have Mass on Christmas Eve, Thursday, Dec 24 at 4pm. 7pm and 10pm and 10:00am on Friday, Christmas Day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Mary, Mother of God vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-elizabeth-ann-seton-bear",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Mary, Mother of God; First Friday Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Mary, Mother of God, January 1 (New Year’s)– we will have a vigil Mass on Thursday, December 31 at 6:30pm and Friday January 1 at 10:00am."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "29383fa39199bf5e63d546e68f417cde6ce81ecbc733ad3611052914c74a6098",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o8"
+        ],
+        "slots": [
+          "s9"
+        ],
+        "opinion_said": "confession Sat 15:15 @st-elizabeth-ann-seton-bear",
+        "seed_said": "confession Sat 15:15-15:45 @st-elizabeth-ann-seton-bear",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s8"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Fri 09:00 @st-elizabeth-ann-seton-bear first",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 08:30 @st-elizabeth-ann-seton-bear",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
