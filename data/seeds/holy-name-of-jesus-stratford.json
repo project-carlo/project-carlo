@@ -1,0 +1,1168 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-name-of-jesus-stratford",
+  "status": "ready",
+  "as_of": "2026-11-29T17:58:36Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T19:41:18Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: Holy Name of Jesus (weekend Masses, Wednesday Adoration, Confession and Mass) and the Chapel of Sts. Cyril & Methodius (Tue/Thu 7:30 AM Mass). The page-1 schedule box is identical in all three bulletins read (Nov 15, 22, 29); no dated parish events fall on or after as_of. No open questions; the chapel's Tue-Fri private prayer hours are left out as not Adoration.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+      "fetched_at": "2026-11-29T17:58:36Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5eec3f10aa91dad87fdc0a5043ba88b8d16c8ff3de0376cbb4afcc6307ccb472",
+      "fetched_at": "2026-11-24T00:19:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f29c39251d83de6daf02f2d70a887b0a34efe84fd0af80727f6e29c1e924da6f",
+      "fetched_at": "2026-11-15T16:58:00Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+      "bulletins": [
+        "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+        "5eec3f10aa91dad87fdc0a5043ba88b8d16c8ff3de0376cbb4afcc6307ccb472",
+        "f29c39251d83de6daf02f2d70a887b0a34efe84fd0af80727f6e29c1e924da6f"
+      ],
+      "cached": false,
+      "cost_usd": 0.005368,
+      "at": "2026-12-02T19:44:55.845172+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday | 4:00pm Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday | 4:00pm Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday | 4:00pm Vigil"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 4:00pm Vigil”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box on page 1 of all three bulletins read (Nov 14-15, 21-22, 28-29).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Sunday | 7:30am, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Sunday | 7:30am, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Sunday | 7:30am, 10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:30am, 10:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box on page 1 of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Sunday | 7:30am, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Sunday | 7:30am, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Sunday | 7:30am, 10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:30am, 10:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box on page 1 of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-chapel-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints Cyril & Methodius"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave ... Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave ... Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave ... Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave”"
+        }
+      ],
+      "rationale": "R1, R21: printed in the weekday schedule of all three bulletins; the chapel at 2 Mary Ave is the parish's listed church sts-cyril-methodius-chapel-stratford.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-chapel-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints Cyril & Methodius"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave ... Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave ... Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave ... Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave”"
+        }
+      ],
+      "rationale": "R1, R21: printed in the weekday schedule of all three bulletins; the chapel at 2 Mary Ave is the parish's listed church sts-cyril-methodius-chapel-stratford.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation 5:30pm Mass. All services held in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation 5:30pm Mass. All services held in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation 5:30pm Mass. All services held in Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation 5:30pm Mass. All services held in Church”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday schedule of all three bulletins, held in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Wednesday | 4:00pm Adoration ... All services held in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Wednesday | 4:00pm Adoration ... All services held in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Wednesday | 4:00pm Adoration ... All services held in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 4,
+          "said": "HOLY HOURS ... We welcome you to join us on Wednesdays in the church from 4:00-5:00pm for Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 4,
+          "said": "HOLY HOURS ... We welcome you to join us on Wednesdays in the church from 4:00-5:00pm for Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday | 4:00pm Adoration”"
+        }
+      ],
+      "rationale": "R1: the schedule box gives the 4:00pm start and the Holy Hours notice on page 4 gives 4:00-5:00pm in the church, in the two newest issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stratford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "CONFESSION Wednesday | 4:30 - 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "CONFESSION Wednesday | 4:30 - 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "CONFESSION Wednesday | 4:30 - 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three bulletins; it has its own clock time, inside Wednesday Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stratford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Saturday | 2:30-3:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Saturday | 2:30-3:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Saturday | 2:30-3:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSION Saturday | 2:30-3:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Other | By Appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Rosary prayed at 9:30am prior to the 10:00am Mass"
+        }
+      ],
+      "rationale": "R24: the Rosary is a devotion POLICY leaves out.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-chapel-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private prayer in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        }
+      ],
+      "rationale": "R24, R38: the chapel is open for private prayer; the bulletin never calls these hours Adoration or Exposition, so no Adoration schedule is established.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-chapel-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private prayer in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        }
+      ],
+      "rationale": "R24, R38: the chapel is open for private prayer; the bulletin never calls these hours Adoration or Exposition, so no Adoration schedule is established.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-chapel-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private prayer in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        }
+      ],
+      "rationale": "R24, R38: the chapel is open for private prayer; the bulletin never calls these hours Adoration or Exposition, so no Adoration schedule is established.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-chapel-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private prayer in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5eec3f10",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f29c3925",
+          "page": 1,
+          "said": "Tuesday -Friday Private Prayer 9:00am to 2:00pm Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+        }
+      ],
+      "rationale": "R24, R38: the chapel is open for private prayer; the bulletin never calls these hours Adoration or Exposition, so no Adoration schedule is established.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 4,
+          "said": "Diocesan Holy Hour at St Pius X, Fairfield, Thursday, December 17, 7-8:00pm"
+        }
+      ],
+      "rationale": "R22: held at St. Pius X, Fairfield, another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f992f7be",
+          "page": 4,
+          "said": "Dec 2 - 7:00pm - St Luke Church, Westport Bishop Caggiano, Presider"
+        }
+      ],
+      "rationale": "R22: held at St. Luke Church, Westport, another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "1d3a39ef6faec9b2bf3ad54c3439c25c",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T19:44:55.845172+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "f992f7be904184749d012381d4c061595ea79f889ebc7c16e4340954f35dd3c6",
+        "fetched_at": "2026-11-29T17:58:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5eec3f10aa91dad87fdc0a5043ba88b8d16c8ff3de0376cbb4afcc6307ccb472",
+        "fetched_at": "2026-11-24T00:19:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "f29c39251d83de6daf02f2d70a887b0a34efe84fd0af80727f6e29c1e924da6f",
+        "fetched_at": "2026-11-15T16:58:00Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005368,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 4:00pm Vigil"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 4:00pm Vigil"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 4:00pm Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 10:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 10:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 7:30am, 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-chapel-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Saints Cyril & Methodius",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation 5:30pm Mass. All services held in Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation 5:30pm Mass. All services held in Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation 5:30pm Mass. All services held in Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-chapel-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Saints Cyril & Methodius",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday | 7:30am in the parish Chapel of Saints Cyril & Methodius, 2 Mary Ave"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stratford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday | 4:00pm Adoration 4:30pm-5:00pm Reconciliation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stratford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSION Saturday | 2:30-3:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSION Saturday | 2:30-3:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSION Saturday | 2:30-3:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday | 4:00pm Adoration"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "We welcome you to join us on Wednesdays in the church from 4:00-5:00pm for Adoration as we pray for 42 seminarians."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday | 4:00pm Adoration"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "We welcome you to join us on Wednesdays in the church from 4:00-5:00pm for Adoration as we pray for 42 seminarians."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday | 4:00pm Adoration"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8010d93684d3cd3bb9ce222389f9da23ea3373d15a8ab770e7f89749c3713eae",
+    "differences": []
+  }
+}
