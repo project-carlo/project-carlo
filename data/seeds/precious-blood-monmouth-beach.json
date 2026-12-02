@@ -1,0 +1,1479 @@
+{
+  "schema_version": 1,
+  "parish_slug": "precious-blood-monmouth-beach",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:15Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T04:50:02Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, Precious Blood, linked with St. Dorothea, Eatontown (another parish; its Adoration, confessions and Masses are excluded). Weekend and weekday Masses and the Tue/Fri confession after the 8:30 AM Mass agree in all four issues; the Dec 8 holy day adds a 5:30 PM Mass. Open: whether the 'no Confessions' holy-day note cancels the Precious Blood Tuesday confession on Dec 8.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+      "fetched_at": "2026-11-29T17:52:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "18e5b2dbcd0f2a0ac68645eecb54f50ffa46a3b7e5684ff22de99faf18267446",
+      "fetched_at": "2026-11-24T00:09:01Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e6acd76f4d8ff7318bceaf0d55de0f01d60947ca53e78de01e4bb479f041d022",
+      "fetched_at": "2026-11-15T16:48:55Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d8da75b2f66967db7872a0cfe423e9c36e1fdc8e6e9ddbe56d515eb6563bf87b",
+      "fetched_at": "2026-11-08T15:57:06Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+      "bulletins": [
+        "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+        "18e5b2dbcd0f2a0ac68645eecb54f50ffa46a3b7e5684ff22de99faf18267446",
+        "e6acd76f4d8ff7318bceaf0d55de0f01d60947ca53e78de01e4bb479f041d022",
+        "d8da75b2f66967db7872a0cfe423e9c36e1fdc8e6e9ddbe56d515eb6563bf87b"
+      ],
+      "cached": false,
+      "cost_usd": 0.00594,
+      "at": "2026-12-02T04:52:08.508957+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday 5:30p"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18e5b2db",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday 5:30p"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday 5:30p"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday 5:30p"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 3,
+          "said": "SUNDAY MASSES OF OUR 'LINKED' PARISHES PRECIOUS BLOOD Saturday Vigil: 5:30p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday, Nov28\n 5:30p Frances Saleh & Liz Burrage”"
+        }
+      ],
+      "rationale": "R1, R35: the Mass schedule on p1 of all four issues and the Nov 8 linked-parishes box give Saturday 5:30 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18e5b2db",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 3,
+          "said": "PRECIOUS BLOOD ... Sundays: 8:00a, 9:30a, 11:00a"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday\n 8:00a Carmela Michno & Msgr Sean Flynn”"
+        }
+      ],
+      "rationale": "R1, R35: the Mass schedule on p1 of all four issues and the Nov 8 linked-parishes box give Sunday 8:00, 9:30 and 11:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18e5b2db",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 3,
+          "said": "PRECIOUS BLOOD ... Sundays: 8:00a, 9:30a, 11:00a"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30a deceased members of our parish family”"
+        }
+      ],
+      "rationale": "R1, R35: the Mass schedule on p1 of all four issues and the Nov 8 linked-parishes box give Sunday 8:00, 9:30 and 11:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18e5b2db",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 1,
+          "said": "Sunday 8:00a 9:30a 11:00a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 3,
+          "said": "PRECIOUS BLOOD ... Sundays: 8:00a, 9:30a, 11:00a"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00a the prayers in our Book of Intentions”"
+        }
+      ],
+      "rationale": "R1, R35: the Mass schedule on p1 of all four issues and the Nov 8 linked-parishes box give Sunday 8:00, 9:30 and 11:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 3,
+          "said": "WEEKDAY MASSES ... PRECIOUS BLOOD Monday - Friday: 8:30a"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday\n8:30a World Peace”"
+        }
+      ],
+      "rationale": "R1, R35: p1 lists 8:30a Monday to Friday in the newest and Nov 15 issues; the Nov 8 linked-parishes box gives Monday-Friday 8:30a. The Thanksgiving/Black Friday and Veterans Day changes were dated and are past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 3,
+          "said": "WEEKDAY MASSES ... PRECIOUS BLOOD Monday - Friday: 8:30a"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday\n8:30a deceased members of our parish family”"
+        }
+      ],
+      "rationale": "R1, R35: p1 lists 8:30a Monday to Friday in the newest and Nov 15 issues; the Nov 8 linked-parishes box gives Monday-Friday 8:30a. The Thanksgiving/Black Friday and Veterans Day changes were dated and are past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 3,
+          "said": "WEEKDAY MASSES ... PRECIOUS BLOOD Monday - Friday: 8:30a"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday\n8:30a the prayers in our Book of Intentions”"
+        }
+      ],
+      "rationale": "R1, R35: p1 lists 8:30a Monday to Friday in the newest and Nov 15 issues; the Nov 8 linked-parishes box gives Monday-Friday 8:30a. The Thanksgiving/Black Friday and Veterans Day changes were dated and are past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 3,
+          "said": "WEEKDAY MASSES ... PRECIOUS BLOOD Monday - Friday: 8:30a"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday\n8:30a World Peace”"
+        }
+      ],
+      "rationale": "R1, R35: p1 lists 8:30a Monday to Friday in the newest and Nov 15 issues; the Nov 8 linked-parishes box gives Monday-Friday 8:30a. The Thanksgiving/Black Friday and Veterans Day changes were dated and are past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 1,
+          "said": "Monday ... Friday 8:30a"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 3,
+          "said": "WEEKDAY MASSES ... PRECIOUS BLOOD Monday - Friday: 8:30a"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday\n8:30a deceased members of our parish family”"
+        }
+      ],
+      "rationale": "R1, R35: p1 lists 8:30a Monday to Friday in the newest and Nov 15 issues; the Nov 8 linked-parishes box gives Monday-Friday 8:30a. The Thanksgiving/Black Friday and Veterans Day changes were dated and are past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 2,
+          "said": "CONFESSIONS Precious Blood Tuesdays & Fridays after the 8:30a Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18e5b2db",
+          "page": 2,
+          "said": "CONFESSIONS Precious Blood Tuesdays & Fridays after the 8:30a Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 2,
+          "said": "CONFESSIONS Precious Blood Tuesdays & Fridays after the 8:30a Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 2,
+          "said": "CONFESSIONS Precious Blood Tuesdays & Fridays after the 8:30a Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesdays & Fridays after the 8:30a Mass”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four issues; after a weekday Mass is 30 minutes after it starts, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 2,
+          "said": "CONFESSIONS Precious Blood Tuesdays & Fridays after the 8:30a Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18e5b2db",
+          "page": 2,
+          "said": "CONFESSIONS Precious Blood Tuesdays & Fridays after the 8:30a Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6acd76f",
+          "page": 2,
+          "said": "CONFESSIONS Precious Blood Tuesdays & Fridays after the 8:30a Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8da75b2",
+          "page": 2,
+          "said": "CONFESSIONS Precious Blood Tuesdays & Fridays after the 8:30a Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesdays & Fridays after the 8:30a Mass”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four issues; after a weekday Mass is 30 minutes after it starts, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "precious-blood-monmouth-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 4,
+          "said": "HOLY DAY OF THE IMMACULATE CONCEPTION OF MARY PRECIOUS BLOOD No Vigil Tuesday, Dec 8: 8:30a 5:30p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Precious Blood\nNo Vigil\nTuesday, Dec 8:\n8:30a\n5:30p”"
+        }
+      ],
+      "rationale": "R1, R16: the holy-day card (image on p4) adds a 5:30 PM Mass on Dec 8; its 8:30a is the weekly Tuesday Mass (POLICY rule 6), and 'No Vigil' cancels nothing weekly.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 4,
+          "said": "Please note: Due to the Holy Day, there will be no Confessions nor Exposition on this Tuesday."
+        },
+        {
+          "source": "agent",
+          "bulletin": "18e5b2db",
+          "page": 4,
+          "said": "Please note: Due to the Holy Day, there will be no Confessions nor Exposition on this Tuesday."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “Please note: Due to the Holy Day, there will be no Confessions nor Exposition on this Tuesday.”"
+        }
+      ],
+      "rationale": "R30: the note follows the p4 holy-day card for both churches and was also printed Nov 22, so 'this Tuesday' means Dec 8, not Dec 1 or Nov 24. Exposition is only at St. Dorothea and the note sits beside St. Dorothea items, so it may mean St. Dorothea's Tuesday schedule only; but 'no Confessions' is unqualified in a bulletin for both linked parishes. Leaning cancel: a wrong time is worse than a missing one.",
+      "question": "Cancel the Precious Blood Tuesday confession (after the 8:30 AM Mass) on the Dec 8 holy day?",
+      "options": [
+        {
+          "label": "Cancel Dec 8 9:00 AM",
+          "entry": {
+            "church_slug": "precious-blood-monmouth-beach",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Keep (note concerns St. Dorothea only)",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dorothea-eatontown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION IN EXPOSITION Tuesdays from 12:00 PM to 6:45 PM Benediction at 6:45 PM ... All at St. Dorothea Church"
+        }
+      ],
+      "rationale": "R22: St. Dorothea, Eatontown is another parish's listed church (st-dorothea-eatontown); its events belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dorothea-eatontown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:00 PM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 2,
+          "said": "St. Dorothea Tuesday, after the 7:00 PM Mass"
+        }
+      ],
+      "rationale": "R22: St. Dorothea is another parish's listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dorothea-eatontown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 12:15 PM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 2,
+          "said": "St. Dorothea Fridays, after the 12:15 PM Mass"
+        }
+      ],
+      "rationale": "R22: St. Dorothea is another parish's listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dorothea-eatontown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-20",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a14775df",
+          "page": 4,
+          "said": "The ninth and final night on Sunday, Dec 20th, will be at St. Dorothea at 5 PM"
+        }
+      ],
+      "rationale": "R22: Simbang Gabi Masses are at St. Dorothea and other parishes (Nativity, Fair Haven), not at Precious Blood.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "59d0f0337986ba8b3e7093d04f225e21",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T04:52:08.508957+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a14775df0b57e54fa27221fddae4e1aa85f0e6708618ea144bcdecefec8a584e",
+        "fetched_at": "2026-11-29T17:52:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "18e5b2dbcd0f2a0ac68645eecb54f50ffa46a3b7e5684ff22de99faf18267446",
+        "fetched_at": "2026-11-24T00:09:01Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e6acd76f4d8ff7318bceaf0d55de0f01d60947ca53e78de01e4bb479f041d022",
+        "fetched_at": "2026-11-15T16:48:55Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "d8da75b2f66967db7872a0cfe423e9c36e1fdc8e6e9ddbe56d515eb6563bf87b",
+        "fetched_at": "2026-11-08T15:57:06Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00594,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday, Nov28\n 5:30p Frances Saleh & Liz Burrage"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday, Nov21\n 5:30p Joseph T Walsh & Jim Geise"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday, Nov 14\n 5:30p Marc Rizzo & John Caruso"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Saturday Vigil: 5:30p"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday\n 8:00a Carmela Michno & Msgr Sean Flynn"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday\n 8:00a deceased members of our parish family"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday\n 8:00a Angela Jeandron"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sundays: 8:00a, 9:30a, 11:00a"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30a deceased members of our parish family"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30a Artie Denaro"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30a James Tooman"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sundays: 8:00a, 9:30a, 11:00a"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00a the prayers in our Book of Intentions"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00a the prayers in our Book of Intentions"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00a Peter Grasso & Vincent Curiale"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sundays: 8:00a, 9:30a, 11:00a"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday\n8:30a World Peace"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday\n8:30a John Husting"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday\n8:30a deceased members of our parish family"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday - Friday:\n8:30a"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday\n8:30a deceased members of our parish family"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday\n8:30a World Peace"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday\n8:30a the prayers in our Book of Intentions"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday - Friday:\n8:30a"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday\n8:30a the prayers in our Book of Intentions"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday\n8:30a Gary Gangwisch"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday\n8:30a Margaret Buccino"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday - Friday:\n8:30a"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday\n8:30a World Peace"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday\n8:30a World Peace"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday - Friday:\n8:30a"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday\n8:30a deceased members of our parish family"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday\n8:30a Miriam Eagan"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday - Friday:\n8:30a"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesdays & Fridays after the 8:30a Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesdays & Fridays after the 8:30a Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesdays & Fridays after the 8:30a Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesdays & Fridays after the 8:30a Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesdays & Fridays after the 8:30a Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesdays & Fridays after the 8:30a Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesdays & Fridays after the 8:30a Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesdays & Fridays after the 8:30a Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Precious Blood\nNo Vigil\nTuesday, Dec 8:\n8:30a\n5:30p"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Precious Blood\nNo Vigil\nTuesday, Dec 8:\n8:30a\n5:30p"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Precious Blood\nNo Vigil\nTuesday, Dec 8:\n8:30a\n5:30p"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "precious-blood-monmouth-beach",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Please note: Due to the Holy Day, there will be no Confessions nor Exposition on this Tuesday."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c468beff74088f963dd27d9f5275f1f63fd5a2fa4d42e40d45db4a2fe52cc788",
+    "differences": []
+  }
+}
