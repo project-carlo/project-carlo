@@ -156,6 +156,14 @@ Decisions that apply to more than one record, and who made them.
 - A community housed at a parish's church with its own rector or moderator (e.g. the Georgetown Oratory at Sacred Heart, Redding) is a separate parish row only if it publishes its own bulletin; otherwise its Masses are on the host parish's row. (accepted by survey-review, 003-survey-review, 2026-11-12)
 - A chapel the bulletin places inside or behind a parish church (in the church, or 'in the rear of the rectory') goes on that church's row, with its mass-times roster entry linked there, not on a church row of its own. (map batch `stamford-central`, 2026-11-12)
 
+## Seeding precedents
+
+Seed questions `seed-review` settled that no rule covered: the situation, the choice and the parishes. Later reviews in this diocese follow them; only the owner turns one into a rule.
+
+- Record a one-off 9:00 AM Mass on Thursday, December 3? → Leave out (keep the weekly Thursday 8:00). Only the intentions (2a21b3ca p2) give 'Thursday, December 3 9:00am † Genevieve Romanosky'. The p1 schedule box says Monday through Saturday 8:00 am, and there is no notice of a change. The previous issue's Thursday line (98bd83fa p2) was 'Thursday, November 26 Thanksgiving Day 9:00am', so this is very likely a carried-over template time (R39). No cancellation of the 8:00 is stated (R17). Leave out, per the lean. (st-mark-stratford s36; 008-seed-review, 2026-12-02)
+- Record the Immaculate Conception (Tue Dec 8) holy-day Masses from the standing Holy Days times? → Include. The newest bulletin pins the date down: 2a21b3ca p2 Upcoming Events has 'Dec 8 Immaculate Conception of the Most Blessed Virgin Mary'. The same issue's p1 HOLY DAYS box prints 'Vigil: 5:30pm; 8:00am, 12:00 noon, 6:00pm', so the times come from the bulletin rather than from a projected date. Include the 5:30 PM vigil on Dec 7, the 12:00 noon and the 6:00 PM, per the lean; the 8:00 AM is the weekly Tuesday Mass. What made this hard: the vigil's Dec 7 date is implied, not printed. This differs from st-joseph-shelton s18 and st-lawrence-shelton s16, where no issue names Dec 8 and the generic line was rightly left out. (st-mark-stratford s37; 008-seed-review, 2026-12-02)
+
+
 ## Log
 
 Newest first: date, what was done, and the `pnpm diocese coverage` numbers after it.

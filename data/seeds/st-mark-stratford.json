@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-mark-stratford",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:15:48Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T20:01:02Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@fae5bc2bcbb1",
+  "approved_at": "2026-12-02T20:16:16Z",
   "summary": "One church, St. Mark, with a 24-hour Chapel of Divine Mercy inside it. Weekend, weekday and Saturday confession times agree in both image-only issues read (Nov 22, Nov 29) and on the website; Christmas, Jan 1 and Thanksgiving dated Masses recorded. Open: a 9:00 AM Dec 3 intention that looks like a carried-over template time, and whether to date the Dec 8 Immaculate Conception Masses from the standing Holy Days line.",
   "blocked_reason": null,
   "bulletins": [
@@ -1356,9 +1356,22 @@
     },
     {
       "id": "s36",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -1400,13 +1413,30 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@fae5bc2bcbb1",
+        "at": "2026-12-02T20:16:16Z"
+      }
     },
     {
       "id": "s37",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception (vigil)"
+      },
       "page": 1,
       "sources": [
         {
@@ -1448,14 +1478,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@fae5bc2bcbb1",
+        "at": "2026-12-02T20:16:16Z"
+      },
       "group": "immaculate"
     },
     {
       "id": "s38",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -1497,14 +1544,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@fae5bc2bcbb1",
+        "at": "2026-12-02T20:16:16Z"
+      },
       "group": "immaculate"
     },
     {
       "id": "s39",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -1546,7 +1610,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@fae5bc2bcbb1",
+        "at": "2026-12-02T20:16:16Z"
+      },
       "group": "immaculate"
     }
   ],
