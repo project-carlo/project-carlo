@@ -1,0 +1,2102 @@
+{
+  "schema_version": 1,
+  "parish_slug": "good-shepherd",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:03:44Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T10:57:15Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Four churches: Good Shepherd (Sat 4 PM, Sun noon, Tue-Thu 9 AM, Sat 3:15-3:45 confession), St. Agnes (Sun 10), St. Teresa (Sun 8); St. Patrick Chapel only as announced. All three issues (Nov 1, Nov 8, Nov 22) agree; dated Thanksgiving, Advent, Dec 8, Dec 9 reconciliation, Dec 12, Christmas and Jan 1 entries come from the newest. Open: a Sat 7 PM Spanish Mass at St. Agnes and first-Friday Adoration, given only by the website's widget, which contradicts the bulletin elsewhere.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+      "fetched_at": "2026-11-24T00:03:44Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "60ed3098ada83825f743468e49b73e43abe293d6184120646003bc2ffe2da0da",
+      "fetched_at": "2026-11-15T16:36:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4104b774283ab7b22e644188b55586d2fcafefb18c20d1ee88eea3f4bed103eb",
+      "fetched_at": "2026-11-08T15:52:07Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+      "bulletins": [
+        "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+        "60ed3098ada83825f743468e49b73e43abe293d6184120646003bc2ffe2da0da",
+        "4104b774283ab7b22e644188b55586d2fcafefb18c20d1ee88eea3f4bed103eb"
+      ],
+      "cached": false,
+      "cost_usd": 0.003933,
+      "at": "2026-12-02T11:01:30.103484+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH Perryville, MD MASS: Saturday Evening Mass 4 p.m. fulfills Sunday obligation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60ed3098",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH Perryville, MD MASS: Saturday Evening Mass 4 p.m. fulfills Sunday obligation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4104b774",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH Perryville, MD MASS: Saturday Evening Mass 4 p.m. fulfills Sunday obligation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "Saturday, 11/28/2026 4:00 pm Mass GSC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MASS: Saturday Evening Mass 4 p.m. fulfills Sunday obligation”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd Church schedule box on p1 of all three issues and in each calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Sunday: 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60ed3098",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Sunday: 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4104b774",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Sunday: 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "12:00 pm Mass GSC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 12 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd Church schedule box on p1 of all three issues and in each calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Daily–Tuesday-Thursday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "60ed3098",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Daily–Tuesday-Thursday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4104b774",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Daily–Tuesday-Thursday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "Tuesday, 11/24/2026 9:00 am Daily Mass GSC; Wednesday 9:00 am Daily Mass GSC"
+        },
+        {
+          "source": "website",
+          "url": "https://www.goodshepherdcecilmd.org/mass-times",
+          "said": "Tuesday, Wednesday, Thursday 9 am Good Shepherd"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily–Tuesday-Thursday 9 a.m.”"
+        }
+      ],
+      "rationale": "R1: the p1 schedule box of all three issues gives Tuesday-Thursday 9 a.m. at Good Shepherd; the calendars print 'No Daily Mass' on Mondays and Fridays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Daily–Tuesday-Thursday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "60ed3098",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Daily–Tuesday-Thursday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4104b774",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Daily–Tuesday-Thursday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "Tuesday, 11/24/2026 9:00 am Daily Mass GSC; Wednesday 9:00 am Daily Mass GSC"
+        },
+        {
+          "source": "website",
+          "url": "https://www.goodshepherdcecilmd.org/mass-times",
+          "said": "Tuesday, Wednesday, Thursday 9 am Good Shepherd"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily–Tuesday-Thursday 9 a.m.”"
+        }
+      ],
+      "rationale": "R1: the p1 schedule box of all three issues gives Tuesday-Thursday 9 a.m. at Good Shepherd; the calendars print 'No Daily Mass' on Mondays and Fridays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Daily–Tuesday-Thursday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "60ed3098",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Daily–Tuesday-Thursday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4104b774",
+          "page": 1,
+          "said": "GOOD SHEPHERD CHURCH ... Daily–Tuesday-Thursday 9 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "Tuesday, 11/24/2026 9:00 am Daily Mass GSC; Wednesday 9:00 am Daily Mass GSC"
+        },
+        {
+          "source": "website",
+          "url": "https://www.goodshepherdcecilmd.org/mass-times",
+          "said": "Tuesday, Wednesday, Thursday 9 am Good Shepherd"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily–Tuesday-Thursday 9 a.m.”"
+        }
+      ],
+      "rationale": "R1: the p1 schedule box of all three issues gives Tuesday-Thursday 9 a.m. at Good Shepherd; the calendars print 'No Daily Mass' on Mondays and Fridays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-rising-sun",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 1,
+          "said": "ST. AGNES Rising Sun, MD MASS: Sunday 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "60ed3098",
+          "page": 1,
+          "said": "ST. AGNES Rising Sun, MD MASS: Sunday 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4104b774",
+          "page": 1,
+          "said": "ST. AGNES Rising Sun, MD MASS: Sunday 10 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "10:00 am Mass St. A"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MASS: Sunday 10 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Agnes schedule box on p1 of all three issues and in each calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-port-deposit",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 1,
+          "said": "ST. TERESA OF AVILA Port Deposit, MD MASS: Sunday - 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "60ed3098",
+          "page": 1,
+          "said": "ST. TERESA OF AVILA Port Deposit, MD MASS: Sunday - 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4104b774",
+          "page": 1,
+          "said": "ST. TERESA OF AVILA Port Deposit, MD MASS: Sunday - 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "8:00 am Mass St. T"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MASS: Sunday - 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Teresa schedule box on p1 of all three issues and in each calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Good Shepherd Church, Saturdays from 3:15 to 3:45 p.m. or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "60ed3098",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Good Shepherd Church, Saturdays from 3:15 to 3:45 p.m. or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4104b774",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Good Shepherd Church, Saturdays from 3:15 to 3:45 p.m. or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "3:15 pm Confessions GSC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Good Shepherd Church, Saturdays from 3:15 to 3:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all three issues; 'by appointment' has no time (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "Wednesday, 11/25/2026 6:30 pm Thanksgiving Mass GSC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 2,
+          "said": "11/25/26 06:30 PM Thanksgiving Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11/25/26         09:00 AM           Marilyn Pare\n                          06:30 PM           Thanksgiving Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Thanksgiving Eve Mass after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "Thursday, 11/26/2026 9:00 am NO Daily Mass ... Parish Office Closed"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 2,
+          "said": "11/26/26 09:00 AM NO Daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11/26/26         09:00 AM           NO Daily Mass”"
+        }
+      ],
+      "rationale": "R18, R16: the newest issue calls off the weekly Thursday 9 AM Mass on Thanksgiving Day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 6,
+          "said": "Thursday, December 24, 2026 – No 9:00 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Thursday, December 24, 2026 – No 9:00 am Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the Christmas schedule cancels the weekly Thursday 9 AM Mass on Dec 24.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-conowingo",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Annual Advent Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 5,
+          "said": "Saturday December 5, 2026 St. Pat's Chapel (Pilottown, MD) Mass 10am St. Pat's Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 9,
+          "said": "St. Patrick's Chapel 237 Pleasant Grove Road Conowingo, MD 21918 Come join us for the Annual Advent Mass on December 5, 2026 at 10AM. All are welcome!"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Come join us for the Annual Advent Mass on December 5, 2026 at 10AM.”"
+        }
+      ],
+      "rationale": "R1, R16: dated public Mass at St. Patrick Chapel (listed church, same address); p1 gives its Masses only 'As Announced'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Reconciliation"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 5,
+          "said": "Saturday December 5, 2026 First Reconciliation 10am GSC"
+        }
+      ],
+      "rationale": "R25: a First Reconciliation celebration for the children receiving the sacrament, not a confession time open to all.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-rising-sun",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 5,
+          "said": "Tuesday, December 8, 2026 – 6:30pm – St. Agnes Church, Rising Sun"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Tuesday, December 8, 2026 – 6:30pm – St. Agnes Church, Rising Sun”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule. The 9:00am Good Shepherd holy-day Mass falls on the weekly Tuesday 9 AM Mass (POLICY, Weekly or dated rule 7), so it gets no slot. The website widget's 'December 8: 6:30 AM' conflicts with this dated bulletin notice; the bulletin is followed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parish and school Reconciliation service"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 5,
+          "said": "Wednesday, December 9, 2026 ... Celebrating the Sacrament of Reconciliation 9:30am Good Shepherd Catholic Church (parishioners welcome)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “9:30am Good Shepherd Catholic Church (parishioners welcome)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Reconciliation service open to parishioners; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Religious Education Reconciliation service"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 5,
+          "said": "6:30pm Good Shepherd Catholic Church-Rel Ed (parishioners welcome)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “6:30pm Good Shepherd Catholic Church-Rel Ed (parishioners welcome)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Reconciliation service open to parishioners; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 5,
+          "said": "Saturday, December 12, 2026 Feast of Our Lady of Guadalupe Advent Day of Prayer and Silence Good Shepherd Church 9:00am Mass"
+        }
+      ],
+      "rationale": "R1, R16: dated Saturday morning Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 5,
+          "said": "9:00am Mass & 9:30am Exposition & Adoration of the Blessed Sacrament Church remains open for Prayer 12noon Benediction"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “9:00am Mass & 9:30am Exposition & Adoration of the Blessed Sacrament\nChurch remains open for Prayer\n12noon Benediction”"
+        }
+      ],
+      "rationale": "R1, R16: dated Exposition from 9:30 with Benediction at noon (POLICY: Benediction is noted on the Adoration).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 6,
+          "said": "Thursday, December 24, 2026 4:00 pm – Good Shepherd Church – Perryville, MD (Children's Theme)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Thursday, December 24, 2026 4:00 pm – Good Shepherd Church – Perryville, MD (Children’s Theme)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-port-deposit",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 6,
+          "said": "Thursday, December 24, 2026 4:00 pm – St. Teresa's Church – Port Deposit, MD (Traditional Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Thursday, December 24, 2026 4:00 pm – St. Teresa’s Church – Port Deposit, MD (Traditional Mass)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-rising-sun",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 6,
+          "said": "Thursday, December 24, 2026 7:00 pm – St. Agnes – Rising Sun, MD (Parish Christmas Mass) N.B. Change in Location"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Thursday, December 24, 2026 7:00 pm – St. Agnes – Rising Sun, MD (Parish Christmas Mass)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass. The 'NO 4pm Mass December 24, 2026 St. Agnes' line cancels no weekly slot (St. Agnes has none at that time), so it gets no cancellation.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Night Mass"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 6,
+          "said": "Thursday, December 24, 2026 10:00 pm – Good Shepherd Church – Perryville (Solemn Midnight Mass Celebrated at 10:00pm)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Thursday, December 24, 2026 10:00 pm – Good Shepherd Church – Perryville\n(Solemn Midnight Mass Celebrated at 10:00pm)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass at 10 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 6,
+          "said": "Friday, December 25, 2026 10:00 am Christmas Mass – Good Shepherd Church—Perryville, MD"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Friday, December 25, 2026 10:00 am Christmas Mass – Good Shepherd Church—Perryville, MD”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-perryville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 6,
+          "said": "Solemnity of the Blessed Virgin Mary, Mother of God ... (No 9am Daily Mass) Friday, January 1, 2027 10:00am GSC – Perryville, MD"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Friday, January 1, 2027 10:00am GSC – Perryville, MD”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass. 'No 9am Daily Mass' (and the Dec 26 and Dec 28 'NO Daily Mass' lines) cancels no weekly slot: there is no Friday, Saturday or Monday weekday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.goodshepherdcecilmd.org/confession-times",
+          "said": "Saturday : 4:00 PM English Good Shepherd 7:00 PM Spanish Español St. Agnes"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e832b3d7",
+          "page": 3,
+          "said": "Saturday, 11/28/2026 3:15 pm Confessions GSC 4:00 pm Mass GSC"
+        }
+      ],
+      "rationale": "R29, R6: no bulletin (p1 schedule boxes or weekly calendars of all three issues) lists a Spanish or 7 PM St. Agnes Mass, and the parish's own Mass Times page (/mass-times) lists only Sat 4 pm Good Shepherd. The same widget gives 'Daily Mass Mon Fri 9:00 AM' and 'December 8: 6:30 AM', both contradicting the bulletin (Tue-Thu 9 a.m.; Dec 8 6:30pm St. Agnes), so it looks stale. Leaning leave out.",
+      "question": "Add the Saturday 7:00 PM Spanish Mass at St. Agnes that only the website's schedule widget gives?",
+      "options": [
+        {
+          "label": "Saturdays 7 PM, Spanish",
+          "entry": {
+            "church_slug": "st-agnes-rising-sun",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.goodshepherdcecilmd.org/confession-times",
+          "said": "Adoration ... 1st Friday 9:30 AM to 11:00 AM Benediction at 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4104b774",
+          "page": 3,
+          "said": "Friday, 11/6/2026 9:00 am No Daily Mass 9-2:00 pm Parish Office PO 10:00 am Food Distribution PO Parking Lot"
+        }
+      ],
+      "rationale": "R29, R11/R12: the newest issue's week holds no first Friday; the Nov 1 issue's calendar covers first Friday Nov 6 and lists no Adoration. The widget gives no church and also contradicts the bulletin's daily Mass days and Dec 8 times. Leaning leave out.",
+      "question": "Add first-Friday Adoration 9:30-11:00 AM with Benediction, which only the website's schedule widget gives?",
+      "options": [
+        {
+          "label": "First Fridays 9:30-11 AM at Good Shepherd",
+          "entry": {
+            "church_slug": "good-shepherd-perryville",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "11:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e5338d411387fc3b632925ca29ced77f",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T11:01:30.103484+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "e832b3d7472afad23513158669232d78bfb2f8af7feb4caa55c31579ebab1e33",
+        "fetched_at": "2026-11-24T00:03:44Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "60ed3098ada83825f743468e49b73e43abe293d6184120646003bc2ffe2da0da",
+        "fetched_at": "2026-11-15T16:36:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "4104b774283ab7b22e644188b55586d2fcafefb18c20d1ee88eea3f4bed103eb",
+        "fetched_at": "2026-11-08T15:52:07Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003933,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-21",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-07",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-10-31",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MASS: Saturday Evening Mass 4 p.m. fulfills Sunday obligation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MASS: Saturday Evening Mass 4 p.m. fulfills Sunday obligation"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MASS: Saturday Evening Mass 4 p.m. fulfills Sunday obligation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 12 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 12 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 12 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily–Tuesday-Thursday 9 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily–Tuesday-Thursday 9 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily–Tuesday-Thursday 9 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily–Tuesday-Thursday 9 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily–Tuesday-Thursday 9 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily–Tuesday-Thursday 9 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily–Tuesday-Thursday 9 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily–Tuesday-Thursday 9 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily–Tuesday-Thursday 9 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-agnes-rising-sun",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MASS: Sunday 10 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MASS: Sunday 10 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MASS: Sunday 10 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-teresa-port-deposit",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MASS: Sunday - 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MASS: Sunday - 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MASS: Sunday - 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Good Shepherd Church, Saturdays from 3:15 to 3:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Good Shepherd Church, Saturdays from 3:15 to 3:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Good Shepherd Church, Saturdays from 3:15 to 3:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11/25/26         09:00 AM           Marilyn Pare\n                          06:30 PM           Thanksgiving Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-patrick-conowingo",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Annual Advent Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Come join us for the Annual Advent Mass on December 5, 2026 at 10AM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-agnes-rising-sun",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Tuesday, December 8, 2026 – 6:30pm – St. Agnes Church, Rising Sun"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Children’s Theme",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Thursday, December 24, 2026 4:00 pm – Good Shepherd Church – Perryville, MD (Children’s Theme)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-teresa-port-deposit",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Traditional Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Thursday, December 24, 2026 4:00 pm – St. Teresa’s Church – Port Deposit, MD (Traditional Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-agnes-rising-sun",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Parish Christmas Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Thursday, December 24, 2026 7:00 pm – St. Agnes – Rising Sun, MD (Parish Christmas Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemn Midnight Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Thursday, December 24, 2026 10:00 pm – Good Shepherd Church – Perryville\n(Solemn Midnight Mass Celebrated at 10:00pm)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Friday, December 25, 2026 10:00 am Christmas Mass – Good Shepherd Church—Perryville, MD"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Blessed Virgin Mary, Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Friday, January 1, 2027 10:00am GSC – Perryville, MD"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "First Reconciliation 10am GSC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "9:30am Good Shepherd Catholic Church (parishioners welcome)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "6:30pm Good Shepherd Catholic Church-Rel Ed (parishioners welcome)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "9:00am Mass & 9:30am Exposition & Adoration of the Blessed Sacrament\nChurch remains open for Prayer\n12noon Benediction"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11/26/26         09:00 AM           NO Daily Mass"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday, 11/26/2026\n9:00 am         NO Daily Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Thursday, December 24, 2026 – No 9:00 am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-agnes-rising-sun",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "***NO 4pm Mass December 24, 2026 St. Agnes***"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "good-shepherd-perryville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "NO 12:00 am (Midnight) Mass (see above notations)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "57dd51df4b134f6f323c0a60edbfad702e0296c2d27734045b327acaf701f915",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o18"
+        ],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "confession 2026-12-05 10:00 @good-shepherd-perryville",
+        "seed_said": "confession 2026-12-05 10:00 @good-shepherd-perryville",
+        "resolution": {
+          "how": "auto",
+          "reason": "policy-exclusion"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-12 09:00 @good-shepherd-perryville",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "e832b3d7",
+              "page": 5,
+              "said": "Saturday, December 12, 2026 Feast of Our Lady of Guadalupe Advent Day of Prayer and Silence Good Shepherd Church 9:00am Mass & 9:30am Exposition & Adoration of the Blessed Sacrament"
+            }
+          ],
+          "why": "R1, R16: the newest issue prints a dated public 9:00am Mass at Good Shepherd Church on Saturday Dec 12, outside the weekly schedule (no Saturday morning Mass); the second reader kept the Adoration from the same line but missed the Mass.",
+          "at": "2026-12-02T11:01:48Z"
+        }
+      }
+    ]
+  }
+}
