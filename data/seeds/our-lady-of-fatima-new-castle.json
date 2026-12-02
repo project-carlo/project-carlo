@@ -1,0 +1,1400 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-fatima-new-castle",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:45:50Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T09:55:54Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend Masses and Saturday/Thursday confessions are printed in every issue's schedule box and match the website; weekday Masses (Mon, Tue, Fri 8:30, no Wednesday Mass) come from four weeks of Announced Masses and the website. Open: Spanish Saturday Mass 7:30 (bulletins) vs 7:00 (website), and Thursday 8:30 vs the newest issue's 9:00.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+      "fetched_at": "2026-11-29T17:45:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "624460f04b69e675dda319356090b677cbc842b199a313e3d35a1335165f8713",
+      "fetched_at": "2026-11-24T00:03:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f94f34d9f7f2fe82b216a7634d86e00ed217ccdda7a3407ea78ac29a21478acd",
+      "fetched_at": "2026-11-15T16:37:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7ef0dd9d3d8f944632e58d0c8d09edfd58996e806f57d29f6abc228b178af626",
+      "fetched_at": "2026-11-08T15:52:09Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+      "bulletins": [
+        "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+        "624460f04b69e675dda319356090b677cbc842b199a313e3d35a1335165f8713",
+        "f94f34d9f7f2fe82b216a7634d86e00ed217ccdda7a3407ea78ac29a21478acd",
+        "7ef0dd9d3d8f944632e58d0c8d09edfd58996e806f57d29f6abc228b178af626"
+      ],
+      "cached": false,
+      "cost_usd": 0.003505,
+      "at": "2026-12-02T09:59:12.316156+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 1,
+          "said": "Saturday: 5PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 1,
+          "said": "Saturday: 5PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 1,
+          "said": "Saturday: 5PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 1,
+          "said": "Saturday: 5PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 5PM Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four issues read; the intentions list Saturday 5:00PM each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 1,
+          "said": "Sunday Masses: 9:30AM, Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 1,
+          "said": "Sunday Masses: 9:30AM, Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 1,
+          "said": "Sunday Masses: 9:30AM, Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 1,
+          "said": "Sunday Masses: 9:30AM, Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 9:30AM, Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four issues read; the website gives Sunday 9:30am, 12:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 1,
+          "said": "Sunday Masses: 9:30AM, Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 1,
+          "said": "Sunday Masses: 9:30AM, Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 1,
+          "said": "Sunday Masses: 9:30AM, Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 1,
+          "said": "Sunday Masses: 9:30AM, Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 9:30AM, Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four issues read; the website gives Sunday 9:30am, 12:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 1,
+          "said": "Saturday: 5PM Mass, 7:30PM Spanish Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 1,
+          "said": "Saturday: 5PM Mass, 7:30PM Spanish Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 1,
+          "said": "Saturday: 5PM Mass, 7:30PM Spanish Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 1,
+          "said": "Saturday: 5PM Mass, 7:30PM Spanish Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 4,
+          "said": "Saturday, December 5 ... 7:30PM Elizabeth Ramirez Tellez"
+        },
+        {
+          "source": "website",
+          "url": "https://olfnewcastle.com/",
+          "said": "Saturday 5:00pm, 7:00pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “7:30PM Spanish Mass”"
+        }
+      ],
+      "rationale": "R6: the homepage's Mass Times give the Spanish Mass at 7:00pm, a real conflict with the bulletin, so asked. Leaning 7:30: the schedule box and the intentions of all four issues (Nov 8-Nov 29) print 7:30PM; the site's other times match but its footer says 2024, so its 7:00 is likely stale.",
+      "question": "Spanish Saturday Mass at 7:30 PM (bulletins) or 7:00 PM (website)?",
+      "options": [
+        {
+          "label": "Sat 7:30 PM",
+          "entry": {
+            "church_slug": "our-lady-of-fatima-new-castle",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sat 7:00 PM",
+          "entry": {
+            "church_slug": "our-lady-of-fatima-new-castle",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 4,
+          "said": "Monday, November 30 8:30AM; Tuesday, December 1 8:30AM; Friday, December 4 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 4,
+          "said": "Monday 8:30AM; Tuesday 8:30AM; Friday 8:30AM (Announced Masses)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 4,
+          "said": "Monday 8:30AM; Tuesday 8:30AM; Friday 8:30AM (Announced Masses)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 4,
+          "said": "Monday 8:30AM; Tuesday 8:30AM; Friday 8:30AM (Announced Masses)"
+        },
+        {
+          "source": "website",
+          "url": "https://olfnewcastle.com/",
+          "said": "Daily Masses Monday 8:30am Tuesday 8:30am Thursday 8:30am Friday 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday, November 30\n8:30AM Heather Lacey”"
+        }
+      ],
+      "rationale": "R35: the Announced Masses list Monday, Tuesday and Friday 8:30AM in all four issue weeks read, not marked special; the homepage's Daily Masses agree. The weekend-only schedule box does not disprove them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 4,
+          "said": "Monday, November 30 8:30AM; Tuesday, December 1 8:30AM; Friday, December 4 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 4,
+          "said": "Monday 8:30AM; Tuesday 8:30AM; Friday 8:30AM (Announced Masses)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 4,
+          "said": "Monday 8:30AM; Tuesday 8:30AM; Friday 8:30AM (Announced Masses)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 4,
+          "said": "Monday 8:30AM; Tuesday 8:30AM; Friday 8:30AM (Announced Masses)"
+        },
+        {
+          "source": "website",
+          "url": "https://olfnewcastle.com/",
+          "said": "Daily Masses Monday 8:30am Tuesday 8:30am Thursday 8:30am Friday 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday, December 1\n8:30AM Yvette Demers”"
+        }
+      ],
+      "rationale": "R35: the Announced Masses list Monday, Tuesday and Friday 8:30AM in all four issue weeks read, not marked special; the homepage's Daily Masses agree. The weekend-only schedule box does not disprove them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 4,
+          "said": "Monday, November 30 8:30AM; Tuesday, December 1 8:30AM; Friday, December 4 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 4,
+          "said": "Monday 8:30AM; Tuesday 8:30AM; Friday 8:30AM (Announced Masses)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 4,
+          "said": "Monday 8:30AM; Tuesday 8:30AM; Friday 8:30AM (Announced Masses)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 4,
+          "said": "Monday 8:30AM; Tuesday 8:30AM; Friday 8:30AM (Announced Masses)"
+        },
+        {
+          "source": "website",
+          "url": "https://olfnewcastle.com/",
+          "said": "Daily Masses Monday 8:30am Tuesday 8:30am Thursday 8:30am Friday 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Friday, December 4\n8:30AM Jeanette Andress”"
+        }
+      ],
+      "rationale": "R35: the Announced Masses list Monday, Tuesday and Friday 8:30AM in all four issue weeks read, not marked special; the homepage's Daily Masses agree. The weekend-only schedule box does not disprove them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 4,
+          "said": "Thursday, Deember 3 9:00AM Joseph & Ann Mullin"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 4,
+          "said": "Thursday, November 26 Thanksgiving 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 3,
+          "said": "Mass on Thanksgiving will be at 9AM in the Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 4,
+          "said": "Thursday, November 19 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 4,
+          "said": "Thursday, November 12 8:30AM Novena"
+        },
+        {
+          "source": "website",
+          "url": "https://olfnewcastle.com/",
+          "said": "Daily Masses ... Thursday 8:30am"
+        }
+      ],
+      "rationale": "R28: Thursday was 8:30AM on Nov 12 and 19 and is 8:30am on the homepage; Nov 26 was 9AM for Thanksgiving (explained), but the newest issue lists Dec 3 at 9:00AM with no reason given. Leaning 8:30: the Dec 3 line looks carried over from the Thanksgiving week's 9:00AM line (R39), and Mon/Tue/Fri stay 8:30.",
+      "question": "Thursday weekday Mass at 8:30 AM or 9:00 AM?",
+      "options": [
+        {
+          "label": "Thu 8:30 AM",
+          "entry": {
+            "church_slug": "our-lady-of-fatima-new-castle",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Thu 9:00 AM",
+          "entry": {
+            "church_slug": "our-lady-of-fatima-new-castle",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 1,
+          "said": "Confessions: Every Saturday at 4PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 1,
+          "said": "Confessions: Every Saturday at 4PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 1,
+          "said": "Confessions: Every Saturday at 4PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 1,
+          "said": "Confessions: Every Saturday at 4PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: Every Saturday at 4PM.”"
+        }
+      ],
+      "rationale": "R1: printed in all four issues; no end time given (POLICY, Times). The website agrees: Saturday 4:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 1,
+          "said": "Bilingual on Thursday at 6PM in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 1,
+          "said": "Bilingual on Thursday at 6PM in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 1,
+          "said": "Bilingual on Thursday at 6PM in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 1,
+          "said": "Bilingual on Thursday at 6PM in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: Every Saturday at 4PM. Bilingual on Thursday at 6PM in the Church”"
+        }
+      ],
+      "rationale": "R1: printed in the confession line of all four issues; the website gives Thursday 6:00pm (Bilingual).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 3,
+          "said": "Mass will be held on Tuesday, December 8th at 8:30AM, 5:00PM and 7:00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Mass will be held on Tuesday, December 8th at 8:30AM, 5:00PM and 7:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: holy day Masses after as_of at times outside the weekly schedule; the 8:30AM is the weekly Tuesday Mass, not duplicated (POLICY, Weekly or dated rule 6). The 7:00PM is in Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 3,
+          "said": "Mass will be held on Tuesday, December 8th at 8:30AM, 5:00PM and 7:00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Mass will be held on Tuesday, December 8th at 8:30AM, 5:00PM and 7:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: holy day Masses after as_of at times outside the weekly schedule; the 8:30AM is the weekly Tuesday Mass, not duplicated (POLICY, Weekly or dated rule 6). The 7:00PM is in Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-new-castle",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 1,
+          "said": "First Fridays of the month is held in the Chapel beginning after 8:30AM with prayers and rosary."
+        },
+        {
+          "source": "agent",
+          "bulletin": "624460f0",
+          "page": 1,
+          "said": "First Fridays of the month is held in the Chapel beginning after 8:30AM with prayers and rosary."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f94f34d9",
+          "page": 1,
+          "said": "First Fridays of the month is held in the Chapel beginning after 8:30AM with prayers and rosary."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ef0dd9d",
+          "page": 1,
+          "said": "First Fridays of the month is held in the Chapel beginning after 8:30AM with prayers and rosary."
+        }
+      ],
+      "rationale": "R24: names only prayers and rosary, not Adoration, exposition or a Holy Hour.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8448716a",
+          "page": 3,
+          "said": "reopening Mass and tours of the restored St. Francis Xavier Shrine on Sunday, December 6, 2026. Tours will take place from 12 PM to 1:30 PM followed by a Mass"
+        }
+      ],
+      "rationale": "R22: the reopening Mass is at the Old Bohemia shrine, not this parish's church, and has no clock time (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "73d4e3c19e6b545103ae5069539992c7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T09:59:12.316156+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "8448716aae525c2ce7aef739152fc42c627495571843177523ded0d21b5cc379",
+        "fetched_at": "2026-11-29T17:45:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "624460f04b69e675dda319356090b677cbc842b199a313e3d35a1335165f8713",
+        "fetched_at": "2026-11-24T00:03:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "f94f34d9f7f2fe82b216a7634d86e00ed217ccdda7a3407ea78ac29a21478acd",
+        "fetched_at": "2026-11-15T16:37:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "7ef0dd9d3d8f944632e58d0c8d09edfd58996e806f57d29f6abc228b178af626",
+        "fetched_at": "2026-11-08T15:52:09Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003505,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday, November 30\n8:30AM Heather Lacey"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday, November 23\n8:30AM Eleanor Davidson (Family)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday, November 16\n8:30AM Mr. & Mrs. John Hudson"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Monday, November 9\n8:30AM Novena"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday, December 1\n8:30AM Yvette Demers"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Tuesday, November 24\n8:30AM Margie & John Blaschko (Dorothy Koekkoek)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Tuesday, November 17\n8:30AM Donald LaTorre (Family)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Tuesday, November 10\n8:30AM Novena"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Thursday, Deember 3\n9:00AM Joseph & Ann Mullin"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Friday, December 4\n8:30AM Jeanette Andress"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Friday, November 27\n8:30AM Marie Hudson"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Friday, November 20\n8:30AM Elizabeth Ramirez Tellez"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Friday, November 13\n8:30AM Novena"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 5PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 5PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 5PM Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 5PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30PM Spanish Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30PM Spanish Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30PM Spanish Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "7:30PM Spanish Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 9:30AM, Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 9:30AM, Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses: 9:30AM, Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Masses: 9:30AM, Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 9:30AM, Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 9:30AM, Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses: 9:30AM, Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday Masses: 9:30AM, Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 4PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 4PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 4PM."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 4PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual; in the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 4PM. Bilingual on Thursday at 6PM in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 4PM. Bilingual on Thursday at 6PM in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 4PM. Bilingual on Thursday at 6PM in the Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confessions: Every Saturday at 4PM. Bilingual on Thursday at 6PM in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Mass will be held on Tuesday, December 8th at 8:30AM, 5:00PM and 7:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-new-castle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Mass will be held on Tuesday, December 8th at 8:30AM, 5:00PM and 7:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "765ab77087b6309c472abb1affae0ec6d1b9c89c80a1b7823fae81cb6e0cc0c9",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o3"
+        ],
+        "slots": [
+          "s8"
+        ],
+        "opinion_said": "mass Thu 09:00 @our-lady-of-fatima-new-castle",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
