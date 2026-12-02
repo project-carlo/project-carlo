@@ -1,0 +1,3327 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-cross-immaculate-conception-dover-marydel",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:03:40Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:00:29Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: Holy Cross, Dover (weekend, daily 8/8:15 AM, Sat 8:30-10 confession, Adoration Chapel daily 5 AM-9 PM, and a new Monday 7 PM Spanish Mass from the Nov 8 and Nov 22 flyer, cancelled Dec 7 and 21) and Immaculate Conception, Marydel (Sun 8:30, 11:00, Spanish 1:30 PM; Thu 6 PM Spanish Mass, then 7 PM Adoration and confession). Marydel's Spanish Sunday Mass is 1:30 per the intentions and the parish site ('This is a change'), not the box's 1 pm. Open: Holy Cross's website-only First Friday vigil (lean leave out).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+      "fetched_at": "2026-11-24T00:03:40Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8294c93a8ab5295ee0569a1ae0914d9d2b170f268f96f42506ae01490239d6cf",
+      "fetched_at": "2026-11-15T16:36:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "afeffcb6561babea424ce2e1cd6ee094d12932c6470bb12a77cfff53dcd6d4aa",
+      "fetched_at": "2026-11-08T15:52:06Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+      "bulletins": [
+        "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+        "8294c93a8ab5295ee0569a1ae0914d9d2b170f268f96f42506ae01490239d6cf",
+        "afeffcb6561babea424ce2e1cd6ee094d12932c6470bb12a77cfff53dcd6d4aa"
+      ],
+      "cached": false,
+      "cost_usd": 0.006324,
+      "at": "2026-12-02T14:06:16.899045+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Saturday, Vigil, 5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Saturday, Vigil, 5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Saturday, Vigil, 5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "28 SATURDAY ... HC 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday, Vigil, 5 pm”"
+        }
+      ],
+      "rationale": "R1: Holy Cross schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Sunday, 7:30, 9:30, 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Sunday, 7:30, 9:30, 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Sunday, 7:30, 9:30, 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "29 SUNDAY HC 7:30 am ... HC 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 7:30, 9:30, 11:30 am Spanish”"
+        }
+      ],
+      "rationale": "R1: Holy Cross schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Sunday, 7:30, 9:30, 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Sunday, 7:30, 9:30, 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Sunday, 7:30, 9:30, 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "29 SUNDAY HC 7:30 am ... HC 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 7:30, 9:30, 11:30 am Spanish”"
+        }
+      ],
+      "rationale": "R1: Holy Cross schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Sunday, 7:30, 9:30, 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Sunday, 7:30, 9:30, 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross SUNDAY MASS SCHEDULE Sunday, 7:30, 9:30, 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "29 SUNDAY ... HC 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 7:30, 9:30, 11:30 am Spanish”"
+        }
+      ],
+      "rationale": "R1: Holy Cross schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "23 MONDAY HC 8:00 am ... 24 TUEDAY HC 8:00 am ... 27 FRIDAY HC 8:00 am ... 28 SATURDAY HC 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday and Saturday, 8 am”"
+        }
+      ],
+      "rationale": "R1: Holy Cross daily schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "23 MONDAY HC 8:00 am ... 24 TUEDAY HC 8:00 am ... 27 FRIDAY HC 8:00 am ... 28 SATURDAY HC 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday and Saturday, 8 am”"
+        }
+      ],
+      "rationale": "R1: Holy Cross daily schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "23 MONDAY HC 8:00 am ... 24 TUEDAY HC 8:00 am ... 27 FRIDAY HC 8:00 am ... 28 SATURDAY HC 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday and Saturday, 8 am”"
+        }
+      ],
+      "rationale": "R1: Holy Cross daily schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "23 MONDAY HC 8:00 am ... 24 TUEDAY HC 8:00 am ... 27 FRIDAY HC 8:00 am ... 28 SATURDAY HC 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday and Saturday, 8 am”"
+        }
+      ],
+      "rationale": "R1: Holy Cross daily schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 5,
+          "said": "12 THURSDAY HC 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday, Friday and Saturday, 8 am”"
+        }
+      ],
+      "rationale": "R1: Holy Cross daily schedule box of all three issues. The newest issue's Thursday is Thanksgiving at 9:00 (dated slot), which R17 does not treat as a cancellation; the Nov 8 issue's intentions give Thursday 8:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Wednesday – 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Wednesday – 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "DAILY MASS SCHEDULE Wednesday – 8:15 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "25 WEDNESDAY HC 8:15 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday – 8:15 am”"
+        }
+      ],
+      "rationale": "R1: Holy Cross daily schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 2,
+          "said": "Our Thanksgiving Day Mass will be held on Thursday, November 26, at 9:00 AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "26 THURSDAY HC 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Our Thanksgiving Day Mass will be held on Thursday, November 26, at 9:00 AM.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass after as_of. R17: the bulletin does not say the 8:00 is cancelled, so the weekly Thursday slot stays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 7,
+          "said": "PARROQUIA DE LA SANTA CRUZ flyer: NUEVA MISA EN ESPAÑOL, MISA, ADORACIÓN Y CONFESIONES, Holy Cross, AGENDA 2026/2027: LUNES NOV. 9, 16, 23, 30, DIC 14, 28, ENE. 4, 11, 18, 25 - 7PM MISA; 631 S STATE ST, DOVER"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 7,
+          "said": "PARROQUIA DE LA SANTA CRUZ flyer: NUEVA MISA EN ESPAÑOL, MISA, ADORACIÓN Y CONFESIONES, Holy Cross, AGENDA 2026/2027: LUNES NOV. 9, 16, 23, 30, DIC 14, 28, ENE. 4, 11, 18, 25 - 7PM MISA; 631 S STATE ST, DOVER"
+        }
+      ],
+      "rationale": "R1, R35, POLICY Weekly or dated rule 4: the flyer prints the same Monday 7 PM Mass for every Monday Nov 9-Jan 25 (except two dates), in the Nov 8 and Nov 22 issues. The p1 box and the holycrossdover.org homepage do not list it, but it is a new Mass ('Nueva Misa') and a schedule box missing it is not a contradiction. No season: the agenda runs past January without saying it ends (R15).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 7,
+          "said": "LUNES DIC. 7 NO AHY MISA"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 7,
+          "said": "LUNES DIC. 7 NO AHY MISA"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “DIC. 7 NO HAY MISA”"
+        }
+      ],
+      "rationale": "R1, R16: the flyer cancels the Monday 7 PM Spanish Mass on Dec 7.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 7,
+          "said": "LUNES DIC. 21 NO HAY MISA"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 7,
+          "said": "LUNES DIC. 21 NO HAY MISA"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “DIC. 21 NO HAY MISA”"
+        }
+      ],
+      "rationale": "R1, R16: the flyer cancels the Monday 7 PM Spanish Mass on Dec 21.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish Mass, Adoration and Confession"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 7,
+          "said": "NUEVA MISA EN ESPAÑOL - MISA, ADORACIÓN Y CONFESIONES ... 7PM MISA"
+        }
+      ],
+      "rationale": "POLICY, Final source checks: the flyer times only the Mass; Adoration and Confession have no time of their own, so none is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross CONFESSION SCHEDULE Saturday, 8:30 am—10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross CONFESSION SCHEDULE Saturday, 8:30 am—10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross CONFESSION SCHEDULE Saturday, 8:30 am—10:00 am"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org",
+          "said": "Confession Saturday - 8:45 a.m. to 10 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday, 8:30 am—10:00 am”"
+        }
+      ],
+      "rationale": "R1: all three issues print 8:30-10:00. The holycrossdover.org homepage says 8:45; the bulletins win, as in precedent st-matthew-corpus-christi-wilmington s17 (bulletin box over an undated website time).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Fridays in Lent"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... Friday in Lent, 5:30pm"
+        }
+      ],
+      "rationale": "R33: Lent can't be written as a season of fixed months, and it is out of season now; update mode will read the Lenten bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org",
+          "said": "Anytime by Appointment!"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Federal holidays only"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "Federal Holidays, 9 am only (Presidents Day, MLK Day, Memorial Day, Independence Day, Labor Day, Columbus Day)"
+        }
+      ],
+      "rationale": "R33, POLICY Dates: a rule for named holidays, not a weekly slot, and no such holiday has a printed date in the issues; dates are not projected. Update mode will read the issues before each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/adoration-chapel",
+          "said": "We are blessed here at Holy Cross to have a Perpetual Adoration Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily, 5am—9pm”"
+        }
+      ],
+      "rationale": "R1, R38: the Holy Cross box of all three issues gives the Adoration Chapel daily 5 AM-9 PM (the holycrossdover.org homepage says 'Adoration Daily - 5 a.m. to 9 p.m.'), and the website places the chapel 'here at Holy Cross'. Not R46: the bulletin's hours and the p4 sign-up grid (5am to 9pm) bound it, despite the website's word 'Perpetual'. Exposition not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/adoration-chapel",
+          "said": "We are blessed here at Holy Cross to have a Perpetual Adoration Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily, 5am—9pm”"
+        }
+      ],
+      "rationale": "R1, R38: the Holy Cross box of all three issues gives the Adoration Chapel daily 5 AM-9 PM (the holycrossdover.org homepage says 'Adoration Daily - 5 a.m. to 9 p.m.'), and the website places the chapel 'here at Holy Cross'. Not R46: the bulletin's hours and the p4 sign-up grid (5am to 9pm) bound it, despite the website's word 'Perpetual'. Exposition not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/adoration-chapel",
+          "said": "We are blessed here at Holy Cross to have a Perpetual Adoration Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily, 5am—9pm”"
+        }
+      ],
+      "rationale": "R1, R38: the Holy Cross box of all three issues gives the Adoration Chapel daily 5 AM-9 PM (the holycrossdover.org homepage says 'Adoration Daily - 5 a.m. to 9 p.m.'), and the website places the chapel 'here at Holy Cross'. Not R46: the bulletin's hours and the p4 sign-up grid (5am to 9pm) bound it, despite the website's word 'Perpetual'. Exposition not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/adoration-chapel",
+          "said": "We are blessed here at Holy Cross to have a Perpetual Adoration Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily, 5am—9pm”"
+        }
+      ],
+      "rationale": "R1, R38: the Holy Cross box of all three issues gives the Adoration Chapel daily 5 AM-9 PM (the holycrossdover.org homepage says 'Adoration Daily - 5 a.m. to 9 p.m.'), and the website places the chapel 'here at Holy Cross'. Not R46: the bulletin's hours and the p4 sign-up grid (5am to 9pm) bound it, despite the website's word 'Perpetual'. Exposition not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/adoration-chapel",
+          "said": "We are blessed here at Holy Cross to have a Perpetual Adoration Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily, 5am—9pm”"
+        }
+      ],
+      "rationale": "R1, R38: the Holy Cross box of all three issues gives the Adoration Chapel daily 5 AM-9 PM (the holycrossdover.org homepage says 'Adoration Daily - 5 a.m. to 9 p.m.'), and the website places the chapel 'here at Holy Cross'. Not R46: the bulletin's hours and the p4 sign-up grid (5am to 9pm) bound it, despite the website's word 'Perpetual'. Exposition not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/adoration-chapel",
+          "said": "We are blessed here at Holy Cross to have a Perpetual Adoration Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily, 5am—9pm”"
+        }
+      ],
+      "rationale": "R1, R38: the Holy Cross box of all three issues gives the Adoration Chapel daily 5 AM-9 PM (the holycrossdover.org homepage says 'Adoration Daily - 5 a.m. to 9 p.m.'), and the website places the chapel 'here at Holy Cross'. Not R46: the bulletin's hours and the p4 sign-up grid (5am to 9pm) bound it, despite the website's word 'Perpetual'. Exposition not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "holy cross ADORATION CHAPEL HOURS Daily, 5am—9pm"
+        },
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/adoration-chapel",
+          "said": "We are blessed here at Holy Cross to have a Perpetual Adoration Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily, 5am—9pm”"
+        }
+      ],
+      "rationale": "R1, R38: the Holy Cross box of all three issues gives the Adoration Chapel daily 5 AM-9 PM (the holycrossdover.org homepage says 'Adoration Daily - 5 a.m. to 9 p.m.'), and the website places the chapel 'here at Holy Cross'. Not R46: the bulletin's hours and the p4 sign-up grid (5am to 9pm) bound it, despite the website's word 'Perpetual'. Exposition not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-marydel",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "icc SUNDAY MASS SCHEDULE Sunday, 8:30, 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "icc SUNDAY MASS SCHEDULE Sunday, 8:30, 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "icc SUNDAY MASS SCHEDULE Sunday, 8:30, 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "29 SUNDAY ... ICC 8:30 am ... ICC 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 8:30, 11 am”"
+        }
+      ],
+      "rationale": "R1: ICC schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-marydel",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "icc SUNDAY MASS SCHEDULE Sunday, 8:30, 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "icc SUNDAY MASS SCHEDULE Sunday, 8:30, 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "icc SUNDAY MASS SCHEDULE Sunday, 8:30, 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "29 SUNDAY ... ICC 8:30 am ... ICC 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 8:30, 11 am”"
+        }
+      ],
+      "rationale": "R1: ICC schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-marydel",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 5,
+          "said": "ICC 1:30 pm For The People"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 5,
+          "said": "ICC 1:30 pm For The People"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 5,
+          "said": "ICC 1:30 pm For The People"
+        },
+        {
+          "source": "website",
+          "url": "https://www.iccmarydel.org/mass-232324.html",
+          "said": "SUNDAY AFTERNOON 1:30 pm (Spanish) This is a change"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "icc SUNDAY MASS SCHEDULE Sunday, 1 pm, Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "icc SUNDAY MASS SCHEDULE Sunday, 1 pm, Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "icc SUNDAY MASS SCHEDULE Sunday, 1 pm, Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “ICC 1:30 pm For The People”"
+        }
+      ],
+      "rationale": "R40: the p1 box (a fixed template) says 1 pm, but the intentions of all three issues give ICC 1:30 pm each Sunday, and the parish's own Mass Schedule page says '1:30 pm (Spanish) This is a change'. The newer, explicit correction explains the difference, so the box's 1 pm is out of date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-marydel",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 1,
+          "said": "icc DAILY MASS SCHEDULE Thursday, 6 pm, Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 1,
+          "said": "icc DAILY MASS SCHEDULE Thursday, 6 pm, Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 1,
+          "said": "icc DAILY MASS SCHEDULE Thursday, 6 pm, Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 7,
+          "said": "PARROQUIA DE LA INMACULADA CONCEPCION- MARYDEL: Todos están invitados todos los Jueves a la Santa Misa a las 6pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 7,
+          "said": "PARROQUIA DE LA INMACULADA CONCEPCION- MARYDEL: Todos están invitados todos los Jueves a la Santa Misa a las 6pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 7,
+          "said": "PARROQUIA DE LA INMACULADA CONCEPCION- MARYDEL: Todos están invitados todos los Jueves a la Santa Misa a las 6pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday, 6 pm, Spanish”"
+        }
+      ],
+      "rationale": "R1: ICC box and the Marydel section of the Spanish page in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-marydel",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 6:00 PM Spanish Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 7,
+          "said": "PARROQUIA DE LA INMACULADA CONCEPCION- MARYDEL: Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 7,
+          "said": "PARROQUIA DE LA INMACULADA CONCEPCION- MARYDEL: Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 7,
+          "said": "PARROQUIA DE LA INMACULADA CONCEPCION- MARYDEL: Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+        },
+        {
+          "source": "website",
+          "url": "https://www.iccmarydel.org/mass-232324.html",
+          "said": "THURSDAY EVENING 6:00 pm (Spanish) Followed by Holy Hour and Confession"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones.”"
+        }
+      ],
+      "rationale": "R1, R35: the Marydel section prints Thursday 7 PM Adoration in all three issues. No end time is printed, so none is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-marydel",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0e944068",
+          "page": 7,
+          "said": "A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8294c93a",
+          "page": 7,
+          "said": "A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 7,
+          "said": "A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+        },
+        {
+          "source": "website",
+          "url": "https://www.iccmarydel.org/mass-232324.html",
+          "said": "At Marydel THURSDAY after 6pm Spanish Mass (if Mass is cancelled, there are no confessions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones.”"
+        }
+      ],
+      "rationale": "R1, R10, POLICY Times: confession during the Thursday 7 PM Adoration takes its times (no end printed).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/first-friday-first-saturday",
+          "said": "Each month from October to June, the Church of the Holy Cross hosts a Communion for Reparation Vigil. It begins at 8:00pm with scriptural rosary and confessions, continues with a 9:00pm Mass in honor of the Sacred Heart of Jesus, followed with Holy Hours of Adoration and concludes with a 12 midnight Saturday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "afeffcb6",
+          "page": 5,
+          "said": "6 FRIDAY HC 8:00 am; 7 SATURDAY HC 8:00 am, HC 5:00 pm"
+        }
+      ],
+      "rationale": "R29, R6: website only. The Nov 1 issue covers first Friday Nov 6 and its intentions list only the 8:00 AM Friday Mass and no midnight Mass; no issue mentions the vigil. The page is undated, names no week ('each month', under a First Friday/First Saturday heading), and the same site's homepage gives a confession time the bulletins contradict, so it may be stale. Leaning leave out.",
+      "question": "Add Holy Cross's First Friday Communion for Reparation Vigil (8 PM confessions, 9 PM Mass, Oct-June), which only the website gives?",
+      "options": [
+        {
+          "label": "First Fridays, Oct-June",
+          "entry": {
+            "church_slug": "holy-cross-dover",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "21:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": null,
+              "end_month": 6,
+              "end_day": null
+            },
+            "note": "Communion for Reparation Vigil"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "ff-vigil"
+    },
+    {
+      "id": "s34",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/first-friday-first-saturday",
+          "said": "It begins at 8:00pm with scriptural rosary and confessions, continues with a 9:00pm Mass"
+        }
+      ],
+      "rationale": "R29, R6: website only; see the 9 PM Mass slot of this group. Leaning leave out.",
+      "question": "Add Holy Cross's First Friday Communion for Reparation Vigil (8 PM confessions, 9 PM Mass, Oct-June), which only the website gives?",
+      "options": [
+        {
+          "label": "First Fridays, Oct-June",
+          "entry": {
+            "church_slug": "holy-cross-dover",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "20:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": null,
+              "end_month": 6,
+              "end_day": null
+            },
+            "note": "Communion for Reparation Vigil"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "ff-vigil"
+    },
+    {
+      "id": "s35",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-dover",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 10,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": "Midnight Mass ending the First Friday vigil"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://holycrossdover.org/worshipping/first-friday-first-saturday",
+          "said": "followed with Holy Hours of Adoration and concludes with a 12 midnight Saturday Mass in honor of the Immaculate Heart of Mary"
+        }
+      ],
+      "rationale": "R33: the midnight Mass is on the Saturday after first Friday, which is not always a first Saturday; the vigil's Holy Hours have no time of their own (R24). Website only in any case.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "4240b09a8d582673767ddaef3c08be6c",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T14:06:16.899045+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "0e944068718c9655d145d4112b0fcd6cef0fad5bc89835e628c41cbfb0e4c065",
+        "fetched_at": "2026-11-24T00:03:40Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "8294c93a8ab5295ee0569a1ae0914d9d2b170f268f96f42506ae01490239d6cf",
+        "fetched_at": "2026-11-15T16:36:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "afeffcb6561babea424ce2e1cd6ee094d12932c6470bb12a77cfff53dcd6d4aa",
+        "fetched_at": "2026-11-08T15:52:06Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006324,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-01",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday – 8:15 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday – 8:15 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday – 8:15 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday, Vigil, 5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday, Vigil, 5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday, Vigil, 5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 7:30, 9:30, 11:30 am Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 7:30, 9:30, 11:30 am Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 7:30, 9:30, 11:30 am Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 7:30, 9:30, 11:30 am Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 7:30, 9:30, 11:30 am Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 7:30, 9:30, 11:30 am Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 7:30, 9:30, 11:30 am Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 7:30, 9:30, 11:30 am Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 7:30, 9:30, 11:30 am Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "immaculate-conception-marydel",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 8:30, 11 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 8:30, 11 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 8:30, 11 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "immaculate-conception-marydel",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 8:30, 11 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 8:30, 11 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 8:30, 11 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "immaculate-conception-marydel",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 1 pm, Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 1 pm, Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 1 pm, Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "immaculate-conception-marydel",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "ICC 1:30 pm For The People"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "ICC 1:30 pm For The People"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "ICC 1:30 pm For The People"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "immaculate-conception-marydel",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday, 6 pm, Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday, 6 pm, Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday, 6 pm, Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday, 8:30 am—10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday, 8:30 am—10:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday, 8:30 am—10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "immaculate-conception-marydel",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily, 5am—9pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "immaculate-conception-marydel",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Todos están invitados todos los Jueves a la Santa Misa a las 6pm. A las 7pm Adoración al Santísimo Sacramento y Confesiones."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Our Thanksgiving Day Mass will be held on Thursday, November 26, at 9:00 AM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "26 THURSDAY HC 9:00 am Donald Poliquin"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-30",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "NOV. 30 7PM MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "NOV. 30 7PM MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "NOV. 30 7PM MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "DIC. 14 7PM MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "DIC. 14 7PM MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "DIC. 14 7PM MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-28",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "DIC. 28 7PM MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "DIC. 28 7PM MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "DIC. 28 7PM MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "ENE. 4 7PM MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "ENE. 4 7PM MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "ENE. 4 7PM MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-11",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "ENE. 11 7PM MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "ENE. 11 7PM MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "ENE. 11 7PM MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-18",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "ENE. 18 7PM MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "ENE. 18 7PM MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "ENE. 18 7PM MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-25",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "ENE. 25 7PM MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "ENE. 25 7PM MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "ENE. 25 7PM MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "DIC. 7 NO HAY MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "DIC. 7 NO HAY MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "DIC. 7 NO HAY MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "DIC. 21 NO HAY MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "DIC. 21 NO HAY MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "DIC. 21 NO HAY MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "holy-cross-dover",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday, Friday and Saturday, 8 am"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Our Thanksgiving Day Mass will be held on Thursday, November 26, at 9:00 AM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "26 THURSDAY HC 9:00 am Donald Poliquin"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f5b8dba60f8c8ecac9fca9ff9db2ffb61148cad64670ea88decc132ce6ab1f3c",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [],
+        "opinion_said": "mass Sun 13:00 @immaculate-conception-marydel",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0e944068",
+              "page": 5,
+              "said": "29 SUNDAY ... ICC 1:30 pm For The People"
+            }
+          ],
+          "why": "R40: the p1 box's 'Sunday, 1 pm, Spanish' is a fixed template; the intentions of all three issues (0e944068, 8294c93a, afeffcb6 p5) give ICC 1:30 pm each Sunday, and the parish's Mass Schedule page says '1:30 pm (Spanish) This is a change', which explains the difference. Seed has it at 13:30 (s29).",
+          "at": "2026-12-02T14:07:01Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o36"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-26 08:00 cancelled @holy-cross-dover",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0e944068",
+              "page": 2,
+              "said": "Our Thanksgiving Day Mass will be held on Thursday, November 26, at 9:00 AM."
+            }
+          ],
+          "why": "R17: the bulletin lists a 9:00 AM holiday Mass but never says the 8:00 is cancelled, moved or replaced; this is R17's own example (record the dated 9:00, leave the weekly slot alone). The p1 'Federal Holidays, 9 am only' list names specific holidays and not Thanksgiving.",
+          "at": "2026-12-02T14:07:05Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Mon 19:00 @holy-cross-dover",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0e944068",
+              "page": 7,
+              "said": "NUEVA MISA EN ESPAÑOL ... Holy Cross AGENDA 2026/2027: LUNES NOV. 9, 16, 23, 30, DIC 14, 28, ENE. 4, 11, 18, 25 - 7PM MISA; 631 S STATE ST, DOVER"
+            }
+          ],
+          "why": "R1, R35, POLICY Weekly or dated rule 4: the flyer (image, in the Nov 8 issue 8294c93a p7 too) prints the same Monday 7 PM Mass at Holy Cross every Monday Nov 9-Jan 25 except Dec 7 and 21 (recorded as cancellations); the flyer is an image, which the second reader may have missed.",
+          "at": "2026-12-02T14:07:09Z"
+        }
+      }
+    ]
+  }
+}
