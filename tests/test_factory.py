@@ -838,6 +838,61 @@ def test_answers_after_the_pr_opened_go_to_a_follow_up_run(env: Env) -> None:
     assert first["kind"] == "start" and "It is open; map it." in first["prompt"]
 
 
+def test_a_pr_body_past_githubs_limit_continues_in_comments() -> None:
+    decisions = [f"- `parish-{i}` s{i}: a question? Chose: yes. " + "why " * 40
+                 for i in range(300)]
+    body = "\n".join(["Opened by the factory.", "", "## Decisions", "", "### By judgment", "",
+                      *decisions, "", "## Parked parishes", "", "- none"])
+    parts = forge_mod.split_body(body, limit=5_000)
+    assert len(parts) > 2 and all(len(p) <= 5_200 for p in parts)
+    assert "continued in" in parts[0]
+    assert parts[1].startswith("<!-- factory part 1 -->")
+    assert "### By judgment (continued)" in parts[1]
+    joined = "\n".join(parts)
+    assert all(line in joined for line in body.split("\n"))
+    assert forge_mod.split_body("short") == ["short"]
+
+
+def test_gh_forge_posts_only_the_parts_a_retry_is_missing(
+        monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    calls: list[tuple[str, ...]] = []
+    comments: list[str] = []
+    prs: list[str] = []
+
+    def gh(*args: str, cwd: Path | None = None, input: str | None = None) -> str:
+        calls.append(args)
+        if args[:2] == ("pr", "list"):
+            return json.dumps([{"url": u} for u in prs])
+        if args[:2] == ("pr", "create"):
+            assert input is not None and len(input) <= forge_mod.PART_LIMIT + 200
+            prs.append("https://github.com/o/r/pull/1")
+            return prs[0] + "\n"
+        if args[:2] == ("pr", "view"):
+            return "\n".join(comments)
+        if args[:2] == ("pr", "comment"):
+            assert input is not None
+            if len(comments) == 1 and not calls_failed:
+                calls_failed.append(True)
+                raise FactoryError("gh pr comment: network down")
+            comments.append(input)
+            return ""
+        raise AssertionError(args)
+
+    calls_failed: list[bool] = []
+    monkeypatch.setattr(forge_mod, "_gh", gh)
+    body = "## Decisions\n\n" + "\n".join("- " + "x" * 1_000 for _ in range(150))
+    gh_forge = forge_mod.GhForge(tmp_path)
+    with pytest.raises(FactoryError):
+        gh_forge.open_pr(tmp_path, "factory/r", "main", "title", body)
+    assert len(comments) == 1
+    url = gh_forge.open_pr(tmp_path, "factory/r", "main", "title", body)
+    assert url == "https://github.com/o/r/pull/1"
+    assert sum(1 for c in calls if c[:2] == ("pr", "create")) == 1
+    assert len(comments) == len(forge_mod.split_body(body)) - 1 == 2
+    assert [c.split("\n")[0] for c in comments] == ["<!-- factory part 1 -->",
+                                                    "<!-- factory part 2 -->"]
+
+
 def test_a_squash_merged_pr_counts_as_merged(env: Env) -> None:
     d = env.dispatcher(map_script())
     drive(d)
