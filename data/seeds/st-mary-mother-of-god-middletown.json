@@ -1,0 +1,2670 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-mother-of-god-middletown",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:09:27Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T04:26:07Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: St. Mary, Mother of God Church (weekend, weekday Masses, First Friday Healing Mass) and Our Lady of the Most Blessed Sacrament Shrine (Saturday 8:15 Mass, perpetual Adoration, First Friday Nocturnal Adoration). All three bulletins (Nov 8-29, image-only) print the same schedule box, matching the website. Open: which church hosts Confession (no heading names one) and the staff's Wednesday Holy Hour.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+      "fetched_at": "2026-11-24T00:09:27Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a96a61c150a44de6bdddaa9aaa27777a00311e8236adce9eedbe16e527f4871c",
+      "fetched_at": "2026-11-15T16:18:46Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "79b722f3ca1d4d666c35886be7ba8b4872984a087451417bd4f0edbaca75a6d5",
+      "fetched_at": "2026-11-08T15:43:42Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+      "bulletins": [
+        "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+        "a96a61c150a44de6bdddaa9aaa27777a00311e8236adce9eedbe16e527f4871c",
+        "79b722f3ca1d4d666c35886be7ba8b4872984a087451417bd4f0edbaca75a6d5"
+      ],
+      "cached": false,
+      "cost_usd": 0.009592,
+      "at": "2026-12-02T04:31:48.864940+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Saint Mary, Mother of God Church Saturday Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Saint Mary, Mother of God Church Saturday Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Saint Mary, Mother of God Church Saturday Vigil: 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday Vigil: 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues (p4 newest, p3 older); the website's Mass Times page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues under Saint Mary, Mother of God Church; the Nov 29 intentions (p8) list all four Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues under Saint Mary, Mother of God Church; the Nov 29 intentions (p8) list all four Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues under Saint Mary, Mother of God Church; the Nov 29 intentions (p8) list all four Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues under Saint Mary, Mother of God Church; the Nov 29 intentions (p8) list all four Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Daily Mass Monday through Friday , 8:15 am & 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Daily Mass Monday through Friday, 8:15 am & 12 pm”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Mary, Mother of God Church in all three issues' schedule box; the p8 intentions list 8:15 and 12:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "Our Lady of the Most Blessed Sacrament Shrine Saturday 8:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "Our Lady of the Most Blessed Sacrament Shrine Saturday 8:15am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "Our Lady of the Most Blessed Sacrament Shrine Saturday 8:15am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Our Lady of the Most Blessed Sacrament Shrine\nSaturday 8:15am”"
+        }
+      ],
+      "rationale": "R1: printed under the Shrine's own heading in all three issues; the website gives 'Saturday: 8:15 AM - Our Lady of the Most Blessed Sacrament Shrine'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.mmog.church/masstimes",
+          "said": "Confession Times Thursday: 3:30 PM to 4:30 PM Saturday: 1:00 PM to 2:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm”"
+        }
+      ],
+      "rationale": "R32: the times sit under a parish-wide SACRAMENTS heading, not under either church's heading. Leaning St. Mary: it is the parish church (19 Cherry Tree Farm Rd, the address on the website's Mass Times page that lists these confession times), holds every Mass but the Saturday 8:15, and the Shrine is the perpetual adoration chapel. No source names the church.",
+      "question": "Confessions (Sat 1-2 PM, Thu 3:30-4:30 PM): at St. Mary, Mother of God Church?",
+      "options": [
+        {
+          "label": "At St. Mary, Mother of God Church",
+          "entry": {
+            "church_slug": "st-mary-mother-of-god-middletown",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "13:00",
+            "end_time": "14:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "At the Shrine",
+          "entry": {
+            "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "13:00",
+            "end_time": "14:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "confession-church"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 4,
+          "said": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.mmog.church/masstimes",
+          "said": "Confession Times Thursday: 3:30 PM to 4:30 PM Saturday: 1:00 PM to 2:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 3,
+          "said": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 3,
+          "said": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm”"
+        }
+      ],
+      "rationale": "R32: the times sit under a parish-wide SACRAMENTS heading, not under either church's heading. Leaning St. Mary: it is the parish church (19 Cherry Tree Farm Rd, the address on the website's Mass Times page that lists these confession times), holds every Mass but the Saturday 8:15, and the Shrine is the perpetual adoration chapel. No source names the church.",
+      "question": "Confessions (Sat 1-2 PM, Thu 3:30-4:30 PM): at St. Mary, Mother of God Church?",
+      "options": [
+        {
+          "label": "At St. Mary, Mother of God Church",
+          "entry": {
+            "church_slug": "st-mary-mother-of-god-middletown",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "At the Shrine",
+          "entry": {
+            "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "confession-church"
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Healing Mass"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 6,
+          "said": "SAINT MARY, MOTHER OF GOD CHURCH FIRST FRIDAY HEALING MASS DECEMBER 4, 2026 Time 6:30 PM 19 Cherry Tree Farm Rd Middletown, New Jersey"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 10,
+          "said": "Financial Report 11/8/2026 ... Healing Mass $900.00"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 2: the poster names the service 'First Friday Healing Mass', so it is first Fridays with this month's date; nothing marks it one-time, and the Nov 15 financial report shows a Healing Mass collection the week of the Nov 6 first Friday. Address is the church's.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "21:00",
+        "end_time": "22:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Nocturnal Adoration"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 6,
+          "said": "Nocturnal Adoration Friday December 4, 2026 9-10 pm ... All are welcome to join in a sacred hour of Eucharistic Adoration and prayer as we recite the Office of the Blessed Sacrament on the first Friday of every month at Our Lady of the Most Blessed Sacrament Shrine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Nocturnal Adoration\nFriday December 4, 2026\n9-10 pm\nAll are welcome to join in a sacred hour of Eucharistic Adoration and prayer as we recite the Office of the Blessed Sacrament on the first Friday of every month at Our Lady of the Most Blessed Sacrament Shrine”"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 2: 'on the first Friday of every month', open to all, at the Shrine. R37/R46: a scheduled Holy Hour at a 24-hour chapel keeps its own slot (as st-gabriel-marlboro s26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-20",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "O Holy Night"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 7,
+          "said": "December 20 • 7pm • Adoration Shrine O Holy Night An evening of candlelight and acoustic guitar"
+        }
+      ],
+      "rationale": "R24: a music evening; 'Adoration Shrine' names the venue, and the card does not call the event Adoration, Mass or Confession. The Shrine's 24-hour Adoration already covers that evening.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 10,
+          "said": "Christmas Mass Schedule Christmas Eve 4:00 P.M. (both Church & Shrine)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Christmas Eve\n4:00 P.M. (both Church & Shrine)”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's Christmas Mass Schedule; '(both Church & Shrine)' places a 4 PM Mass at each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 10,
+          "said": "Christmas Eve 4:00 P.M. (both Church & Shrine)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Christmas Eve\n4:00 P.M. (both Church & Shrine)”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's Christmas Mass Schedule names the Shrine for the 4 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 10,
+          "said": "Christmas Eve 4:00 P.M. (both Church & Shrine) 6:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Christmas Eve\n6:00 P.M.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass on the poster of Saint Mary, Mother of God Church; only the 4 PM line names the Shrine, so the other times are at the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemn Midnight Mass"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 10,
+          "said": "Solemn Midnight Mass 12:00 A.M. with Saint Mary Glorious Choir and Orchestra"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Solemn Midnight Mass\n12:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass at the church (the parish choir; only the 4 PM line names the Shrine). The 11:30 PM concert before it is not a Mass (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 10,
+          "said": "Christmas Day 8:00 A.M. • 10:00 A.M. • 12:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Christmas Day\n8:00 A.M. • 10:00 A.M. • 12:00 P.M.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses on the church's Christmas poster; only the Christmas Eve 4 PM line names the Shrine.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 10,
+          "said": "Christmas Day 8:00 A.M. • 10:00 A.M. • 12:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Christmas Day\n8:00 A.M. • 10:00 A.M. • 12:00 P.M.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses on the church's Christmas poster; only the Christmas Eve 4 PM line names the Shrine.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 10,
+          "said": "Christmas Day 8:00 A.M. • 10:00 A.M. • 12:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Christmas Day\n8:00 A.M. • 10:00 A.M. • 12:00 P.M.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses on the church's Christmas poster; only the Christmas Eve 4 PM line names the Shrine.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 6,
+          "said": "SAINT MARY, MOTHER OF GOD CHURCH STAFF HOLY HOUR Let us know your prayer intentions and we will bring them before the Lord during our Holy Hour. WEDNESDAY - 2:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79b722f3",
+          "page": 4,
+          "said": "STAFF HOLY HOUR ... WEDNESDAY - 2:00 P.M."
+        }
+      ],
+      "rationale": "R30, R29: the Nov 8 and Nov 15 issues print it, the Nov 29 issue does not. It is the parish staff's Holy Hour, and the poster invites prayer intentions, not attendance, so it may not be public; no end time is given. The photo shows the church with the monstrance.",
+      "question": "Add the Staff Holy Hour, Wednesdays 2:00 PM at the church?",
+      "options": [
+        {
+          "label": "Wednesdays 2:00 PM",
+          "entry": {
+            "church_slug": "st-mary-mother-of-god-middletown",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "14:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Staff Holy Hour"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Perpetual Adoration Chapel",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 6,
+          "said": "LOCATION: OUR LADY OF THE MOST BLESSED SACRAMENT PERPETUAL ADORATION CHAPEL 26 LEONARDVILLE RD NEW MONMOUTH, NJ"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 10,
+          "said": "SUPPORT THE SHRINE AT ST. MARY'S ... Help us continue this beautiful ministry of perpetual adoration."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab6a9b7e",
+          "page": 8,
+          "said": "Saint Mary Church & Adoration Chapel Candles ... Special Intentions for The Prayer Requests of Our Diocesan Shrine Adorers & Visitors"
+        },
+        {
+          "source": "website",
+          "url": "https://www.mmog.church/adoration",
+          "said": "Join us at the Our Lady of the Most Blessed Sacrament Shrine, where parishioners have been adoring Jesus in the Holy Eucharist 24/7 since May 1997.",
+          "schedule_check": {
+            "checked_at": "2026-12-02T04:31:03Z",
+            "current_because": "Read 2026-12-01; the site's news is dated Nov 24, 2026, its Mass Times page gives the same Mass and confession times as the Nov 29 bulletin, and the adoration page recruits adorers for the ongoing 24/7 schedule.",
+            "bulletin": "ab6a9b7e",
+            "fits_because": "The Nov 29 bulletin names the Shrine's adorers (p8) and its first-Friday Nocturnal Adoration (p6); the Nov 15 issue calls it the Perpetual Adoration Chapel at 26 Leonardville Rd, the Shrine's listed address."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://www.mmog.church/masstimes",
+          "said": "Adoration Perpetual: Our Lady of the Most Blessed Sacrament Shrine",
+          "schedule_check": {
+            "checked_at": "2026-12-02T04:31:03Z",
+            "current_because": "Read 2026-12-01; the site's news is dated Nov 24, 2026, its Mass Times page gives the same Mass and confession times as the Nov 29 bulletin, and the adoration page recruits adorers for the ongoing 24/7 schedule.",
+            "bulletin": "ab6a9b7e",
+            "fits_because": "The Nov 29 bulletin names the Shrine's adorers (p8) and its first-Friday Nocturnal Adoration (p6); the Nov 15 issue calls it the Perpetual Adoration Chapel at 26 Leonardville Rd, the Shrine's listed address."
+          }
+        }
+      ],
+      "rationale": "R46, R6: a standing chapel open around the clock at the Shrine, a listed church (26 Leonardville Rd). The bulletins call it the Perpetual Adoration Chapel; the website says 24/7 and the Blessed Sacrament is in the monstrance on the altar. Access not-stated: committed adorers sign up for hours, but nothing says visitors need a code or arrangement.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-god-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a96a61c1",
+          "page": 4,
+          "said": "SAINT MARY, MOTHER OF GOD CHURCH A Special Thanksgiving Day Mass THURSDAY, NOVEMBER 26, 2026 9:00 A.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a96a61c150a44de6bdddaa9aaa27777a00311e8236adce9eedbe16e527f4871c",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B2 p4 “A Special Thanksgiving Day Mass\nTHURSDAY, NOVEMBER 26, 2026\n9:00 A.M.”"
+        }
+      ],
+      "rationale": "R19, R16: the Nov 15 issue announces a dated Mass at the church on Nov 26, on or after as_of (fetched Nov 24); the newest (Nov 29) issue is past that date and contradicts nothing. R17: no cancellation of the 8:15 or 12:00 weekday Masses is printed, so the weekly slots stand.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0e5095a90d703f619ff7bc294bb8b579",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T04:31:48.864940+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "ab6a9b7e0cf2e8c71a6a34cf5118910a5bc70b1d965b3045e73a6e330c4763d8",
+        "fetched_at": "2026-11-24T00:09:27Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a96a61c150a44de6bdddaa9aaa27777a00311e8236adce9eedbe16e527f4871c",
+        "fetched_at": "2026-11-15T16:18:46Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "79b722f3ca1d4d666c35886be7ba8b4872984a087451417bd4f0edbaca75a6d5",
+        "fetched_at": "2026-11-08T15:43:42Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.009592,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday Vigil: 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday Vigil: 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Saturday Vigil: 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday: 8:00am, 10:00am, 12:00pm & 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Daily Mass Monday through Friday, 8:15 am & 12 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Our Lady of the Most Blessed Sacrament Shrine\nSaturday 8:15am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Our Lady of the Most Blessed Sacrament Shrine\nSaturday 8:15am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Our Lady of the Most Blessed Sacrament Shrine\nSaturday 8:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "RECONCILIATION/CONFESSIONS: Saturday 1:00 to 2:00pm & Thursday 3:30 to 4:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Staff Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "STAFF HOLY HOUR\nWEDNESDAY • 2:00 P.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "STAFF HOLY HOUR\nWEDNESDAY • 2:00 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "21:00",
+          "end_time": "22:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Nocturnal Adoration\nFriday December 4, 2026\n9-10 pm\nAll are welcome to join in a sacred hour of Eucharistic Adoration and prayer as we recite the Office of the Blessed Sacrament on the first Friday of every month at Our Lady of the Most Blessed Sacrament Shrine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "A Special Thanksgiving Day Mass\nTHURSDAY, NOVEMBER 26, 2026\n9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "First Friday Healing Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Saint Mary, Mother of God Church\nFirst Friday Healing Mass\nDecember 4, 2026\n6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Christmas Eve\n4:00 P.M. (both Church & Shrine)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Christmas Eve\n4:00 P.M. (both Church & Shrine)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Christmas Eve\n6:00 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemn Midnight Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Solemn Midnight Mass\n12:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Christmas Day\n8:00 A.M. • 10:00 A.M. • 12:00 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Christmas Day\n8:00 A.M. • 10:00 A.M. • 12:00 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-mary-mother-of-god-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Christmas Day\n8:00 A.M. • 10:00 A.M. • 12:00 P.M."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "37953a8654a82b1d630dc1a14f8e18e8306520f641e19bfa727c38bfc980dea6",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o19"
+        ],
+        "slots": [
+          "s29"
+        ],
+        "opinion_said": "adoration Wed 14:00 @st-mary-mother-of-god-middletown",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-26 09:00 @st-mary-mother-of-god-middletown",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Fri 18:30 @st-mary-mother-of-god-middletown first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "ab6a9b7e",
+              "page": 6,
+              "said": "SAINT MARY, MOTHER OF GOD CHURCH FIRST FRIDAY HEALING MASS DECEMBER 4, 2026 Time 6:30 PM 19 Cherry Tree Farm Rd"
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 2: the poster names the service 'First Friday Healing Mass', so it is a first-Friday weekly slot even though this month's date is printed; nothing marks it one-time, and the Nov 15 financial report (a96a61c1 p10) lists a 'Healing Mass' collection.",
+          "at": "2026-12-02T04:33:25Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration None None @our-lady-of-the-most-blessed-sacrament-shrine-new-monmouth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
