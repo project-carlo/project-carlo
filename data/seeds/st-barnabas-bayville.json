@@ -1,0 +1,2146 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-barnabas-bayville",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:21Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T06:07:11Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekly Masses, Wed/Sat confession and Mon-Fri 3-4 PM Adoration agree in the Nov 15 and Nov 29 issues (image-only PDFs, read from renders). Dated: Dec 8 5 PM, Dec 12 Guadalupe 7 PM, Dec 19 Healing Mass, and Advent confession hours. Open: whether 'Closed ... Holidays' cancels Adoration on Dec 25 and Jan 1.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+      "fetched_at": "2026-11-29T17:52:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e3efb63a2584c94d373b9679ab146053a6f574525806292c2be53f36589de35a",
+      "fetched_at": "2026-11-24T00:09:09Z",
+      "published_date": null,
+      "read": false
+    },
+    {
+      "content_hash": "b2b9fe9359317ffe829ac7c9956ffe1eae69e93f97b2f06f69421af27f3c98d4",
+      "fetched_at": "2026-11-15T16:49:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3d075f1ead2716e21407f6aa1ca82de4e6174db090bf50052a1565f55e84e6c6",
+      "fetched_at": "2026-11-08T15:57:21Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+      "bulletins": [
+        "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+        "e3efb63a2584c94d373b9679ab146053a6f574525806292c2be53f36589de35a",
+        "b2b9fe9359317ffe829ac7c9956ffe1eae69e93f97b2f06f69421af27f3c98d4",
+        "3d075f1ead2716e21407f6aa1ca82de4e6174db090bf50052a1565f55e84e6c6"
+      ],
+      "cached": false,
+      "cost_usd": 0.008858,
+      "at": "2026-12-02T06:11:14.275524+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30 ... 8:00 am (and each weekday Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY: Monday - Friday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the Mass Schedule box of both issues read and every weekday of the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30 ... 8:00 am (and each weekday Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY: Monday - Friday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the Mass Schedule box of both issues read and every weekday of the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30 ... 8:00 am (and each weekday Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY: Monday - Friday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the Mass Schedule box of both issues read and every weekday of the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30 ... 8:00 am (and each weekday Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY: Monday - Friday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the Mass Schedule box of both issues read and every weekday of the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "DAILY: Monday - Friday ... 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30 ... 8:00 am (and each weekday Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY: Monday - Friday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the Mass Schedule box of both issues read and every weekday of the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "SATURDAY ... 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "SATURDAY ... 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 3,
+          "said": "SATURDAY, DECEMBER 5, 2026 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAY 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "SUNDAY ... 8:00, 10:00 & 12 Noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "SUNDAY ... 8:00, 10:00 & 12 Noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 6 8:00 am ... 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SUNDAY 8:00, 10:00 & 12 Noon (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "SUNDAY ... 8:00, 10:00 & 12 Noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "SUNDAY ... 8:00, 10:00 & 12 Noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 6 8:00 am ... 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SUNDAY 8:00, 10:00 & 12 Noon (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "SUNDAY ... 8:00, 10:00 & 12 Noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "SUNDAY ... 8:00, 10:00 & 12 Noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 3,
+          "said": "12 Noon All Our Parishioners"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SUNDAY 8:00, 10:00 & 12 Noon (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box and the intentions; POLICY, Notes keeps the language.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "RECONCILIATION/CONFESSIONS Saturdays 3:00 - 3:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "RECONCILIATION/CONFESSIONS Saturdays 3:00 - 3:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturdays 3:00 - 3:45 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "RECONCILIATION/CONFESSIONS Wednesdays 8:30 - 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "RECONCILIATION/CONFESSIONS Wednesdays 8:30 - 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesdays 8:30 - 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments box of both issues read; it follows the 8:00 AM weekday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "Seasonal Communal Services - Or by appointment"
+        }
+      ],
+      "rationale": "R26: communal services and confession by appointment have no time here.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays”"
+        }
+      ],
+      "rationale": "R1: printed under Worship & Environment in both issues read; the parish has one church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays”"
+        }
+      ],
+      "rationale": "R1: printed under Worship & Environment in both issues read; the parish has one church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays”"
+        }
+      ],
+      "rationale": "R1: printed under Worship & Environment in both issues read; the parish has one church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays”"
+        }
+      ],
+      "rationale": "R1: printed under Worship & Environment in both issues read; the parish has one church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b9fe93",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays”"
+        }
+      ],
+      "rationale": "R1: printed under Worship & Environment in both issues read; the parish has one church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        }
+      ],
+      "rationale": "R30: the box closes Adoration on holidays but names none; Christmas and New Year's Day fall on Fridays and are plainly holidays. Not leaning to cancel Tue Dec 8 (a holy day with Masses, not a civil holiday). Compare st-john-neumann-mount-laurel s27, whose holy-day closure rule was applied to Dec 8 while Dec 25/Jan 1 were left to a flag.",
+      "question": "Cancel the Mon-Fri 3-4 PM Adoration on Friday Dec 25 and Friday Jan 1 ('Closed Week-ends and Holidays')?",
+      "options": [
+        {
+          "label": "Cancel the holiday",
+          "entry": {
+            "church_slug": "st-barnabas-bayville",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "15:00",
+            "end_time": "16:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Keep (no cancellation)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-holidays"
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament ... Monday-Friday: 3pm-4pm Closed Week-ends and Holidays"
+        }
+      ],
+      "rationale": "R30: the box closes Adoration on holidays but names none; Christmas and New Year's Day fall on Fridays and are plainly holidays. Not leaning to cancel Tue Dec 8 (a holy day with Masses, not a civil holiday). Compare st-john-neumann-mount-laurel s27, whose holy-day closure rule was applied to Dec 8 while Dec 25/Jan 1 were left to a flag.",
+      "question": "Cancel the Mon-Fri 3-4 PM Adoration on Friday Dec 25 and Friday Jan 1 ('Closed Week-ends and Holidays')?",
+      "options": [
+        {
+          "label": "Cancel the holiday",
+          "entry": {
+            "church_slug": "st-barnabas-bayville",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2027-01-01",
+            "start_time": "15:00",
+            "end_time": "16:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "New Year's Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Keep (no cancellation)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration-holidays"
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 4,
+          "said": "Tuesday, December 8th, The Feast of The Immaculate Conception, is a Holy Day of Obligation. Mass will be offered at 8am and 5pm in the Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday, December 8th, The Feast of The Immaculate Conception, is a Holy Day of Obligation. Mass will be offered at 8am and 5pm in the Church.”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: the 5 PM holy-day Mass is outside the weekly schedule; the 8 AM is the weekly Tuesday Mass and needs no slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions, after the daily Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 4,
+          "said": "ADVENT CONFESSIONS ... Wednesday, December 9th & 16th, 8:30am - 9:30am, after the daily Mass."
+        }
+      ],
+      "rationale": "R1, R16: dated additional Advent hours extending the weekly Wednesday 8:30-9:00 window.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions, after the daily Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 4,
+          "said": "ADVENT CONFESSIONS ... Wednesday, December 9th & 16th, 8:30am - 9:30am, after the daily Mass."
+        }
+      ],
+      "rationale": "R1, R16: dated additional Advent hours extending the weekly Wednesday 8:30-9:00 window.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "14:30",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions, before the 4:00 PM Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 4,
+          "said": "ADVENT CONFESSIONS ... Saturday, December 12th & 19th, from 2:30 pm - 3:45 pm, before the 4 pm Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday, December 12th & 19th, from 2:30 pm – 3:45 pm, before the 4 pm Mass.”"
+        }
+      ],
+      "rationale": "R1, R16: dated additional Advent hours extending the weekly Saturday 3:00-3:45 window.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "14:30",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions, before the 4:00 PM Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 4,
+          "said": "ADVENT CONFESSIONS ... Saturday, December 12th & 19th, from 2:30 pm - 3:45 pm, before the 4 pm Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday, December 12th & 19th, from 2:30 pm – 3:45 pm, before the 4 pm Mass.”"
+        }
+      ],
+      "rationale": "R1, R16: dated additional Advent hours extending the weekly Saturday 3:00-3:45 window.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Healing Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 4,
+          "said": "Our Advent Healing Mass will take place on Saturday, December 19th at 11am. All are welcome"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Our Advent Healing Mass will take place on Saturday, December 19th at 11am. All are welcome to attend this special service.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass open to all.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 6,
+          "said": "a procession on December 12th of the Statue of Our Lady of Guadalupe on the Church campus at 6pm. A Mass will follow at 7pm. ... All are welcome."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “There will be a procession on December 12th of the Statue of Our Lady of Guadalupe on the Church campus at 6pm. A Mass will follow at 7pm.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass at the parish's church campus, open to all.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barnabas-bayville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Las Mananitas"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3b41f8",
+          "page": 6,
+          "said": "Las Mananitas will start on Friday, December 11th from 6 pm to 1am."
+        }
+      ],
+      "rationale": "R24: Las Mañanitas is a devotion; the bulletin does not call any part of it a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "366bee5dee49b4380c4875a90af718d9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T06:11:14.275524+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6c3b41f81f83314e941dcedb930af4c29fbed86fe25ff4605d4c8804e91d0ed3",
+        "fetched_at": "2026-11-29T17:52:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e3efb63a2584c94d373b9679ab146053a6f574525806292c2be53f36589de35a",
+        "fetched_at": "2026-11-24T00:09:09Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "b2b9fe9359317ffe829ac7c9956ffe1eae69e93f97b2f06f69421af27f3c98d4",
+        "fetched_at": "2026-11-15T16:49:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "3d075f1ead2716e21407f6aa1ca82de4e6174db090bf50052a1565f55e84e6c6",
+        "fetched_at": "2026-11-08T15:57:21Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008858,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY: Monday - Friday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAY 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SATURDAY 4:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SATURDAY 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SUNDAY 8:00, 10:00 & 12 Noon (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays 3:00 - 3:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturdays 3:00 - 3:45 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturdays 3:00 - 3:45 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturdays 3:00 - 3:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesdays 8:30 - 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesdays 8:30 - 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesdays 8:30 - 9:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Wednesdays 8:30 - 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 3pm-4pm; Closed Week-ends and Holidays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday, December 8th, The Feast of The Immaculate Conception, is a Holy Day of Obligation. Mass will be offered at 8am and 5pm in the Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "There will be a procession on December 12th of the Statue of Our Lady of Guadalupe on the Church campus at 6pm. A Mass will follow at 7pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-19",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Healing Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Our Advent Healing Mass will take place on Saturday, December 19th at 11am. All are welcome to attend this special service."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "14:30",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday, December 12th & 19th, from 2:30 pm – 3:45 pm, before the 4 pm Mass."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-barnabas-bayville",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-19",
+          "start_time": "14:30",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday, December 12th & 19th, from 2:30 pm – 3:45 pm, before the 4 pm Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "35ee5af6ce68b6c850fda4ece964aee10e0481cb99f95a3cb3b94c2640246547",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-09 08:30-09:30 @st-barnabas-bayville",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6c3b41f8",
+              "page": 4,
+              "said": "ADVENT CONFESSIONS ... Wednesday, December 9th & 16th, 8:30am – 9:30am, after the daily Mass."
+            }
+          ],
+          "why": "R1, R16: the same Advent Confessions box whose Saturday Dec 12/19 hours gpt-6-luna recorded prints the Wednesday Dec 9 and 16 hours just above them; it dropped these dates.",
+          "at": "2026-12-02T06:11:29Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-16 08:30-09:30 @st-barnabas-bayville",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6c3b41f8",
+              "page": 4,
+              "said": "ADVENT CONFESSIONS ... Wednesday, December 9th & 16th, 8:30am – 9:30am, after the daily Mass."
+            }
+          ],
+          "why": "R1, R16: the same Advent Confessions box whose Saturday Dec 12/19 hours gpt-6-luna recorded prints the Wednesday Dec 9 and 16 hours just above them; it dropped these dates.",
+          "at": "2026-12-02T06:11:33Z"
+        }
+      }
+    ]
+  }
+}
