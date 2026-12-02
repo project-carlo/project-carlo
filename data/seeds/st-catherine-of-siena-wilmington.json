@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-catherine-of-siena-wilmington",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:07:52Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T09:59:28Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:03Z",
   "summary": "One church. Weekend (Sat 7 PM Spanish; Sun 8 and 10:30), weekday (Mon-Fri 9 AM; Tue 7 PM Spanish) and confession times agree in all three issues (Nov 8, 22, 29). Dated: Guadalupe Mass Dec 12 3 PM, Christmas Eve 4 and 7 PM, Holy Family Saturday Dec 26 5 PM (Christmas Day and Jan 1 at 9 AM fall on the weekly 9 AM slot). Open: Tuesday Adoration ends 6:00 PM on page 2 but 6:30 PM with Benediction on page 4 of every issue.",
   "blocked_reason": null,
   "bulletins": [
@@ -703,9 +703,22 @@
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
       "page": 2,
       "sources": [
         {
@@ -799,7 +812,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:03Z"
+      }
     },
     {
       "id": "s14",

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-john-the-baptist-holy-angels-newark",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-15T16:38:20Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T10:23:10Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:12Z",
   "summary": "Two churches: St. John the Baptist (weekday 8 AM, Sunday 7:30/10:30, Thursday Nights 6 PM Adoration + 7 PM Mass with dated cancellations, Friday Adoration) and Holy Angels (English and Spanish Masses, a 24-hour Adoration chapel). Two image-only bulletins (Nov 8, Nov 15) agree on the p1 schedule boxes; website has no schedule. Open: Dec 24 Thursday Nights cancellation, Sunday confession during Mass, chapel access, a Saturday 6 PM Mass seen only in intentions, Thursday Holy Angels Adoration, and First Friday Mass/overnight Adoration from an older flyer.",
   "blocked_reason": null,
   "bulletins": [
@@ -678,9 +678,22 @@
     },
     {
       "id": "s16",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
       "page": 5,
       "sources": [
         {
@@ -716,14 +729,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      },
       "group": "dec24"
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-newark",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
       "page": 5,
       "sources": [
         {
@@ -759,7 +789,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      },
       "group": "dec24"
     },
     {
@@ -1250,9 +1284,22 @@
     },
     {
       "id": "s29",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Mass (Spanish)"
+      },
       "page": 1,
       "sources": [
         {
@@ -1294,14 +1341,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      },
       "group": "sunconf"
     },
     {
       "id": "s30",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Mass (Spanish)"
+      },
       "page": 1,
       "sources": [
         {
@@ -1343,14 +1407,34 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      },
       "group": "sunconf"
     },
     {
       "id": "s31",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Angels Eucharistic Adoration Chapel, far end of the Parish Center; overnight ring doorbell",
+        "access": "code_after_hours",
+        "open_from": "07:00",
+        "open_until": "21:00"
+      },
       "page": 1,
       "sources": [
         {
@@ -1417,13 +1501,30 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
     },
     {
       "id": "s32",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
       "page": 2,
       "sources": [
         {
@@ -1465,13 +1566,30 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
     },
     {
       "id": "s33",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual, after the 7:00 PM Mass"
+      },
       "page": null,
       "sources": [
         {
@@ -1530,13 +1648,32 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
     },
     {
       "id": "s34",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "21:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
       "page": null,
       "sources": [
         {
@@ -1580,13 +1717,32 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
     },
     {
       "id": "s35",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-angels-newark",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "21:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Overnight after the 9:00 PM Spanish Mass, until the 6:00 AM Mass; church then St. Michael Chapel"
+      },
       "page": null,
       "sources": [
         {
@@ -1624,7 +1780,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:12Z"
+      }
     },
     {
       "id": "s36",

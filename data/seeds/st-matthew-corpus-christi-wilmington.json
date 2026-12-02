@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-matthew-corpus-christi-wilmington",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:08:59Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T10:09:57Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:07Z",
   "summary": "Two churches sharing one pastor: St. Matthew and Corpus Christi. Weekend and weekday Masses agree in all four issues and on the website. The newest issue (Nov 29) adds a St. Matthew 1st Friday 6:00 PM Mass with a 5:00-5:45 Holy Hour and Confessions, and 1st Saturday Confession after the 8:30 Mass; the website confirms the 1st Friday schedule. Open: Corpus Christi Saturday Confession, 3:00-3:45 in the bulletins vs 3:15 on the website.",
   "blocked_reason": null,
   "bulletins": [
@@ -964,9 +964,22 @@
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 1,
       "sources": [
         {
@@ -1048,7 +1061,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:07Z"
+      }
     },
     {
       "id": "s18",

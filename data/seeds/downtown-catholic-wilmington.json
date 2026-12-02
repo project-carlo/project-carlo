@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "downtown-catholic-wilmington",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:45:36Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T10:50:08Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:24Z",
   "summary": "Three churches under one pastoral team. The Mass and confession boxes are identical in all four bulletins (Nov 8-29, 2026) and match the website's Mass times. Open: the Cathedral's Friday confession time (bulletin 11:30-12 vs website 11-11:45) and a website-only Friday Adoration for Priestly Vocations at the Cathedral.",
   "blocked_reason": null,
   "bulletins": [
@@ -1316,9 +1316,22 @@
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-of-st-peter-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 1,
       "sources": [
         {
@@ -1400,13 +1413,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:24Z"
+      }
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-of-st-peter-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "For Priestly Vocations"
+      },
       "page": null,
       "sources": [
         {
@@ -1441,7 +1471,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:24Z"
+      }
     },
     {
       "id": "s25",

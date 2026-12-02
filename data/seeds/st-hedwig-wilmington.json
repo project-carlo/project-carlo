@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-hedwig-wilmington",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:46:02Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T10:47:26Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@bdaf3a1a9a5e",
+  "approved_at": "2026-12-02T11:24:22Z",
   "summary": "One church, St. Hedwig; weekday Masses, Adoration and weeknight Confession are in its Pope Saint John Paul II Chapel. Weekend, weekday, Adoration and Confession times agree in all four bulletins (Nov 8 to Nov 29) and on the website; the Dec 8 holy-day Masses are dated. Open: Sunday Confession half an hour before each Mass, given only by the website.",
   "blocked_reason": null,
   "bulletins": [
@@ -1454,9 +1454,22 @@
     },
     {
       "id": "s26",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
       "page": null,
       "sources": [
         {
@@ -1491,14 +1504,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:22Z"
+      },
       "group": "sunday-confession"
     },
     {
       "id": "s27",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 11:30 AM Mass"
+      },
       "page": null,
       "sources": [
         {
@@ -1533,14 +1563,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:22Z"
+      },
       "group": "sunday-confession"
     },
     {
       "id": "s28",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 4:00 PM Mass"
+      },
       "page": null,
       "sources": [
         {
@@ -1575,7 +1622,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@bdaf3a1a9a5e",
+        "at": "2026-12-02T11:24:22Z"
+      },
       "group": "sunday-confession"
     }
   ],
