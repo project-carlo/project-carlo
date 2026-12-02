@@ -1,0 +1,3181 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sacred-heart-mount-holly",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:16Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:45:47Z",
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:13:05Z",
+  "summary": "One church, Sacred Heart, 260 High Street. Weekend, weekday and Saturday-confession times agree in all four bulletins (Nov 8-29) and the website; holy-day Masses for Dec 7-8 from the bulletin, Christmas and Jan 1 from the homepage (R6). Open: whether to add the Chapel of the Two Hearts' Mon-Fri 9-4 Adoration hours (chapel at the Parish House). Simbang Gabi and extra Advent confession times are linked on the site but unreadable, so not recorded.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+      "fetched_at": "2026-11-29T17:52:16Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "37a0a672e4d920e17892cac0097c06901a25ecbc0faaa1720975b937bdf15114",
+      "fetched_at": "2026-11-24T00:09:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "1f223ad5a870c280db05da824c375e83620fbf608045bc0a1e287526391cc43d",
+      "fetched_at": "2026-11-15T16:48:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "686fd0cee8b08c80464d28b49623a83eb67eebc672aaf5a35b28c6f7d73437dd",
+      "fetched_at": "2026-11-08T15:57:09Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+      "bulletins": [
+        "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+        "37a0a672e4d920e17892cac0097c06901a25ecbc0faaa1720975b937bdf15114",
+        "1f223ad5a870c280db05da824c375e83620fbf608045bc0a1e287526391cc43d",
+        "686fd0cee8b08c80464d28b49623a83eb67eebc672aaf5a35b28c6f7d73437dd"
+      ],
+      "cached": false,
+      "cost_usd": 0.009792,
+      "at": "2026-12-02T00:49:26.893706+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 4:30pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 4:30pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 4:30pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 4:30pm (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:30pm (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four bulletins and in each p10 planner.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30am, 9:30am Live Stream, 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four bulletins; the p3 intentions list all three.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30am, 9:30am Live Stream, 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four bulletins; the p3 intentions list all three.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30am, 9:30am Live Stream, 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four bulletins; the p3 intentions list all three.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: Mon.-Fri. 7:00am & 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins; the p3 intentions and p10 planner list both Masses each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Saturday: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: p1 schedule box of all four bulletins and the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 1,
+          "said": "Confessions Saturday: Following 8:30am Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 1,
+          "said": "Confessions Saturday: Following 8:30am Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 1,
+          "said": "Confessions Saturday: Following 8:30am Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 1,
+          "said": "Confessions Saturday: Following 8:30am Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 10,
+          "said": "Mass 8:30am Confessions will follow."
+        }
+      ],
+      "rationale": "R10: following a weekday (Saturday morning) Mass is 30 minutes after it starts; no end given. The website's Mass Times widget prints Confession Saturday 9:00 AM, which agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 10,
+          "said": "Immaculate Conception Vigil Mass 5:30pm"
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "a vigil on December 7th at 5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Immaculate Conception Vigil Mass 5:30pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day vigil outside the weekly schedule; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 10,
+          "said": "Immaculate Conception Mass Times 7:00am, 8:30am and 12:15pm"
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "On December 8th, Masses will be at 7 and 8:30am and 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Immaculate Conception Mass Times 7:00am, 8:30am and 12:15pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: the 7:00 and 8:30 AM Masses are the weekly Tuesday slots; only 12:15 PM is outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 24 - Christmas Eve, Masses at 4, 5:30, 7pm and Midnight Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's dated list gives the 2026 Christmas Masses; no bulletin read prints them. As in st-peter-point-pleasant-beach s14 (website holy-day list).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 24 - Christmas Eve, Masses at 4, 5:30, 7pm and Midnight Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's dated list gives the 2026 Christmas Masses; no bulletin read prints them. As in st-peter-point-pleasant-beach s14 (website holy-day list).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 24 - Christmas Eve, Masses at 4, 5:30, 7pm and Midnight Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's dated list gives the 2026 Christmas Masses; no bulletin read prints them. As in st-peter-point-pleasant-beach s14 (website holy-day list).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 25 - Christmas Day, Masses at 7:30, 9:30 and 11:30am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 24 - Christmas Eve, Masses at 4, 5:30, 7pm and Midnight Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's 2026 list. The weekly Friday 7:00/8:30 AM Masses are not cancelled by any source, so they stay (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 25 - Christmas Day, Masses at 7:30, 9:30 and 11:30am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 24 - Christmas Eve, Masses at 4, 5:30, 7pm and Midnight Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's 2026 list. The weekly Friday 7:00/8:30 AM Masses are not cancelled by any source, so they stay (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 25 - Christmas Day, Masses at 7:30, 9:30 and 11:30am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 24 - Christmas Eve, Masses at 4, 5:30, 7pm and Midnight Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's 2026 list. The weekly Friday 7:00/8:30 AM Masses are not cancelled by any source, so they stay (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 25 - Christmas Day, Masses at 7:30, 9:30 and 11:30am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 24 - Christmas Eve, Masses at 4, 5:30, 7pm and Midnight Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's 2026 list. The weekly Friday 7:00/8:30 AM Masses are not cancelled by any source, so they stay (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God vigil"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "December 31 - Mary, Mother of God Vigil, 4:30pm, New Year's Eve",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's 2026 holy-day list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "January 1 - Happy New Year! Mary, Mother of God, Masses at 7:30, 9:30 and 11:30am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's 2026-27 holy-day list. No source cancels the weekly Friday 7:00/8:30 AM Masses, so they stay (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "January 1 - Happy New Year! Mary, Mother of God, Masses at 7:30, 9:30 and 11:30am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's 2026-27 holy-day list. No source cancels the weekly Friday 7:00/8:30 AM Masses, so they stay (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "January 1 - Happy New Year! Mary, Mother of God, Masses at 7:30, 9:30 and 11:30am",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:48:52Z",
+            "current_because": "Read 2026-12-01: the homepage links Fr. John's November 29th reflection and lists Dec 2026 holy-day dates (Dec 7 vigil, Dec 8 Masses) on the correct 2026 weekdays; its Mass Times widget matches the bulletin.",
+            "bulletin": "f84b1d6a",
+            "fits_because": "f84b1d6ae016 p10 prints the same Dec 7 5:30 PM vigil and Dec 8 7:00, 8:30 AM and 12:15 PM Masses; the bulletin prints no Christmas or New Year schedule, so the site supplies a time the bulletin lacks (R6)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the homepage's 2026-27 holy-day list. No source cancels the weekly Friday 7:00/8:30 AM Masses, so they stay (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of the Two Hearts, next to the Parish House"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 6,
+          "said": "Chapel of the Two Hearts located at the front of the parish house. There is an access door in front of the building."
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "ADDRESS: 260 High Street, Mount Holly, NJ 08060 ... Parish House Office ... The Chapel of the Two Hearts is open."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Monday through Friday 9:00am to 4:00pm”"
+        }
+      ],
+      "rationale": "R38/POLICY chapel rules: the parish calls the chapel's hours Eucharistic Adoration (exposition not claimed, so no Benediction note). Hard: the chapel is at the Parish House, not in the church. Every source gives one address, 260 High Street, for church and Parish House office, so it is most likely on the church grounds; leaning per precedent st-gabriel-marlboro s25 (sole address places the chapel). All four issues print the same hours.",
+      "question": "Add the Chapel of the Two Hearts' Eucharistic Adoration hours, Mon-Fri 9:00 AM-4:00 PM, at Sacred Heart?",
+      "options": [
+        {
+          "label": "Mon-Fri 9:00 AM-4:00 PM",
+          "entry": {
+            "church_slug": "sacred-heart-mount-holly",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel of the Two Hearts, next to the Parish House"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:05Z"
+      },
+      "group": "two-hearts"
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of the Two Hearts, next to the Parish House"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 6,
+          "said": "Chapel of the Two Hearts located at the front of the parish house. There is an access door in front of the building."
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "ADDRESS: 260 High Street, Mount Holly, NJ 08060 ... Parish House Office ... The Chapel of the Two Hearts is open."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Monday through Friday 9:00am to 4:00pm”"
+        }
+      ],
+      "rationale": "R38/POLICY chapel rules: the parish calls the chapel's hours Eucharistic Adoration (exposition not claimed, so no Benediction note). Hard: the chapel is at the Parish House, not in the church. Every source gives one address, 260 High Street, for church and Parish House office, so it is most likely on the church grounds; leaning per precedent st-gabriel-marlboro s25 (sole address places the chapel). All four issues print the same hours.",
+      "question": "Add the Chapel of the Two Hearts' Eucharistic Adoration hours, Mon-Fri 9:00 AM-4:00 PM, at Sacred Heart?",
+      "options": [
+        {
+          "label": "Mon-Fri 9:00 AM-4:00 PM",
+          "entry": {
+            "church_slug": "sacred-heart-mount-holly",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel of the Two Hearts, next to the Parish House"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:05Z"
+      },
+      "group": "two-hearts"
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of the Two Hearts, next to the Parish House"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 6,
+          "said": "Chapel of the Two Hearts located at the front of the parish house. There is an access door in front of the building."
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "ADDRESS: 260 High Street, Mount Holly, NJ 08060 ... Parish House Office ... The Chapel of the Two Hearts is open."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Monday through Friday 9:00am to 4:00pm”"
+        }
+      ],
+      "rationale": "R38/POLICY chapel rules: the parish calls the chapel's hours Eucharistic Adoration (exposition not claimed, so no Benediction note). Hard: the chapel is at the Parish House, not in the church. Every source gives one address, 260 High Street, for church and Parish House office, so it is most likely on the church grounds; leaning per precedent st-gabriel-marlboro s25 (sole address places the chapel). All four issues print the same hours.",
+      "question": "Add the Chapel of the Two Hearts' Eucharistic Adoration hours, Mon-Fri 9:00 AM-4:00 PM, at Sacred Heart?",
+      "options": [
+        {
+          "label": "Mon-Fri 9:00 AM-4:00 PM",
+          "entry": {
+            "church_slug": "sacred-heart-mount-holly",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel of the Two Hearts, next to the Parish House"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:05Z"
+      },
+      "group": "two-hearts"
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of the Two Hearts, next to the Parish House"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 6,
+          "said": "Chapel of the Two Hearts located at the front of the parish house. There is an access door in front of the building."
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "ADDRESS: 260 High Street, Mount Holly, NJ 08060 ... Parish House Office ... The Chapel of the Two Hearts is open."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Monday through Friday 9:00am to 4:00pm”"
+        }
+      ],
+      "rationale": "R38/POLICY chapel rules: the parish calls the chapel's hours Eucharistic Adoration (exposition not claimed, so no Benediction note). Hard: the chapel is at the Parish House, not in the church. Every source gives one address, 260 High Street, for church and Parish House office, so it is most likely on the church grounds; leaning per precedent st-gabriel-marlboro s25 (sole address places the chapel). All four issues print the same hours.",
+      "question": "Add the Chapel of the Two Hearts' Eucharistic Adoration hours, Mon-Fri 9:00 AM-4:00 PM, at Sacred Heart?",
+      "options": [
+        {
+          "label": "Mon-Fri 9:00 AM-4:00 PM",
+          "entry": {
+            "church_slug": "sacred-heart-mount-holly",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel of the Two Hearts, next to the Parish House"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:05Z"
+      },
+      "group": "two-hearts"
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-mount-holly",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of the Two Hearts, next to the Parish House"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "37a0a672",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f223ad5",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "686fd0ce",
+          "page": 3,
+          "said": "Eucharistic Adoration - Come and spend time in the quiet with Our Lord in the Chapel of the Two Hearts is located next to the Parish House. Our Chapel is open for you and Jesus to spend some time during the following hours: Monday through Friday 9:00am to 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f84b1d6a",
+          "page": 6,
+          "said": "Chapel of the Two Hearts located at the front of the parish house. There is an access door in front of the building."
+        },
+        {
+          "source": "website",
+          "url": "https://sacredheartmh.org/",
+          "said": "ADDRESS: 260 High Street, Mount Holly, NJ 08060 ... Parish House Office ... The Chapel of the Two Hearts is open."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Monday through Friday 9:00am to 4:00pm”"
+        }
+      ],
+      "rationale": "R38/POLICY chapel rules: the parish calls the chapel's hours Eucharistic Adoration (exposition not claimed, so no Benediction note). Hard: the chapel is at the Parish House, not in the church. Every source gives one address, 260 High Street, for church and Parish House office, so it is most likely on the church grounds; leaning per precedent st-gabriel-marlboro s25 (sole address places the chapel). All four issues print the same hours.",
+      "question": "Add the Chapel of the Two Hearts' Eucharistic Adoration hours, Mon-Fri 9:00 AM-4:00 PM, at Sacred Heart?",
+      "options": [
+        {
+          "label": "Mon-Fri 9:00 AM-4:00 PM",
+          "entry": {
+            "church_slug": "sacred-heart-mount-holly",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel of the Two Hearts, next to the Parish House"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:05Z"
+      },
+      "group": "two-hearts"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "63b9bd941e41b945990bcf437887f41a",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T00:49:26.893706+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "f84b1d6ae016d515e5902fe7db500d65f931ffc564c95d1dd717ea5ffeced841",
+        "fetched_at": "2026-11-29T17:52:16Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "37a0a672e4d920e17892cac0097c06901a25ecbc0faaa1720975b937bdf15114",
+        "fetched_at": "2026-11-24T00:09:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "1f223ad5a870c280db05da824c375e83620fbf608045bc0a1e287526391cc43d",
+        "fetched_at": "2026-11-15T16:48:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "686fd0cee8b08c80464d28b49623a83eb67eebc672aaf5a35b28c6f7d73437dd",
+        "fetched_at": "2026-11-08T15:57:09Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.009792,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-28",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-21",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-14",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-07",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekday: Mon.-Fri. 7:00am & 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:30pm (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:30pm (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:30pm (Vigil)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 4:30pm (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:30am, 9:30am Live Stream, 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: Following 8:30am Mass."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: Following 8:30am Mass."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: Following 8:30am Mass."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: Following 8:30am Mass."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of the Two Hearts",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of the Two Hearts",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of the Two Hearts",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of the Two Hearts",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of the Two Hearts",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday through Friday 9:00am to 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Immaculate Conception Vigil Mass 5:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "sacred-heart-mount-holly",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Immaculate Conception Mass Times 7:00am, 8:30am and 12:15pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "345bbf4b05d944b99a265c2cdd4f3e4120aa15c21fab3d1f15a359d91c45df14",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "start time"
+        ],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "confession Sat 09:30 @sacred-heart-mount-holly",
+        "seed_said": "confession Sat 09:00 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "f84b1d6a",
+              "page": 1,
+              "said": "Confessions Saturday: Following 8:30am Mass."
+            }
+          ],
+          "why": "R10/POLICY Times: the Saturday 8:30 AM Mass is a weekday Mass (POLICY's weekend Masses are the Saturday evening vigil and Sunday), so 'following' it is 30 minutes after it starts, 9:00 AM. The website's Mass Times widget also prints Confession Saturday 9:00 AM.",
+          "at": "2026-12-02T00:49:39Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:00 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 17:30 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 19:00 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 00:00 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 07:30 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 09:30 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s25"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 11:30 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s26"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 16:30 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d10",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s27"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 07:30 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d11",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s28"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 09:30 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d12",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s29"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 11:30 @sacred-heart-mount-holly",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

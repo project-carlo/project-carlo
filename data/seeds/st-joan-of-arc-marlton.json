@@ -1,0 +1,1899 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joan-of-arc-marlton",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:43Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T14:59:07Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:49:50Z",
+  "summary": "One church. Weekend, weekday, Saturday-confession, Wednesday and first-Friday Adoration times are identical in all four issues read (Nov 8-Nov 29, all image-only). Dated: Simbang Gabi Mass Dec 5 7 PM and the Immaculate Conception 7 PM Mass Dec 8. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+      "fetched_at": "2026-11-29T17:52:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a3536b49359e362f2e763dc87ddad9eae2dc95aabb1ad274f67b1d307ea5d0dc",
+      "fetched_at": "2026-11-24T00:09:24Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0f1182638cac133de0db77f3c7f4cfff4b75a84f635d1cde793bd3ef311b8d4b",
+      "fetched_at": "2026-11-15T16:49:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8de01e2d66fcd7ed88c3defb25fa25d347d494e383e462be24c18b3c263f1367",
+      "fetched_at": "2026-11-08T15:58:06Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+      "bulletins": [
+        "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+        "a3536b49359e362f2e763dc87ddad9eae2dc95aabb1ad274f67b1d307ea5d0dc",
+        "0f1182638cac133de0db77f3c7f4cfff4b75a84f635d1cde793bd3ef311b8d4b",
+        "8de01e2d66fcd7ed88c3defb25fa25d347d494e383e462be24c18b3c263f1367"
+      ],
+      "cached": false,
+      "cost_usd": 0.008151,
+      "at": "2026-12-01T15:02:35.178919+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Saturday Vigil 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Saturday Vigil 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Saturday Vigil 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Saturday Vigil 5:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm”"
+        }
+      ],
+      "rationale": "R1: Sunday Liturgy Schedule box, p2 of all four issues read; the intentions (p3) list Saturday 5:30 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm”"
+        }
+      ],
+      "rationale": "R1: Sunday Liturgy Schedule box, p2 of all four issues; each time also in the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm”"
+        }
+      ],
+      "rationale": "R1: Sunday Liturgy Schedule box, p2 of all four issues; each time also in the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm”"
+        }
+      ],
+      "rationale": "R1: Sunday Liturgy Schedule box, p2 of all four issues; each time also in the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Sunday 7:30am, 9am, 10:30am & 12pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm”"
+        }
+      ],
+      "rationale": "R1: Sunday Liturgy Schedule box, p2 of all four issues; each time also in the p3 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday—Friday: 9am”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Schedule box, p2 of all four issues; the p3 intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday—Friday: 9am”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Schedule box, p2 of all four issues; the p3 intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday—Friday: 9am”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Schedule box, p2 of all four issues; the p3 intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday—Friday: 9am”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Schedule box, p2 of all four issues; the p3 intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday—Friday: 9am”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Schedule box, p2 of all four issues; the p3 intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Monday- Friday: 9am (Livestream Available) ... Saturday: 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 9am”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Schedule box, p2 of all four issues; the p3 intentions list 9:00 AM each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Tuesday, Thursday: 7am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Tuesday, Thursday: 7am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Tuesday, Thursday: 7am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Tuesday, Thursday: 7am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, Thursday: 7am”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Schedule box, p2 of all four issues; the p3 intentions list 7:00 AM Tuesday and Thursday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Tuesday, Thursday: 7am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Tuesday, Thursday: 7am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Tuesday, Thursday: 7am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Tuesday, Thursday: 7am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, Thursday: 7am”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Schedule box, p2 of all four issues; the p3 intentions list 7:00 AM Tuesday and Thursday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Morning Prayer (Mon, Wed, Fri): 7am"
+        }
+      ],
+      "rationale": "R24: Morning Prayer (Liturgy of the Hours) is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Confessions Saturdays at 4:00pm & by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 2,
+          "said": "Confessions Saturdays at 4:00pm & by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 2,
+          "said": "Confessions Saturdays at 4:00pm & by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 2,
+          "said": "Confessions Saturdays at 4:00pm & by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturdays at 4:00pm & by appointment.”"
+        }
+      ],
+      "rationale": "R1: printed in all four issues; no end time given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 2,
+          "said": "Confessions ... & by appointment."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 4,
+          "said": "ADORATION WEDNESDAYS, 5PM ... Come and spend some time with Him in Adoration. Benediction will follow at 6:15pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 4,
+          "said": "ADORATION WEDNESDAYS, 5PM ... Come and spend some time with Him in Adoration. Benediction will follow at 6:15pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0f118263",
+          "page": 4,
+          "said": "ADORATION WEDNESDAYS, 5PM ... Come and spend some time with Him in Adoration. Benediction will follow at 6:15pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 4,
+          "said": "ADORATION WEDNESDAYS, 5PM ... Come and spend some time with Him in Adoration. Benediction will follow at 6:15pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “WEDNESDAYS, 5PM. Please join us for a date night with the Lord in the Blessed Sacrament on Wednesday at 5pm. Come and spend some time with Him in Adoration. Benediction will follow at 6:15pm.”"
+        }
+      ],
+      "rationale": "R1: printed in all four issues; Adoration closes with Benediction at 6:15 PM (POLICY: Benediction is a note on the Adoration).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 4,
+          "said": "Adoration will be held on the first Friday of every month in our church. ... Next First Friday Adoration will be held on: December 4, 2026 1p-7p"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 4,
+          "said": "Next First Friday Adoration will be held on: December 4, 2026 1p-7p"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8de01e2d",
+          "page": 6,
+          "said": "first Friday of every month in our church ... December 4, 2026 1p-7p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Adoration will be held on the first Friday of every month in our church. These hours are in addition to the weekly holy hours that are held on Wednesdays. Next First Friday Adoration will be held on: December 4, 2026 1p-7p”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Friday service in the church; the hours are those printed for its next occurrence, the same in three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 5,
+          "said": "TUESDAY, DECEMBER 8 Mass at 7am, 9am and 7pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “TUESDAY, DECEMBER 8 Mass at 7am, 9am and 7pm”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule; the 7 AM and 9 AM are the weekly Tuesday Masses (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e270bdf",
+          "page": 9,
+          "said": "Simbang Gabi will be celebrated on December 5th at 7:00 PM in the Church ... All are welcome to the Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “SIMBANG GABI MASS Simbang Gabi will be celebrated on December 5th at 7:00 PM in the Church with Father JM! All are welcome to the Mass and reception following!”"
+        }
+      ],
+      "rationale": "R1, R16: dated public Mass in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joan-of-arc-marlton",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "19:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Young Adult Advent Reflection, St. Francis House of Prayer, Allentown"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a3536b49",
+          "page": 10,
+          "said": "December 2, 2026 7pm-9pm St. Francis House of Prayer 84 Walnford Rd, Allentown ... evening of Adoration"
+        }
+      ],
+      "rationale": "R22: a diocesan event at a retreat house at another address.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f41897e875d736d863be833c33e550d7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T15:02:35.178919+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5e270bdf5c5d5d4037be9ec316a43c68941126d1a855fa97830dd4f9d4510da8",
+        "fetched_at": "2026-11-29T17:52:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a3536b49359e362f2e763dc87ddad9eae2dc95aabb1ad274f67b1d307ea5d0dc",
+        "fetched_at": "2026-11-24T00:09:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "0f1182638cac133de0db77f3c7f4cfff4b75a84f635d1cde793bd3ef311b8d4b",
+        "fetched_at": "2026-11-15T16:49:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "8de01e2d66fcd7ed88c3defb25fa25d347d494e383e462be24c18b3c263f1367",
+        "fetched_at": "2026-11-08T15:58:06Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008151,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, Thursday: 7am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, Thursday: 7am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, Thursday: 7am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesday, Thursday: 7am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, Thursday: 7am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, Thursday: 7am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, Thursday: 7am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesday, Thursday: 7am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday—Friday: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 9am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil 5:30PM; Sunday 7:30am, 9am, 10:30am & 12pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays at 4:00pm & by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturdays at 4:00pm & by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturdays at 4:00pm & by appointment."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturdays at 4:00pm & by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "WEDNESDAYS, 5PM. Please join us for a date night with the Lord in the Blessed Sacrament on Wednesday at 5pm. Come and spend some time with Him in Adoration. Benediction will follow at 6:15pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "WEDNESDAYS, 5PM. Please join us for a date night with the Lord in the Blessed Sacrament on Wednesday at 5pm. Come and spend some time with Him in Adoration. Benediction will follow at 6:15pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "WEDNESDAYS, 5PM. Please join us for a date night with the Lord in the Blessed Sacrament on Wednesday at 5pm. Come and spend some time with Him in Adoration. Benediction will follow at 6:15pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "WEDNESDAYS, 5PM. Please join us for a date night with the Lord in the Blessed Sacrament on Wednesday at 5pm. Come and spend some time with Him in Adoration. Benediction will follow at 6:15pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Adoration will be held on the first Friday of every month in our church. These hours are in addition to the weekly holy hours that are held on Wednesdays. Next First Friday Adoration will be held on: December 4, 2026 1p-7p"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Adoration will be held on the first Friday of every month in our church. These hours are in addition to the weekly holy hours that are held on Wednesdays. Next First Friday Adoration will be held on: December 4, 2026 1p-7p"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "Adoration will be held on the first Friday of every month in our church. These hours are in addition to the weekly holy hours that are held on Wednesdays. Next First Friday Adoration will be held on: December 4, 2026 1p-7p"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "SIMBANG GABI MASS Simbang Gabi will be celebrated on December 5th at 7:00 PM in the Church with Father JM! All are welcome to the Mass and reception following!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-joan-of-arc-marlton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "TUESDAY, DECEMBER 8 Mass at 7am, 9am and 7pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a64742cf11a6a227845e40a4c477df9585727e004ad1e66bc25ed640d0345620",
+    "differences": []
+  }
+}

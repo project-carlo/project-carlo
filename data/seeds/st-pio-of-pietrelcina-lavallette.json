@@ -1,0 +1,4400 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-pio-of-pietrelcina-lavallette",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:54Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T05:14:29Z",
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:50:09Z",
+  "summary": "Two churches plus St. Pio's chapel (St. Bonaventure, 1206 Grand Central Ave, where the parish site and every issue put the Mon-Sat 8:30 Mass). Weekend, daily, Friday Adoration/Benediction and Saturday 3:20 Confession agree in all four issues. Open: where St. Pio's Saturday confession is, confession after daily Mass on request (C5), and cancelling the Dec 8 chapel Mass moved to the church.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+      "fetched_at": "2026-11-29T17:52:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4fd1e001d9ecbbcbf8d1da5ea9c3fec2508bd0d48f05c21c7aef4c94a06bc64e",
+      "fetched_at": "2026-11-24T00:09:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0149c028f44a748eda9a3415afec9f2e908d47f18d8b8a8400f473476f8e3267",
+      "fetched_at": "2026-11-15T16:50:06Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b46cfec81fbc1e8a5adee22f28e4c7126f5a18ae44a9c80fd70262512f5aef37",
+      "fetched_at": "2026-11-08T15:58:35Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+      "bulletins": [
+        "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+        "4fd1e001d9ecbbcbf8d1da5ea9c3fec2508bd0d48f05c21c7aef4c94a06bc64e",
+        "0149c028f44a748eda9a3415afec9f2e908d47f18d8b8a8400f473476f8e3267",
+        "b46cfec81fbc1e8a5adee22f28e4c7126f5a18ae44a9c80fd70262512f5aef37"
+      ],
+      "cached": false,
+      "cost_usd": 0.005671,
+      "at": "2026-12-02T05:19:24.736381+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Saturday Vigil: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Saturday Vigil: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Saturday Vigil: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Saturday Vigil: 4:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil: 4:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:15am, 8:30am, 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:15am, 8:30am, 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Sunday: 7:15am, 8:30am, 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:15am, 8:30am, 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday Daily Mass: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues; p9 intentions list 8:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday Daily Mass: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues; p9 intentions list 8:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday Daily Mass: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues; p9 intentions list 8:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday Daily Mass: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues; p9 intentions list 8:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday Daily Mass: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues; p9 intentions list 8:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Monday - Saturday Daily Mass: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday Daily Mass: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart column of the p1 schedule box of all four issues; p9 intentions list 8:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Saturday Vigil: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Saturday Vigil: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Saturday Vigil: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Saturday Vigil: 4:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Weekend Masses (in the Church) Saturday Vigil: 4:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil: 4:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Saint Pio column of all four issues; the parish site puts weekend Masses in the Church (1100 Grand Central Ave).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Sunday: 7:15am (quiet mass, no music) , 9:00am and 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:15am, 9:00am, 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Saint Pio column of all four issues; the site puts weekend Masses in the Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Sunday: 7:15am (quiet mass, no music) , 9:00am and 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:15am, 9:00am, 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Saint Pio column of all four issues; the site puts weekend Masses in the Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Sunday: 7:15am, 9:00am, 10:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Sunday: 7:15am (quiet mass, no music) , 9:00am and 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:15am, 9:00am, 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Saint Pio column of all four issues; the site puts weekend Masses in the Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Daily Mass (in the Chapel) Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/",
+          "said": "St. Pio’s Chapel 1206 Grand Central Ave."
+        }
+      ],
+      "rationale": "R1, R6: all four issues put St. Pio's daily Mass 'in the Chapel'; the parish site gives St. Pio's Chapel at 1206 Grand Central Ave, the listed St. Bonaventure Chapel. The Dec 8 card ('8:30am in the Church') confirms the weekday Mass is normally not in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Daily Mass (in the Chapel) Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/",
+          "said": "St. Pio’s Chapel 1206 Grand Central Ave."
+        }
+      ],
+      "rationale": "R1, R6: all four issues put St. Pio's daily Mass 'in the Chapel'; the parish site gives St. Pio's Chapel at 1206 Grand Central Ave, the listed St. Bonaventure Chapel. The Dec 8 card ('8:30am in the Church') confirms the weekday Mass is normally not in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Daily Mass (in the Chapel) Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/",
+          "said": "St. Pio’s Chapel 1206 Grand Central Ave."
+        }
+      ],
+      "rationale": "R1, R6: all four issues put St. Pio's daily Mass 'in the Chapel'; the parish site gives St. Pio's Chapel at 1206 Grand Central Ave, the listed St. Bonaventure Chapel. The Dec 8 card ('8:30am in the Church') confirms the weekday Mass is normally not in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Daily Mass (in the Chapel) Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/",
+          "said": "St. Pio’s Chapel 1206 Grand Central Ave."
+        }
+      ],
+      "rationale": "R1, R6: all four issues put St. Pio's daily Mass 'in the Chapel'; the parish site gives St. Pio's Chapel at 1206 Grand Central Ave, the listed St. Bonaventure Chapel. The Dec 8 card ('8:30am in the Church') confirms the weekday Mass is normally not in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Daily Mass (in the Chapel) Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/",
+          "said": "St. Pio’s Chapel 1206 Grand Central Ave."
+        }
+      ],
+      "rationale": "R1, R6: all four issues put St. Pio's daily Mass 'in the Chapel'; the parish site gives St. Pio's Chapel at 1206 Grand Central Ave, the listed St. Bonaventure Chapel. The Dec 8 card ('8:30am in the Church') confirms the weekday Mass is normally not in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Daily Mass (in the Chapel) Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/",
+          "said": "St. Pio’s Chapel 1206 Grand Central Ave."
+        }
+      ],
+      "rationale": "R1, R6: all four issues put St. Pio's daily Mass 'in the Chapel'; the parish site gives St. Pio's Chapel at 1206 Grand Central Ave, the listed St. Bonaventure Chapel. The Dec 8 card ('8:30am in the Church') confirms the weekday Mass is normally not in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "09:20",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 8:30 AM Mass"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 9,
+          "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 9,
+          "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 9,
+          "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 9,
+          "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Fridays: After Mass Adoration & Benediction (20 minutes)”"
+        }
+      ],
+      "rationale": "R1, R10: in the Sacred Heart devotions list of all four issues; after the 8:30 AM weekday Mass is 9:00, and the 20 minutes give 9:20.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "09:20",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 8:30 AM Mass"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 9,
+          "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 9,
+          "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 9,
+          "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 9,
+          "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "*Friday is the Benediction and Exposition of the Blessed Sacrament"
+        }
+      ],
+      "rationale": "R1, R10: in the Saint Pio devotions list of all four issues, after the daily Mass, which is in the chapel (St. Bonaventure); 9:00 after the 8:30 AM weekday Mass, 20 minutes to 9:20.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:20",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Confessions: Saturday 3:20pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Confessions: Saturday 3:20pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Confessions: Saturday 3:20pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Church of the Sacred Heart ... Confessions: Saturday 3:20pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: Saturday 3:20pm or after Daily Mass”"
+        }
+      ],
+      "rationale": "R1: in the Sacred Heart column of all four issues; no end time is given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:20",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fd1e001",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0149c028",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b46cfec8",
+          "page": 1,
+          "said": "Saint Pio of Pietrelcina ... Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "Confessions • every Saturday 3:20pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Confessions: Saturday 3:20pm or after Daily Mass”"
+        }
+      ],
+      "rationale": "R32: neither the bulletin nor the site names the building. Leaning church: it runs up to the 4:00 PM vigil, which the site puts in the Church, but the site lists it apart from the 'in the Church' weekend heading.",
+      "question": "Where is St. Pio's Saturday 3:20 PM Confession: the church or the chapel?",
+      "options": [
+        {
+          "label": "St. Pio Church",
+          "entry": {
+            "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:20",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Bonaventure Chapel",
+          "entry": {
+            "church_slug": "st-bonaventure-chapel-lavallette",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:20",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      }
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass”"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass. Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "sacred-heart-bay-head",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass”"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass. Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "sacred-heart-bay-head",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass”"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass. Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "sacred-heart-bay-head",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass”"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass. Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "sacred-heart-bay-head",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass”"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass. Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "sacred-heart-bay-head",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass”"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass. Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "sacred-heart-bay-head",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel) Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass (in the chapel). Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "st-bonaventure-chapel-lavallette",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel) Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass (in the chapel). Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "st-bonaventure-chapel-lavallette",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel) Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass (in the chapel). Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "st-bonaventure-chapel-lavallette",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel) Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass (in the chapel). Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "st-bonaventure-chapel-lavallette",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel) Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass (in the chapel). Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "st-bonaventure-chapel-lavallette",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass, on request"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel) Confessions: Saturday 3:20pm or after Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stpioparish.com/mass-schedule/",
+          "said": "after daily mass, just talk to a priest"
+        }
+      ],
+      "rationale": "Leaning per C5: 'after daily mass, just talk to a priest' is confession on request after Mass, timed by R10 at 9:00 after the 8:30 AM weekday Mass (in the chapel). Printed in both columns of all four issues.",
+      "question": "Add Confession after each daily Mass (9:00 AM Mon-Sat), offered on request?",
+      "options": [
+        {
+          "label": "Mon-Sat 9:00 AM",
+          "entry": {
+            "church_slug": "st-bonaventure-chapel-lavallette",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass, on request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      },
+      "group": "after-daily"
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 4,
+          "said": "Monday, December 7, Vigil Mass Sacred Heart: 6:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday, December 7, Vigil Mass\nSacred Heart: 6:00pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day vigil on the newest p4 card (also 4fd1e001 p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 4,
+          "said": "Tuesday, December 8, Feast Day ... Saint Pio: 8:30am in the Church"
+        }
+      ],
+      "rationale": "R1, R40: the holy-day card puts St. Pio's 8:30 Mass in the Church that day, not the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 4,
+          "said": "Saint Pio: 8:30am in the Church, 12 noon in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday, December 8, Feast Day\nSaint Pio: 8:30 am in the Church,\n12 noon in the Church”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass on the newest p4 card.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-chapel-lavallette",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved to the church for the Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 4,
+          "said": "Saint Pio: 8:30am in the Church, 12 noon in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 1,
+          "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+        }
+      ],
+      "rationale": "R17 records a cancellation only when stated; leaning per precedent st-catherine-of-siena-farmingdale s29: same hour, printed 'in the Church' on the holy day, so the chapel Mass moves to the church.",
+      "question": "Cancel the Tuesday 8:30 AM chapel Mass on December 8, when St. Pio's 8:30 Mass is printed in the Church?",
+      "options": [
+        {
+          "label": "Cancel Dec 8 at the chapel",
+          "entry": {
+            "church_slug": "st-bonaventure-chapel-lavallette",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Moved to the church for the Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the chapel Mass",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:09Z"
+      }
+    },
+    {
+      "id": "s41",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-bay-head",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 4,
+          "said": "Sacred Heart: 8:30 am"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 6: the weekly Tuesday 8:30 AM Sacred Heart Mass already covers it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Funeral Mass"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46996853",
+          "page": 10,
+          "said": "10:00 am Funeral Mass"
+        }
+      ],
+      "rationale": "R24: a funeral Mass for one person.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "5167454230ae3d8fd061761aa3d93fa5",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T05:19:24.736381+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "46996853a3255d79ccaaf7720297f84f2f09d937d0b310ab025ef051ae63dee7",
+        "fetched_at": "2026-11-29T17:52:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4fd1e001d9ecbbcbf8d1da5ea9c3fec2508bd0d48f05c21c7aef4c94a06bc64e",
+        "fetched_at": "2026-11-24T00:09:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "0149c028f44a748eda9a3415afec9f2e908d47f18d8b8a8400f473476f8e3267",
+        "fetched_at": "2026-11-15T16:50:06Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "b46cfec81fbc1e8a5adee22f28e4c7126f5a18ae44a9c80fd70262512f5aef37",
+        "fetched_at": "2026-11-08T15:58:35Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005671,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00pm (4pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 8:30am, 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00pm (4pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:15am, 9:00am, 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:20",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)\nConfessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:20",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: Saturday 3:20pm or after Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confessions: Saturday 3:00pm or after Daily Mass (3:20pm beginning Nov 7th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "09:20",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "09:20",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in the Chapel; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "sacred-heart-bay-head",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday, December 7, Vigil Mass\nSacred Heart: 6:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday, December 7, Vigil Mass\nSacred Heart: 6:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday, December 7, Vigil Mass\nSacred Heart: 6:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "st-pio-of-pietrelcina-church-lavallette",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; in the Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday, December 8, Feast Day\nSaint Pio: 8:30 am in the Church,\n12 noon in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Tuesday, December 8, Feast Day\nSaint Pio: 8:30 am in the Church,\n12 noon in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Tuesday, December 8, Feast Day\nSaint Pio: 8:30 am in the Church,\n12 noon in the Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "e96aa7300f92709707816b7437a3a354fb07a1ffddce774e97a468faa75467ba",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o11",
+          "o12",
+          "o13",
+          "o14",
+          "o15",
+          "o16"
+        ],
+        "slots": [],
+        "opinion_said": "mass Mon,Tue,Wed,Thu,Fri,Sat 08:30 @st-pio-of-pietrelcina-church-lavallette",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "46996853",
+              "page": 1,
+              "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel)"
+            }
+          ],
+          "why": "R1, R6, R21: every issue puts St. Pio's daily Mass in the Chapel, not the church; stpioparish.com names 'St. Pio's Chapel 1206 Grand Central Ave', the listed St. Bonaventure Chapel, where s16-s21 hold it. The Dec 8 card's '8:30am in the Church' marks the church as the exception.",
+          "at": "2026-12-02T05:19:45Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o28",
+          "o29",
+          "o30",
+          "o31",
+          "o32",
+          "o33"
+        ],
+        "slots": [],
+        "opinion_said": "confession Mon,Tue,Wed,Thu,Fri,Sat 09:00 @st-pio-of-pietrelcina-church-lavallette",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "46996853",
+              "page": 1,
+              "said": "Monday-Saturday Daily Mass: 8:30am (in the Chapel) Confessions: Saturday 3:20pm or after Daily Mass"
+            }
+          ],
+          "why": "Leaning per C5, R6: confession after daily Mass follows that Mass, which is in the chapel (St. Bonaventure, 1206 Grand Central Ave per stpioparish.com); the draft already asks it at 9:00 Mon-Sat there (group after-daily).",
+          "at": "2026-12-02T05:19:49Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o36"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Fri 09:00-09:20 @st-pio-of-pietrelcina-church-lavallette",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "46996853",
+              "page": 9,
+              "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+            }
+          ],
+          "why": "R1, R6, R10: it follows the Friday 8:30 daily Mass, which p1 puts 'in the Chapel' (St. Bonaventure per stpioparish.com); s22 holds it there at 9:00-9:20.",
+          "at": "2026-12-02T05:19:53Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15",
+          "s16",
+          "s17",
+          "s18",
+          "s19",
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Mon,Tue,Wed,Thu,Fri,Sat 08:30 @st-bonaventure-chapel-lavallette",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Fri 09:00-09:20 @st-bonaventure-chapel-lavallette",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "46996853",
+              "page": 9,
+              "said": "Fridays: After Mass Adoration & Benediction (20 minutes)"
+            }
+          ],
+          "why": "R1, R10: same slot as d3, placed at St. Bonaventure Chapel because the Mass it follows is 'in the Chapel' (p1), which stpioparish.com puts at 1206 Grand Central Ave.",
+          "at": "2026-12-02T05:19:57Z"
+        }
+      }
+    ]
+  }
+}

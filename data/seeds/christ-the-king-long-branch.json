@@ -1,0 +1,3231 @@
+{
+  "schema_version": 1,
+  "parish_slug": "christ-the-king-long-branch",
+  "status": "approved",
+  "as_of": "2026-11-29T17:51:43Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T04:34:26Z",
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:49Z",
+  "summary": "Two churches: Our Lady Star of the Sea (English, Spanish, Portuguese Masses) and Holy Trinity (English; Italian 11:30 on first Sundays). Bulletins are all images; weekly times agree across the issues read, and the website matches except Wednesday's Spanish Mass (7:30 there, 7:00 in every bulletin). Dated holy-day, Guadalupe and Christmas Masses are from the Nov 29 issue. Open: the regular Saturday 3:00-3:45 Confession during Advent's extended hours, and the 24/7 chapel beside the parish office.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+      "fetched_at": "2026-11-29T17:51:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f89b6f630e2527f87dcb97d82bca370190e48008cbbb3e4f9dd71358f522b103",
+      "fetched_at": "2026-11-24T00:08:40Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a790ea8fe85b839a680203f25d65a093949899d5a3086f70e880ebbd564d5f4f",
+      "fetched_at": "2026-11-15T16:48:24Z",
+      "published_date": null,
+      "read": false
+    },
+    {
+      "content_hash": "0e4ebebbc942dd1bb21725776578cf62ffae324e821983b39a41d101949c813f",
+      "fetched_at": "2026-11-08T15:56:43Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+      "bulletins": [
+        "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+        "f89b6f630e2527f87dcb97d82bca370190e48008cbbb3e4f9dd71358f522b103",
+        "a790ea8fe85b839a680203f25d65a093949899d5a3086f70e880ebbd564d5f4f",
+        "0e4ebebbc942dd1bb21725776578cf62ffae324e821983b39a41d101949c813f"
+      ],
+      "cached": false,
+      "cost_usd": 0.008844,
+      "at": "2026-12-02T04:40:36.522292+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Mass Schedule at Our Lady Star of the Sea Church Saturday Vigil: 4:00 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Mass Schedule at Our Lady Star of the Sea Church Saturday Vigil: 4:00 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 3,
+          "said": "Saturday, December 5, 2026 4:00 PM Celebrant"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil: 4:00 pm English”"
+        }
+      ],
+      "rationale": "R1: printed in the OLSS schedule box and the intentions of the newest and earlier issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Saturday Vigil: 7:30 pm Brazilian/Portuguese"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Saturday Vigil: 7:30 pm Brazilian/Portuguese"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 3,
+          "said": "7:30 PM (Portuguese)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30 pm Brazilian/Portuguese”"
+        }
+      ],
+      "rationale": "R1: OLSS schedule box and intentions. The Dec 12 7:30 PM Spanish/Portuguese Guadalupe Mass (p7) is this weekly Mass (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Sunday: 9:00 am Portuguese/Brazilian"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Sunday: 9:00 am Portuguese/Brazilian"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 am Portuguese/Brazilian”"
+        }
+      ],
+      "rationale": "R1: OLSS schedule box and intentions (p3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Sunday: 10:45 am & 7:30 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Sunday: 10:45 am & 7:30 pm English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:45 am & 7:30 pm English”"
+        }
+      ],
+      "rationale": "R1: OLSS schedule box and intentions (p3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Sunday: 10:45 am & 7:30 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Sunday: 10:45 am & 7:30 pm English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:45 am & 7:30 pm English”"
+        }
+      ],
+      "rationale": "R1: OLSS schedule box and intentions (p3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "12:00 pm & 6:00 pm Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "12:00 pm & 6:00 pm Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00 pm & 6:00 pm Spanish”"
+        }
+      ],
+      "rationale": "R1: OLSS schedule box and intentions (p3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "12:00 pm & 6:00 pm Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "12:00 pm & 6:00 pm Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00 pm & 6:00 pm Spanish”"
+        }
+      ],
+      "rationale": "R1: OLSS schedule box and intentions (p3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Tues: 7:30 pm Portuguese/Brazilian"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Tues: 7:30 pm Portuguese/Brazilian"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 3,
+          "said": "Tuesday, December 1, 2026 7:30 PM (Portuguese)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tues: 7:30 pm Portuguese/Brazilian”"
+        }
+      ],
+      "rationale": "R1: OLSS schedule box and intentions. The Dec 8 7:30 PM Portuguese holy-day Mass (p5) is this weekly Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Wed: 7:00 pm Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Wed: 7:00 pm Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 3,
+          "said": "Wednesday, December 2, 2026 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0e4ebebb",
+          "page": 1,
+          "said": "Wednesday, November 11, 2026 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wed: 7:00 pm Spanish”"
+        }
+      ],
+      "rationale": "R1: box and intentions of every issue read give 7:00. The undated website's 'Wed., 7:30 p.m., Spanish' conflicts with four current issues, so the bulletin wins (as in catholic-community-of-hopewell-valley s25).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish/Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Fri: 7:30 pm Spanish/Portuguese 1st Fri of the month"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Fri: 7:30 pm Spanish/Portuguese 1st Fri of the month"
+        },
+        {
+          "source": "website",
+          "url": "https://cklb.org/mass_schedules/",
+          "said": "Fri, 7:30 p.m., Spanish/Portuguese, 1 st Friday of the Month"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Fri: 7:30 pm Spanish/Portuguese\n1st Fri of the month”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 2: the box names the first Friday. The Dec 4 intentions (p3) list only a 6:00 AM Spanish Mass that Friday, but no cancellation is stated (R17), so the weekly slot stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Mass Schedule at Holy Trinity Church Sunday: 8:00, 9:30 & 11:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Mass Schedule at Holy Trinity Church Sunday: 8:00, 9:30 & 11:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 2,
+          "said": "8:00 AM Celebrant"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00, 9:30 & 11:30 am English”"
+        }
+      ],
+      "rationale": "R1: HT schedule box and intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Sunday: 8:00, 9:30 & 11:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Sunday: 8:00, 9:30 & 11:30 am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00, 9:30 & 11:30 am English”"
+        }
+      ],
+      "rationale": "R1: HT schedule box and intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": true,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Sunday: 8:00, 9:30 & 11:30 am English; Italian Mass 11:30 am the First Sunday of every month."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Sunday: 8:00, 9:30 & 11:30 am English; Italian Mass 11:30 am the First Sunday of every month."
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00, 9:30 & 11:30 am English”"
+        }
+      ],
+      "rationale": "R1: English 11:30 every Sunday except the first, when the 11:30 is the Italian Mass (Dec 6 intentions p2 list one 11:30 AM '(Italian)').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Italian Mass 11:30 am the First Sunday of every month."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Italian Mass 11:30 am the First Sunday of every month."
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 2,
+          "said": "Sunday, December 6, 2026 11:30 AM Celebrant: Fr. Javier (Italian)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 4,
+          "said": "The Holy Mass in Italian Sunday, December 6th 11:30 a.m. Holy Trinity Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Italian Mass 11:30 am the First Sunday of every month.”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 2: a named first-Sunday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Fri: 12:10 pm English”"
+        }
+      ],
+      "rationale": "R1: HT box and every weekday of the intentions; the Dec 4 St. Barbara Mass (p6) and Dec 8 and Jan 1 12:10 PM Masses (p5, p10) are these weekly Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Fri: 12:10 pm English”"
+        }
+      ],
+      "rationale": "R1: HT box and every weekday of the intentions; the Dec 4 St. Barbara Mass (p6) and Dec 8 and Jan 1 12:10 PM Masses (p5, p10) are these weekly Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Fri: 12:10 pm English”"
+        }
+      ],
+      "rationale": "R1: HT box and every weekday of the intentions; the Dec 4 St. Barbara Mass (p6) and Dec 8 and Jan 1 12:10 PM Masses (p5, p10) are these weekly Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Fri: 12:10 pm English”"
+        }
+      ],
+      "rationale": "R1: HT box and every weekday of the intentions; the Dec 4 St. Barbara Mass (p6) and Dec 8 and Jan 1 12:10 PM Masses (p5, p10) are these weekly Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Mon - Fri: 12:10 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Fri: 12:10 pm English”"
+        }
+      ],
+      "rationale": "R1: HT box and every weekday of the intentions; the Dec 4 St. Barbara Mass (p6) and Dec 8 and Jan 1 12:10 PM Masses (p5, p10) are these weekly Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Sacred Heart Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 3,
+          "said": "Friday, December 4, 2026 6:00 AM (Spanish) Celebrant: Fr. Javier *En Honor al Sagrado Corazón de Jesús"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 7,
+          "said": "Iglesia Star of the Sea Viernes 4 de diciembre 6:00 am Misa Sagrado Corazón"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday, December 4, 2026\n6:00 AM (Spanish) Celebrant: Fr. Javier”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 3: a dated Mass in the OLSS intentions with a public intention. It falls on a first Friday but is not named as monthly (R13); no older issue read holds a first Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 5,
+          "said": "Our Lady Star of the Sea Church Lunes 7 de diciembre 7:30 pm Misa en Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Our Lady Star of the Sea Church\nLunes 7 de diciembre\n7:30 pm Misa en Español”"
+        }
+      ],
+      "rationale": "R1: holy-day card; a Monday evening Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 5,
+          "said": "Holy Trinity Church 12:10 pm & 7:00 pm English Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Holy Trinity Church\n12:10 pm & 7:00 pm English Mass”"
+        }
+      ],
+      "rationale": "R1: holy-day card. The 12:10 PM is the weekly Tuesday Mass and the OLSS 7:30 PM Portuguese is the weekly Tuesday Mass (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Our Lady of Guadalupe vigil"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 7,
+          "said": "Friday, December 11th 7:30 pm Vigil Spanish Mass at Our Lady Star of the Sea Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Friday, December 11th\n7:30 pm Vigil Spanish Mass\nat Our Lady Star of the Sea Church”"
+        }
+      ],
+      "rationale": "R1: Dec 11 is a second Friday, outside the first-Friday 7:30 PM slot, so dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 28,
+          "end_month": 12,
+          "end_day": 19
+        },
+        "note": "Advent"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 6,
+          "said": "Advent Penance Service November 28 - December 19, 2026 Every Saturday 2:30-3:45 P.M. Our Lady Star of the Sea Church ... our extended Confession hours"
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Confession Saturday 2:30-3:45 pm at Our Lady Star of the Sea during Advent"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession Saturday 2:30-3:45 pm at Our Lady Star of the Sea during Advent Church and by appointment.”"
+        }
+      ],
+      "rationale": "R1: Advent's extended Saturday hours with the dates printed, kept as the season (as in nativity-fair-haven s14 and st-john-lakehurst s17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Confession Saturday 3:00-3:45 pm at Our Lady Star of the Sea Church and by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Confession Saturday 2:30-3:45 pm at Our Lady Star of the Sea during Advent Church and by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89b6f630e2527f87dcb97d82bca370190e48008cbbb3e4f9dd71358f522b103",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p1 “Confession Saturday 3:00-3:45 pm at Our Lady Star of the Sea Church and by appointment.”"
+        }
+      ],
+      "rationale": "R29: the newest box prints only the Advent hours; the Nov 22 issue gives the regular 3:00-3:45. The p6 poster calls Advent's hours 'extended', so 3:00-3:45 is the standing time and falls inside the Advent window, so every week is never wrong; the season option drops the overlap but would also drop it in future Advents without extended hours.",
+      "question": "Keep the regular Saturday 3:00-3:45 PM Confession at OLSS, which the newest issue replaces with Advent's 2:30-3:45 hours?",
+      "options": [
+        {
+          "label": "Saturdays 3:00-3:45 PM, every week",
+          "entry": {
+            "church_slug": "our-lady-star-of-the-sea-long-branch",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "15:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Saturdays 3:00-3:45 PM outside Advent 2026",
+          "entry": {
+            "church_slug": "our-lady-star-of-the-sea-long-branch",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "15:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 12,
+              "start_day": 20,
+              "end_month": 11,
+              "end_day": 27
+            },
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:49Z"
+      }
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of the Sacred Heart of Jesus & Mary",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 1,
+          "said": "Chapel of the Sacred Heart of Jesus & Mary Located at 111 Chelsea Ave. on the right side of the Business Office. The Chapel is available every day (24/7) for Perpetual Adoration."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f89b6f63",
+          "page": 1,
+          "said": "Chapel of the Sacred Heart of Jesus & Mary Located at 111 Chelsea Ave. on the right side of the Business Office. The Chapel is available every day (24/7) for Perpetual Adoration."
+        },
+        {
+          "source": "website",
+          "url": "https://cklb.org/mass_schedules/",
+          "said": "Office: 111 Chelsea Ave, Long Branch, NJ 07740"
+        }
+      ],
+      "rationale": "R30/R32, leaning per precedent st-gabriel-marlboro s25. The church list puts OLSS at 'Chelsea Ave & 2nd Ave' and the parish office at 111 Chelsea Ave; the chapel is beside that office, and p2 lists its donations as the parish's own chapel. No source says the office is on the church's grounds, which POLICY needs. Access not-stated (R46).",
+      "question": "Add the Chapel of the Sacred Heart of Jesus & Mary (111 Chelsea Ave, beside the Business Office), open 24/7 for Perpetual Adoration, at Our Lady Star of the Sea?",
+      "options": [
+        {
+          "label": "Include, open 24 hours",
+          "entry": {
+            "church_slug": "our-lady-star-of-the-sea-long-branch",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel of the Sacred Heart of Jesus & Mary",
+            "access": "not_stated",
+            "open_from": null,
+            "open_until": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:49Z"
+      }
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, English"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "Thursday, December 24th, Christmas Eve at Our Lady Star of the Sea Church 4:00 p.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Thursday, December 24th, Christmas Eve\nat Our Lady Star of the Sea Church\n4:00 pm English”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Spanish & Portuguese"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "7:30 p.m. Spanish & Portuguese"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “7:30 pm Spanish & Portuguese”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule, OLSS column.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "21:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve 'Midnight' Mass, English"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "Midnight English Mass starting at 9:30 p.m."
+        }
+      ],
+      "rationale": "R1, POLICY Times: the printed clock time wins over the name 'Midnight'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "at Holy Trinity Church 4:00 p.m. English"
+        }
+      ],
+      "rationale": "R1: Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "Friday, December 25th, Christmas Day at Our Lady Star of the Sea Church 9:00 a.m. Portuguese 10:45 a.m. English 12:00 p.m. Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Friday, December 25th, Christmas Day\nat Our Lady Star of the Sea Church\n9:00 a.m. Portuguese”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule (Portuguese 9:00, English 10:45, Spanish 12:00).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "Friday, December 25th, Christmas Day at Our Lady Star of the Sea Church 9:00 a.m. Portuguese 10:45 a.m. English 12:00 p.m. Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “10:45 a.m. English”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule (Portuguese 9:00, English 10:45, Spanish 12:00).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "Friday, December 25th, Christmas Day at Our Lady Star of the Sea Church 9:00 a.m. Portuguese 10:45 a.m. English 12:00 p.m. Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “12:00 p.m. Spanish”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule (Portuguese 9:00, English 10:45, Spanish 12:00).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "at Holy Trinity Church 8:00 a.m., 9:30 a.m. & 11:30 a.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “at Holy Trinity Church\n8:00 a.m., 9:30 a.m. & 11:30 a.m. English”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule. The weekly Friday 12:10 PM is not listed but no cancellation is stated (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "at Holy Trinity Church 8:00 a.m., 9:30 a.m. & 11:30 a.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “8:00 a.m., 9:30 a.m. & 11:30 a.m. English”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule. The weekly Friday 12:10 PM is not listed but no cancellation is stated (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "at Holy Trinity Church 8:00 a.m., 9:30 a.m. & 11:30 a.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “8:00 a.m., 9:30 a.m. & 11:30 a.m. English”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule. The weekly Friday 12:10 PM is not listed but no cancellation is stated (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve, English"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "Thursday, December 31st, New Year's Eve at Our Lady Star of the Sea Church 4:00 p.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Thursday, December 31st, New Year's Eve\nat Our Lady Star of the Sea Church\n4:00 pm English”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve, Spanish & Portuguese"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "6:00 p.m. Spanish & Portuguese"
+        },
+        {
+          "source": "c1",
+          "bulletin": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “6:00 pm Spanish & Portuguese”"
+        }
+      ],
+      "rationale": "R1: Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-10",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian, Bacio Bambino"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 10,
+          "said": "Sunday, January 10th, Bacio Bambino at Holy Trinity Church 11:30 a.m. Italian"
+        }
+      ],
+      "rationale": "POLICY rule 6/7: the occasion is at the weekly Sunday 11:30 AM HT Mass, already a slot; the Jan 1 HT 12:10 PM is likewise the weekly Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "48d71b3a",
+          "page": 8,
+          "said": "Cierre de las Antorchas Viernes 4 de diciembre, 2026 San José, Toms River 7:00 PM Santa Misa"
+        }
+      ],
+      "rationale": "R22: at another parish's church in Toms River.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "53d76751bad40c6634adc516ca2896d8",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T04:40:36.522292+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "48d71b3ab65dacaa49ada430b81277e66dd326c580aab14b0cf59e3991db2949",
+        "fetched_at": "2026-11-29T17:51:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f89b6f630e2527f87dcb97d82bca370190e48008cbbb3e4f9dd71358f522b103",
+        "fetched_at": "2026-11-24T00:08:40Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "a790ea8fe85b839a680203f25d65a093949899d5a3086f70e880ebbd564d5f4f",
+        "fetched_at": "2026-11-15T16:48:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "0e4ebebbc942dd1bb21725776578cf62ffae324e821983b39a41d101949c813f",
+        "fetched_at": "2026-11-08T15:56:43Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008844,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00, 9:30 & 11:30 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00, 9:30 & 11:30 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00, 9:30 & 11:30 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00, 9:30 & 11:30 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00, 9:30 & 11:30 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00, 9:30 & 11:30 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "third",
+            "fourth",
+            "fifth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00, 9:30 & 11:30 am English"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Italian Mass 11:30 am the First Sunday of every month."
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:30 AM Celebrant: Fr. Javier (Italian)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00, 9:30 & 11:30 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Italian Mass 11:30 am the First Sunday of every month."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00, 9:30 & 11:30 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Italian Mass 11:30 am the First Sunday of every month."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Fri: 12:10 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Italian Mass 11:30 am the First Sunday of every month."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Italian Mass 11:30 am the First Sunday of every month."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Italian Mass 11:30 am the First Sunday of every month."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00 pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00 pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Brazilian/Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30 pm Brazilian/Portuguese"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30 pm Brazilian/Portuguese"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30 pm Brazilian/Portuguese"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese/Brazilian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 am Portuguese/Brazilian"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 am Portuguese/Brazilian"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00 am Portuguese/Brazilian"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:45 am & 7:30 pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:45 am & 7:30 pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:45 am & 7:30 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00 pm & 6:00 pm Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00 pm & 6:00 pm Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:00 pm & 6:00 pm Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00 pm & 6:00 pm Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00 pm & 6:00 pm Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:00 pm & 6:00 pm Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:45 am & 7:30 pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:45 am & 7:30 pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:45 am & 7:30 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese/Brazilian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tues: 7:30 pm Portuguese/Brazilian"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues: 7:30 pm Portuguese/Brazilian"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues: 7:30 pm Portuguese/Brazilian"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wed: 7:00 pm Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wed: 7:00 pm Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wed: 7:00 pm Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish/Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Fri: 7:30 pm Spanish/Portuguese\n1st Fri of the month"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Fri: 7:30 pm Spanish/Portuguese\n1st Fri of the month"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Fri: 7:30 pm Spanish/Portuguese\n1st Fri of the month"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession Saturday 3:00-3:45 pm at Our Lady Star of the Sea Church and by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confession Saturday 3:00-3:45 pm at Our Lady Star of the Sea Church and by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 11,
+            "start_day": 28,
+            "end_month": 12,
+            "end_day": 19
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession Saturday 2:30-3:45 pm at Our Lady Star of the Sea during Advent Church and by appointment."
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "NOVEMBER 28 – DECEMBER 19, 2026\nEVERY SATURDAY • 2:30-3:45 P.M.\nOUR LADY STAR OF THE SEA CHURCH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "NOVEMBER 28 – DECEMBER 19, 2026\nEVERY SATURDAY • 2:30-3:45 P.M.\nOUR LADY STAR OF THE SEA CHURCH"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "NOVEMBER 28 – DECEMBER 19, 2026\nEVERY SATURDAY • 2:30-3:45 P.M.\nOUR LADY STAR OF THE SEA CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "06:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Sacred Heart of Jesus",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday, December 4, 2026\n6:00 AM (Spanish) Celebrant: Fr. Javier"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Our Lady Star of the Sea Church\nLunes 7 de diciembre\n7:30 pm Misa en Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Our Lady Star of the Sea\nLunes 7 de diciembre\n7:30 pm Misa en Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Holy Trinity Church\n12:10 pm & 7:00 pm English Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Holy Trinity Church\n12:10 pm & 7:00 pm English Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Friday, December 11th\n7:30 pm Vigil Spanish Mass\nat Our Lady Star of the Sea Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Thursday, December 24th, Christmas Eve\nat Our Lady Star of the Sea Church\n4:00 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish and Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "7:30 pm Spanish & Portuguese"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "21:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Midnight Bilingual Mass starting at 9:30 p.m.\nat Holy Trinity Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Friday, December 25th, Christmas Day\nat Our Lady Star of the Sea Church\n9:00 a.m. Portuguese"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "10:45 a.m. English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "12:00 p.m. Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "at Holy Trinity Church\n8:00 a.m., 9:30 a.m. & 11:30 a.m. English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "8:00 a.m., 9:30 a.m. & 11:30 a.m. English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "holy-trinity-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "8:00 a.m., 9:30 a.m. & 11:30 a.m. English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Thursday, December 31st, New Year's Eve\nat Our Lady Star of the Sea Church\n4:00 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "our-lady-star-of-the-sea-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish and Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "6:00 pm Spanish & Portuguese"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "15f580c0afdcc6d487bf9d65bc2208d09cfd99e271f6839e49fc3d22828807f3",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "start time"
+        ],
+        "opinion": [
+          "o28"
+        ],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "mass 2026-12-24 21:30 @holy-trinity-long-branch",
+        "seed_said": "mass 2026-12-24 16:00 @holy-trinity-long-branch",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "48d71b3a",
+              "page": 10,
+              "said": "Thursday, December 24th, Christmas Eve at Our Lady Star of the Sea Church 4:00 p.m. English 7:30 p.m. Spanish & Portuguese Midnight English Mass starting at 9:30 p.m. at Holy Trinity Church 4:00 p.m. English"
+            }
+          ],
+          "why": "R1: at 300 dpi the 9:30 PM line reads 'Midnight English Mass' and is the last line of the OLSS block; 'at Holy Trinity Church' heads the next block, whose only time is 4:00 p.m. English. The second reading joined the 9:30 line to the next heading.",
+          "at": "2026-12-02T04:41:05Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s29"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 21:30 @our-lady-star-of-the-sea-long-branch",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "48d71b3a",
+              "page": 10,
+              "said": "at Our Lady Star of the Sea Church 4:00 p.m. English 7:30 p.m. Spanish & Portuguese Midnight English Mass starting at 9:30 p.m."
+            }
+          ],
+          "why": "R1, POLICY Times: the 9:30 PM Christmas Eve Mass is printed in the OLSS block, above the 'at Holy Trinity Church' heading (same misreading as d1).",
+          "at": "2026-12-02T04:41:10Z"
+        }
+      }
+    ]
+  }
+}

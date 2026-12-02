@@ -1,0 +1,1821 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sacred-heart-trenton",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:19Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:11:24Z",
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:12:49Z",
+  "summary": "Two churches, Sacred Heart and Holy Cross. Weekend and weekday Masses and First Saturday Adoration at Holy Cross agree in all four issues and on the website. No confession time is printed (by appointment only); the Christmas 2026 Masses come from the Nov 8 issue (R19). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+      "fetched_at": "2026-11-29T17:52:19Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e05c4b813b2c102f20b40981933e659c6225bb81492242312fe90028ebddaeb5",
+      "fetched_at": "2026-11-24T00:09:03Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f4c2d912109e55abd1c6e07c670c8856ea23cc22f174f05101966dbeefb4038a",
+      "fetched_at": "2026-11-15T16:49:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+      "fetched_at": "2026-11-08T15:57:11Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+      "bulletins": [
+        "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+        "e05c4b813b2c102f20b40981933e659c6225bb81492242312fe90028ebddaeb5",
+        "f4c2d912109e55abd1c6e07c670c8856ea23cc22f174f05101966dbeefb4038a",
+        "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd"
+      ],
+      "cached": false,
+      "cost_usd": 0.003324,
+      "at": "2026-12-02T00:15:47.401531+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 2,
+          "said": "Monday, November 30 12:10 SH ~ Jo Scartocci"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Wednesday and Friday: 12:10 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart Church box of all four issues, with intentions each week; the website gives the same days.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 2,
+          "said": "Monday, November 30 12:10 SH ~ Jo Scartocci"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Wednesday and Friday: 12:10 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart Church box of all four issues, with intentions each week; the website gives the same days.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 2,
+          "said": "Monday, November 30 12:10 SH ~ Jo Scartocci"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Wednesday and Friday: 12:10 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart Church box of all four issues, with intentions each week; the website gives the same days.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "SACRED HEART CHURCH Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 2,
+          "said": "Monday, November 30 12:10 SH ~ Jo Scartocci"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Wednesday and Friday: 12:10 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart Church box of all four issues, with intentions each week; the website gives the same days.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Saturday 5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Saturday 5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Saturday 5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Saturday 5:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 5:15 PM Sunday 9:00 and 11:15 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart Church box of all four issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Sunday 9:00 and 11:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Sunday 9:00 and 11:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Sunday 9:00 and 11:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Sunday 9:00 and 11:15 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 5:15 PM Sunday 9:00 and 11:15 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart Church box of all four issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Sunday 9:00 and 11:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Sunday 9:00 and 11:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Sunday 9:00 and 11:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "SACRED HEART CHURCH ... Sunday 9:00 and 11:15 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 5:15 PM Sunday 9:00 and 11:15 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacred Heart Church box of all four issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH Saturday 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH Saturday 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH Saturday 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH Saturday 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish”"
+        }
+      ],
+      "rationale": "R1: printed in the Holy Cross Church box of all four issues and in each week's intentions (HC).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH ... Sunday 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH ... Sunday 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH ... Sunday 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH ... Sunday 10:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish”"
+        }
+      ],
+      "rationale": "R1: printed in the Holy Cross Church box of all four issues and in each week's intentions (HC).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH ... 12:00 Noon Polish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH ... 12:00 Noon Polish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH ... 12:00 Noon Polish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "HOLY CROSS CHURCH ... 12:00 Noon Polish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish”"
+        }
+      ],
+      "rationale": "R1: printed in the Holy Cross Church box of all four issues; the ministry schedule calls it '12:00 HCC Polish'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-trenton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION First Saturday of the Month 2:30 to 3:30 pm in HCC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e05c4b81",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION First Saturday of the Month 2:30 to 3:30 pm in HCC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f4c2d912",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION First Saturday of the Month 2:30 to 3:30 pm in HCC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION First Saturday of the Month 2:30 to 3:30 pm in HCC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Saturday of the Month 2:30 to 3:30 pm in HCC”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Saturday service; HCC is Holy Cross Church (the ministry schedule uses HCC/SHC for the two churches). The newest week holds a first Saturday (Dec 5).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "http://www.trentonsacredheart.org/sacraments/",
+          "said": "Reconciliation Please call the Parish Office"
+        }
+      ],
+      "rationale": "R26: no bulletin prints a confession time; the website gives Reconciliation by calling the office only, which has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a1408f3",
+          "page": 3,
+          "said": "Advent Penance Service will be held at Incarnation Church on 1545 Pennington Rd, Ewing, on Saturday Morning, December 12th at 10:00 am"
+        }
+      ],
+      "rationale": "R22: held at Incarnation Church, Ewing (incarnation-ewing), another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 5,
+          "said": "CHRISTMAS SCHEDULE 2026 Sacred Heart Church Christmas Eve ~ The Nativity of the Lord ... 5:15 PM and 12:00 Midnight Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B4 p5 “5:15 PM and 12:00 Midnight Mass”"
+        }
+      ],
+      "rationale": "R19: the Christmas Schedule 2026 in the Nov 8 issue; nothing newer contradicts it. Dec 24 is a Thursday, outside the weekly Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 5,
+          "said": "Christmas Eve ~ The Nativity of the Lord ... 5:15 PM and 12:00 Midnight Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B4 p5 “5:15 PM and 12:00 Midnight Mass”"
+        }
+      ],
+      "rationale": "R19: the Christmas Schedule 2026 (Nov 8 issue); the Midnight Mass begins at 00:00 on Dec 25.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 5,
+          "said": "Sacred Heart Church ... Christmas Day ~ The Nativity of the Lord 9:00 AM and 11:15 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B4 p5 “9:00 AM and 11:15 AM Mass”"
+        }
+      ],
+      "rationale": "R19: the Christmas Schedule 2026 (Nov 8 issue); nothing newer contradicts it. No cancellation of the Friday 12:10 Mass is printed, so the weekly slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 5,
+          "said": "Sacred Heart Church ... Christmas Day ~ The Nativity of the Lord 9:00 AM and 11:15 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B4 p5 “9:00 AM and 11:15 AM Mass”"
+        }
+      ],
+      "rationale": "R19: the Christmas Schedule 2026 (Nov 8 issue); nothing newer contradicts it. No cancellation of the Friday 12:10 Mass is printed, so the weekly slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 5,
+          "said": "Holy Cross Church Christmas Eve ~ The Nativity of the Lord 4:00 PM Mass and 10:00 PM Mass in Polish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B4 p5 “4:00 PM Mass and 10:00 PM Mass in Polish”"
+        }
+      ],
+      "rationale": "R19: the Christmas Schedule 2026 (Nov 8 issue); nothing newer contradicts it. The 10:00 PM Mass is in Polish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Polish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 5,
+          "said": "Holy Cross Church Christmas Eve ~ The Nativity of the Lord 4:00 PM Mass and 10:00 PM Mass in Polish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B4 p5 “4:00 PM Mass and 10:00 PM Mass in Polish”"
+        }
+      ],
+      "rationale": "R19: the Christmas Schedule 2026 (Nov 8 issue); nothing newer contradicts it. The 10:00 PM Mass is in Polish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day, Gospel Choir"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 5,
+          "said": "Holy Cross Church ... Christmas Day ~ The Nativity of the Lord 10:00 AM Gospel Choir Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B4 p5 “10:00 AM Gospel Choir Mass and 12:00 Polish Mass”"
+        }
+      ],
+      "rationale": "R19: the Christmas Schedule 2026 (Nov 8 issue); nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day, Polish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 5,
+          "said": "Holy Cross Church ... Christmas Day ... 12:00 Polish Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B4 p5 “10:00 AM Gospel Choir Mass and 12:00 Polish Mass”"
+        }
+      ],
+      "rationale": "R19: the Christmas Schedule 2026 (Nov 8 issue); nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "607d5a9d",
+          "page": 5,
+          "said": "Christmas Eve ... 4:15 PM Christmas Presentation in Word and Song"
+        }
+      ],
+      "rationale": "R24: a presentation in word and song, not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "adb1b4fbefb6400776f755a1db3423dc",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T00:15:47.401531+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3a1408f380a91ee52b347a4a4212bf35309126d662f81a85dbbf525bfb9e70e1",
+        "fetched_at": "2026-11-29T17:52:19Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e05c4b813b2c102f20b40981933e659c6225bb81492242312fe90028ebddaeb5",
+        "fetched_at": "2026-11-24T00:09:03Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "f4c2d912109e55abd1c6e07c670c8856ea23cc22f174f05101966dbeefb4038a",
+        "fetched_at": "2026-11-15T16:49:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "607d5a9d86af7cc2d506f2163d2b903b9d8d1c55735f0d3822e60140a5adacbd",
+        "fetched_at": "2026-11-08T15:57:11Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003324,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday and Friday: 12:10 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 5:15 PM Sunday 9:00 and 11:15 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-cross-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-cross-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-cross-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 4:00 PM Sunday 10:00 AM ~ 12:00 Noon Polish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-cross-trenton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Saturday of the Month 2:30 to 3:30 pm in HCC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Saturday of the Month 2:30 to 3:30 pm in HCC"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Saturday of the Month 2:30 to 3:30 pm in HCC"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "First Saturday of the Month 2:30 to 3:30 pm in HCC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "5:15 PM and 12:00 Midnight Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-cross-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "4:00 PM Mass and 10:00 PM Mass in Polish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-cross-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve; Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "4:00 PM Mass and 10:00 PM Mass in Polish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "5:15 PM and 12:00 Midnight Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "9:00 AM and 11:15 AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "sacred-heart-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "9:00 AM and 11:15 AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "holy-cross-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; Gospel Choir",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "10:00 AM Gospel Choir Mass and 12:00 Polish Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "holy-cross-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "10:00 AM Gospel Choir Mass and 12:00 Polish Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "cb94163d6ae796adf2f7fb9a9a2e36928a0348ddc5343a67065bedc0f8999305",
+    "differences": []
+  }
+}

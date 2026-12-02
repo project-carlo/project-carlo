@@ -1,0 +1,1940 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-lakehurst",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:43Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T14:23:46Z",
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:47:15Z",
+  "summary": "One church (St. John's, Lakehurst) with an on-site chapel. Weekend Masses Sat 4/6 PM and Sun 9/11 AM, daily 8 AM Mass Mon-Sat in the chapel, Monday Exposition 2-7 PM with confessions, Friday Holy Hour with confessions 3-4 PM, Saturday confessions 3-3:45 PM; the two text issues agree. Open: Advent-only confession times (season set to Advent 2026) and a Dec 14 Rosary Altar Society noon Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+      "fetched_at": "2026-11-29T17:52:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ca9f373ba7cf050fafbdac39ff92db832ff2a29e85dce3607e73fedaad8028d4",
+      "fetched_at": "2026-11-24T00:09:26Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9ed7b73d8902931cf356ffd363d80a63c2a19093e035bc8cb3dc9907c9315299",
+      "fetched_at": "2026-11-15T16:49:34Z",
+      "published_date": null,
+      "read": false
+    },
+    {
+      "content_hash": "06127491d82267f6e0c6b4dfddc3bd4bbb355c9fdcb24401d03ab8414691c063",
+      "fetched_at": "2026-11-08T15:58:06Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+      "bulletins": [
+        "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+        "ca9f373ba7cf050fafbdac39ff92db832ff2a29e85dce3607e73fedaad8028d4",
+        "9ed7b73d8902931cf356ffd363d80a63c2a19093e035bc8cb3dc9907c9315299",
+        "06127491d82267f6e0c6b4dfddc3bd4bbb355c9fdcb24401d03ab8414691c063"
+      ],
+      "cached": false,
+      "cost_usd": 0.008532,
+      "at": "2026-12-01T14:26:33.054248+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Sunday Mass Saturday at 4 PM and 6 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Sunday Mass Saturday at 4 PM and 6 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday at 4 PM and 6 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Church Schedule box of both text issues read (Nov 22, Nov 29); intentions list both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Sunday Mass Saturday at 4 PM and 6 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Sunday Mass Saturday at 4 PM and 6 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday at 4 PM and 6 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Church Schedule box of both text issues read (Nov 22, Nov 29); intentions list both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Sunday Mass Sunday at 9 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Sunday Mass Sunday at 9 AM and 11 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday at 9 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Church Schedule box of both text issues read; intentions list both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Sunday Mass Sunday at 9 AM and 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Sunday Mass Sunday at 9 AM and 11 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday at 9 AM and 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Church Schedule box of both text issues read; intentions list both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM”"
+        }
+      ],
+      "rationale": "R1: the Chapel Schedule box of both issues; intentions list 8:00 AM each weekday. The chapel is on the church grounds (POLICY, Churches and chapels): the website gives one address, and the Nov 22 letter moves the Thanksgiving 8 AM Mass 'in the church' and Friday's 'back in the chapel'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM”"
+        }
+      ],
+      "rationale": "R1: the Chapel Schedule box of both issues; intentions list 8:00 AM each weekday. The chapel is on the church grounds (POLICY, Churches and chapels): the website gives one address, and the Nov 22 letter moves the Thanksgiving 8 AM Mass 'in the church' and Friday's 'back in the chapel'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM”"
+        }
+      ],
+      "rationale": "R1: the Chapel Schedule box of both issues; intentions list 8:00 AM each weekday. The chapel is on the church grounds (POLICY, Churches and chapels): the website gives one address, and the Nov 22 letter moves the Thanksgiving 8 AM Mass 'in the church' and Friday's 'back in the chapel'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM”"
+        }
+      ],
+      "rationale": "R1: the Chapel Schedule box of both issues; intentions list 8:00 AM each weekday. The chapel is on the church grounds (POLICY, Churches and chapels): the website gives one address, and the Nov 22 letter moves the Thanksgiving 8 AM Mass 'in the church' and Friday's 'back in the chapel'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM”"
+        }
+      ],
+      "rationale": "R1: the Chapel Schedule box of both issues; intentions list 8:00 AM each weekday. The chapel is on the church grounds (POLICY, Churches and chapels): the website gives one address, and the Nov 22 letter moves the Thanksgiving 8 AM Mass 'in the church' and Friday's 'back in the chapel'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "CHAPEL SCHEDULE Daily Mass: Monday to Saturday 8 AM with Rosary at 7:35 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM”"
+        }
+      ],
+      "rationale": "R1: the Chapel Schedule box of both issues; intentions list 8:00 AM each weekday. The chapel is on the church grounds (POLICY, Churches and chapels): the website gives one address, and the Nov 22 letter moves the Thanksgiving 8 AM Mass 'in the church' and Friday's 'back in the chapel'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Confessions Saturday: 3:00 PM to 3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Confessions Saturday: 3:00 PM to 3:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 3:00 PM to 3:45 PM”"
+        }
+      ],
+      "rationale": "R1: Church Schedule box of both issues; the website's Confession Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel; except holidays"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament Monday: 2-7 PM (except holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament Monday: 2-7 PM (except holidays)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Exposition of the Blessed Sacrament\nMonday: 2-7 PM (except holidays)”"
+        }
+      ],
+      "rationale": "R1: Chapel Schedule box of both issues; the chapel is on site (see the daily Mass slot).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel; except holidays"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Confessions Monday: 2-4 PM and 6-7 PM (except holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Confessions Monday: 2-4 PM and 6-7 PM (except holidays)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)”"
+        }
+      ],
+      "rationale": "R1: Chapel Schedule box of both issues; the website's Confession Times give the same Monday hours in the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel; except holidays"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Confessions Monday: 2-4 PM and 6-7 PM (except holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Confessions Monday: 2-4 PM and 6-7 PM (except holidays)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)”"
+        }
+      ],
+      "rationale": "R1: Chapel Schedule box of both issues; the website's Confession Times give the same Monday hours in the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour, chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Holy Hour and Confessions Friday: 3-4 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Holy Hour and Confessions Friday: 3-4 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Hour and Confessions\nFriday: 3-4 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY (a Holy Hour is Adoration): Chapel Schedule box of both issues; latest p8 also names the Dec 4 'parish holy hour' at 3 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel, during the Holy Hour"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Holy Hour and Confessions Friday: 3-4 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 2,
+          "said": "Holy Hour and Confessions Friday: 3-4 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 8,
+          "said": "Fridays, holy hour with confessions from 3-4 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnlakehurst.com/",
+          "said": "Confession Times Friday : 3:05 PM to 3:55 PM chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Hour and Confessions\nFriday: 3-4 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY (a clock time stated in the bulletin wins): every bulletin read gives confessions 3-4 PM with the Holy Hour. The website lists Friday 3:05-3:55 PM, inside the same hour; the bulletin's printed time is kept.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "17:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Advent, before the 6 PM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 8,
+          "said": "time before the 6 PM, 9 AM, and 11 AM Masses ... Church Saturdays, 3-3:45 PM and 5:30 to 5:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "During Advent: Before all four Sunday Masses"
+        }
+      ],
+      "rationale": "R30/R33: the newest bulletin prints only 'During Advent: Before all four Sunday Masses' (no clock time); the Nov 22 pastor's letter gives the clock times. Advent is named, not dated, so a season of Nov 29-Dec 24 is right for 2026 only; leaning to record it with this year's Advent dates rather than lose it, since a season is the closest the format allows.",
+      "question": "Add the extra Advent confession times before the Saturday 6 PM and Sunday 9 and 11 AM Masses, for Advent 2026 only?",
+      "options": [
+        {
+          "label": "Advent 2026 (Nov 29-Dec 24)",
+          "entry": {
+            "church_slug": "st-john-lakehurst",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "17:30",
+            "end_time": "17:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "Advent, before the 6 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:15Z"
+      },
+      "group": "advent-confessions"
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "08:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Advent, before the 9 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 8,
+          "said": "Sundays, 8:30 to 8:50 AM and 10:30 to 10:50 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "During Advent: Before all four Sunday Masses"
+        }
+      ],
+      "rationale": "R30/R33: the newest bulletin prints only 'During Advent: Before all four Sunday Masses' (no clock time); the Nov 22 pastor's letter gives the clock times. Advent is named, not dated, so a season of Nov 29-Dec 24 is right for 2026 only; leaning to record it with this year's Advent dates rather than lose it, since a season is the closest the format allows.",
+      "question": "Add the extra Advent confession times before the Saturday 6 PM and Sunday 9 and 11 AM Masses, for Advent 2026 only?",
+      "options": [
+        {
+          "label": "Advent 2026 (Nov 29-Dec 24)",
+          "entry": {
+            "church_slug": "st-john-lakehurst",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": "08:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "Advent, before the 9 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:15Z"
+      },
+      "group": "advent-confessions"
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": "10:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Advent, before the 11 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 8,
+          "said": "Sundays, 8:30 to 8:50 AM and 10:30 to 10:50 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "During Advent: Before all four Sunday Masses"
+        }
+      ],
+      "rationale": "R30/R33: the newest bulletin prints only 'During Advent: Before all four Sunday Masses' (no clock time); the Nov 22 pastor's letter gives the clock times. Advent is named, not dated, so a season of Nov 29-Dec 24 is right for 2026 only; leaning to record it with this year's Advent dates rather than lose it, since a season is the closest the format allows.",
+      "question": "Add the extra Advent confession times before the Saturday 6 PM and Sunday 9 and 11 AM Masses, for Advent 2026 only?",
+      "options": [
+        {
+          "label": "Advent 2026 (Nov 29-Dec 24)",
+          "entry": {
+            "church_slug": "st-john-lakehurst",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:30",
+            "end_time": "10:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "Advent, before the 11 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:15Z"
+      },
+      "group": "advent-confessions"
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary Altar Society Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 5,
+          "said": "On Monday, December 14th we will meet as usual at church for the recitation of the rosary and Mass at noon celebrated by Msgr. Rusconi."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca9f373b",
+          "page": 5,
+          "said": "On Monday, December 14th we will meet as usual at church for the recitation of the rosary and Mass at noon celebrated by Msgr. Rusconi."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+          "page": 5,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p5 “On Monday, December 14th we will meet as usual at church for the recitation of the rosary and Mass at noon celebrated by Msgr. Rusconi.”"
+        }
+      ],
+      "rationale": "R30: a society's meeting Mass at the church; the bulletin does not limit it to members (only the later luncheon needs a reservation), so POLICY treats it as open. Leaning include as a dated Mass; 'as usual' hints at a monthly pattern, but no week of the month is named, so no weekly slot.",
+      "question": "Add the Rosary Altar Society's noon Mass at the church on Monday, December 14?",
+      "options": [
+        {
+          "label": "Dec 14 12:00 PM",
+          "entry": {
+            "church_slug": "st-john-lakehurst",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-14",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Rosary Altar Society Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:47:15Z"
+      }
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-lakehurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-22",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mass for Life, Co-Cathedral of St. Robert Bellarmine, Freehold"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 9,
+          "said": "Mass for Life 11:00 a.m. Co-Cathedral of St. Robert Bellarmine, Freehold"
+        }
+      ],
+      "rationale": "R22: a diocesan Mass at another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Church Open for Private Prayer Monday through Friday: 7:30 AM to 4 PM ... Chapel Open for Private Prayer Monday through Friday: 7:30 AM to 3 PM"
+        }
+      ],
+      "rationale": "R38: open for prayer is not an Adoration schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd9405c",
+          "page": 2,
+          "said": "Miraculous Medal Novena after Monday Mass"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0a4eedbd8057ba3200ffd495bbc3c5f9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T14:26:33.054248+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "bfd9405c9ede6b26f0be746b8dd951f75a51fad05fcb2d5f48188f4eedc63e15",
+        "fetched_at": "2026-11-29T17:52:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "ca9f373ba7cf050fafbdac39ff92db832ff2a29e85dce3607e73fedaad8028d4",
+        "fetched_at": "2026-11-24T00:09:26Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "9ed7b73d8902931cf356ffd363d80a63c2a19093e035bc8cb3dc9907c9315299",
+        "fetched_at": "2026-11-15T16:49:34Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "06127491d82267f6e0c6b4dfddc3bd4bbb355c9fdcb24401d03ab8414691c063",
+        "fetched_at": "2026-11-08T15:58:06Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008532,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily Mass: Monday to Saturday\n8 AM with Rosary at 7:35 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday at 4 PM and 6 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday at 4 PM and 6 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday at 4 PM and 6 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday at 4 PM and 6 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday at 4 PM and 6 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday at 4 PM and 6 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday at 4 PM and 6 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday at 4 PM and 6 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday at 9 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday at 9 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday at 9 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday at 9 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday at 9 AM and 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday at 9 AM and 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday at 9 AM and 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday at 9 AM and 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 3:00 PM to 3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 3:00 PM to 3:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 3:00 PM to 3:45 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: 3:00 PM to 3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confessions\nMonday: 2-4 PM and 6-7 PM (except holidays)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel; During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Hour and Confessions\nFriday: 3-4 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Holy Hour and Confessions\nFriday: 3-4 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Fridays, holy hour with confessions from 3-4 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Holy Hour and Confessions\nFriday: 3-4 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Holy Hour and Confessions\nFriday: 3-4 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament\nMonday: 2-7 PM (except holidays)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament\nMonday: 2-7 PM (except holidays)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament\nMonday: 2-7 PM (except holidays)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament\nMonday: 2-7 PM (except holidays)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Hour and Confessions\nFriday: 3-4 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Holy Hour and Confessions\nFriday: 3-4 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Fridays, holy hour with confessions from 3-4 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Holy Hour and Confessions\nFriday: 3-4 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Holy Hour and Confessions\nFriday: 3-4 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-john-lakehurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "On Monday, December 14th we will meet as usual at church for the recitation of the rosary and Mass at noon celebrated by Msgr. Rusconi."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "On Monday, December 14th we will meet as usual at church for the recitation of the rosary and Mass at noon celebrated by Msgr. Rusconi."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "On Monday, December 14th we will meet as usual at church for the recitation of the rosary and Mass at noon celebrated by Msgr. Rusconi."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "97a3138a705fb8bcf82a692c863225a3f8604a729eaf99019c2ba547f2582a60",
+    "differences": []
+  }
+}

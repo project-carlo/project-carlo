@@ -1,0 +1,2012 @@
+{
+  "schema_version": 1,
+  "parish_slug": "resurrection-delran",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:14Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T18:19:18Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:01Z",
+  "summary": "Two churches (Holy Name, Delran; St. Casimir, Riverside). The newest file (642f1b7d, Nov 29) is only the two ad pages, so every slot rests on the Nov 8, 15 and 22 issues, whose schedule box, intentions and Adoration Chapel box agree and match the website; slot pages are null for that reason. Holy Name's Adoration Chapel runs Monday 6 AM to Saturday afternoon and Sunday noon-11 PM, written as daily slots; open: whether Saturday's close is 4:30 PM (bulletin) or 4:00 PM (website). No history stored; no dated items on or after Nov 29 were printed.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "642f1b7d95662d768411dc825b4ebd3eb85d339cf6d2227214eb588a57e126c3",
+      "fetched_at": "2026-11-29T17:52:14Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+      "fetched_at": "2026-11-24T00:09:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "36be3f6c92585db4293ff9ba136f9b103aba4515ed6c2d5d406edd14f1e1ca9e",
+      "fetched_at": "2026-11-15T16:48:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7c642fe346ebae37bb644360101cfc7110981d6f3b4fd857a9368e153a5db91f",
+      "fetched_at": "2026-11-08T15:57:08Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "642f1b7d95662d768411dc825b4ebd3eb85d339cf6d2227214eb588a57e126c3",
+      "bulletins": [
+        "642f1b7d95662d768411dc825b4ebd3eb85d339cf6d2227214eb588a57e126c3",
+        "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+        "36be3f6c92585db4293ff9ba136f9b103aba4515ed6c2d5d406edd14f1e1ca9e",
+        "7c642fe346ebae37bb644360101cfc7110981d6f3b4fd857a9368e153a5db91f"
+      ],
+      "cached": false,
+      "cost_usd": 0.007748,
+      "at": "2026-12-01T18:26:28.443563+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "Saturday at 4:30 PM at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "Saturday at 4:30 PM at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "Saturday at 4:30 PM at Holy Name, Delran"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Saturday : 4:30 PM English at Holy Name",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:24:34Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Saturday at 4:30 PM at Holy Name, Delran”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d, Nov 29) is only the two ad pages and prints no schedule, so page is null. The parish website's Mass Times gives this time, matching the schedule box and intentions of all three issues with text (Nov 8, 15, 22), so it is current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-casimir-riverside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "Sunday at 9:00 AM at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "Sunday at 9:00 AM at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "Sunday at 9:00 AM at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 2,
+          "said": "SUNDAY SC 9:00AM For the Parishioners"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Sunday : 9:00 AM English at St. Casimir Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:24:38Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Sunday at 9:00 AM at St. Casimir, Riverside”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d, Nov 29) is only the two ad pages and prints no schedule, so page is null. The parish website's Mass Times gives this time, matching the schedule box and intentions of all three issues with text (Nov 8, 15, 22), so it is current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "Sunday at 11:00AM at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "Sunday at 11:00AM at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "Sunday at 11:00AM at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 2,
+          "said": "HN 11:00AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "11:00 AM English at Holy Name",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:24:42Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Sunday at 11:00 AM at Holy Name, Delran”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d, Nov 29) is only the two ad pages and prints no schedule, so page is null. The parish website's Mass Times gives this time, matching the schedule box and intentions of all three issues with text (Nov 8, 15, 22), so it is current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 2,
+          "said": "Monday HN 12:00PM ... Wednesday HN 12:00PM ... Friday HN 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 2,
+          "said": "Monday HN 12:00PM ... Wednesday HN 12:00PM ... Friday HN 12:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Daily Mass Schedule M W F 12:00 PM English At Holy Name Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:24:46Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “12pm-Mon.– Wed.—Fri . at Holy Name, Delran &”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d, Nov 29) is only the two ad pages and prints no schedule, so page is null. The parish website's Mass Times gives this time, matching the schedule box and intentions of all three issues with text (Nov 8, 15, 22), so it is current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 2,
+          "said": "Monday HN 12:00PM ... Wednesday HN 12:00PM ... Friday HN 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 2,
+          "said": "Monday HN 12:00PM ... Wednesday HN 12:00PM ... Friday HN 12:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Daily Mass Schedule M W F 12:00 PM English At Holy Name Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:24:46Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “12pm-Mon.– Wed.—Fri . at Holy Name, Delran &”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d, Nov 29) is only the two ad pages and prints no schedule, so page is null. The parish website's Mass Times gives this time, matching the schedule box and intentions of all three issues with text (Nov 8, 15, 22), so it is current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 2,
+          "said": "Monday HN 12:00PM ... Wednesday HN 12:00PM ... Friday HN 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 2,
+          "said": "Monday HN 12:00PM ... Wednesday HN 12:00PM ... Friday HN 12:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Daily Mass Schedule M W F 12:00 PM English At Holy Name Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:24:46Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “12pm-Mon.– Wed.—Fri . at Holy Name, Delran &”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d, Nov 29) is only the two ad pages and prints no schedule, so page is null. The parish website's Mass Times gives this time, matching the schedule box and intentions of all three issues with text (Nov 8, 15, 22), so it is current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-casimir-riverside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 2,
+          "said": "Tuesday SC 12:00 PM ... Thursday SC 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 2,
+          "said": "Tuesday SC 12:00 PM ... Thursday SC 12:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Tuesday : 12:00 PM English at St. Casimir Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:24:51Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “12pm- Tues & Thurs. at St. Casimir, Riverside”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d, Nov 29) is only the two ad pages and prints no schedule, so page is null. The parish website's Mass Times gives this time, matching the schedule box and intentions of all three issues with text (Nov 8, 15, 22), so it is current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-casimir-riverside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 2,
+          "said": "Tuesday SC 12:00 PM ... Thursday SC 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 2,
+          "said": "Tuesday SC 12:00 PM ... Thursday SC 12:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Thursday : 12:00 PM English at St. Casimir Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:24:55Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “12pm- Tues & Thurs. at St. Casimir, Riverside”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d, Nov 29) is only the two ad pages and prints no schedule, so page is null. The parish website's Mass Times gives this time, matching the schedule box and intentions of all three issues with text (Nov 8, 15, 22), so it is current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-casimir-riverside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "9:00 am Saturdays at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "9:00 am Saturdays at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "9:00 am Saturdays at St. Casimir, Riverside"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 2,
+          "said": "Saturday SC 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 2,
+          "said": "Saturday SC 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Saturday : 9:00 AM English St. Casimir Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:24:59Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “9:00 am Saturdays at St. Casimir, Riverside”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d, Nov 29) is only the two ad pages and prints no schedule, so page is null. The parish website's Mass Times gives this time, matching the schedule box and intentions of all three issues with text (Nov 8, 15, 22), so it is current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:45",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Room"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "Confession on Saturday Holy Name Church-Delran 3:45 - 4:30 PM & anytime by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 1,
+          "said": "Confession on Saturday Holy Name Church-Delran 3:45 - 4:30 PM & anytime by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 1,
+          "said": "Confession on Saturday Holy Name Church-Delran 3:45 - 4:30 PM & anytime by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 3,
+          "said": "Confessions are heard on Saturdays from 3:45 to 4:30 PM in the Reconciliation Room at Holy Name Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 3,
+          "said": "Confessions are heard on Saturdays from 3:45 to 4:30 PM in the Reconciliation Room at Holy Name Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 3,
+          "said": "Confessions are heard on Saturdays from 3:45 to 4:30 PM in the Reconciliation Room at Holy Name Church."
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Saturday 3:45 PM to 4:30 PM At Holy Name Church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:25:03Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Confessions are heard on Saturdays from 3:45 to 4:30 PM in the Reconciliation Room at Holy Name Church.”"
+        }
+      ],
+      "rationale": "R6: the newest file (642f1b7d) is only ad pages, so page is null. Website Confession Times 'Saturday 3:45 PM to 4:30 PM At Holy Name Church' matches p1 and p3 (Reconciliation Room) of all three issues with text.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "Confession ... & anytime by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 1,
+          "said": "Devotions: Mondays – Miraculous Medal Novena; Mon. – Sat. after Daily Mass – Rosary; Wednesdays – St. Joseph Novena; First Fridays – Sacred Heart Novena"
+        }
+      ],
+      "rationale": "R24: novenas and the Rosary are devotions, not Mass, Confession or Adoration; nothing says the Sacrament is exposed for them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 3,
+          "said": "a round- the-clock vigil before Jesus, exposed in the monstrance in our adoration chapel at Holy Name"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Monday 6:00 AM to Saturday 4:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:25:07Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm”"
+        }
+      ],
+      "rationale": "R6 and POLICY, Chapels open 24 hours: round-the-clock on some days only is weekly (not R46: the chapel closes Sat afternoon-Sun noon and Sun 11 PM-Mon 6 AM). The span 'Monday 6:00am to Saturday' is written per day: Mon 06:00-23:59, Tue-Fri all day, Sat in s19. The bulletin box (Nov 8-22) and website agree on Monday 6 AM; the chapel article says the Sacrament is exposed in the monstrance. Newest file 642f1b7d is ads only, so page is null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Monday 6:00 AM to Saturday 4:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Monday 6:00 AM to Saturday 4:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:25:07Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm”"
+        }
+      ],
+      "rationale": "R6 and POLICY, Chapels open 24 hours: round-the-clock on some days only is weekly. The continuous span from Monday 6 AM to Saturday, in the bulletin box (Nov 8-22) and on the website, covers this day in full; the chapel article says the Sacrament is exposed. Newest file 642f1b7d is ads only, so page is null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Monday 6:00 AM to Saturday 4:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Monday 6:00 AM to Saturday 4:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:25:07Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm”"
+        }
+      ],
+      "rationale": "R6 and POLICY, Chapels open 24 hours: round-the-clock on some days only is weekly. The continuous span from Monday 6 AM to Saturday, in the bulletin box (Nov 8-22) and on the website, covers this day in full; the chapel article says the Sacrament is exposed. Newest file 642f1b7d is ads only, so page is null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Monday 6:00 AM to Saturday 4:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Monday 6:00 AM to Saturday 4:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:25:07Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm”"
+        }
+      ],
+      "rationale": "R6 and POLICY, Chapels open 24 hours: round-the-clock on some days only is weekly. The continuous span from Monday 6 AM to Saturday, in the bulletin box (Nov 8-22) and on the website, covers this day in full; the chapel article says the Sacrament is exposed. Newest file 642f1b7d is ads only, so page is null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 3,
+          "said": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Monday 6:00 AM to Saturday 4:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Monday 6:00 AM to Saturday 4:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:25:07Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm”"
+        }
+      ],
+      "rationale": "R6 and POLICY, Chapels open 24 hours: round-the-clock on some days only is weekly. The continuous span from Monday 6 AM to Saturday, in the bulletin box (Nov 8-22) and on the website, covers this day in full; the chapel article says the Sacrament is exposed. Newest file 642f1b7d is ads only, so page is null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "23:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 3,
+          "said": "Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 3,
+          "said": "Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 3,
+          "said": "Sundays 12:00pm to 11:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "-Sundays 12 Noon to 11:00PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "Adoration Chapel @ Holy Name -Sundays 12 Noon to 11:00PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:25:12Z",
+            "current_because": "Fetched 2026-12-01; the Mass Times section gives the current Mass, confession and chapel times, identical to the Nov 8, 15 and 22, 2026 bulletins, and the homepage lists this Advent's livestreams (2nd-4th Sunday of Advent 11am Mass).",
+            "bulletin": "642f1b7d",
+            "fits_because": "The newest listed file 642f1b7d (fetched Nov 29) is only the two ad pages of the issue and prints no schedule; this time matches the schedule box/intentions of the Nov 22 issue 103562366b3a and the two before it."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm”"
+        }
+      ],
+      "rationale": "R6: Sundays 12 Noon-11 PM on the website, matching the Adoration Chapel box of all three issues with text (Nov 8-22); exposed per the chapel article. Newest file 642f1b7d is ads only, so page is null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-delran",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10356236",
+          "page": 3,
+          "said": "Monday 6:00am to Saturday 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "36be3f6c",
+          "page": 3,
+          "said": "Monday 6:00am to Saturday 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c642fe3",
+          "page": 3,
+          "said": "Monday 6:00am to Saturday 4:30pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.resurrection2.org/",
+          "said": "-Monday 6:00 AM to Saturday 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p3 “Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm”"
+        }
+      ],
+      "rationale": "R28/C8: the bulletin box (all three issues, Nov 8-22) ends the weekday span Saturday 4:30 PM, the website's Adoration section 4:00 PM. Leaning 4:30 PM: the bulletin is repeated weekly and newer, and 4:30 is when the Saturday confession ends and the vigil Mass starts in the same church.",
+      "question": "Adoration Chapel at Holy Name on Saturdays: until 4:30 PM (bulletin) or 4:00 PM (website)?",
+      "options": [
+        {
+          "label": "Saturday 12:00 AM-4:30 PM",
+          "entry": {
+            "church_slug": "holy-name-delran",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "00:00",
+            "end_time": "16:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Saturday 12:00 AM-4:00 PM",
+          "entry": {
+            "church_slug": "holy-name-delran",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "00:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:01Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c30f7c3f8ffe98ff85fd68a0785f020d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T18:26:28.443563+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "642f1b7d95662d768411dc825b4ebd3eb85d339cf6d2227214eb588a57e126c3",
+        "fetched_at": "2026-11-29T17:52:14Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "103562366b3af8867b5d58ffba9a4b0940181c5e1354fff2d4cbc764ea9c25dc",
+        "fetched_at": "2026-11-24T00:09:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "36be3f6c92585db4293ff9ba136f9b103aba4515ed6c2d5d406edd14f1e1ca9e",
+        "fetched_at": "2026-11-15T16:48:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "7c642fe346ebae37bb644360101cfc7110981d6f3b4fd857a9368e153a5db91f",
+        "fetched_at": "2026-11-08T15:57:08Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007748,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday at 4:30 PM at Holy Name, Delran"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday at 4:30 PM at Holy Name, Delran"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday at 4:30 PM at Holy Name, Delran"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-casimir-riverside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at 9:00 AM at St. Casimir, Riverside"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday at 9:00 AM at St. Casimir, Riverside"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday at 9:00 AM at St. Casimir, Riverside"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at 11:00 AM at Holy Name, Delran"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday at 11:00 AM at Holy Name, Delran"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday at 11:00 AM at Holy Name, Delran"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran &"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran &"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran &"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-casimir-riverside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran &"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran &"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran &"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-casimir-riverside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "12pm- Tues & Thurs. at St. Casimir, Riverside"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran &"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran &"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "12pm-Mon.– Wed.—Fri . at Holy Name, Delran &"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-casimir-riverside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 am Saturdays at St. Casimir, Riverside"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 am Saturdays at St. Casimir, Riverside"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "9:00 am Saturdays at St. Casimir, Riverside"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:45",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Reconciliation Room",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Confessions are heard on Saturdays from 3:45 to 4:30 PM in the Reconciliation Room at Holy Name Church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Confessions are heard on Saturdays from 3:45 to 4:30 PM in the Reconciliation Room at Holy Name Church."
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Confessions are heard on Saturdays from 3:45 to 4:30 PM in the Reconciliation Room at Holy Name Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "holy-name-delran",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "23:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Our Adoration Chapel hours: Monday 6:00am to Saturday 4:30pm & Sundays 12:00pm to 11:00pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5db1ebe4efff12dd18f1b0b49185397d557a448121dc07b7d59cb6956b896425",
+    "differences": []
+  }
+}

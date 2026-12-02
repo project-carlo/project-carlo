@@ -1,0 +1,2519 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-catherine-of-siena-farmingdale",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:29Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T10:48:08Z",
+  "reviewer": "agent:seed-review@31819d9a13b8",
+  "approved_at": "2026-12-01T14:46:45Z",
+  "summary": "Two churches: St. Catherine of Siena (weekend Masses, Saturday Confession) and St. Catherine's Chapel (Mon, Tue, Thu, Fri 9 AM Mass); the schedule box is identical in all four bulletins. The newest issue adds Advent Adoration and Confessions, Simbang Gabi, Christmas and January 1 Masses. Open: where the Dec 8 Masses are, and whether the Jan 1 chapel Mass is cancelled.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+      "fetched_at": "2026-11-29T17:52:29Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "993c7c05d2281e739b5449ae189298407bf8bf0fe5bbc7ecd9d3bf5126313d30",
+      "fetched_at": "2026-11-24T00:09:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b177e2cc4f00cd8f25c3bf299ed15b1ab9cdaf87b2e248131c510f5f26490875",
+      "fetched_at": "2026-11-15T16:49:14Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "fe7490c7bdcf0992ee417f519252df2d310c1308f79c973067271a0aa78b710d",
+      "fetched_at": "2026-11-08T15:57:25Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+      "bulletins": [
+        "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+        "993c7c05d2281e739b5449ae189298407bf8bf0fe5bbc7ecd9d3bf5126313d30",
+        "b177e2cc4f00cd8f25c3bf299ed15b1ab9cdaf87b2e248131c510f5f26490875",
+        "fe7490c7bdcf0992ee417f519252df2d310c1308f79c973067271a0aa78b710d"
+      ],
+      "cached": false,
+      "cost_usd": 0.009465,
+      "at": "2026-12-01T10:53:13.728546+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "Weekend Mass Saturday 4:30 PM Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 2,
+          "said": "Weekend Mass Saturday 4:30 PM Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b177e2cc",
+          "page": 2,
+          "said": "Weekend Mass Saturday 4:30 PM Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe7490c7",
+          "page": 2,
+          "said": "Weekend Mass Saturday 4:30 PM Vigil"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “4:30 PM Vigil”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b177e2cc",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe7490c7",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b177e2cc",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe7490c7",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:00 AM | 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b177e2cc",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe7490c7",
+          "page": 2,
+          "said": "Sunday 8:00 AM 10:00 AM | 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:00 AM | 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "Confession Saturday 3:30 PM-4:00 PM other days by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 2,
+          "said": "Confession Saturday 3:30 PM-4:00 PM other days by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b177e2cc",
+          "page": 2,
+          "said": "Confession Saturday 3:30 PM-4:00 PM other days by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe7490c7",
+          "page": 2,
+          "said": "Confession Saturday 3:30 PM-4:00 PM other days by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 3:30 PM—4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read; the box sits under the church's address, and the Advent card (latest p7) confirms Saturdays 3:30 PM, Location: Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-s-chapel-farmingdale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Catherine's Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b177e2cc",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe7490c7",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday”"
+        }
+      ],
+      "rationale": "R1: printed in all four bulletins' schedule box under St. Catherine's Chapel; the intentions (latest p4) list each weekday 9:00 AM at the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-s-chapel-farmingdale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Catherine's Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b177e2cc",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe7490c7",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday”"
+        }
+      ],
+      "rationale": "R1: printed in all four bulletins' schedule box under St. Catherine's Chapel; the intentions (latest p4) list each weekday 9:00 AM at the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-s-chapel-farmingdale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Catherine's Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b177e2cc",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe7490c7",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday”"
+        }
+      ],
+      "rationale": "R1: printed in all four bulletins' schedule box under St. Catherine's Chapel; the intentions (latest p4) list each weekday 9:00 AM at the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-s-chapel-farmingdale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Catherine's Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b177e2cc",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe7490c7",
+          "page": 2,
+          "said": "St. Catherine's Chapel Weekday Mass Now Open 9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday”"
+        }
+      ],
+      "rationale": "R1: printed in all four bulletins' schedule box under St. Catherine's Chapel; the intentions (latest p4) list each weekday 9:00 AM at the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "Confession ... other days by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "9:00 AM Mass | 8:30 AM Rosary"
+        }
+      ],
+      "rationale": "R24: the Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 2,
+          "said": "Holy Days of Obligation 9:00 AM | 7:00 PM unless otherwise announced"
+        }
+      ],
+      "rationale": "POLICY, Dates: a general holy-day line pins down no date; the dated holy days the bulletin announces are their own slots.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-29",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Evening Prayers; Benediction"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Advent Evening Prayers - Exposition, Adoration, Benediction Service - Sundays 6:00 PM November 29 December 6 December 20 - Location: Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 7,
+          "said": "Advent Evening Prayers Sundays 6:00 PM November 29 December 6 December 20 Location: Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Exposition • Adoration • Benediction Service Sundays • 6:00 PM November 29”"
+        }
+      ],
+      "rationale": "R1, R16: dated Exposition with Benediction at the church on three printed dates on or after as_of; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Evening Prayers; Benediction"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Advent Evening Prayers - Exposition, Adoration, Benediction Service - Sundays 6:00 PM November 29 December 6 December 20 - Location: Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 7,
+          "said": "Advent Evening Prayers Sundays 6:00 PM November 29 December 6 December 20 Location: Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 6”"
+        }
+      ],
+      "rationale": "R1, R16: dated Exposition with Benediction at the church on three printed dates on or after as_of; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-20",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Evening Prayers; Benediction"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Advent Evening Prayers - Exposition, Adoration, Benediction Service - Sundays 6:00 PM November 29 December 6 December 20 - Location: Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "993c7c05",
+          "page": 7,
+          "said": "Advent Evening Prayers Sundays 6:00 PM November 29 December 6 December 20 Location: Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 20”"
+        }
+      ],
+      "rationale": "R1, R16: dated Exposition with Benediction at the church on three printed dates on or after as_of; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-30",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Advent Reconciliation Confession Times Monday, November 30 4:30 PM and 6:30 PM - Location: Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 3,
+          "said": "we will offer Advent Confessions not only for our Religious Education students but also for our entire parish community on November 30 and December 1"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Monday, November 30 • 4:30 PM and 6:30 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Confessions at the church, open to the whole parish (p3); no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-30",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Advent Reconciliation Confession Times Monday, November 30 4:30 PM and 6:30 PM - Location: Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 3,
+          "said": "we will offer Advent Confessions not only for our Religious Education students but also for our entire parish community on November 30 and December 1"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Monday, November 30 • 4:30 PM and 6:30 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Confessions at the church, open to the whole parish (p3); no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Advent Reconciliation Confession Times Tuesday, December 1 4:30 PM - Location: Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Tuesday, December 1 • 4:30 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Confession at the church, open to the whole parish (p3); no end time given. 'Saturdays in December 3:30 PM' is the weekly Saturday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 9,
+          "said": "Simbang Gabi 2026 ... 6:30 PM Rosary 7:00 PM Mass ... December 13 St Catherine of Siena Church - Farmingdale"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “DECEMBER 13 ST. CATHERINE OF SIENA CHURCH - FARMINGDALE 6:30 PM ROSARY 7:00 PM | MASS”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Simbang Gabi Mass at this church, presented as a community event open to all.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 9,
+          "said": "Simbang Gabi December 12 Church of the Nativity - Fair Haven ... December 20 St. Dorothea Church Eatontown 5:00 PM Mass"
+        }
+      ],
+      "rationale": "R22: the other Simbang Gabi nights are at other parishes' churches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; also a 4:00 PM Mass in the Parish Hall"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Christmas Mass Schedule Christmas Eve Thursday, December 24 4:00 PM ... 6:00 PM 10:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Additional 4:00 PM Mass in Parish Hall"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Christmas Eve Thursday, December 24 4:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses on the church's Christmas schedule; the additional 4:00 PM Mass in the parish hall shares the 4:00 slot (one slot per time), named in the note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Christmas Mass Schedule Christmas Eve Thursday, December 24 4:00 PM ... 6:00 PM 10:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “6:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass on the church's Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Christmas Mass Schedule Christmas Eve Thursday, December 24 4:00 PM ... 6:00 PM 10:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “10:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass on the church's Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Christmas Day Friday, December 25 8:00 AM 10:00 AM 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Christmas Day Friday, December 25 8:00 AM 10:00 AM 11:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Christmas Day Friday, December 25 8:00 AM 10:00 AM 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Christmas Day Friday, December 25 8:00 AM 10:00 AM 11:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Christmas Day Friday, December 25 8:00 AM 10:00 AM 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Christmas Day Friday, December 25 8:00 AM 10:00 AM 11:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-s-chapel-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Please Note: There will be no 9:00 AM Mass at our Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Please Note: There will be no 9:00 AM Mass at our Chapel.”"
+        }
+      ],
+      "rationale": "R1, R16, R18: the bulletin cancels the Friday 9:00 AM chapel Mass on Christmas Day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, the Holy Mother of God"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Friday, January 1 Solemnity of Mary, the Holy Mother of God 9:00 AM Mass - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Friday, January 1 Solemnity of Mary, the Holy Mother of God 9:00 AM Mass - Church”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day Mass with its church printed. Dec 28, 29 and 31 9:00 AM Chapel on the same card are the weekly chapel slots (POLICY, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-s-chapel-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved to the Church for the Solemnity of Mary"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "Monday, December 28 9:00 AM Mass - Chapel ... Thursday, December 31 9:00 AM Mass - Chapel ... Friday, January 1 9:00 AM Mass - Church"
+        }
+      ],
+      "rationale": "R30/R17 vs POLICY Final source checks: the holiday card marks the other days 'Chapel' and Jan 1 'Church' at the chapel's usual hour, which reads as a move, but it never says the chapel Mass is cancelled (R17). Leaning cancel: same 9:00 hour, one card, the dated venue overrides the standing one for that date (POLICY, Final source checks; R40).",
+      "question": "Cancel the Friday 9 AM chapel Mass on January 1, when the 9 AM Mass is printed at the Church?",
+      "options": [
+        {
+          "label": "Cancel the chapel Mass on Jan 1",
+          "entry": {
+            "church_slug": "st-catherine-s-chapel-farmingdale",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2027-01-01",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Moved to the Church for the Solemnity of Mary"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the chapel Mass alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:45Z"
+      }
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "St. Catherine of Siena Church - The Immaculate Conception of the Blessed Virgin Mary - Mass Times Tuesday, December 8 9:00 AM & 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p8 “Mass Times Tuesday, December 8 9:00 AM & 7:00 PM”"
+        }
+      ],
+      "rationale": "R32: the card names no location, while the other cards say 'Location: Church' or mark each Mass 'Chapel'/'Church'. Dec 8 is a Tuesday, when the chapel has its weekly 9:00 AM Mass. Leaning church: the card is headed St. Catherine of Siena Church, and the Jan 1 holy day is printed at the Church.",
+      "question": "Where is the 9 AM Immaculate Conception Mass on Tuesday, December 8?",
+      "options": [
+        {
+          "label": "At the church",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-farmingdale",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "At the chapel (already the weekly Tuesday slot)",
+          "entry": null
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:45Z"
+      }
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-farmingdale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a637fc6d",
+          "page": 7,
+          "said": "St. Catherine of Siena Church - The Immaculate Conception of the Blessed Virgin Mary - Mass Times Tuesday, December 8 9:00 AM & 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+          "page": 8,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p8 “Mass Times Tuesday, December 8 9:00 AM & 7:00 PM”"
+        }
+      ],
+      "rationale": "R32: the card names no location, while the other cards say 'Location: Church' or mark each Mass 'Chapel'/'Church'. Leaning church: the card is headed St. Catherine of Siena Church, the chapel only has a weekday morning Mass, and the Jan 1 holy day is printed at the Church.",
+      "question": "Add the 7 PM Immaculate Conception Mass on Tuesday, December 8, at the church?",
+      "options": [
+        {
+          "label": "At the church, 7 PM",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-farmingdale",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@31819d9a13b8",
+        "at": "2026-12-01T14:46:45Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "1531f5c3b3e4669e1f7956b47858af24",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T10:53:13.728546+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a637fc6daa7b37295bae58a9f981f626984fe5df3eff5b35b34d60ca8de1761a",
+        "fetched_at": "2026-11-29T17:52:29Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "993c7c05d2281e739b5449ae189298407bf8bf0fe5bbc7ecd9d3bf5126313d30",
+        "fetched_at": "2026-11-24T00:09:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "b177e2cc4f00cd8f25c3bf299ed15b1ab9cdaf87b2e248131c510f5f26490875",
+        "fetched_at": "2026-11-15T16:49:14Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "fe7490c7bdcf0992ee417f519252df2d310c1308f79c973067271a0aa78b710d",
+        "fetched_at": "2026-11-08T15:57:25Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.009465,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "4:30 PM Vigil"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "4:30 PM Vigil"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "4:30 PM Vigil"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "4:30 PM Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:00 AM | 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "10:00 AM | 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "10:00 AM | 11:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "10:00 AM | 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:00 AM | 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "10:00 AM | 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "10:00 AM | 11:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "10:00 AM | 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-catherine-s-chapel-farmingdale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-catherine-s-chapel-farmingdale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-catherine-s-chapel-farmingdale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-catherine-s-chapel-farmingdale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "9:00 AM Mass | 8:30 AM Rosary Monday, Tuesday, Thursday, Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 3:30 PM—4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 3:30 PM—4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday 3:30 PM—4:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday 3:30 PM—4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Mass Times Tuesday, December 8 9:00 AM & 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Mass Times Tuesday, December 8 9:00 AM & 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-13",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "DECEMBER 13 ST. CATHERINE OF SIENA CHURCH - FARMINGDALE 6:30 PM ROSARY 7:00 PM | MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Christmas Eve Thursday, December 24 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve; Parish Hall",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Additional 4:00 PM Mass in Parish Hall"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "6:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "10:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Christmas Day Friday, December 25 8:00 AM 10:00 AM 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Christmas Day Friday, December 25 8:00 AM 10:00 AM 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Christmas Day Friday, December 25 8:00 AM 10:00 AM 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-catherine-s-chapel-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-28",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas holiday schedule",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Monday, December 28 9:00 AM Mass - Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-catherine-s-chapel-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-29",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas holiday schedule",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Tuesday, December 29 9:00 AM Mass - Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-catherine-s-chapel-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Thursday, December 31 (New Year's Eve) 9:00 AM Mass - Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, the Holy Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Friday, January 1 Solemnity of Mary, the Holy Mother of God 9:00 AM Mass - Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-30",
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confession",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Monday, November 30 • 4:30 PM and 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-30",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confession",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Monday, November 30 • 4:30 PM and 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confession",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Tuesday, December 1 • 4:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-29",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM November 29"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM November 29"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM November 29"
+          },
+          {
+            "bulletin": "B4",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM November 29"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 6"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 6"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 6"
+          },
+          {
+            "bulletin": "B4",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 6"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-farmingdale",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-20",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 20"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 20"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 20"
+          },
+          {
+            "bulletin": "B4",
+            "page": 8,
+            "quote": "Exposition • Adoration • Benediction Service Sundays • 6:00 PM December 20"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-catherine-s-chapel-farmingdale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Please Note: There will be no 9:00 AM Mass at our Chapel."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "77559b04d920b7a0687a2c5a4f21cf22290f4088143ba7c0cf9a8f75bad7fcf6",
+    "differences": []
+  }
+}

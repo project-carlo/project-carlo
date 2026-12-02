@@ -1,0 +1,2637 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-the-baptist-allentown-nj",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:45Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T18:52:00Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:14Z",
+  "summary": "One church. All three issues (Nov 8, 15, 29) print the same weekly Masses in the schedule-and-intentions list, which the parish's Liturgy Schedule page confirms (Mon 7 PM; Tue-Fri 8 AM, with Friday's in Latin; Wed 7 PM Latin; Sat 8 AM and 5:15 PM; Sun 9, 11 and 12:30 Latin). They also print Confession Wed and Sat, Monday Adoration, and Adoration at the first-Wednesday Holy Hour (the Sacrament stays reposed on other Wednesdays). The monthly first-Friday Vigil of Reparation is confirmed by the Nov 1 issue on the site; its midnight Mass is dated only (R33). The Dec 8, Dec 12 Rorate, Christmas and Jan 1 Masses are dated, Christmas/Jan 1 from the parish's 2026 schedule image (R6). No cancellations of the weekly Mass on Dec 8, Dec 25 or Jan 1 are printed (R17). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+      "fetched_at": "2026-11-29T17:52:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "606ce71f660ce93e794f19e1d7247d47bb96c9fd45f9d73fcaf4f69a96673a44",
+      "fetched_at": "2026-11-15T16:49:39Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7906158774755cd1d51b9feefa92f6f69dd54243469bda1ee90ddf758b402660",
+      "fetched_at": "2026-11-08T15:58:09Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+      "bulletins": [
+        "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+        "606ce71f660ce93e794f19e1d7247d47bb96c9fd45f9d73fcaf4f69a96673a44",
+        "7906158774755cd1d51b9feefa92f6f69dd54243469bda1ee90ddf758b402660"
+      ],
+      "cached": false,
+      "cost_usd": 0.010713,
+      "at": "2026-12-01T18:57:00.001263+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Holy Mass Schedule and Intentions Sunday 9:00 AM 11:00 AM 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Holy Mass Schedule and Intentions Sunday 9:00 AM 11:00 AM 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Holy Mass Schedule and Intentions Sunday 9:00 AM 11:00 AM 12:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/Liturgy%20Schedule",
+          "said": "Sunday at 9:00am Ordinary Form Mass Sunday at 11:00am Ordinary Form Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 29 9:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: the Mass schedule and intentions list on p2 of all three issues (Nov 8, 15, 29) prints these Sunday times; the parish's Liturgy Schedule page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Holy Mass Schedule and Intentions Sunday 9:00 AM 11:00 AM 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Holy Mass Schedule and Intentions Sunday 9:00 AM 11:00 AM 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Holy Mass Schedule and Intentions Sunday 9:00 AM 11:00 AM 12:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/Liturgy%20Schedule",
+          "said": "Sunday at 9:00am Ordinary Form Mass Sunday at 11:00am Ordinary Form Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 29 11:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: the Mass schedule and intentions list on p2 of all three issues (Nov 8, 15, 29) prints these Sunday times; the parish's Liturgy Schedule page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Traditional Latin Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Sunday 9:00 AM 11:00 AM 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Sunday 9:00 AM 11:00 AM 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Sunday 9:00 AM 11:00 AM 12:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/Liturgy%20Schedule",
+          "said": "Sunday at 12:30pm Traditional Latin Solemn High Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 29 12:30 PM”"
+        }
+      ],
+      "rationale": "R1, R35: printed every Sunday in all three issues' schedule; the site names it the Traditional Latin Solemn High Mass (p6 of the newest calls it this afternoon's High Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Saturday 8:00 AM 5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Saturday 8:00 AM 5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Saturday 8:00 AM 5:15 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/Liturgy%20Schedule",
+          "said": "Saturday at 8:00am: Ordinary Form Mass ... Saturday at 5:15pm: Ordinary Form Mass (Anticipated Sunday Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, November 28 8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed for both Saturdays in each of the three issues; the site agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Saturday 8:00 AM 5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Saturday 8:00 AM 5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Saturday 8:00 AM 5:15 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/Liturgy%20Schedule",
+          "said": "Saturday at 8:00am: Ordinary Form Mass ... Saturday at 5:15pm: Ordinary Form Mass (Anticipated Sunday Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, November 28 5:15 PM”"
+        }
+      ],
+      "rationale": "R1, R35: printed for both Saturdays in each of the three issues; the site agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Monday, November 30 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Monday, November 16 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Monday, November 9 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 5,
+          "said": "Mondays from Noon until 6:45pm Benediction followed by 7:00pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, November 30 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R35: Monday 7 PM in all three issues; the site gives Monday at 7:00pm Ordinary Form Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Tuesday 8:00 AM; Wednesday 8:00 AM 7:00 PM; Thursday 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Tuesday 8:00 AM; Wednesday 8:00 AM 7:00 PM; Thursday 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Tuesday 8:00 AM; Wednesday 8:00 AM 7:00 PM; Thursday 8:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/Liturgy%20Schedule",
+          "said": "Tuesday at 8:00am ... Wednesday at 8:00am ... Thursday at 8:00am: Ordinary Form Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, December 1 8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: weekday 8 AM Masses in all three issues' schedule; the site agrees. No Monday morning Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Tuesday 8:00 AM; Wednesday 8:00 AM 7:00 PM; Thursday 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Tuesday 8:00 AM; Wednesday 8:00 AM 7:00 PM; Thursday 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Tuesday 8:00 AM; Wednesday 8:00 AM 7:00 PM; Thursday 8:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/Liturgy%20Schedule",
+          "said": "Tuesday at 8:00am ... Wednesday at 8:00am ... Thursday at 8:00am: Ordinary Form Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, December 2 8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: weekday 8 AM Masses in all three issues' schedule; the site agrees. No Monday morning Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Tuesday 8:00 AM; Wednesday 8:00 AM 7:00 PM; Thursday 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Tuesday 8:00 AM; Wednesday 8:00 AM 7:00 PM; Thursday 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Tuesday 8:00 AM; Wednesday 8:00 AM 7:00 PM; Thursday 8:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/Liturgy%20Schedule",
+          "said": "Tuesday at 8:00am ... Wednesday at 8:00am ... Thursday at 8:00am: Ordinary Form Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, December 3 8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: weekday 8 AM Masses in all three issues' schedule; the site agrees. No Monday morning Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Traditional Latin Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Friday 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Friday 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Friday 8:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/Liturgy%20Schedule",
+          "said": "Friday at 8:00am: Traditional Latin Low Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday, December 4 8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: Friday 8 AM in all three issues; the site gives it as the Traditional Latin Low Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Traditional Latin Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Wednesday 8:00 AM 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Wednesday 8:00 AM 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Wednesday 8:00 AM 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 4,
+          "said": "The 7:00pm Traditional Latin Low Mass will follow Benediction."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, December 2 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R35: Wednesday 7 PM in all three issues; p4 names it the Traditional Latin Low Mass, as does the site.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Confession is offered on Wednesday from 6:00pm-6:45pm and on Saturday from 4:00pm-4:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Confession is offered on Wednesday from 6:00pm-6:45pm and on Saturday from 4:00pm-4:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Confession is offered on Wednesday from 6:00pm-6:45pm and on Saturday from 4:00pm-4:45pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confession is offered on Wednesday from 6:00pm-6:45pm”"
+        }
+      ],
+      "rationale": "R1: the Confession box on p2 of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Confession is offered on Wednesday from 6:00pm-6:45pm and on Saturday from 4:00pm-4:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 2,
+          "said": "Confession is offered on Wednesday from 6:00pm-6:45pm and on Saturday from 4:00pm-4:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 2,
+          "said": "Confession is offered on Wednesday from 6:00pm-6:45pm and on Saturday from 4:00pm-4:45pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “on Saturday from 4:00pm-4:45pm”"
+        }
+      ],
+      "rationale": "R1: the Confession box on p2 of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 2,
+          "said": "Confession is also available by request and as announced on our website."
+        }
+      ],
+      "rationale": "R26: by request has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 5,
+          "said": "Adoration of the Most Blessed Sacrament Mondays from Noon until 6:45pm Benediction followed by 7:00pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 5,
+          "said": "Mondays from Noon until 6:45pm Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 5,
+          "said": "Mondays from Noon until 6:45pm Benediction"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Mondays from Noon until 6:45pm Benediction followed by 7:00pm Mass”"
+        }
+      ],
+      "rationale": "R1: the Adoration notice in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:45",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with Benediction"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 4,
+          "said": "Our next Holy Hour (with Adoration, Confession, and the Rosary) will take place on Wednesday, December 2 from 5:45pm until Benediction at 6:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 4,
+          "said": "Please note that beginning this month, Adoration of the Blessed Sacrament (in the monstrance) will take place on the first Wednesday of each month; on the other Wednesdays ... Our Lord will remain reposed in the tabernacle."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79061587",
+          "page": 4,
+          "said": "Please note that beginning this month, Adoration of the Blessed Sacrament (in the monstrance) will take place on the first Wednesday of each month; on the other Wednesdays ... Our Lord will remain reposed in the tabernacle."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Our next Holy Hour (with Adoration, Confession, and the Rosary) will take place on Wednesday, December 2 from 5:45pm until Benediction at 6:45pm.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the Nov issues say exposition is on the first Wednesday of each month; the newest prints the Dec 2 (first Wednesday) Holy Hour with Adoration until Benediction at 6:45. The confessions in it are the weekly Wed 6:00-6:45 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:45",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "third",
+          "fourth",
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "606ce71f",
+          "page": 4,
+          "said": "on the other Wednesdays, the Holy Hour, Rosary and prayers as well as Confessions at 6:00pm will take place as scheduled, but Our Lord will remain reposed in the tabernacle."
+        }
+      ],
+      "rationale": "R24, POLICY What to extract: a Holy Hour is not Adoration when the bulletin says the Blessed Sacrament is not exposed; on Wednesdays other than the first it stays reposed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "21:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Traditional Latin Mass, Vigil of Reparation"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 5,
+          "said": "First Friday and First Saturday TWO HEARTS VIGIL OF REPARATION First Friday, December 4, 2026 9:00pm Traditional Latin Low Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/News%20%26%20Bulletins/November%201%2C%202026%20Bulletin.pdf?1796151215",
+          "said": "First Friday and First Saturday VIGIL OF REPARATION First Friday, November 6, 2026 9:00pm Traditional Latin Low Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “First Friday, December 4, 2026 9:00pm Traditional Latin Low Mass for the Most Sacred Heart of Jesus”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: named 'First Friday' with this month's date; the Nov 1 issue on the parish site (not in the stored list) prints the same vigil for Nov 6, so it is monthly.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of Reparation"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 5,
+          "said": "First Friday, December 4, 2026 ... 10:00pm Exposition, Confession, Prayers, Rosary"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/News%20%26%20Bulletins/November%201%2C%202026%20Bulletin.pdf?1796151215",
+          "said": "First Friday, November 6, 2026 ... 10:00pm Exposition, Confession, Prayers, Rosary"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “First Friday, December 4, 2026 10:00pm Exposition, Confession, Prayers, Rosary”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: first-Friday Exposition at 10 PM in Nov and Dec; no end time is printed (the midnight Mass follows), so end is null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 5,
+          "said": "10:00pm Exposition, Confession, Prayers, Rosary"
+        }
+      ],
+      "rationale": "R10, POLICY Times: Confession offered during the first-Friday Exposition takes its times (start 10 PM, no end).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Traditional Latin Mass, First Saturday, Vigil of Reparation"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 5,
+          "said": "First Saturday, December 5, 2026 Midnight Traditional Latin Low Mass for the Immaculate Heart of Mary"
+        }
+      ],
+      "rationale": "R33, R16: the midnight Mass ends the first-Friday vigil, so it falls on the Saturday after first Friday, which is not always the first Saturday; only the printed Dec 5 occurrence is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 5,
+          "said": "First Saturday, December 5, 2026 Midnight Traditional Latin Low Mass"
+        }
+      ],
+      "rationale": "R33: a weekly first-Saturday midnight Mass would be false in months whose first Friday is the 7th; recorded as dated Dec 5 instead.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 3,
+          "said": "Holy Day Tuesday, December 8 7:00am (Ordinary Form) 7:00pm Traditional Latin Solemn High Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Holy Day Tuesday, December 8 7:00am (Ordinary Form)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: holy-day Mass outside the weekly schedule. No cancellation of the Tue 8 AM Mass is printed (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Traditional Latin Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 3,
+          "said": "Holy Day Tuesday, December 8 ... 7:00pm Traditional Latin Solemn High Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 6,
+          "said": "Tuesday, December 8, 2026 7:00pm Solemn High Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “7:00pm Traditional Latin Solemn High Mass”"
+        }
+      ],
+      "rationale": "R1: holy-day Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Anticipated Mass, Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 3,
+          "said": "Monday, December 7 7:00pm Anticipated Mass (Ordinary Form)"
+        }
+      ],
+      "rationale": "R24, POLICY Weekly or dated rule 7: the anticipated holy-day Mass is the regular Monday 7 PM Mass, which the weekly slot covers; no separate dated entry.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rorate Mass, Traditional Latin Mass"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6283783f",
+          "page": 6,
+          "said": "Rorate Caeli Mass in Honor of Our Lady Saturday, December 12, 2026 6:00am Traditional Latin High Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Saturday, December 12, 2026 6:00am Traditional Latin High Mass”"
+        }
+      ],
+      "rationale": "R1: a dated special Mass outside the weekly schedule. The Sat 8 AM Mass is not said to be cancelled (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/_zumu_user_image_cache/2026AdventandChristmasSchedule.png",
+          "said": "2026 Christmas Mass Schedule Thursday, December 24, 2026 Christmas Eve 4:30pm 8:00pm",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:56:09Z",
+            "current_because": "The image is titled Advent 2026 / 2026 Christmas Mass Schedule with 2026-27 dates and is linked from the current homepage beside the Nov 29, 2026 bulletin.",
+            "bulletin": "6283783f",
+            "fits_because": "Its Advent half matches the newest bulletin exactly (Dec 7 7:00pm anticipated, Dec 8 7:00am and 7:00pm Solemn High, Dec 12 6:00am Rorate, Wed 6:00-6:45 and Sat 4:00-4:45 confessions, Monday Adoration noon-6:45); the Christmas times are not yet in a bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule (image on its homepage); the newest bulletin does not yet print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/_zumu_user_image_cache/2026AdventandChristmasSchedule.png",
+          "said": "2026 Christmas Mass Schedule Thursday, December 24, 2026 Christmas Eve 4:30pm 8:00pm",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:56:09Z",
+            "current_because": "The image is titled Advent 2026 / 2026 Christmas Mass Schedule with 2026-27 dates and is linked from the current homepage beside the Nov 29, 2026 bulletin.",
+            "bulletin": "6283783f",
+            "fits_because": "Its Advent half matches the newest bulletin exactly (Dec 7 7:00pm anticipated, Dec 8 7:00am and 7:00pm Solemn High, Dec 12 6:00am Rorate, Wed 6:00-6:45 and Sat 4:00-4:45 confessions, Monday Adoration noon-6:45); the Christmas times are not yet in a bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule (image on its homepage); the newest bulletin does not yet print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Traditional Latin Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/_zumu_user_image_cache/2026AdventandChristmasSchedule.png",
+          "said": "Friday, December 25, 2026 Christmas Day Midnight (Traditional Latin Solemn Mass)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:56:09Z",
+            "current_because": "The image is titled Advent 2026 / 2026 Christmas Mass Schedule with 2026-27 dates and is linked from the current homepage beside the Nov 29, 2026 bulletin.",
+            "bulletin": "6283783f",
+            "fits_because": "Its Advent half matches the newest bulletin exactly (Dec 7 7:00pm anticipated, Dec 8 7:00am and 7:00pm Solemn High, Dec 12 6:00am Rorate, Wed 6:00-6:45 and Sat 4:00-4:45 confessions, Monday Adoration noon-6:45); the Christmas times are not yet in a bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Traditional Latin Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/_zumu_user_image_cache/2026AdventandChristmasSchedule.png",
+          "said": "Friday, December 25, 2026 Christmas Day ... 7:30am (Traditional Latin Low Mass)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:56:09Z",
+            "current_because": "The image is titled Advent 2026 / 2026 Christmas Mass Schedule with 2026-27 dates and is linked from the current homepage beside the Nov 29, 2026 bulletin.",
+            "bulletin": "6283783f",
+            "fits_because": "Its Advent half matches the newest bulletin exactly (Dec 7 7:00pm anticipated, Dec 8 7:00am and 7:00pm Solemn High, Dec 12 6:00am Rorate, Wed 6:00-6:45 and Sat 4:00-4:45 confessions, Monday Adoration noon-6:45); the Christmas times are not yet in a bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule. The weekly Fri 8 AM Mass is not said to be cancelled (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/_zumu_user_image_cache/2026AdventandChristmasSchedule.png",
+          "said": "Friday, December 25, 2026 Christmas Day ... 9:00am 11:00am",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:56:09Z",
+            "current_because": "The image is titled Advent 2026 / 2026 Christmas Mass Schedule with 2026-27 dates and is linked from the current homepage beside the Nov 29, 2026 bulletin.",
+            "bulletin": "6283783f",
+            "fits_because": "Its Advent half matches the newest bulletin exactly (Dec 7 7:00pm anticipated, Dec 8 7:00am and 7:00pm Solemn High, Dec 12 6:00am Rorate, Wed 6:00-6:45 and Sat 4:00-4:45 confessions, Monday Adoration noon-6:45); the Christmas times are not yet in a bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/_zumu_user_image_cache/2026AdventandChristmasSchedule.png",
+          "said": "Friday, December 25, 2026 Christmas Day ... 9:00am 11:00am",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:56:09Z",
+            "current_because": "The image is titled Advent 2026 / 2026 Christmas Mass Schedule with 2026-27 dates and is linked from the current homepage beside the Nov 29, 2026 bulletin.",
+            "bulletin": "6283783f",
+            "fits_because": "Its Advent half matches the newest bulletin exactly (Dec 7 7:00pm anticipated, Dec 8 7:00am and 7:00pm Solemn High, Dec 12 6:00am Rorate, Wed 6:00-6:45 and Sat 4:00-4:45 confessions, Monday Adoration noon-6:45); the Christmas times are not yet in a bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Anticipated Mass, Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/_zumu_user_image_cache/2026AdventandChristmasSchedule.png",
+          "said": "Solemnity of Mary, the Holy Mother of God Holy Day of Obligation Thursday, December 31, 2026 5:15pm Anticipated Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:56:09Z",
+            "current_because": "The image is titled Advent 2026 / 2026 Christmas Mass Schedule with 2026-27 dates and is linked from the current homepage beside the Nov 29, 2026 bulletin.",
+            "bulletin": "6283783f",
+            "fits_because": "Its Advent half matches the newest bulletin exactly (Dec 7 7:00pm anticipated, Dec 8 7:00am and 7:00pm Solemn High, Dec 12 6:00am Rorate, Wed 6:00-6:45 and Sat 4:00-4:45 confessions, Monday Adoration noon-6:45); the Christmas times are not yet in a bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 holy-day schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/_zumu_user_image_cache/2026AdventandChristmasSchedule.png",
+          "said": "Feast Day Friday, January 1, 2027 9:00am 11:00am (Traditional Latin Mass)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:56:09Z",
+            "current_because": "The image is titled Advent 2026 / 2026 Christmas Mass Schedule with 2026-27 dates and is linked from the current homepage beside the Nov 29, 2026 bulletin.",
+            "bulletin": "6283783f",
+            "fits_because": "Its Advent half matches the newest bulletin exactly (Dec 7 7:00pm anticipated, Dec 8 7:00am and 7:00pm Solemn High, Dec 12 6:00am Rorate, Wed 6:00-6:45 and Sat 4:00-4:45 confessions, Monday Adoration noon-6:45); the Christmas times are not yet in a bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 holy-day schedule. The weekly Fri 8 AM Mass is not said to be cancelled (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-allentown-nj",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God, Traditional Latin Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjohnromancatholic.org/sjrc/_zumu_user_image_cache/2026AdventandChristmasSchedule.png",
+          "said": "Feast Day Friday, January 1, 2027 9:00am 11:00am (Traditional Latin Mass)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:56:09Z",
+            "current_because": "The image is titled Advent 2026 / 2026 Christmas Mass Schedule with 2026-27 dates and is linked from the current homepage beside the Nov 29, 2026 bulletin.",
+            "bulletin": "6283783f",
+            "fits_because": "Its Advent half matches the newest bulletin exactly (Dec 7 7:00pm anticipated, Dec 8 7:00am and 7:00pm Solemn High, Dec 12 6:00am Rorate, Wed 6:00-6:45 and Sat 4:00-4:45 confessions, Monday Adoration noon-6:45); the Christmas times are not yet in a bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 holy-day schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "d48926a947fedd6ec0558b8e947ba949",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T18:57:00.001263+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6283783f0edf74e2587b98c3a73d1f46ebbc42f7f4e7553ea4d2034d6d71700d",
+        "fetched_at": "2026-11-29T17:52:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "606ce71f660ce93e794f19e1d7247d47bb96c9fd45f9d73fcaf4f69a96673a44",
+        "fetched_at": "2026-11-15T16:49:39Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "7906158774755cd1d51b9feefa92f6f69dd54243469bda1ee90ddf758b402660",
+        "fetched_at": "2026-11-08T15:58:09Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.010713,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, November 28 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, November 14 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday, November 7 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, November 28 5:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, November 14 5:15 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday, November 7 5:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 29 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 15 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday, November 8 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 29 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 15 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday, November 8 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 29 12:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 15 12:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday, November 8 12:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, November 30 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, November 16 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, November 9 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, December 1 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, November 17 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, November 10 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, December 2 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday, November 18 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday, November 11 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, December 2 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday, November 18 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday, November 11 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday, November 19 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday, November 12 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, December 4 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday, November 20 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Friday, November 13 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "21:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "For the Most Sacred Heart of Jesus",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "First Friday, December 4, 2026 9:00pm Traditional Latin Low Mass for the Most Sacred Heart of Jesus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "For the Immaculate Heart of Mary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "First Saturday, December 5, 2026 Midnight Traditional Latin Low Mass for the Immaculate Heart of Mary"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confession is offered on Wednesday from 6:00pm-6:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confession is offered on Wednesday from 6:00pm-6:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confession is offered on Wednesday from 6:00pm-6:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "on Saturday from 4:00pm-4:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "on Saturday from 4:00pm-4:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "on Saturday from 4:00pm-4:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mondays from Noon until 6:45pm Benediction followed by 7:00pm Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Mondays from Noon until 6:45pm Benediction followed by the 7:00pm Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Mondays from Noon until 6:45pm Benediction followed by the 7:00pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:45",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Our next Holy Hour (with Adoration, Confession, and the Rosary) will take place on Wednesday, December 2 from 5:45pm until Benediction at 6:45pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Adoration of the Blessed Sacrament (in the monstrance) will take place on the first Wednesday of each month"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Adoration of the Blessed Sacrament (in the monstrance) will take place on the first Wednesday of each month"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "First Friday, December 4, 2026 10:00pm Exposition, Confession, Prayers, Rosary"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Holy Day Tuesday, December 8 7:00am (Ordinary Form)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "7:00pm Traditional Latin Solemn High Mass"
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Tuesday, December 8, 2026 7:00pm Solemn High Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "06:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Caeli Mass in honor of Our Lady",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Saturday, December 12, 2026 6:00am Traditional Latin High Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-john-the-baptist-allentown-nj",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "17:45",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Our next Holy Hour (with Adoration, Confession, and the Rosary) will take place on Wednesday, December 2 from 5:45pm until Benediction at 6:45pm."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9c82d56be356cce84b94a1db55aa2a87f0764f78db1948f09756f9149e530db6",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "mass Sat 00:00 @st-john-the-baptist-allentown-nj first",
+        "seed_said": "mass Sat 00:00 @st-john-the-baptist-allentown-nj first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6283783f",
+              "page": 5,
+              "said": "First Friday, December 4, 2026 9:00pm Traditional Latin Low Mass ... First Saturday, December 5, 2026 Midnight Traditional Latin Low Mass"
+            }
+          ],
+          "why": "R33: the midnight Mass closes the first-Friday vigil, so it falls on the Saturday after the first Friday, which is the second Saturday when a month's first Friday is the 7th. A first-Saturday weekly slot would be false; the printed Dec 5 occurrence is recorded as dated (s21).",
+          "at": "2026-12-01T23:00:38Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [],
+        "opinion_said": "confession 2026-12-02 17:45-18:45 @st-john-the-baptist-allentown-nj",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6283783f",
+              "page": 2,
+              "said": "Confession is offered on Wednesday from 6:00pm-6:45pm"
+            },
+            {
+              "source": "agent",
+              "bulletin": "606ce71f",
+              "page": 4,
+              "said": "the Holy Hour, Rosary and prayers as well as Confessions at 6:00pm will take place as scheduled"
+            }
+          ],
+          "why": "POLICY Final source checks: the Holy Hour 'with Adoration, Confession, and the Rosary' doesn't set Confession's times; Confession has its own time inside it, Wednesday 6:00-6:45 PM (p2 and the Nov 15 p4), and the weekly Wed 18:00-18:45 slot (s8) covers Dec 2.",
+          "at": "2026-12-01T23:00:42Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Fri 22:00 @st-john-the-baptist-allentown-nj first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6283783f",
+              "page": 5,
+              "said": "First Friday, December 4, 2026 ... 10:00pm Exposition, Confession, Prayers, Rosary"
+            }
+          ],
+          "why": "R10, POLICY Times: Confession is offered during the 10 PM first-Friday Exposition, and no time of its own is printed, so it takes the Exposition's start (10 PM, no end) with the note During Adoration. It is monthly like the Mass and Exposition (Nov 6 vigil in the Nov 1 issue on the parish site).",
+          "at": "2026-12-01T23:00:46Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s27"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:30 @st-john-the-baptist-allentown-nj",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s28"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 20:00 @st-john-the-baptist-allentown-nj",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s29"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 00:00 @st-john-the-baptist-allentown-nj",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 07:30 @st-john-the-baptist-allentown-nj",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 09:00 @st-john-the-baptist-allentown-nj",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s32"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 11:00 @st-john-the-baptist-allentown-nj",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d10",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s33"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 17:15 @st-john-the-baptist-allentown-nj",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d11",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s34"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 09:00 @st-john-the-baptist-allentown-nj",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d12",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s35"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 11:00 @st-john-the-baptist-allentown-nj",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

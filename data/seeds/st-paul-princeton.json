@@ -1,0 +1,3245 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-paul-princeton",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:54Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T23:29:50Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:26Z",
+  "summary": "One church, St. Paul, Princeton. All four issues print the same Mass, Confession and Adoration box (p2, image pages); the Dec 14 penance service is from the newest issue, and the Immaculate Conception and Christmas Masses from the parish's current Advent & Christmas 2026 page (R6). Open: the website-only Wednesday 7 PM Spanish Mass and 8-9:30 PM Hora Santa.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+      "fetched_at": "2026-11-29T17:52:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "24494b2acee95eb91635734d9ce0b5efcd48e9ecf7c1380dfc8fae64fc8ac013",
+      "fetched_at": "2026-11-24T00:09:40Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "762b60d8b21d5bcc8f0773f6ac79e8b0f0e819f08aa700d66d79bbbc9c5a9e51",
+      "fetched_at": "2026-11-15T16:50:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5b6feac382b0cb9c4be134799952c5ac64d982ff9d3584a20c8e994af129fe23",
+      "fetched_at": "2026-11-08T15:58:34Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+      "bulletins": [
+        "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+        "24494b2acee95eb91635734d9ce0b5efcd48e9ecf7c1380dfc8fae64fc8ac013",
+        "762b60d8b21d5bcc8f0773f6ac79e8b0f0e819f08aa700d66d79bbbc9c5a9e51",
+        "5b6feac382b0cb9c4be134799952c5ac64d982ff9d3584a20c8e994af129fe23"
+      ],
+      "cached": false,
+      "cost_usd": 0.00415,
+      "at": "2026-12-01T23:35:59.079709+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "MASS TIMES ... SATURDAY 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "MASS TIMES ... SATURDAY 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "MASS TIMES ... SATURDAY 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "MASS TIMES ... SATURDAY 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "5:30pm Bob Gini"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAY 5:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues read; the intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "Sunday 8:30am 10:00am 11:30am 5:00pm intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SUNDAY 8:30am*, 10:00am*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "Sunday 8:30am 10:00am 11:30am 5:00pm intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SUNDAY 8:30am*, 10:00am*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "Sunday 8:30am 10:00am 11:30am 5:00pm intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:30am*, 5:00pm*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "SUNDAY 8:30am*, 10:00am* 11:30am*, 5:00pm*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "Sunday 8:30am 10:00am 11:30am 5:00pm intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:30am*, 5:00pm*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues read and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "SUNDAY ... 1:00pm* en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "SUNDAY ... 1:00pm* en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "SUNDAY ... 1:00pm* en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "SUNDAY ... 1:00pm* en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "1:00pm Spanish Intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “1:00pm* en español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "8:15am under Monday through Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY(MON–SAT) 8:15am*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions. On Wed Dec 2 the 8:15 and 12:10 Masses are in the parish's Mercy Chapel during lighting work in the church (latest p6); same time, same parish site, so the weekly slot covers it (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "8:15am under Monday through Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY(MON–SAT) 8:15am*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions. On Wed Dec 2 the 8:15 and 12:10 Masses are in the parish's Mercy Chapel during lighting work in the church (latest p6); same time, same parish site, so the weekly slot covers it (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "8:15am under Monday through Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY(MON–SAT) 8:15am*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions. On Wed Dec 2 the 8:15 and 12:10 Masses are in the parish's Mercy Chapel during lighting work in the church (latest p6); same time, same parish site, so the weekly slot covers it (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "8:15am under Monday through Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY(MON–SAT) 8:15am*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions. On Wed Dec 2 the 8:15 and 12:10 Masses are in the parish's Mercy Chapel during lighting work in the church (latest p6); same time, same parish site, so the weekly slot covers it (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "8:15am under Monday through Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY(MON–SAT) 8:15am*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions. On Wed Dec 2 the 8:15 and 12:10 Masses are in the parish's Mercy Chapel during lighting work in the church (latest p6); same time, same parish site, so the weekly slot covers it (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "DAILY(MON-SAT) 8:15am*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "8:15am under Monday through Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “DAILY(MON–SAT) 8:15am*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions. On Wed Dec 2 the 8:15 and 12:10 Masses are in the parish's Mercy Chapel during lighting work in the church (latest p6); same time, same parish site, so the weekly slot covers it (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "12:10pm under Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “(MON–FRI) 12:10pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions; Wed Dec 2 in the Mercy Chapel (latest p6), same time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "12:10pm under Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “(MON–FRI) 12:10pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions; Wed Dec 2 in the Mercy Chapel (latest p6), same time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "12:10pm under Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “(MON–FRI) 12:10pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions; Wed Dec 2 in the Mercy Chapel (latest p6), same time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "12:10pm under Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “(MON–FRI) 12:10pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions; Wed Dec 2 in the Mercy Chapel (latest p6), same time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "(MON-FRI) 12:10pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 4,
+          "said": "12:10pm under Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “(MON–FRI) 12:10pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four issues and in each weekday's intentions; Wed Dec 2 in the Mercy Chapel (latest p6), same time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "RECONCILIATION SATURDAY 4:00pm AND BY PRIVATE APPOINTMENT"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "RECONCILIATION SATURDAY 4:00pm AND BY PRIVATE APPOINTMENT"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "RECONCILIATION SATURDAY 4:00pm AND BY PRIVATE APPOINTMENT"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "RECONCILIATION SATURDAY 4:00pm AND BY PRIVATE APPOINTMENT"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/reconciliation",
+          "said": "Weekly: Saturdays at 4:00pm in the church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAY 4:00pm AND BY PRIVATE APPOINTMENT”"
+        }
+      ],
+      "rationale": "R1: printed in all four issues; no end time given, so none (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION SATURDAYS 7:00am-8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION SATURDAYS 7:00am-8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION SATURDAYS 7:00am-8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION SATURDAYS 7:00am-8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAYS 7:00am–8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "FIRST FRIDAYS 9:00am-12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24494b2a",
+          "page": 2,
+          "said": "FIRST FRIDAYS 9:00am-12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "762b60d8",
+          "page": 2,
+          "said": "FIRST FRIDAYS 9:00am-12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b6feac3",
+          "page": 2,
+          "said": "FIRST FRIDAYS 9:00am-12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “FIRST FRIDAYS 9:00am–12:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in all four issues; the newest issue's week holds Friday Dec 4, a first Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual Parish Penance Service"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 8,
+          "said": "Monday, Dec. 14 - Bilingual Parish Penance Service at 7:00pm in the church"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/reconciliation",
+          "said": "During Communal Penance Services held throughout the year (most typically Advent & Lent), with individual confessions typically available in both English and Spanish"
+        }
+      ],
+      "rationale": "R1, R16: a dated penance service in the church; the parish's Reconciliation page says its penance services offer individual confessions. No end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/liturgical-schedule",
+          "said": "Wednesday : 7:00 PM ... Misa en Español seguida de la Hora Santa"
+        }
+      ],
+      "rationale": "R6/R29: website only. The site's other Mass, Confession and Adoration times match the bulletin's p2 box exactly and its Advent 2026 page is current, so a missing mention is no conflict (leaning per precedent st-veronica-howell s27). Doubt: the bulletin's Mass Times box and Wednesday intentions (latest p4, all issues) list only 8:15 and 12:10, though the Sunday Spanish Mass does appear in the intentions.",
+      "question": "Add the website's Wednesday evening Spanish Mass (7 PM) and Holy Hour (8-9:30 PM)?",
+      "options": [
+        {
+          "label": "Wednesdays 7 PM Mass and 8-9:30 PM Holy Hour",
+          "entry": {
+            "church_slug": "st-paul-princeton",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:26Z"
+      },
+      "group": "wed-spanish"
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": "21:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hora Santa in Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/liturgical-schedule",
+          "said": "Adoration ... Wednesday 8:00 PM to 9:30 PM Hora Santa en Español"
+        }
+      ],
+      "rationale": "R6/R29: website only; the Holy Hour follows the Wednesday Spanish Mass (Misa en Español seguida de la Hora Santa). Same doubt as the Mass: no bulletin prints either (leaning per precedent st-veronica-howell s27).",
+      "question": "Add the website's Wednesday evening Spanish Mass (7 PM) and Holy Hour (8-9:30 PM)?",
+      "options": [
+        {
+          "label": "Wednesdays 7 PM Mass and 8-9:30 PM Holy Hour",
+          "entry": {
+            "church_slug": "st-paul-princeton",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "20:00",
+            "end_time": "21:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Hora Santa in Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:26Z"
+      },
+      "group": "wed-spanish"
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Immaculate Conception Dec 7 : 5:30 PM English",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's current holy-day schedule; not in the weekly schedule (Monday has no evening Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 8 : 8:15 AM ... 12:10 PM ... 7:00 PM English",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: holy-day Mass outside the weekly schedule; Dec 8's 8:15 AM and 12:10 PM are the weekly Tuesday Masses (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "20:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 8 : ... 8:30 PM Spanish",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: holy-day Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Children's Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Nativity of Our Lord Jesus Christ Dec 24 : 4:00 PM English Children's Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Eve Mass from the parish's current Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spiritual Center"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 24 : ... 4:05 PM English Spiritual Center",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Eve Mass; the Spiritual Center is the parish's hall downstairs from the church (24494b2a p9 'head downstairs to the Spiritual Center'), so it belongs to the church (POLICY, Churches and chapels; as st-james-red-bank s33).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 24 : ... 6:00 PM English ... 10:00 PM English Midnight Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Eve Masses from the parish's current Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 24 : ... 6:00 PM English ... 10:00 PM English Midnight Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Eve Masses from the parish's current Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 24 : ... 8:00 PM Spanish",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Eve Mass from the parish's current Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 25 : 8:30 AM English 10:00 AM English 11:30 AM English",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Day Masses. The site lists no 8:15 or 12:10 that Friday, but nothing cancels them, so the weekly slots are left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 25 : 8:30 AM English 10:00 AM English 11:30 AM English",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Day Masses. The site lists no 8:15 or 12:10 that Friday, but nothing cancels them, so the weekly slots are left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 25 : 8:30 AM English 10:00 AM English 11:30 AM English",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Day Masses. The site lists no 8:15 or 12:10 that Friday, but nothing cancels them, so the weekly slots are left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stpaulsofprinceton.org/advent-christmas",
+          "said": "Dec 25 : ... 1:00 PM Spanish",
+          "schedule_check": {
+            "checked_at": "2026-12-01T23:35:23Z",
+            "current_because": "The Advent & Christmas 2026 page, checked 2026-12-01, carries the Advent Prayer Partnership for Pope Leo XIV and the January Rome pilgrimage that the newest bulletin (3f79da63 p6) prints; Dec 7 (Mon) and Dec 24/25 (Thu/Fri) fit 2026 weekdays.",
+            "bulletin": "3f79da63",
+            "fits_because": "The newest bulletin (3f79da63 p8) tells students to attend Christmas Mass Dec 24-25 but prints no times; the site's regular times match the bulletin's p2 box exactly, and the Spiritual Center is the parish's own downstairs hall (24494b2a p9)."
+          }
+        }
+      ],
+      "rationale": "R6, R16: Christmas Day Spanish Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Rosary"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY ROSARY MON-SAT 9:00am FOLLOWING 8:15AM MASS IN CHURCH OR VIA ZOOM"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Rosary"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY ROSARY MON-SAT 9:00am FOLLOWING 8:15AM MASS IN CHURCH OR VIA ZOOM"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Rosary"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY ROSARY MON-SAT 9:00am FOLLOWING 8:15AM MASS IN CHURCH OR VIA ZOOM"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Rosary"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY ROSARY MON-SAT 9:00am FOLLOWING 8:15AM MASS IN CHURCH OR VIA ZOOM"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Rosary"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY ROSARY MON-SAT 9:00am FOLLOWING 8:15AM MASS IN CHURCH OR VIA ZOOM"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-princeton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Rosary"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "DAILY ROSARY MON-SAT 9:00am FOLLOWING 8:15AM MASS IN CHURCH OR VIA ZOOM"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 2,
+          "said": "AND BY PRIVATE APPOINTMENT; Anointing of the Sick ... by scheduling an appointment"
+        }
+      ],
+      "rationale": "R26: confession and anointing by appointment have no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s43",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3f79da63",
+          "page": 8,
+          "said": "Thursday, Dec. 31, and Friday, Jan. 1 - Attend Mass for the Solemnity of Mary, the Holy Mother of God"
+        }
+      ],
+      "rationale": "R26: no Mass times given for Dec 31/Jan 1; the website lists none either.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "d30d3874cb0ae3f65870ef8f7d2cee33",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T23:35:59.079709+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3f79da63b8c992760f07b6460f773412b1c0c77cd2501ba8e7fdd06bfcaa73cb",
+        "fetched_at": "2026-11-29T17:52:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "24494b2acee95eb91635734d9ce0b5efcd48e9ecf7c1380dfc8fae64fc8ac013",
+        "fetched_at": "2026-11-24T00:09:40Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "762b60d8b21d5bcc8f0773f6ac79e8b0f0e819f08aa700d66d79bbbc9c5a9e51",
+        "fetched_at": "2026-11-15T16:50:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "5b6feac382b0cb9c4be134799952c5ac64d982ff9d3584a20c8e994af129fe23",
+        "fetched_at": "2026-11-08T15:58:34Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00415,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "DAILY(MON–SAT) 8:15am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "(MON–FRI) 12:10pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY 5:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAY 5:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SATURDAY 5:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SATURDAY 5:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SUNDAY 8:30am*, 10:00am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SUNDAY 8:30am*, 10:00am*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SUNDAY 8:30am*, 10:00am*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SUNDAY 8:30am*, 10:00am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SUNDAY 8:30am*, 10:00am*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SUNDAY 8:30am*, 10:00am*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SUNDAY 8:30am*, 10:00am*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SUNDAY 8:30am*, 10:00am*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:30am*, 5:00pm*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:30am*, 5:00pm*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11:30am*, 5:00pm*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "11:30am*, 5:00pm*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "1:00pm* en español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "1:00pm* en español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "1:00pm* en español"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "1:00pm* en español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:30am*, 5:00pm*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:30am*, 5:00pm*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11:30am*, 5:00pm*"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "11:30am*, 5:00pm*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY 4:00pm AND BY PRIVATE APPOINTMENT"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAY 4:00pm AND BY PRIVATE APPOINTMENT"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SATURDAY 4:00pm AND BY PRIVATE APPOINTMENT"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SATURDAY 4:00pm AND BY PRIVATE APPOINTMENT"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAYS 7:00am–8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAYS 7:00am–8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SATURDAYS 7:00am–8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SATURDAYS 7:00am–8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-paul-princeton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "FIRST FRIDAYS 9:00am–12:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "FIRST FRIDAYS 9:00am–12:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "FIRST FRIDAYS 9:00am–12:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "FIRST FRIDAYS 9:00am–12:00pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "25a2c4392711a0aa5f91caa42d3515ae8011f96563497a684181841a86571870",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-14 19:00 @st-paul-princeton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "3f79da63",
+              "page": 8,
+              "said": "Monday, Dec. 14 — Bilingual Parish Penance Service at 7:00pm in the church (Liturgical)"
+            }
+          ],
+          "why": "R1, R16, POLICY (What to extract: Confession includes Penance): a dated, public penance service in the church on or after as_of; the parish's Reconciliation page says its communal penance services offer individual confessions in English and Spanish.",
+          "at": "2026-12-01T23:36:21Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-07 17:30 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s25"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 19:00 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s26"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 20:30 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s27"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:00 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s28"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:05 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s29"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 18:00 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 22:00 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 20:00 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d10",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s32"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 08:30 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d11",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s33"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 10:00 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d12",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s34"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 11:30 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d13",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s35"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 13:00 @st-paul-princeton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

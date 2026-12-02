@@ -1,0 +1,3052 @@
+{
+  "schema_version": 1,
+  "parish_slug": "mother-of-mercy-asbury-park",
+  "status": "approved",
+  "as_of": "2026-11-29T17:09:53Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T04:59:17Z",
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:50:01Z",
+  "summary": "One church (Our Lady of Mt. Carmel, Asbury Park); the schedule box and the Haitian community's Creole schedule (Wed 5:30 PM Mass and Confession, Wed 6 PM and first-Friday 6-7 PM Adoration in the church's chapel) agree in all four issues. Holy-day and Christmas Masses come from the p4 card. Open: the Dec 12 Guadalupe Mass in an unlocated 'Parish Center', and a Dec 31 '9:00 PM (English)' that looks like a misprint. The parish website is a dead domain.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+      "fetched_at": "2026-11-29T17:09:53Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "dab15588c122d5d025274b699681a2a05f50ab154c6ed0d358a2c8e6a0f72ab8",
+      "fetched_at": "2026-11-24T00:09:09Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4acd22516c29b975732dac9e4efcd31a30b12ef9cd8ba55690c986bc71d6f2c1",
+      "fetched_at": "2026-11-15T16:17:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "958e91ff189afdc1b6050df27be71abffd2a013cc1dbeae848fe40d9d16de65d",
+      "fetched_at": "2026-11-08T15:43:11Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+      "bulletins": [
+        "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+        "dab15588c122d5d025274b699681a2a05f50ab154c6ed0d358a2c8e6a0f72ab8",
+        "4acd22516c29b975732dac9e4efcd31a30b12ef9cd8ba55690c986bc71d6f2c1",
+        "958e91ff189afdc1b6050df27be71abffd2a013cc1dbeae848fe40d9d16de65d"
+      ],
+      "cached": false,
+      "cost_usd": 0.004678,
+      "at": "2026-12-02T05:03:23.849992+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday—Friday:\n9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four issues; the p2 intentions list 9:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday—Friday:\n9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four issues; the p2 intentions list 9:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday—Friday:\n9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four issues; the p2 intentions list 9:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday—Friday:\n9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four issues; the p2 intentions list 9:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday—Friday:\n9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four issues; the p2 intentions list 9:00 every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "Saturday: 4:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "Saturday: 4:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "Saturday: 4:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Saturday: 4:00 PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 PM (English)\n& 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "& 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "& 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "& 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "& 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 PM (English)\n& 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "Sunday: 7:30 AM & 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "Sunday: 7:30 AM & 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "Sunday: 7:30 AM & 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Sunday: 7:30 AM & 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30 AM & 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "Sunday: 7:30 AM & 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "Sunday: 7:30 AM & 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "Sunday: 7:30 AM & 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Sunday: 7:30 AM & 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30 AM & 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "10:30 AM (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "10:30 AM (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "10:30 AM (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "10:30 AM (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30 AM (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "12:00 Noon (Spanish) ... 4:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "12:00 Noon (Spanish) ... 4:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "12:00 Noon (Spanish) ... 4:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "12:00 Noon (Spanish) ... 4:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00 Noon (Spanish)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "12:00 Noon (Spanish) ... 4:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "12:00 Noon (Spanish) ... 4:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "12:00 Noon (Spanish) ... 4:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "12:00 Noon (Spanish) ... 4:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “4:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "2:00 PM (Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "2:00 PM (Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "2:00 PM (Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "2:00 PM (Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 5,
+          "said": "Chak dimanch 2:00h Mon Kamèl"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “2:00 PM (Creole)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues; the Creole page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Saturday: 3:00 PM (English) / 6:30 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:00 PM (English) -6:30 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: two start times, no end (the Nov 8 issue sets them on separate lines, so not a 3:00-6:30 range). The Dec 5 retreat's 'Reconciliation 3:00 PM' (p3) is this slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 1,
+          "said": "Saturday: 3:00 PM (English) / 6:30 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:00 PM (English) -6:30 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues; before the 7 PM Spanish Mass, no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Mt. Carmel Chapel"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 5,
+          "said": "Kilè Mès Ayisyen yo: Chak mèkredi 5:30h Chapèl Mon Kamèl"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 5,
+          "said": "Kilè Mès Ayisyen yo: Chak mèkredi 5:30h Chapèl Mon Kamèl"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 5,
+          "said": "Kilè Mès Ayisyen yo: Chak mèkredi 5:30h Chapèl Mon Kamèl"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 5,
+          "said": "Kilè Mès Ayisyen yo: Chak mèkredi 5:30h Chapèl Mon Kamèl"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 6,
+          "said": "Mèkredi 2 Desanm, n ap gen konfesyon, chaplè epi mès a 5h30 nan apremidi nan Chapèl Mon Kamèl la"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Chak mèkredi 5:30h Chapèl Mon Kamèl”"
+        }
+      ],
+      "rationale": "R1, R35: the Haitian community's Mass schedule (all four issues) gives a Wednesday 5:30 PM Mass in the Mt. Carmel chapel, and each week's Creole notes repeat it with that week's date. The chapel is the church's own ('Chapèl Legliz Mon Kamèl', p5), so it belongs to Our Lady of Mt. Carmel (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Mt. Carmel Chapel"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 5,
+          "said": "Konfesyon: chak mèkredi a 5:30h nan apremidi nan Chapèl Mon Kamèl la."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 5,
+          "said": "Konfesyon: chak mèkredi a 5:30h nan apremidi nan Chapèl Mon Kamèl la."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 5,
+          "said": "Konfesyon: chak mèkredi a 5:30h nan apremidi nan Chapèl Mon Kamèl la."
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 5,
+          "said": "Konfesyon: chak mèkredi a 5:30h nan apremidi nan Chapèl Mon Kamèl la."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Konfesyon: chak mèkredi a 5:30h nan apremidi nan Chapèl Mon Kamèl la.”"
+        }
+      ],
+      "rationale": "R1, R35: printed weekly in all four issues, no end time; the p6 notes say confession, rosary and Mass at 5h30 each Wednesday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mt. Carmel Chapel"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 5,
+          "said": "Adorasyon: Chak mèkredi a 6:00h nan aswè nan Chapèl Mon Kamèl la"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dab15588",
+          "page": 5,
+          "said": "Adorasyon: Chak mèkredi a 6:00h nan aswè nan Chapèl Mon Kamèl la"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4acd2251",
+          "page": 5,
+          "said": "Adorasyon: Chak mèkredi a 6:00h nan aswè nan Chapèl Mon Kamèl la"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 5,
+          "said": "Adorasyon: Chak mèkredi a 6:00h nan aswè nan Chapèl Mon Kamèl la"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Adorasyon: Chak mèkredi a 6:00h nan aswè nan Chapèl Mon Kamèl la”"
+        }
+      ],
+      "rationale": "R1, R35: weekly Adoration in all four issues; no end is given for Wednesdays, so none is recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mt. Carmel Chapel"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 5,
+          "said": "epi chak premye vandredi nan mwa yo, 6:00h pou 7:00h aswè nan Chapèl Mon Kamèl"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 6,
+          "said": "Vandredi 3 Desanm, n ap gen adorasyon a 6:00h nan aswè nan Chapèl Mon Kamèl la"
+        },
+        {
+          "source": "agent",
+          "bulletin": "958e91ff",
+          "page": 5,
+          "said": "epi chak premye vandredi nan mwa yo, 6:00h pou 7:00h aswè"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “epi chak premye vandredi nan mwa yo, 6:00h pou 7:00h aswè nan Chapèl Mon Kamèl”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 2: 'every first Friday of the month, 6 to 7 PM' (all four issues). The p6 notice 'Vandredi 3 Desanm' is this week's first Friday (Dec 3 is a Thursday; Friday is Dec 4), covered by the weekly slot, not a separate date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception, English"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "VIGIL OF THE IMMACULATE CONCEPTION-MONDAY, DECEMBER 7TH 9:00 AM Regular Daily Mass-4:00 PM Vigil Mass (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9:00 AM Regular Daily Mass-4:00 PM Vigil Mass (English) (Fr. Francis)”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day vigil; the 9:00 AM is the weekly Monday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "TUESDAY, DECEMBER 8TH 9:00 AM Mass (English) (Fr. Stephen) 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9:00 AM Mass (English) (Fr. Stephen) 7:00 PM (Spanish) (Fr. Stephen)”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass; the 9:00 AM English is the weekly Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Creole, OLP Chapel"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "6:00 PM Mass (Creole) (Fr. Paul) OLP Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 6,
+          "said": "Madi 8 Desanm, n ap gen mès a 6:00h nan aswè nan Chapèl Mon Kamèl la nan okazyon Fèt Imakile."
+        }
+      ],
+      "rationale": "R1, R16: the Creole notice places this same Mass in the Mt. Carmel chapel, which p5 calls the church's own chapel ('Chapèl Legliz Mon Kamèl'); so 'OLP Chapel' is a chapel of Our Lady of Mt. Carmel Church, not another site.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of Our Lady of Guadalupe, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "VIGIL OF OUR LADY OF GUADALUPE-FRIDAY, DECEMBER 11TH 9:00 AM Daily Mass (English)-11:00 PM Vigil Mass (Spanish)"
+        }
+      ],
+      "rationale": "R1, R16: dated 11 PM vigil Mass (rendered p4, the digits are clear); the 9 AM is the weekly Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish, Parish Center"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "FEAST OF OUR LADY OF GUADALUPE-SATURDAY, DECEMBER 12TH 12:00 PM Mass (Spanish) (Parish Center) Regular Sunday Mass 4:00 PM Mass-7:00 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “12:00 PM Mass (Spanish) (Parish Center)”"
+        }
+      ],
+      "rationale": "R32/POLICY, Churches and chapels: no source gives the Parish Center's address. The parish office is at 1212 First Avenue, one block from the church at 1201 Asbury Avenue (p1), and Carmel Hall is at the church's corner (p3); the parish website (momapnj.org) is a dead Wix domain, read 2026-12-02. Leaning include per precedent st-james-red-bank s33 (the parish's own hall goes with its church). The 4 PM and 7 PM that day are the weekly Saturday Masses.",
+      "question": "Add the Our Lady of Guadalupe 12:00 PM Spanish Mass on Dec 12 in the Parish Center?",
+      "options": [
+        {
+          "label": "Dec 12 12:00 PM, note Parish Center",
+          "entry": {
+            "church_slug": "our-lady-of-mount-carmel-asbury-park",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-12",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe, Spanish, Parish Center"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:01Z"
+      }
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Vigil, English and Creole"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "CHRISTMAS VIGIL, THURSDAY, DECEMBER 24TH 4:00 PM (English) (Creole) (Fr. Paul)-7:00 PM Mass (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “4:00 PM (English) (Creole) (Fr. Paul)-7:00 PM Mass (Spanish) (Fr. Stephen)”"
+        }
+      ],
+      "rationale": "R1, R16: one 4 PM Mass with both languages and one celebrant.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Vigil, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "CHRISTMAS VIGIL, THURSDAY, DECEMBER 24TH ... 7:00 PM Mass (Spanish) (Fr. Stephen)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “4:00 PM (English) (Creole) (Fr. Paul)-7:00 PM Mass (Spanish) (Fr. Stephen)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "CHRISTMAS DAY, FRIDAY, DECEMBER 25TH 9:00 AM Mass (English) (Fr. Francis)-12:00 NOON Mass (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9:00 AM Mass (English) (Fr. Francis)-12:00 NOON Mass (Spanish) (Fr. Stephen)\n2:00 PM (Creole) (Fr. Paul)”"
+        }
+      ],
+      "rationale": "R1, R16: dated; the 9 AM English is the weekly Friday Mass (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Creole"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "2:00 PM (Creole) (Fr. Paul)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9:00 AM Mass (English) (Fr. Francis)-12:00 NOON Mass (Spanish) (Fr. Stephen)\n2:00 PM (Creole) (Fr. Paul)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of Mary, Mother of God, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "VIGIL MASS, MARY, HOLY MOTHER OF GOD THURSDAY, DECEMBER 31ST 9:00 PM (English) (Fr. Francis)-7:00 PM (Spanish) (Fr. Stephen)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9:00 PM (English) (Fr. Francis)-7:00 PM (Spanish) (Fr. Stephen)\n12:00 AM Mass (MIDNIGHT) (Creole) (Fr. Paul)”"
+        }
+      ],
+      "rationale": "R1, R16: dated vigil Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God, Creole, midnight"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "12:00 AM Mass (MIDNIGHT) (Creole) (Fr. Paul)"
+        }
+      ],
+      "rationale": "R1, R16: the midnight Mass listed under Dec 31 starts at 12:00 AM on January 1.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "FRIDAY, JANUARY 1ST 9:00 AM Mass (English)-12:00 PM Mass (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9:00 AM Mass (English)-12:00 PM Mass (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated; the 9 AM English is the weekly Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-asbury-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "21:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of Mary, Mother of God, English"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 4,
+          "said": "VIGIL MASS, MARY, HOLY MOTHER OF GOD THURSDAY, DECEMBER 31ST 9:00 PM (English) (Fr. Francis)-7:00 PM (Spanish) (Fr. Stephen) 12:00 AM Mass (MIDNIGHT) (Creole)"
+        }
+      ],
+      "rationale": "R31/R30: rendered p4, the print says 9:00 PM clearly. But the card's other lines run in time order and the Dec 7 and Dec 11 lines start with the '9:00 AM' daily Mass then the vigil, so '9:00 PM' before '7:00 PM' reads like the daily 9:00 AM mistyped. A 9 PM English Mass three hours before the midnight Creole one would be unusual, and the card has no 4 PM English vigil as on Dec 7. Leaning: misprint.",
+      "question": "Dec 31 'Vigil Mass ... 9:00 PM (English)': a 9 PM vigil, or a misprint for the regular 9:00 AM daily Mass?",
+      "options": [
+        {
+          "label": "Misprint: the weekly Thursday 9 AM covers it",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Dec 31 9:00 PM English",
+          "entry": {
+            "church_slug": "our-lady-of-mount-carmel-asbury-park",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-31",
+            "start_time": "21:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Vigil of Mary, Mother of God, English"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:01Z"
+      }
+    },
+    {
+      "id": "s34",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 5,
+          "said": "Jèn: Chak dènye samdi nan mwa yo, 9:00h pou 1:00h nan apremidi nan Chapèl Legliz Mon Kamèl; Priyè Karismatik: chak samdi swa ... 6:00h nan aswè"
+        }
+      ],
+      "rationale": "R24: a last-Saturday fast day and Saturday charismatic prayer in the chapel; neither is called Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0a1e393d",
+          "page": 2,
+          "said": "THE MIRACULOUS MEDAL NOVENA is prayed every Monday prior to the 9:00 AM Mass; Each Monday following the 9:00 AM Mass, we pray the Novena to St. Michael"
+        }
+      ],
+      "rationale": "R24: novenas around the Monday 9 AM Mass are devotions; the Mass itself is the weekly slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "6fbda1b59bad5f573992bc338836fa5e",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T05:03:23.849992+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "0a1e393d904e5a49b24175e703568ce8103fec88a88ee9050e588b7976fd1924",
+        "fetched_at": "2026-11-29T17:09:53Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "dab15588c122d5d025274b699681a2a05f50ab154c6ed0d358a2c8e6a0f72ab8",
+        "fetched_at": "2026-11-24T00:09:09Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "4acd22516c29b975732dac9e4efcd31a30b12ef9cd8ba55690c986bc71d6f2c1",
+        "fetched_at": "2026-11-15T16:17:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "958e91ff189afdc1b6050df27be71abffd2a013cc1dbeae848fe40d9d16de65d",
+        "fetched_at": "2026-11-08T15:43:11Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004678,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday:\n9:00 AM (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily Mass: Monday—Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole; Chapel of Mt. Carmel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Chak mèkredi 5:30h Chapèl Mon Kamèl"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Chak mèkredi 5:30h Chapèl Mon Kamèl"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Chak mèkredi 5:30h Chapèl Mon Kamèl"
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "Chak mèkredi 5:30h Chapèl Mon Kamèl"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (English)\n& 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (English)\n& 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (English)\n& 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (English) & 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (English)\n& 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (English)\n& 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (English)\n& 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (English) & 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30 AM & 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30 AM & 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:30 AM & 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:30 AM & 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30 AM & 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30 AM & 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:30 AM & 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 7:30 AM & 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30 AM (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30 AM (Bilingual)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:30 AM (Bilingual)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "10:30 AM (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:00 Noon (Spanish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "12:00 Noon (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "2:00 PM (Creole)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "2:00 PM (Creole)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "2:00 PM (Creole)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "2:00 PM (Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "4:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "4:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "4:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "4:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM (English)\n6:30 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM (English) -6:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM (English)\n6:30 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Mt. Carmel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Konfesyon: chak mèkredi a 5:30h nan apremidi nan Chapèl Mon Kamèl la."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Konfesyon: chak mèkredi a 5:30h nan apremidi nan Chapèl Mon Kamèl la."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Konfesyon: chak mèkredi a 5:30h nan apremidi nan Chapèl Mon Kamèl la."
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "Konfesyon: chak mèkredi a 5:30h nan apremidi nan Chapèl Mon Kamèl la."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Mt. Carmel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Adorasyon: Chak mèkredi a 6:00h nan aswè nan Chapèl Mon Kamèl la"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Adorasyon: Chak mèkredi a 6:00h nan aswè nan Chapèl Mon Kamèl la"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Adorasyon:\nChak mèkredi a-6:00h nan aswè nan Chapèl Mon Kamèl la"
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "Adorasyon: Chak mèkredi a 6:00h nan aswè nan Chapèl Mon Kamèl la"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Mt. Carmel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "epi chak premye vandredi nan mwa yo, 6:00h pou 7:00h aswè nan Chapèl Mon Kamèl"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "epi chak premye vandredi nan mwa yo,\n6:00h pou 7:00h aswè nan Chapèl Mon Kamèl"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "epi chak premye vandredi nan mwa yo,\n6:00h pou 7:00h aswè nan Chapèl Mon Kamèl"
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "epi chak premye vandredi nan mwa yo, 6:00h pou 7:00h aswè\nnan Chapèl Mon Kamèl"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception Vigil; English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00 AM Regular Daily Mass-4:00 PM Vigil Mass (English) (Fr. Francis)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00 AM Mass (English) (Fr. Stephen) 7:00 PM (Spanish) (Fr. Stephen)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe; Parish Center; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "12:00 PM Mass (Spanish) (Parish Center)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Vigil; English and Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "4:00 PM (English) (Creole) (Fr. Paul)-7:00 PM Mass (Spanish) (Fr. Stephen)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Vigil; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "4:00 PM (English) (Creole) (Fr. Paul)-7:00 PM Mass (Spanish) (Fr. Stephen)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00 AM Mass (English) (Fr. Francis)-12:00 NOON Mass (Spanish) (Fr. Stephen)\n2:00 PM (Creole) (Fr. Paul)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00 AM Mass (English) (Fr. Francis)-12:00 NOON Mass (Spanish) (Fr. Stephen)\n2:00 PM (Creole) (Fr. Paul)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "21:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Mary, Holy Mother of God Vigil; English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00 PM (English) (Fr. Francis)-7:00 PM (Spanish) (Fr. Stephen)\n12:00 AM Mass (MIDNIGHT) (Creole) (Fr. Paul)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Mary, Holy Mother of God Vigil; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00 PM (English) (Fr. Francis)-7:00 PM (Spanish) (Fr. Stephen)\n12:00 AM Mass (MIDNIGHT) (Creole) (Fr. Paul)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Mary, Holy Mother of God Vigil; Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00 PM (English) (Fr. Francis)-7:00 PM (Spanish) (Fr. Stephen)\n12:00 AM Mass (MIDNIGHT) (Creole) (Fr. Paul)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Mary, Holy Mother of God; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00 AM Mass (English)-12:00 PM Mass (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-asbury-park",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Mt. Carmel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Vandredi 3 Desanm, n ap gen adorasyon a 6:00h nan aswè nan Chapèl Mon Kamèl la."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4ea07f2e331232e386d9860269a2a050a79a186c83bd586b388fc2e00ae8bd2e",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o27"
+        ],
+        "slots": [
+          "s32"
+        ],
+        "opinion_said": "mass 2026-12-31 21:00 @our-lady-of-mount-carmel-asbury-park",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o29"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-31 00:00 @our-lady-of-mount-carmel-asbury-park",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0a1e393d",
+              "page": 4,
+              "said": "VIGIL MASS, MARY, HOLY MOTHER OF GOD THURSDAY, DECEMBER 31ST ... 12:00 AM Mass (MIDNIGHT) (Creole) (Fr. Paul)"
+            }
+          ],
+          "why": "R1, R16: the midnight Mass that closes Dec 31 begins at 12:00 AM on January 1, recorded as s30 (2027-01-01 00:00); 2026-12-31 00:00 would be the night before, a day early.",
+          "at": "2026-12-02T05:03:45Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o31"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-03 18:00 @our-lady-of-mount-carmel-asbury-park",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0a1e393d",
+              "page": 5,
+              "said": "Adorasyon: ... epi chak premye vandredi nan mwa yo, 6:00h pou 7:00h aswè nan Chapèl Mon Kamèl"
+            }
+          ],
+          "why": "R1, POLICY rule 2/6: p6's 'Vandredi 3 Desanm' names Friday (Dec 3 is a Thursday) and is this week's first-Friday Adoration, already the weekly first-Friday 6-7 PM slot s13; Dec 4 is the first Friday, so no separate dated entry.",
+          "at": "2026-12-02T05:03:52Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 18:00 @our-lady-of-mount-carmel-asbury-park",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0a1e393d",
+              "page": 6,
+              "said": "Madi 8 Desanm, n ap gen mès a 6:00h nan aswè nan Chapèl Mon Kamèl la nan okazyon Fèt Imakile."
+            }
+          ],
+          "why": "R1: p4 prints '6:00 PM Mass (Creole) (Fr. Paul) OLP Chapel' and the Creole notice puts it in the Mt. Carmel chapel, which p5 calls the church's own chapel ('Chapèl Legliz Mon Kamèl'); a public holy-day Mass at the listed church.",
+          "at": "2026-12-02T05:03:56Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-11 23:00 @our-lady-of-mount-carmel-asbury-park",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0a1e393d",
+              "page": 4,
+              "said": "VIGIL OF OUR LADY OF GUADALUPE-FRIDAY, DECEMBER 11TH 9:00 AM Daily Mass (English)-11:00 PM Vigil Mass (Spanish)"
+            }
+          ],
+          "why": "R1, R16: rendered p4, the 11:00 PM Spanish vigil Mass is printed clearly on the parish's own holy-day card; no other venue is named.",
+          "at": "2026-12-02T05:04:00Z"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 00:00 @our-lady-of-mount-carmel-asbury-park",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "0a1e393d",
+              "page": 4,
+              "said": "THURSDAY, DECEMBER 31ST ... 12:00 AM Mass (MIDNIGHT) (Creole) (Fr. Paul)"
+            }
+          ],
+          "why": "R1, R16: same Mass as d2; the card's 'Vigil' heading lists it after the 7 PM Dec 31 Mass, so midnight is the start of Jan 1 (rendered p4).",
+          "at": "2026-12-02T05:03:49Z"
+        }
+      }
+    ]
+  }
+}

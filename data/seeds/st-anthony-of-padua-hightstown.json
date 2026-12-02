@@ -1,0 +1,2158 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-anthony-of-padua-hightstown",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:20Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T23:15:57Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:22Z",
+  "summary": "One church. Weekend, weekday and Confession times agree in the Mass Schedule box of all four bulletins (Nov 8-29), and the website matches. Dated: Dec 5 Day of Recollection Mass, Guadalupe Masses, Spanish Christmas Masses. Open: whether the monthly Friday Adoration is first-Friday (Nov was third Friday), and the Dec 12 Guadalupe Mass time (7 PM vs 6 PM).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+      "fetched_at": "2026-11-29T17:52:20Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2cbdbd50e0545cd5e777a94793e77e57923f4950073f2657fe5a1ec57fde364b",
+      "fetched_at": "2026-11-24T00:09:06Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f7dd518cc09bd783b4f751d251d844abac5121067aba4dda6fd22c116e4a2c6e",
+      "fetched_at": "2026-11-15T16:49:03Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "76ddd82d9c9ec6f898c0588f1116b1704117c305c9cbbf25d0d959f61ac47b0f",
+      "fetched_at": "2026-11-08T15:57:18Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+      "bulletins": [
+        "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+        "2cbdbd50e0545cd5e777a94793e77e57923f4950073f2657fe5a1ec57fde364b",
+        "f7dd518cc09bd783b4f751d251d844abac5121067aba4dda6fd22c116e4a2c6e",
+        "76ddd82d9c9ec6f898c0588f1116b1704117c305c9cbbf25d0d959f61ac47b0f"
+      ],
+      "cached": false,
+      "cost_usd": 0.003805,
+      "at": "2026-12-01T23:23:23.682829+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "MASS SCHEDULE Saturday: 4pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "MASS SCHEDULE Saturday: 4pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "MASS SCHEDULE Saturday: 4pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "MASS SCHEDULE Saturday: 4pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 4pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the website gives Saturday 4pm too.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Sunday: 9 am & 10:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Sunday: 9 am & 10:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Sunday: 9 am & 10:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Sunday: 9 am & 10:30 am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 9 am & 10:30 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Sunday: 9 am & 10:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Sunday: 9 am & 10:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Sunday: 9 am & 10:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Sunday: 9 am & 10:30 am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 9 am & 10:30 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "12 noon Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "12 noon Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "12 noon Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "12 noon Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12 noon Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 9am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the intentions list 9:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 9am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the intentions list 9:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 9am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the intentions list 9:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 9am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the intentions list 9:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Monday-Friday: 9am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 9am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the intentions list 9:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 9:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 7,
+          "said": "CONFESIONES: De martes a jueves a las 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 7,
+          "said": "CONFESIONES: De martes a jueves a las 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, Wednesday & Thursday after 9am Mass”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass is 30 minutes after it starts, 9:30, which the Spanish page states outright; no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 9:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 7,
+          "said": "CONFESIONES: De martes a jueves a las 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 7,
+          "said": "CONFESIONES: De martes a jueves a las 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, Wednesday & Thursday after 9am Mass”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass is 30 minutes after it starts, 9:30, which the Spanish page states outright; no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 9:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Confession Tuesday, Wednesday & Thursday after 9am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 7,
+          "said": "CONFESIONES: De martes a jueves a las 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 7,
+          "said": "CONFESIONES: De martes a jueves a las 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, Wednesday & Thursday after 9am Mass”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass is 30 minutes after it starts, 9:30, which the Spanish page states outright; no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 2,
+          "said": "Saturday 3:15 - 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 2,
+          "said": "Saturday 3:15 - 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 2,
+          "said": "Saturday 3:15 - 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "76ddd82d",
+          "page": 2,
+          "said": "Saturday 3:15 - 3:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 3:15 – 3:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Day of Recollection"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 3,
+          "said": "St. Anthony of Padua Catholic Church Invites you to an Advent Day of Recollection ... December 5, 2026 9:00 AM - 1:00 PM 251 Franklin St. ... 9:00 AM Holy Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “December 5, 2026\n9:00 AM Holy Mass”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 3: a dated Saturday Mass at the church, outside the Mon-Fri weekday schedule; the parish invites everyone (free will donation), so it is not closed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 3,
+          "said": "Two-Part Talk ... Adoration and Benediction (Dec 5 Day of Recollection, no time given)"
+        }
+      ],
+      "rationale": "R24/R26: the Adoration and Benediction within the Dec 5 day has no time of its own (POLICY, Final source checks: the day's 9-1 hours are not its times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "09:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Friday"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 4,
+          "said": "December 4, First Friday of the month, there will be Eucharistic Adoration in the church from 9:30am to 6:00pm. Dedicated Guardians of the Blessed Sacrament are needed each month."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f7dd518c",
+          "page": 4,
+          "said": "November 20, Third Friday of the month, there will be Eucharistic Adoration in the chapel from 9:30am to 6:00pm."
+        }
+      ],
+      "rationale": "R33/R30: the notice is monthly ('needed each month') but November's was the THIRD Friday (Nov 20, f7dd518c p4) and December's the FIRST (Dec 4), so a fixed first-Friday slot would be wrong in months it moves. The Nov 8 issue (76ddd82d) prints none; the website names no Adoration. Leaning per precedent st-anthony-of-padua-red-bank s37: keep the dated Dec 4 occurrence; update mode reads later months.",
+      "question": "Monthly Friday Adoration 9:30 AM-6 PM: record only the printed Dec 4 date, or as a weekly first- or third-Friday slot?",
+      "options": [
+        {
+          "label": "December 4 only",
+          "entry": {
+            "church_slug": "st-anthony-of-padua-hightstown",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "09:30",
+            "end_time": "18:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "First Friday"
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Fridays 9:30 AM-6 PM",
+          "entry": {
+            "church_slug": "st-anthony-of-padua-hightstown",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "18:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Third Fridays 9:30 AM-6 PM",
+          "entry": {
+            "church_slug": "st-anthony-of-padua-hightstown",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "18:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "third"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:22Z"
+      }
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish, with Mariachi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 6,
+          "said": "Dec. 11 Program ... 11:00pm Mass with Mariachi Music ... All activities will be in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 7,
+          "said": "VIERNES 11 DE DICIEMBRE ... Santa Misa 11:00 PM en la iglesia"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Dec. 11 Program\n11:00pm\n• Mass with Mariachi Music\nAll activities will be in Spanish”"
+        }
+      ],
+      "rationale": "R1: the newest bulletin's Guadalupe poster prints the Dec 11 11 PM Mass; the Nov 22 Spanish poster agrees and places it in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 6,
+          "said": "Programa-Dic 12 7pm Mass ... All activities will be in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cbdbd50",
+          "page": 7,
+          "said": "SABADO 12 DE DICIEMBRE Santa Misa 6:00 PM en la iglesia"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p6 “Program-Dic 12\n7pm • Mass\nAll activities will be in Spanish”"
+        }
+      ],
+      "rationale": "R28: the English poster (newest p6, also 2cbdbd50 p6) says 7pm; the Spanish poster (2cbdbd50 p7, f7dd518c p7) says 6:00 PM. Leaning 7 PM: it is the only time the newest issue prints, the Spanish poster is no longer in it.",
+      "question": "Our Lady of Guadalupe Mass on Saturday, December 12: 7:00 PM or 6:00 PM?",
+      "options": [
+        {
+          "label": "7:00 PM",
+          "entry": {
+            "church_slug": "st-anthony-of-padua-hightstown",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-12",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe, Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "6:00 PM",
+          "entry": {
+            "church_slug": "st-anthony-of-padua-hightstown",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-12",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe, Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:22Z"
+      }
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Spanish"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 7,
+          "said": "Celebraciones de Navidad Misa de Nochebuena Jueves, 24 de diciembre 8:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Misa de Nochebuena\nJueves, 24 de diciembre\n8:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a dated Christmas Eve Mass outside the weekly schedule, in the Spanish section (also 2cbdbd50 p7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-hightstown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Spanish"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 7,
+          "said": "Misa de Navidad Viernes, 25 de diciembre 12:00 del mediodia"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Misa de Navidad\nViernes, 25 de diciembre\n12:00 del mediodía”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a dated Christmas Day Mass outside the weekly schedule (also 2cbdbd50 p7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 6,
+          "said": "Novena December 3 to 10 ... 7:30 pm; 12:00am Mañanitas to our Lady"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bd432d9f",
+          "page": 7,
+          "said": "La Novena de Navidad ... del 15 al 23 de diciembre Lugar: Gimnasio Hora: 7:30 p.m."
+        }
+      ],
+      "rationale": "R24: the Guadalupe novena, the Mañanitas and the Christmas novena (in the gym) are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "df6be91b44f205485c061dd11ab30022",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T23:23:23.682829+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "bd432d9f9b32358501202220660ddc4f0bdd36b54cdf174d7d0bdf2346a5a1b7",
+        "fetched_at": "2026-11-29T17:52:20Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "2cbdbd50e0545cd5e777a94793e77e57923f4950073f2657fe5a1ec57fde364b",
+        "fetched_at": "2026-11-24T00:09:06Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "f7dd518cc09bd783b4f751d251d844abac5121067aba4dda6fd22c116e4a2c6e",
+        "fetched_at": "2026-11-15T16:49:03Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "76ddd82d9c9ec6f898c0588f1116b1704117c305c9cbbf25d0d959f61ac47b0f",
+        "fetched_at": "2026-11-08T15:57:18Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003805,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 9am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 4pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 4pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 4pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: 4pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 9 am & 10:30 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 9 am & 10:30 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 9 am & 10:30 am English"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 9 am & 10:30 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 9 am & 10:30 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 9 am & 10:30 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 9 am & 10:30 am English"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 9 am & 10:30 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12 noon Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12 noon Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "12 noon Spanish"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "12 noon Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesday, Wednesday & Thursday after 9am Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 3:15 – 3:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 3:15 – 3:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday 3:15 – 3:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday 3:15 – 3:45pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "CONFESIONES: De martes a jueves a las 9:30 am y los sábados de 3:15 a 3:45 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "December 4, First Friday of the month, there will be Eucharistic Adoration in the church from 9:30am to 6:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "December 4, First Friday of the month, there will be Eucharistic Adoration in the church from 9:30am to 6:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "November 20, Third Friday of the month, there will be Eucharistic Adoration in the chapel from 9:30am to 6:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Day of Recollection",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "December 5, 2026\n9:00 AM Holy Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Mariachi music",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Dec. 11 Program\n11:00pm\n• Mass with Mariachi Music\nAll activities will be in Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "VIERNES 11 DE DICIEMBRE\nSanta Misa\n11:00 PM\nen la iglesia"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "VIERNES 11 DE DICIEMBRE\nSanta Misa\n11:00 PM\nen la iglesia"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Program-Dic 12\n7pm • Mass\nAll activities will be in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Misa de Nochebuena\nJueves, 24 de diciembre\n8:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-hightstown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Misa de Navidad\nViernes, 25 de diciembre\n12:00 del mediodía"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "39c952e4e606a69cbb5e3a357724f2d4481a8f1cf822f51694d7d2f9cd559534",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "adoration Fri 09:30-18:00 @st-anthony-of-padua-hightstown first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o15"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Fri 09:30-18:00 @st-anthony-of-padua-hightstown third",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o15"
+        ],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "adoration Fri 09:30-18:00 @st-anthony-of-padua-hightstown third",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1963 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-gregory-the-great-hamilton",
+  "status": "approved",
+  "as_of": "2026-11-15T16:49:28Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T18:48:12Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:13Z",
+  "summary": "One church (St. Gregory the Great, Hamilton Square). Both November bulletins print the same schedule box: Sat 8:30 AM and 5 PM vigil, Sun 7:30/9/10:30/12, weekdays 7:00 and 8:30, First Friday 7 PM Mass, Wednesday Adoration 9 AM-7:30 PM in the chapel, Confession Tue/Wed 6:30 PM and Sat 3:30 PM. The website agrees. One dated entry: the Thanksgiving 9 AM Mass on Nov 26. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+      "fetched_at": "2026-11-15T16:49:28Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "13e5ffed7c06793ee5e707be12bf56d094e7b861718f856bf32dcf39aebcf8e0",
+      "fetched_at": "2026-11-08T22:03:19Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+      "bulletins": [
+        "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+        "13e5ffed7c06793ee5e707be12bf56d094e7b861718f856bf32dcf39aebcf8e0"
+      ],
+      "cached": false,
+      "cost_usd": 0.005682,
+      "at": "2026-12-01T18:51:45.285698+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Saturday: 8:30 AM, 5:00 PM Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Saturday: 8:30 AM, 5:00 PM Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Saturday, November 21 ... 5:00pm People of the Parish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 8:30 AM, 5:00 PM Vigil”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins read and in the intentions; the website's Mass Times page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Saturday: 8:30 AM, 5:00 PM Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Saturday: 8:30 AM, 5:00 PM Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Saturday, November 21 ... 8:30am Fr. Jay Bowden"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 8:30 AM, 5:00 PM Vigil”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Sunday, November 22 ... 7:30am ... 9:00am ... 10:30am ... 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Sunday, November 22 ... 7:30am ... 9:00am ... 10:30am ... 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Sunday, November 22 ... 7:30am ... 9:00am ... 10:30am ... 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Sunday, November 22 ... 7:30am ... 9:00am ... 10:30am ... 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Weekdays: 7:00 AM, 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 3,
+          "said": "Monday, November 16 ... 7:00am ... 8:30am (and each weekday to Friday, November 20)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: 7:00 AM, 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekdays' in the Mass Times box of both bulletins; the intentions list 7:00 and 8:30 Monday-Friday each week, and Saturday is listed separately (8:30 only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "First Friday Mass: First Friday of Every Month at 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "First Friday Mass: First Friday of Every Month at 7:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stgregorythegreatchurch.org/firstfriday",
+          "said": "7:00 PM First Friday of Every Month"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Friday Mass: First Friday of Every Month at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-week slot printed in the schedule box of both bulletins (R11: neither issue's week holds a first Friday, but the box prints it every week).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Eucharistic Adoration Wednesday: 9:00 AM - 7:30 PM in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Eucharistic Adoration Wednesday: 9:00 AM - 7:30 PM in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 5,
+          "said": "Adoration Wednesdays in the Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://stgregorythegreatchurch.org/adoration",
+          "said": "Wednesdays 9:00 AM - 7:30 PM ... The Most Holy Sacrament, when exposed, must never be left unattended"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday: 9:00 AM - 7:30 PM in the Chapel”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: the parish's one church (4620 Nottingham Way, the only address the bulletin and site give); 'in the Chapel' is a chapel of that church. Both bulletins and the website's Adoration page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Reconciliation Tuesday & Wednesday: 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Reconciliation Tuesday & Wednesday: 6:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stgregorythegreatchurch.org/confession",
+          "said": "Tuesday & Wednesday 6:30-7:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Reconciliation Tuesday & Wednesday: 6:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments box of both bulletins. POLICY Times: the bulletin gives no end, so none is recorded; the website's Confession page says 6:30-7:30 PM but also carries a stale notice ('Confessions cancelled Tuesday, December 31', a 2024 date), so I did not take its end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Reconciliation Tuesday & Wednesday: 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Reconciliation Tuesday & Wednesday: 6:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stgregorythegreatchurch.org/confession",
+          "said": "Tuesday & Wednesday 6:30-7:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Reconciliation Tuesday & Wednesday: 6:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments box of both bulletins. POLICY Times: the bulletin gives no end, so none is recorded; the website's Confession page says 6:30-7:30 PM but also carries a stale notice ('Confessions cancelled Tuesday, December 31', a 2024 date), so I did not take its end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Saturday: 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Saturday: 3:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stgregorythegreatchurch.org/confession",
+          "said": "Saturday 3:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 3:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed under Reconciliation in the Sacraments box of both bulletins; no end given (POLICY Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 5,
+          "said": "Happy Thanksgiving Thursday, November 26 Mass at 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Thursday, November 26 Mass at 9:00 AM”"
+        }
+      ],
+      "rationale": "R1, R16, R17: a dated holiday Mass after as_of (printed as an image on p5). The bulletin cancels neither weekday Mass, so the weekly 7:00 and 8:30 slots are left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Liturgy with Children"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Liturgy with Children: June - September, 2nd Sunday of the month at 9:00 AM (Subject to change)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 2,
+          "said": "Liturgy with Children: June - September, 2nd Sunday of the month at 9:00 AM (Subject to change)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13e5ffed",
+          "page": 9,
+          "said": "Join us at 9:00 AM for our Liturgy with Children Masses! November 15 • December 13 • January 17"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 7: a special occasion at the regular Sunday 9:00 AM Mass, which is already a weekly slot; no separate slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af30eb4a",
+          "page": 2,
+          "said": "Marriage Please contact the Parish Office ... Eucharist for the Homebound Contact the Parish Office"
+        }
+      ],
+      "rationale": "R26: no Mass, Confession or Adoration time; by arrangement only.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "82ccd953c6c494810a913aea98805e35",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T18:51:45.285698+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "af30eb4a297f777e4ab9ea909976b8edb93a9fcb532d891d456e4bc581869a16",
+        "fetched_at": "2026-11-15T16:49:28Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "13e5ffed7c06793ee5e707be12bf56d094e7b861718f856bf32dcf39aebcf8e0",
+        "fetched_at": "2026-11-08T22:03:19Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005682,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:30 AM, 9:00 AM, 10:30 AM, 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 8:30 AM, 5:00 PM Vigil"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 8:30 AM, 5:00 PM Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 8:30 AM, 5:00 PM Vigil"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 8:30 AM, 5:00 PM Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: 7:00 AM, 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Friday Mass: First Friday of Every Month at 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Friday Mass: First Friday of Every Month at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Reconciliation Tuesday & Wednesday: 6:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Reconciliation Tuesday & Wednesday: 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Reconciliation Tuesday & Wednesday: 6:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Reconciliation Tuesday & Wednesday: 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 3:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 3:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday: 9:00 AM - 7:30 PM in the Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday: 9:00 AM - 7:30 PM in the Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-gregory-the-great-hamilton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Thursday, November 26 Mass at 9:00 AM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c4ae03e1eaa7424686d9d9db23227cf39a87f310aaaf1a132f39def6dbc3bb64",
+    "differences": []
+  }
+}

@@ -1,0 +1,1059 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-hedwig-trenton",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:34Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:16:00Z",
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:12:51Z",
+  "summary": "One church (St. Hedwig, Trenton), Polish-English. All four issues (Nov 8-29) print the same schedule box: Sat 5 PM, Sun 8/9:30/11, Mon and Fri 8 AM and Wed 7 PM in the chapel, Sat confession 4:30 PM; the website agrees. Adds the dated Advent confession Dec 15 7 PM; the undated holy-day line is not projected to Dec 8. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+      "fetched_at": "2026-11-29T17:52:34Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2cb5e279bab4dbdbb153652c1c5393c844ffb6e316d340b72e052713caa79029",
+      "fetched_at": "2026-11-24T00:09:17Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c58dbf9f7b93917f44caad065a8f1d96820e45b16889f335221d4a41a5176a98",
+      "fetched_at": "2026-11-15T16:49:26Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6d06ff05463d1c94f52c1f67f70d050248f7d42f7219220cf690c09d6b467cc8",
+      "fetched_at": "2026-11-08T15:57:56Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+      "bulletins": [
+        "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+        "2cb5e279bab4dbdbb153652c1c5393c844ffb6e316d340b72e052713caa79029",
+        "c58dbf9f7b93917f44caad065a8f1d96820e45b16889f335221d4a41a5176a98",
+        "6d06ff05463d1c94f52c1f67f70d050248f7d42f7219220cf690c09d6b467cc8"
+      ],
+      "cached": false,
+      "cost_usd": 0.007108,
+      "at": "2026-12-02T00:18:34.230723+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "MASS SCHEDULE: Saturday 5 P.M. (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cb5e279",
+          "page": 1,
+          "said": "MASS SCHEDULE: Saturday 5 P.M. (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c58dbf9f",
+          "page": 1,
+          "said": "MASS SCHEDULE: Saturday 5 P.M. (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d06ff05",
+          "page": 2,
+          "said": "Saturday 5 P.M. (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 5 P.M. (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues; every week's intentions list a Saturday 5:00 p.m. Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cb5e279",
+          "page": 1,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c58dbf9f",
+          "page": 1,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d06ff05",
+          "page": 2,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cb5e279",
+          "page": 1,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c58dbf9f",
+          "page": 1,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d06ff05",
+          "page": 2,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cb5e279",
+          "page": 1,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c58dbf9f",
+          "page": 1,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d06ff05",
+          "page": 2,
+          "said": "Sunday 8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "Daily 8 A.M. (Monday and Friday) in Chapel (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cb5e279",
+          "page": 1,
+          "said": "Daily 8 A.M. (Monday and Friday) in Chapel (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c58dbf9f",
+          "page": 1,
+          "said": "Daily 8 A.M. (Monday and Friday) in Chapel (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d06ff05",
+          "page": 2,
+          "said": "Daily 8 A.M. (Monday and Friday) in Chapel (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily     8 A.M. (Monday and Friday) in Chapel (English)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all four issues gives Monday and Friday 8 A.M. in the chapel, and each week's intentions list Monday and Friday 8:00 a.m. The chapel is in the church at 872 Brunswick Ave, the only address the parish prints (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "Daily 8 A.M. (Monday and Friday) in Chapel (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cb5e279",
+          "page": 1,
+          "said": "Daily 8 A.M. (Monday and Friday) in Chapel (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c58dbf9f",
+          "page": 1,
+          "said": "Daily 8 A.M. (Monday and Friday) in Chapel (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d06ff05",
+          "page": 2,
+          "said": "Daily 8 A.M. (Monday and Friday) in Chapel (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily     8 A.M. (Monday and Friday) in Chapel (English)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all four issues gives Monday and Friday 8 A.M. in the chapel, and each week's intentions list Monday and Friday 8:00 a.m. The chapel is in the church at 872 Brunswick Ave, the only address the parish prints (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish, in the chapel, with Novena"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "Wed. 7 P.M. (Polish) In Chapel with Novena"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cb5e279",
+          "page": 1,
+          "said": "Wed. 7 P.M. (Polish) In Chapel with Novena"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c58dbf9f",
+          "page": 1,
+          "said": "Wed. 7 P.M. (Polish) In Chapel with Novena"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d06ff05",
+          "page": 2,
+          "said": "Wed. 7 P.M. (Polish) In Chapel with Novena"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wed.      7 P.M. (Polish) In Chapel with Novena”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues; each week's intentions list Wednesday 7:00 p.m. The Novena goes with the Mass, which is recorded alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION: Every Saturday at 4:30 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cb5e279",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION: Every Saturday at 4:30 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c58dbf9f",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION: Every Saturday at 4:30 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "Spowiedź św. w każdą sobotę w kościele od godz. 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d06ff05",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION: Every Saturday at 4:30 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SACRAMENT OF RECONCILIATION: Every Saturday at 4:30 P.M.”"
+        }
+      ],
+      "rationale": "R1: printed in all four issues; no end time is given, so end_time is null (POLICY, Times). The Polish text places it in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confession, English or Polish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 5,
+          "said": "On Tuesday, December 15, 2026, at 7:00 p.m. you will be able to make confession either in English or Polish."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sainthedwigparish.com/",
+          "said": "Advent Sacrament of Penance On Tuesday, December 15, 2026, at 7:00 p.m. you will be able to make confession either in English or Polish."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “On Tuesday, December 15, 2026, at 7:00 p.m. you will be able to make confession either in English or Polish.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Advent confession after as_of, at the parish's one church; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "Holy Days 8 A.M. (English-Chapel) and 7 P.M. (Polish-Church)"
+        }
+      ],
+      "rationale": "POLICY, Dates: the holy-day line gives no date, and no issue or website page prints a date for Immaculate Conception (Tue Dec 8) or Christmas; dates are not projected. Update mode will read the issues that print them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-hedwig-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-22",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Standing Together for Life, at St. Robert Bellarmine Co-Cathedral, Freehold"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 4,
+          "said": "Join Bishop O'Connell ... at St. Robert Bellarmine Co-Cathedral in Freehold ... A Mass for Life will commence at 11:00am"
+        }
+      ],
+      "rationale": "R22: held at another parish's church in Freehold.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c10c038",
+          "page": 1,
+          "said": "SACRAMENT OF BAPTISM ... ANNOINTING OF THE SICK: Please call the Rectory"
+        }
+      ],
+      "rationale": "R24/R26: Anointing of the Sick is not Mass, Confession or Adoration and has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c055120b82361c82ee43649c7f52acf5",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T00:18:34.230723+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3c10c03833646acef17dcda37bd68e72342c7278c4f1495e4a8edcee07d02566",
+        "fetched_at": "2026-11-29T17:52:34Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "2cb5e279bab4dbdbb153652c1c5393c844ffb6e316d340b72e052713caa79029",
+        "fetched_at": "2026-11-24T00:09:17Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "c58dbf9f7b93917f44caad065a8f1d96820e45b16889f335221d4a41a5176a98",
+        "fetched_at": "2026-11-15T16:49:26Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "6d06ff05463d1c94f52c1f67f70d050248f7d42f7219220cf690c09d6b467cc8",
+        "fetched_at": "2026-11-08T15:57:56Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007108,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-hedwig-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 5 P.M. (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 5 P.M. (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 5 P.M. (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday 5 P.M. (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-hedwig-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-hedwig-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-hedwig-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday    8 A.M. (Polish), 9:30 A.M. (English), 11 A.M. (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-hedwig-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily     8 A.M. (Monday and Friday) in Chapel (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily     8 A.M. (Monday and Friday) in Chapel (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily     8 A.M. (Monday and Friday) in Chapel (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily     8 A.M. (Monday and Friday) in Chapel (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-hedwig-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily     8 A.M. (Monday and Friday) in Chapel (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily     8 A.M. (Monday and Friday) in Chapel (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily     8 A.M. (Monday and Friday) in Chapel (English)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily     8 A.M. (Monday and Friday) in Chapel (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-hedwig-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish; in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wed.      7 P.M. (Polish) In Chapel with Novena"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wed.      7 P.M. (Polish) In Chapel with Novena"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wed.      7 P.M. (Polish) In Chapel with Novena"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Wed.      7 P.M. (Polish) In Chapel with Novena"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-hedwig-trenton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SACRAMENT OF RECONCILIATION: Every Saturday at 4:30 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SACRAMENT OF RECONCILIATION: Every Saturday at 4:30 P.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SACRAMENT OF RECONCILIATION: Every Saturday at 4:30 P.M."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "SACRAMENT OF RECONCILIATION: Every Saturday at 4:30 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-hedwig-trenton",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-15",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English or Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "On Tuesday, December 15, 2026, at 7:00 p.m. you will be able to make confession either in English or Polish."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "6454da7b9fe21eeb979118016cd3f4a2885cdea151a9248bea14cf3ed15d0673",
+    "differences": []
+  }
+}

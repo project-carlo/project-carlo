@@ -1,0 +1,1646 @@
+{
+  "schema_version": 1,
+  "parish_slug": "olph-st-agnes-atlantic-highlands",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:04Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T04:13:35Z",
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:42Z",
+  "summary": "Two churches (St. Agnes, OLPH). Weekly Masses and Saturday confessions agree in all four issues (Nov 8-29) and on the website. Open: the Dec 8 Immaculate Conception Mass at St. Agnes, printed only as 'immediately followed' after a 6:30-7:30 PM talk (leaning 7:30 PM).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+      "fetched_at": "2026-11-29T17:52:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "adaed5ab8313b9cf56a8eaddd6c3a38020934605886040d716833d96a79af141",
+      "fetched_at": "2026-11-24T00:08:53Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2731e736140e76eda3ae4c5121312e38ddce4be027707aae933b16b3c46e35f3",
+      "fetched_at": "2026-11-15T16:48:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cf8d538c17a1a4bca2a145ef22288aec7e8b898cb1daf0f9df449831b6701c36",
+      "fetched_at": "2026-11-08T15:57:00Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+      "bulletins": [
+        "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+        "adaed5ab8313b9cf56a8eaddd6c3a38020934605886040d716833d96a79af141",
+        "2731e736140e76eda3ae4c5121312e38ddce4be027707aae933b16b3c46e35f3",
+        "cf8d538c17a1a4bca2a145ef22288aec7e8b898cb1daf0f9df449831b6701c36"
+      ],
+      "cached": false,
+      "cost_usd": 0.004726,
+      "at": "2026-12-02T04:17:44.371960+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. 7:00 a.m. St. Agnes Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues; the intentions list each date and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wed. Fri 7:00 a.m. St. Agnes Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues; the intentions list each date and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wed. Fri 7:00 a.m. St. Agnes Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues; the intentions list each date and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tues. 8:00 a.m. OLPH Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues; the intentions list each date and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thurs. 8:00 a.m. OLPH Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues; the intentions list each date and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sat. 8:00 a.m. OLPH Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues; the intentions list each date and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Saturday vigil 4:00 p.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Saturday vigil 4:00 p.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Saturday vigil 4:00 p.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Saturday vigil 4:00 p.m. OLPH Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday vigil 4:00 p.m. OLPH Church”"
+        }
+      ],
+      "rationale": "R1: p1 Mass schedule box of all four issues; repeated on p9 and on the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Saturday vigil ... 5:15 p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Saturday vigil ... 5:15 p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Saturday vigil ... 5:15 p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Saturday vigil ... 5:15 p.m. St. Agnes Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday vigil 5:15 p.m. St. Agnes Church”"
+        }
+      ],
+      "rationale": "R1: p1 Mass schedule box of all four issues; repeated on p9 and on the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Quiet Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Sunday 7:30 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Sunday 7:30 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Sunday 7:30 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Sunday 7:30 a.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 4,
+          "said": "we will now offer a Quiet Mass on Sundays at the 7:30am Mass at St. Agnes Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m. St. Agnes Church”"
+        }
+      ],
+      "rationale": "R1: p1 Mass schedule box of all four issues; p4 calls it a Quiet Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Sunday ... 9:30 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Sunday ... 9:30 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Sunday ... 9:30 a.m. OLPH Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Sunday ... 9:30 a.m. OLPH Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 9:30 a.m. OLPH Church”"
+        }
+      ],
+      "rationale": "R1: p1 Mass schedule box of all four issues; repeated on p9 and on the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Sunday ... 10:45 a.m. St. Agnes Church / 12:00 p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Sunday ... 10:45 a.m. St. Agnes Church / 12:00 p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Sunday ... 10:45 a.m. St. Agnes Church / 12:00 p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Sunday ... 10:45 a.m. St. Agnes Church / 12:00 p.m. St. Agnes Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 10:45 a.m. St. Agnes Church”"
+        }
+      ],
+      "rationale": "R1: p1 Mass schedule box of all four issues; repeated on p9 and on the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "Sunday ... 10:45 a.m. St. Agnes Church / 12:00 p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 1,
+          "said": "Sunday ... 10:45 a.m. St. Agnes Church / 12:00 p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 1,
+          "said": "Sunday ... 10:45 a.m. St. Agnes Church / 12:00 p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 1,
+          "said": "Sunday ... 10:45 a.m. St. Agnes Church / 12:00 p.m. St. Agnes Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 12:00 p.m. St. Agnes Church”"
+        }
+      ],
+      "rationale": "R1: p1 Mass schedule box of all four issues; repeated on p9 and on the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-perpetual-help-highlands",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 4,
+          "said": "CONFESSIONS OLPH Church: Saturdays from 3:00p.m. - 3:45p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 4,
+          "said": "CONFESSIONS OLPH Church: Saturdays from 3:00p.m. - 3:45p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 4,
+          "said": "CONFESSIONS OLPH Church: Saturdays from 3:00p.m. - 3:45p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 4,
+          "said": "CONFESSIONS OLPH Church: Saturdays from 3:00p.m. - 3:45p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “OLPH Church: Saturdays from 3:00p.m. - 3:45p.m.”"
+        }
+      ],
+      "rationale": "R1: the p4 Sacraments column of all four issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 4,
+          "said": "Saint Agnes Church: Saturdays at 6:00p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 4,
+          "said": "Saint Agnes Church: Saturdays at 6:00p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 4,
+          "said": "Saint Agnes Church: Saturdays at 6:00p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf8d538c",
+          "page": 4,
+          "said": "Saint Agnes Church: Saturdays at 6:00p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saint Agnes Church: Saturdays at 6:00p.m.”"
+        }
+      ],
+      "rationale": "R1: the p4 Sacraments column of all four issues; the website gives 'Vigil Mass: 5:15 PM Confession : 6:00 PM'. No end time is printed (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agnes-atlantic-highlands",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 7,
+          "said": "ADVENT SERIES AT SAINT AGNES CHURCH ... TUESDAY, 12/8, 6:30pm-7:30pm: Topic 2 – The Birth Narratives of Jesus in the Gospels immediately followed by the Mass of the Immaculate Conception celebrated by Fr. Jim White"
+        },
+        {
+          "source": "agent",
+          "bulletin": "adaed5ab",
+          "page": 5,
+          "said": "TUESDAY, 12/8, 6:30pm-7:30pm ... immediately followed by the Mass of the Immaculate Conception"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2731e736",
+          "page": 5,
+          "said": "TUESDAY, 12/8, 6:30pm-7:30pm ... immediately followed by the Mass of the Immaculate Conception"
+        }
+      ],
+      "rationale": "R30: the Mass is real, public (the series is at St. Agnes Church, open to the parish) and placed at St. Agnes, but no clock time is printed; POLICY derives times only relative to a Mass, not to a talk. 'Immediately followed' after a talk ending 7:30 PM gives 7:30 PM. The website (read 2026-12-02) gives no holy-day times, and no issue prints other Dec 8 Masses; the weekly Tue 8 AM OLPH Mass stands.",
+      "question": "Add the Immaculate Conception Mass on Tuesday, December 8 at St. Agnes, after the 6:30-7:30 PM Advent talk?",
+      "options": [
+        {
+          "label": "Dec 8 7:30 PM at St. Agnes",
+          "entry": {
+            "church_slug": "st-agnes-atlantic-highlands",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:42Z"
+      }
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 5,
+          "said": "HOLY HOUR FOR LIFE ... Visit Our Lady of the Most Blessed Sacrament Shrine 24/7 ... 26 Leonardville Road, New Monmouth"
+        }
+      ],
+      "rationale": "R22: the 24/7 Adoration is at Our Lady of the Most Blessed Sacrament Shrine, a church of another parish (st-mary-mother-of-god-middletown); its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 1,
+          "said": "PRAY THE ROSARY Monday, Nov. 30th., 7p.m. St. Agnes Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 3,
+          "said": "Pray the Rosary Come, Pray with us Every Monday Evening 7 p.m. In Saint Agnes Church"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion, not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49e91361",
+          "page": 4,
+          "said": "Our Lady of the Miraculous Medal Novena Friday mornings following the 7:00 a.m. Mass at St. Agnes Church / Our Lady of Perpetual Help Novena Saturday mornings following the 8:00 a.m. Mass at OLPH Church"
+        }
+      ],
+      "rationale": "R24: Novenas are devotions; the Masses they follow are the weekly Fri 7 AM and Sat 8 AM slots.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "8ad1068ee543b24c37722d481b999b8f",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T04:17:44.371960+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "49e91361ef6ac7c8459b3e59520787ea3beb8dc84fb3f4ceb5f5bfba0c57c441",
+        "fetched_at": "2026-11-29T17:52:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "adaed5ab8313b9cf56a8eaddd6c3a38020934605886040d716833d96a79af141",
+        "fetched_at": "2026-11-24T00:08:53Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "2731e736140e76eda3ae4c5121312e38ddce4be027707aae933b16b3c46e35f3",
+        "fetched_at": "2026-11-15T16:48:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "cf8d538c17a1a4bca2a145ef22288aec7e8b898cb1daf0f9df449831b6701c36",
+        "fetched_at": "2026-11-08T15:57:00Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004726,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-agnes-atlantic-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. 7:00 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. Wed. Fri 7:00 a.m. St.Agnes Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon. Wed. Fri 7:00 a.m. St.Agnes Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tues. 8:00 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-agnes-atlantic-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wed. Fri 7:00 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. Wed. Fri 7:00 a.m. St.Agnes Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon. Wed. Fri 7:00 a.m. St.Agnes Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thurs. 8:00 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-agnes-atlantic-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wed. Fri 7:00 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. Wed. Fri 7:00 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. Wed. Fri 7:00 a.m. St.Agnes Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon. Wed. Fri 7:00 a.m. St.Agnes Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sat. 8:00 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tues. Thurs. Sat. 8:00 a.m. OLPH Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday vigil 4:00 p.m. OLPH Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday vigil 4:00 p.m. OLPH Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday vigil 4:00 p.m. OLPH Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday vigil 4:00 p.m. OLPH Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-agnes-atlantic-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday vigil 5:15 p.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday vigil 5:15 p.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday vigil 5:15 p.m. St.Agnes Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday vigil 5:15 p.m. St.Agnes Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-agnes-atlantic-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m. St.Agnes Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m. St.Agnes Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 9:30 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 9:30 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 9:30 a.m. OLPH Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 9:30 a.m. OLPH Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-agnes-atlantic-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 10:45 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 10:45 a.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 10:45 a.m. St.Agnes Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 10:45 a.m. St.Agnes Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-agnes-atlantic-highlands",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 12:00 p.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 12:00 p.m. St. Agnes Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 12:00 p.m. St.Agnes Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 12:00 p.m. St.Agnes Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-perpetual-help-highlands",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "OLPH Church: Saturdays from 3:00p.m. - 3:45p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "OLPH Church: Saturdays from 3:00p.m. - 3:45p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "OLPH Church: Saturdays from 3:00p.m. - 3:45p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "OLPH Church: Saturdays from 3:00p.m. - 3:45p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-agnes-atlantic-highlands",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saint Agnes Church: Saturdays at 6:00p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saint Agnes Church: Saturdays at 6:00p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saint Agnes Church: Saturdays at 6:00p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Saint Agnes Church: Saturdays at 6:00p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5604f44df545ed98231fa218cfabd325f82fe6a26a52d35fcfaafb3ac4b81bf0",
+    "differences": []
+  }
+}

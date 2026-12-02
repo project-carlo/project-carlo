@@ -1,0 +1,1332 @@
+{
+  "schema_version": 1,
+  "parish_slug": "corpus-christi-willingboro",
+  "status": "approved",
+  "as_of": "2026-11-29T17:51:50Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T18:33:05Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:07Z",
+  "summary": "One church, Corpus Christi, Willingboro. All four bulletins (Nov 8-29) print the same schedule: weekday Mass Mon-Fri 8am, Sat 4pm, Sun 9 and 11am, Saturday confession 3-3:45pm. Dated: the Dec 5 Advent Spirituality Day (Adoration 10am-3:45pm with Benediction, confession 2-3:45pm) and the Dec 8 5:30pm holy-day Mass. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+      "fetched_at": "2026-11-29T17:51:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c1a36205136bff41bf634d32daec8488ce736eee2ceb4f3bcd7df19a0ae27a32",
+      "fetched_at": "2026-11-24T00:08:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c3137119031d3b8e5948929fd0ecf627e4109b34e00d1cebd1205779c99f4f54",
+      "fetched_at": "2026-11-15T16:48:27Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cf243698ab2449584373ce1ef2d1d75622655f5800aab1d5cffdeaf287dda17b",
+      "fetched_at": "2026-11-08T15:56:49Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+      "bulletins": [
+        "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+        "c1a36205136bff41bf634d32daec8488ce736eee2ceb4f3bcd7df19a0ae27a32",
+        "c3137119031d3b8e5948929fd0ecf627e4109b34e00d1cebd1205779c99f4f54",
+        "cf243698ab2449584373ce1ef2d1d75622655f5800aab1d5cffdeaf287dda17b"
+      ],
+      "cached": false,
+      "cost_usd": 0.003654,
+      "at": "2026-12-01T18:36:10.022192+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf243698",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 2,
+          "said": "Monday, November 30 8am ... Friday, December 4 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M - F): 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Parish Life schedule of all four bulletins and in every week's Mass intentions. The Dec 8 holy-day 8am Mass is this Tuesday slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf243698",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 2,
+          "said": "Monday, November 30 8am ... Friday, December 4 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M - F): 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Parish Life schedule of all four bulletins and in every week's Mass intentions. The Dec 8 holy-day 8am Mass is this Tuesday slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf243698",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 2,
+          "said": "Monday, November 30 8am ... Friday, December 4 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M - F): 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Parish Life schedule of all four bulletins and in every week's Mass intentions. The Dec 8 holy-day 8am Mass is this Tuesday slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf243698",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 2,
+          "said": "Monday, November 30 8am ... Friday, December 4 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M - F): 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Parish Life schedule of all four bulletins and in every week's Mass intentions. The Dec 8 holy-day 8am Mass is this Tuesday slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf243698",
+          "page": 1,
+          "said": "MASSES Daily (M - F): 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 2,
+          "said": "Monday, November 30 8am ... Friday, December 4 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M - F): 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Parish Life schedule of all four bulletins and in every week's Mass intentions. The Dec 8 holy-day 8am Mass is this Tuesday slot (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "Weekend: Saturday 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 1,
+          "said": "Weekend: Saturday 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 1,
+          "said": "Weekend: Saturday 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf243698",
+          "page": 1,
+          "said": "Weekend: Saturday 4:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekend: Saturday 4:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all four bulletins and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf243698",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00am & 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all four bulletins and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf243698",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00am & 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all four bulletins and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "RECONCILIATION (CONFESSIONS) Saturday: 3:00pm - 3:45pm or by Appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 1,
+          "said": "RECONCILIATION (CONFESSIONS) Saturday: 3:00pm - 3:45pm or by Appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 1,
+          "said": "RECONCILIATION (CONFESSIONS) Saturday: 3:00pm - 3:45pm or by Appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf243698",
+          "page": 1,
+          "said": "RECONCILIATION (CONFESSIONS) Saturday: 3:00pm - 3:45pm or by Appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:00pm - 3:45pm or by Appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all four bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 4,
+          "said": "Masses for the Solemnity of the Immaculate Conception of the Blessed Virgin Mary will be celebrated at 8am and 5:30pm on Tuesday, December 8th"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 4,
+          "said": "Masses for the Solemnity of the Immaculate Conception of the Blessed Virgin Mary will be celebrated at 8am and 5:30pm on Tuesday, December 8th"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Masses for the Solemnity of the Immaculate Conception of the Blessed Virgin Mary will be celebrated at 8am and 5:30pm on Tuesday, December 8th.”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule is dated (POLICY rule 7); the 8am Mass is the weekly Tuesday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Spirituality Day; Benediction"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 4,
+          "said": "The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 4,
+          "said": "The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 4,
+          "said": "The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend.”"
+        }
+      ],
+      "rationale": "R1, R16: dated, open to all, in the church; Adoration begins at 10am and closes with Benediction at 3:45pm (POLICY: Benediction implies Adoration, one event with the note).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-willingboro",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "14:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Spirituality Day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 4,
+          "said": "followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c1a36205",
+          "page": 4,
+          "said": "followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c3137119",
+          "page": 4,
+          "said": "followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated confession window with its own clock times, wider than the weekly Saturday 3:00-3:45 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "RECONCILIATION (CONFESSIONS) Saturday: 3:00pm - 3:45pm or by Appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1319e1db",
+          "page": 1,
+          "said": "WEDNESDAY DEVOTIONS TO SAINT JOSEPH Immediately following the 8:00am Mass"
+        }
+      ],
+      "rationale": "R24: a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f51dedd4ebf01b33b9ac20d984542c9e",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T18:36:10.022192+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1319e1dbdefa15501fcb02192bd0b02728628832e00c9a553c4819a2a0b8afa3",
+        "fetched_at": "2026-11-29T17:51:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c1a36205136bff41bf634d32daec8488ce736eee2ceb4f3bcd7df19a0ae27a32",
+        "fetched_at": "2026-11-24T00:08:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "c3137119031d3b8e5948929fd0ecf627e4109b34e00d1cebd1205779c99f4f54",
+        "fetched_at": "2026-11-15T16:48:27Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "cf243698ab2449584373ce1ef2d1d75622655f5800aab1d5cffdeaf287dda17b",
+        "fetched_at": "2026-11-08T15:56:49Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003654,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Daily (M - F): 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekend: Saturday 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekend: Saturday 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekend: Saturday 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Weekend: Saturday 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:00pm - 3:45pm or by Appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:00pm - 3:45pm or by Appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 3:00pm - 3:45pm or by Appointment"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 3:00pm - 3:45pm or by Appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Masses for the Solemnity of the Immaculate Conception of the Blessed Virgin Mary will be celebrated at 8am and 5:30pm on Tuesday, December 8th."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Masses for the Solemnity of the Immaculate Conception of the Blessed Virgin Mary will be celebrated at 8am and 5:30pm on Tuesday, December 8th."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "14:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Spirituality Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "corpus-christi-willingboro",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "10:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction; Advent Spirituality Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "The Advent Spirituality Day will be held on Saturday, December 5th in the Church beginning with Adoration of the Most Blessed Sacrament at 10am followed by the Sacrament of Reconciliation (Confessions) from 2:00pm-3:45pm. Benediction will immediately follow at 3:45pm with Mass at 4pm. All are invited to attend."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "027b9a72ea7adfae598353155b5791c8161ae2c4f5fb0cea84fce93c6e3ff056",
+    "differences": []
+  }
+}

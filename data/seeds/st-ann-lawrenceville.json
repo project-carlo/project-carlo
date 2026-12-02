@@ -1,0 +1,1919 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-ann-lawrenceville",
+  "status": "approved",
+  "as_of": "2026-11-15T16:49:08Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T23:53:50Z",
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:12:44Z",
+  "summary": "Two churches: St. Ann (daily 8 AM chapel Mass Mon-Sat, weekend Masses, Sat 3-3:45 Confession, Tue 1-4 PM and Thu 8:30-9:30 AM Adoration) and St. Michael, Trenton (Sun English/Slovak plus Korean Masses Thu, Fri, Sun from the calendars and website). Both read issues agree; one dated Mass for Healing Nov 17. Open: the website-only First Friday Nocturnal Adoration.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+      "fetched_at": "2026-11-15T16:49:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f61dd2a064628315a720425f14df824e80093d58dd530fc6876cdbfedd72ff4c",
+      "fetched_at": "2026-11-08T22:02:25Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+      "bulletins": [
+        "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+        "f61dd2a064628315a720425f14df824e80093d58dd530fc6876cdbfedd72ff4c"
+      ],
+      "cached": false,
+      "cost_usd": 0.003085,
+      "at": "2026-12-01T23:57:01.840856+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "8:00 AM - Daily Mass - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: the Mass schedule box of both issues and every weekday of the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "8:00 AM - Daily Mass - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: the Mass schedule box of both issues and every weekday of the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "8:00 AM - Daily Mass - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: the Mass schedule box of both issues and every weekday of the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "8:00 AM - Daily Mass - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: the Mass schedule box of both issues and every weekday of the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "8:00 AM - Daily Mass - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: the Mass schedule box of both issues and every weekday of the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "8:00 AM - Daily Mass - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: the Mass schedule box of both issues and every weekday of the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Saturday: 4.00 PM (Live-streamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Saturday: 4.00 PM (Live-streamed)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Saturday: 4.00 PM (Live-streamed)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Sunday: 9.00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Sunday: 9.00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Sunday: 9.00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Sunday: 9.00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "Sunday: 9.00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "Sunday: 9.00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sensory-friendly Mass for people with special needs; all welcome"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "4:00 PM (Special Needs Sensory Quiet Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "4:00 PM (Special Needs Sensory Quiet Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "4:00 PM - Sensory-friendly Mass (everyone is welcome to attend)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)”"
+        }
+      ],
+      "rationale": "R1: in the schedule box of both issues; the calendar says everyone is welcome, so it is open (POLICY).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "RECONCILIATION: Saturday, 3:00-3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "RECONCILIATION: Saturday, 3:00-3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "3:00 PM - Reconciliation - Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “3:00 PM - Reconciliation - Chapel”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues gives 3:00-3:45; the calendar places it in the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel; Divine Mercy Hour 3-4 PM"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "1:00 PM to 4:00 PM - Adoration of the Blessed Sacrament (Divine Mercy Hour 3:00 PM to 4:00 PM) - Chapel (All are welcome!)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 4,
+          "said": "1:00 PM to 4:00 PM - Adoration of the Blessed Sacrament (Divine Mercy Hour 3:00 PM to 4:00 PM) - Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.churchofsaintann.net/eucharistic-adoration",
+          "said": "Eucharistic Adoration is provided every Tuesday from 1:00 pm to 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “1:00 PM to 4:00 PM - Adoration of the Blessed Sacrament (Divine Mercy Hour 3:00 PM to 4:00 PM) - Chapel (All are welcome!)”"
+        }
+      ],
+      "rationale": "R35: the same Tuesday 1-4 PM Adoration is in the Nov 10 and Nov 17 calendars, and the parish's Adoration page says every Tuesday. The Divine Mercy Hour lies inside it (R37).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel, after the 8:00 AM Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "8:30 AM - Adoration of the Blessed Sacrament - Chapel (All are welcome!)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 4,
+          "said": "8:30 AM - Adoration of the Blessed Sacrament - Chapel (All are welcome!)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.churchofsaintann.net/eucharistic-adoration",
+          "said": "Thursday : 8:30 AM to 9:30 AM Exposition of the Blessed Sacrament immediately following the 8:00 AM Daily Mass (until further notice)"
+        }
+      ],
+      "rationale": "R35: Thursday 8:30 AM Adoration in both issues' calendars (Nov 12, Nov 19). The bulletins give no end; the parish's Adoration page and homepage give 8:30-9:30 and 'every Thursday', and its other times match the bulletin (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "ST. MICHAEL CHURCH MASS SCHEDULE Sunday: 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "ST. MICHAEL CHURCH MASS SCHEDULE Sunday: 8:30 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Sunday: 8:30 AM (English)”"
+        }
+      ],
+      "rationale": "R1: St. Michael's schedule box in both issues and the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Slovak"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 10,
+          "said": "10:00 AM (Slovak)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 10,
+          "said": "10:00 AM (Slovak)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “10:00 AM (Slovak)”"
+        }
+      ],
+      "rationale": "R1: St. Michael's schedule box in both issues and the p4 calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Korean"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "St. Michael's Church 12:30 PM - Mass (Korean)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 4,
+          "said": "12:30 PM - Mass (Korean)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.churchofsaintann.net/",
+          "said": "12:30 PM (Korean)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “12:30 PM - Mass (Korean)”"
+        }
+      ],
+      "rationale": "R35, POLICY Weekly rule 4: in the Nov 15 and Nov 22 Sunday listings of the newest calendar and both Sundays of the older one; the parish homepage lists it under St. Michael. The p10 box's silence is no conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Korean"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "St. Michael's Church 10:00 AM - Korean Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 4,
+          "said": "St. Michael's Church 10:00 AM - Korean Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.churchofsaintann.net/",
+          "said": "Thursday: 10:00 AM (Korean)"
+        }
+      ],
+      "rationale": "R35: in the Thursday calendar of both issues (Nov 12, Nov 19); the homepage's St. Michael schedule lists it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Korean"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "St. Michael's Church 8:00 PM - Korean Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 4,
+          "said": "St. Michael's Church 8:00 PM - Korean Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.churchofsaintann.net/",
+          "said": "Friday: 8:00 PM (Korean)"
+        }
+      ],
+      "rationale": "R35: in the Friday calendar of both issues (Nov 13, Nov 20); the homepage's St. Michael schedule lists it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-17",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mass for Healing, followed by a Healing Service"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 1,
+          "said": "MASS FOR HEALING TUESDAY, 11/17 ~ 5:30 PM ... All are welcome!"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "5:30 PM - Mass for Healing - Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f61dd2a0",
+          "page": 6,
+          "said": "Mass for Healing on Tuesday, November 17 at 5:30 PM, at The Church of Saint Ann"
+        },
+        {
+          "source": "c1",
+          "bulletin": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, 11/17/26, 5:30 PM, in the church followed by a Healing Service with Br. Cortez”"
+        }
+      ],
+      "rationale": "R1, R16: a dated public Mass on or after as_of (Nov 15), outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel open for private prayer"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "9:00 AM to 5:00 PM - Chapel Open for Private Prayer"
+        }
+      ],
+      "rationale": "R38: the chapel being open for private prayer does not establish Adoration; the parish names Adoration only on Tuesday and Thursday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel open for private prayer"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "9:00 AM to 5:00 PM - Chapel Open for Private Prayer"
+        }
+      ],
+      "rationale": "R38: the chapel being open for private prayer does not establish Adoration; the parish names Adoration only on Tuesday and Thursday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel open for private prayer"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "9:00 AM to 5:00 PM - Chapel Open for Private Prayer"
+        }
+      ],
+      "rationale": "R38: the chapel being open for private prayer does not establish Adoration; the parish names Adoration only on Tuesday and Thursday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel open for private prayer"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "9:00 AM to 5:00 PM - Chapel Open for Private Prayer"
+        }
+      ],
+      "rationale": "R38: the chapel being open for private prayer does not establish Adoration; the parish names Adoration only on Tuesday and Thursday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel open for private prayer"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "dc38f480",
+          "page": 4,
+          "said": "9:00 AM to 5:00 PM - Chapel Open for Private Prayer"
+        }
+      ],
+      "rationale": "R38: the chapel being open for private prayer does not establish Adoration; the parish names Adoration only on Tuesday and Thursday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-church-lawrenceville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Nocturnal Adoration, Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.churchofsaintann.net/eucharistic-adoration",
+          "said": "* Nocturnal Adoration is provided every First Friday of the Month, 8-9 PM, in the Chapel."
+        }
+      ],
+      "rationale": "R6/R11: only the parish's Adoration page gives it; neither read issue's week (Nov 7-14, Nov 14-22) holds a first Friday, so their silence is no conflict, and the page's Tuesday/Thursday times match both bulletins. Doubt: nothing confirms it continues, and the page links a 2024 volunteer form. Leaning per precedent st-anthony-of-padua-red-bank s39 (website-only First Friday Adoration included).",
+      "question": "Add the website's First Friday Nocturnal Adoration, 8-9 PM in the Chapel?",
+      "options": [
+        {
+          "label": "First Fridays 8-9 PM",
+          "entry": {
+            "church_slug": "st-ann-church-lawrenceville",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "20:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Nocturnal Adoration, Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:12:44Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "729f9dc0b08b6771705e3a6cac7d1727",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T23:57:01.840856+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "dc38f480452af3801c92b64d2ccbdf8d9cfe52945f215927a7abac82bdfbb353",
+        "fetched_at": "2026-11-15T16:49:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f61dd2a064628315a720425f14df824e80093d58dd530fc6876cdbfedd72ff4c",
+        "fetched_at": "2026-11-08T22:02:25Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003085,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Daily Mass (in the Chapel) Mon.-Sat. 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Saturday: 4.00 PM (Live-streamed)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Saturday: 4.00 PM (Live-streamed)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Sensory-friendly",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Sunday: 9:00 AM, 10:30 AM (Live-streamed), 12:00 PM, 4:00 PM (Special Needs Sensory Quiet Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-michael-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Sunday: 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Sunday: 8:30 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-michael-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Slovak",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "10:00 AM (Slovak)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "10:00 AM (Slovak)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-michael-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Korean",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "12:30 PM - Mass (Korean)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "12:30 PM - Mass (Korean)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "3:00 PM - Reconciliation - Chapel"
+          },
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "RECONCILIATION: Saturday, 3:00-3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "3:00 PM - Reconciliation - Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "RECONCILIATION: Saturday, 3:00-3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "1:00 PM to 4:00 PM - Adoration of the Blessed Sacrament (Divine Mercy Hour 3:00 PM to 4:00 PM) - Chapel (All are welcome!)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "1:00 PM to 4:00 PM - Adoration of the Blessed Sacrament (Divine Mercy Hour 3:00 PM to 4:00 PM) - Chapel (All are welcome!)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "8:30 AM - Adoration of the Blessed Sacrament - Chapel (All are welcome!)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "8:30 AM - Adoration of the Blessed Sacrament - Chapel (All are welcome!)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-ann-church-lawrenceville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-17",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Mass for Healing",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, 11/17/26, 5:30 PM, in the church followed by a Healing Service with Br. Cortez"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Mass for Healing on Tuesday, November 17 at 5:30 PM, at The Church of Saint Ann."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d4e43d6f64067767858dc503ad93dd39214ef0fc406a282f01e74e029ca9f3e3",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "adoration Thu 08:30 @st-ann-church-lawrenceville",
+        "seed_said": "adoration Thu 08:30-09:30 @st-ann-church-lawrenceville",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Thu 10:00 @st-michael-trenton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "dc38f480",
+              "page": 4,
+              "said": "THURSDAY, NOVEMBER 19, 2026 ... St. Michael's Church 10:00 AM - Korean Mass"
+            }
+          ],
+          "why": "R35: the same Thursday 10:00 AM Korean Mass under the St. Michael's Church heading in the Nov 19 calendar (dc38f480 p4) and the Nov 12 calendar (f61dd2a0 p4: 'St. Michael's Church 10:00 AM - Korean Mass'), two different weeks, not marked special; the parish homepage's St. Michael schedule also lists 'Thursday: 10:00 AM (Korean)' (R6).",
+          "at": "2026-12-02T00:01:30Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Fri 20:00 @st-michael-trenton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "dc38f480",
+              "page": 4,
+              "said": "FRIDAY, NOVEMBER 20, 2026 ... St. Michael's Church 8:00 PM - Korean Mass"
+            }
+          ],
+          "why": "R35: the same Friday 8:00 PM Korean Mass under the St. Michael's Church heading in the Nov 20 calendar (dc38f480 p4) and the Nov 13 calendar (f61dd2a0 p4: 'St. Michael's Church 8:00 PM - Korean Mass'), two different weeks, not marked special; the parish homepage's St. Michael schedule also lists 'Friday: 8:00 PM (Korean)' (R6).",
+          "at": "2026-12-02T00:01:34Z"
+        }
+      }
+    ]
+  }
+}

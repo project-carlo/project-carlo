@@ -1,0 +1,2042 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-sorrows-st-anthony-hamilton",
+  "status": "approved",
+  "as_of": "2026-11-15T16:48:51Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T18:43:42Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:11Z",
+  "summary": "Two churches (OLS and St. Anthony); both November issues print the same Mass and Confession box, confirmed by the intentions. The Dec 8 holy-day Masses come from the parish's current Advent page; its Christmas section is last year's and is left out. Open: where Thursday Adoration is held and whether it ends at 1:00 (bulletin) or 1:30 (website).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+      "fetched_at": "2026-11-15T16:48:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "67821ed280ebcfe24b7df7506d0f361fd3d52a804856ef6381cd429dec178f56",
+      "fetched_at": "2026-11-08T22:01:49Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+      "bulletins": [
+        "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+        "67821ed280ebcfe24b7df7506d0f361fd3d52a804856ef6381cd429dec178f56"
+      ],
+      "cached": false,
+      "cost_usd": 0.003079,
+      "at": "2026-12-01T18:47:57.402109+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Saturday: 4:00 PM (SA), 5:00 PM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Saturday: 4:00 PM (SA), 5:00 PM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 3,
+          "said": "SAT, NOV 21 ... 4PM* (* ST. ANTHONY)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 PM (SA), 5:00 PM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions mark 4 PM as St. Anthony.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Saturday: 4:00 PM (SA), 5:00 PM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Saturday: 4:00 PM (SA), 5:00 PM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 PM (SA), 5:00 PM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Sunday: 8:00 AM; 11:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Sunday: 8:00 AM; 11:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM; 11:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 8 AM and 11 AM unmarked (OLS).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Sunday: 8:00 AM; 11:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Sunday: 8:00 AM; 11:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM; 11:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 8 AM and 11 AM unmarked (OLS).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Sunday: 9:30 AM (English) (SA)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Sunday: 9:30 AM (English) (SA)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM (English) (SA)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; intentions mark 9:30 AM* St. Anthony.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Sunday: 12:30 PM (Creole) (SA)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Sunday: 12:30 PM (Creole) (SA)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30 PM (Creole) (SA)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; intentions '12:30PM* Creole Mass'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:00 & 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: Mass schedule box of both issues; the intentions list 7 AM and 9 AM daily at OLS.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Saturday: 9:00 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Saturday: 9:00 AM (OLS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 9:00 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: weekday Mass column of both issues; intentions Sat Nov 21 9AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-hamilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Wednesday: 7:00 PM (Creole) (SA)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Wednesday: 7:00 PM (Creole) (SA)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 3,
+          "said": "WED, NOV 18 ... 7:00PM* Creole Mass (* ST. ANTHONY)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday: 7:00 PM (Creole) (SA)”"
+        }
+      ],
+      "rationale": "R1: both issues and the intentions give 7:00 PM at St. Anthony. History: none. The website's Mass page ('Wednesday, 6:15 PM, Creole Mass, Our Lady of Sorrows Church', under 'effective May 3, 2021') is an older schedule the bulletin supersedes (R6, R7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Reconciliation (Confession) Saturday: 9:30 AM (OLS)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Reconciliation (Confession) Saturday: 9:30 AM (OLS)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ols-sa.org/mass-confession-times",
+          "said": "Saturday following the 9:00 AM Mass Our Lady of Sorrows Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 9:30 AM (OLS)”"
+        }
+      ],
+      "rationale": "R1: printed clock time in both issues; no end time printed, so none recorded (the site's Advent page gives 9:30 - 10:30 AM, not used).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-hamilton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:45",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Saturday: ... 2:45-3:30 PM (SA)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 1,
+          "said": "Saturday: ... 2:45-3:30 PM (SA)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 2:45-3:30 PM (SA)”"
+        }
+      ],
+      "rationale": "R1: Confession line of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 1,
+          "said": "Also By appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ols-sa.org/parish-eucharistic-adoration",
+          "said": "Visits to the Blessed Sacrament can be made during Parish Office Hours ... Monday-Friday 9:00 am - 5:00 pm"
+        }
+      ],
+      "rationale": "R38: the church merely being open for visits during office hours is not an Adoration schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 2,
+          "said": "Eucharistic Adoration Thursdays: 9:30 am to 1:00 pm. Funerals may interrupt adoration. Please check with the office."
+        },
+        {
+          "source": "agent",
+          "bulletin": "67821ed2",
+          "page": 2,
+          "said": "Eucharistic Adoration Thursdays: 9:30 am to 1:00 pm. Funerals may interrupt adoration. Please check with the office."
+        },
+        {
+          "source": "website",
+          "url": "https://www.ols-sa.org/parish-eucharistic-adoration",
+          "said": "Thursdays are Days of Solemn Adoration Exposition at 9:30 AM, following the 9:00 am Mass; Reposition: 1:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Thursdays: 9:30 am to 1:00 pm. Funerals may interrupt adoration. Please check with the office.”"
+        }
+      ],
+      "rationale": "R32/R28: the bulletin names no church. The website ties Exposition to the 9:00 AM Mass, and every weekday 9 AM Mass is at OLS (p1), where the office/elevator entrance it names is; so OLS. The site ends at 1:30, the bulletin (both issues) at 1:00; I lean to the bulletin, which is newer than the site's partly outdated schedule pages (its Wednesday Creole Mass is still 6:15 PM at OLS). 'Funerals may interrupt' is not a cancellation.",
+      "question": "Thursday Eucharistic Adoration: at which church, and ending 1:00 or 1:30 PM?",
+      "options": [
+        {
+          "label": "OLS, Thu 9:30 AM-1:00 PM",
+          "entry": {
+            "church_slug": "our-lady-of-sorrows-hamilton",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "OLS, Thu 9:30 AM-1:30 PM",
+          "entry": {
+            "church_slug": "our-lady-of-sorrows-hamilton",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "13:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:11Z"
+      }
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-hamilton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ols-sa.org/christmas-schedule-1",
+          "said": "Solemnity of the Immaculate Conception Tuesday, December 8 This is a holy day of obligation. The Mass Schedule is: 7:00 AM Our Lady of Sorrows 9:00 AM Our Lady of Sorrows 12:15 PM St. Anthony 7:00 PM (English) Our Lady of Sorrows 7:00 PM (Creole St. Anthony)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:47:15Z",
+            "current_because": "Page headed 'Advent & Christmas Schedule, 2026-27'; 'Tuesday, December 8' and 'Wednesday, December 16' are 2026's weekdays; matches the site's standing holy-day schedule.",
+            "bulletin": "cc3f06f1",
+            "fits_because": "cc3f06f1 p1 says 'Holy Days of Obligation As announced'; the 7 and 9 AM Masses fall on the weekly OLS weekday slots."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's current holy-day schedule supplies the times the bulletin leaves 'as announced'. The 7:00 and 9:00 AM Masses at OLS are the weekly Tuesday slots, not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, English"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ols-sa.org/christmas-schedule-1",
+          "said": "7:00 PM (English) Our Lady of Sorrows",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:47:15Z",
+            "current_because": "Page headed 'Advent & Christmas Schedule, 2026-27'; 'Tuesday, December 8' and 'Wednesday, December 16' are 2026's weekdays; matches the site's standing holy-day schedule.",
+            "bulletin": "cc3f06f1",
+            "fits_because": "cc3f06f1 p1 says 'Holy Days of Obligation As announced'."
+          }
+        }
+      ],
+      "rationale": "R6: as the 12:15 PM Mass on Dec 8.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-hamilton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Creole"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ols-sa.org/christmas-schedule-1",
+          "said": "7:00 PM (Creole St. Anthony)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:47:15Z",
+            "current_because": "Page headed 'Advent & Christmas Schedule, 2026-27'; 'Tuesday, December 8' and 'Wednesday, December 16' are 2026's weekdays; matches the site's standing holy-day schedule.",
+            "bulletin": "cc3f06f1",
+            "fits_because": "cc3f06f1 p1 says 'Holy Days of Obligation As announced'."
+          }
+        }
+      ],
+      "rationale": "R6: as the 12:15 PM Mass on Dec 8.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Cohort Confessions at St. Gregory the Great Church"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ols-sa.org/christmas-schedule-1",
+          "said": "Advent Confessions Wednesday, December 16 Cohort Confessions 7:00 PM St. Gregory the Great Church"
+        }
+      ],
+      "rationale": "R22: held at St. Gregory the Great, another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ols-sa.org/christmas-schedule-1",
+          "said": "Vigil: Wednesday, December 24 ... Masses of Christmas Day Thursday, December 25 ... New Year's Eve, Wednesday, December 31 ... New Year's Day, Thursday, January 1"
+        }
+      ],
+      "rationale": "R6: the site's Christmas/New Year section is last year's: its weekdays (Wed Dec 24, Thu Dec 25, Wed Dec 31, Thu Jan 1) are 2025's, not 2026's, though the Dec 8 and Dec 16 items above were updated. No bulletin read gives Christmas times yet; update mode will read them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-sorrows-hamilton",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-22",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction concluding the 11:00 AM Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc3f06f1",
+          "page": 4,
+          "said": "NEXT SUNDAY THE SOLEMNITY OF CHRIST THE KING 11:00 AM MASS Concludes with a Eucharistic Procession and Benediction"
+        }
+      ],
+      "rationale": "POLICY, Final source checks: the procession and Benediction are part of the weekly 11:00 AM Mass and have no timing of their own; the Mass is the weekly slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "5331c3189050496345e62069d01f04c6",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T18:47:57.402109+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "cc3f06f16e8a4b693e54b87cc457e2b41f4ff085ce46fcc122fecaf3ee3c0def",
+        "fetched_at": "2026-11-15T16:48:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "67821ed280ebcfe24b7df7506d0f361fd3d52a804856ef6381cd429dec178f56",
+        "fetched_at": "2026-11-08T22:01:49Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003079,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-anthony-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (SA), 5:00 PM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (SA), 5:00 PM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (SA), 5:00 PM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM (SA), 5:00 PM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM; 11:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM; 11:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM; 11:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM; 11:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-anthony-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM (English) (SA)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM (English) (SA)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-anthony-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30 PM (Creole) (SA)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30 PM (Creole) (SA)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-anthony-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday: 7:00 PM (Creole) (SA)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday: 7:00 PM (Creole) (SA)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:00 & 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 9:30 AM (OLS)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 9:30 AM (OLS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-anthony-hamilton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:45",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 2:45-3:30 PM (SA)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 2:45-3:30 PM (SA)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-of-sorrows-hamilton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursdays: 9:30 am to 1:00 pm. Funerals may interrupt adoration. Please check with the office."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursdays: 9:30 am to 1:00 pm. Funerals may interrupt adoration. Please check with the office."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c43bfb90d34a760c1457789b2c8fd4cd2f7803f47d18e86c916230a7a094e8e5",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 12:15 @st-anthony-hamilton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s26"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 19:00 @st-anthony-hamilton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s25"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 19:00 @our-lady-of-sorrows-hamilton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

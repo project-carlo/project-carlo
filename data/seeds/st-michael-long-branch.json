@@ -1,0 +1,3818 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-michael-long-branch",
+  "status": "approved",
+  "as_of": "2026-11-24T00:09:38Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T04:45:06Z",
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:53Z",
+  "summary": "One church. The p1 schedule box is identical in all three issues (Nov 8-22) and matches the website (updated Nov 25, 2026): Sat 4/5:30/7 PM, Sun 7/8:30/10/12/4/7, Mon-Sat 8 AM, Mon 7 PM, First Friday 12:15 and 5:30 PM, confessions after Masses. Dated: Thanksgiving, Immaculate Conception (Dec 7-8), Simbang Gabi Dec 18. Open: the Sunday confession after the 7 AM Mass, whose R10 start equals its printed end. The Thursday-before-First-Friday Holy Hour confession is excluded under R33.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+      "fetched_at": "2026-11-24T00:09:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "da6786a8e8c26aec811132901dc26aee7d34e3d636d0c1787d9f032e13144270",
+      "fetched_at": "2026-11-15T16:50:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "27bf3d8000f1aaa637132e1d1d18969f6dfa4b72a6c63fffbcb9a394054d3b68",
+      "fetched_at": "2026-11-08T15:58:32Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+      "bulletins": [
+        "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+        "da6786a8e8c26aec811132901dc26aee7d34e3d636d0c1787d9f032e13144270",
+        "27bf3d8000f1aaa637132e1d1d18969f6dfa4b72a6c63fffbcb9a394054d3b68"
+      ],
+      "cached": false,
+      "cost_usd": 0.005663,
+      "at": "2026-12-02T04:48:32.505725+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon – Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon – Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon – Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon – Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon – Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Daily Mass Mon – Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon – Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Daily Mass ... Mon: 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Daily Mass ... Mon: 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Daily Mass ... Mon: 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon: 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 PM, 5:30 PM, 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the p2 intentions list each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 PM, 5:30 PM, 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the p2 intentions list each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 PM, 5:30 PM, 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the p2 intentions list each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the p2 intentions list each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the p2 intentions list each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the p2 intentions list each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the p2 intentions list each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the p2 intentions list each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the p2 intentions list each.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Latin in Feb, Apr, Jun, Aug, Oct, Dec; English in other months"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "First Friday 12:15 p.m. in Latin in Feb, Apr, June, Aug, Oct, Dec. In English in Jan, Mar, May, July, Sept, Nov."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "First Friday 12:15 p.m. in Latin in Feb, Apr, June, Aug, Oct, Dec. In English in Jan, Mar, May, July, Sept, Nov."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "First Friday 12:15 p.m. in Latin in Feb, Apr, June, Aug, Oct, Dec. In English in Jan, Mar, May, July, Sept, Nov."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday 12:15 p.m. in Latin in Feb, Apr, June, Aug, Oct, Dec. In English in Jan, Mar, May, July, Sept, Nov.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named First Friday Mass in all three boxes; the alternating language is kept in the note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "And 5:30 PM (on First Friday) in English in all months."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "And 5:30 PM (on First Friday) in English in all months."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "And 5:30 PM (on First Friday) in English in all months."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “And 5:30 PM (on First Friday) in English in all months.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: First Friday Mass printed in all three boxes.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass starts 30 minutes after it (8:30); the printed end 9:00 stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass starts 30 minutes after it (8:30); the printed end 9:00 stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass starts 30 minutes after it (8:30); the printed end 9:00 stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass starts 30 minutes after it (8:30); the printed end 9:00 stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass starts 30 minutes after it (8:30); the printed end 9:00 stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Reconciliation Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass starts 30 minutes after it (8:30); the printed end 9:00 stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 7:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Monday Night: after the 7:00 p.m. Mass until 8:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Monday Night: after the 7:00 p.m. Mass until 8:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Monday Night: after the 7:00 p.m. Mass until 8:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday Night: after the 7:00 p.m. Mass until 8:00 p.m.”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass, 30 minutes after it starts; printed end 8:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:15",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "before the 7:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Sunday: ... 6:15 p.m. to 6:45 p.m. prior to the 7:00 p.m. Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Sunday: ... 6:15 p.m. to 6:45 p.m. prior to the 7:00 p.m. Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Sunday: ... 6:15 p.m. to 6:45 p.m. prior to the 7:00 p.m. Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:15 p.m. to 6:45 p.m. prior to the 7:00 p.m. Mass.”"
+        }
+      ],
+      "rationale": "R1: clock times printed in all three boxes.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": "13:15",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 12:15 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "First Fridays: after the 12:15 p.m. Mass until 1:15 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "First Fridays: after the 12:15 p.m. Mass until 1:15 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "First Fridays: after the 12:15 p.m. Mass until 1:15 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Fridays: after the 12:15 p.m. Mass until 1:15 p.m.”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass, 30 minutes after it starts; printed end 1:15 PM. First Fridays per POLICY rule 2.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 5:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "After the 5:30 Mass until 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "After the 5:30 Mass until 6:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "After the 5:30 Mass until 6:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “After the 5:30 Mass until 6:30 p.m.”"
+        }
+      ],
+      "rationale": "R10: after a weekday Mass, 30 minutes after it starts; printed end 6:30 PM. First Fridays per POLICY rule 2.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 7:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "Sunday: after the 7:00 a.m. Mass until 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "Sunday: after the 7:00 a.m. Mass until 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "Sunday: after the 7:00 a.m. Mass until 8:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmichaelnj.com/",
+          "said": "Sunday: After the 7:00 a.m. Mass until 8:00 a.m."
+        }
+      ],
+      "rationale": "R30: R10 would start it an hour after the 7:00 AM Mass, at 8:00, the very time the box says it ends, so POLICY gives no usable start. Leaning 7:30-8:00 (the weekday 30-minute offset, note naming the Mass): it keeps a real, printed confession window with its true end, and the note tells visitors it starts after Mass. The website (updated Nov 25, 2026) prints the same words and no clock start.",
+      "question": "Sunday confession 'after the 7:00 a.m. Mass until 8:00 a.m.': R10's after-a-weekend-Mass start (8:00) equals the printed end. What time?",
+      "options": [
+        {
+          "label": "Sun 7:30-8:00 AM, note after the 7:00 AM Mass",
+          "entry": {
+            "church_slug": "st-michael-long-branch",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "08:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "after the 7:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sun 8:00 AM, no end (R10 literally)",
+          "entry": {
+            "church_slug": "st-michael-long-branch",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:53Z"
+      }
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:15",
+        "end_time": "19:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "during the Holy Hour for Vocations, Thursday before First Friday"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 1,
+          "said": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+        },
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 1,
+          "said": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+        },
+        {
+          "source": "agent",
+          "bulletin": "27bf3d80",
+          "page": 1,
+          "said": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+        }
+      ],
+      "rationale": "R33: the Thursday before the first Friday is not always the first Thursday (Jan 1, 2027 is a Friday, so its Thursday is Dec 31), and no dated occurrence is printed. The Holy Hour itself has no printed time, so it gets no slot either.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Eve"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 3,
+          "said": "EVE of Thanksgiving Day Mass on Wednesday, Nov. 25 at 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Mass on Thanksgiving Day Eve: 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated special Mass on or after as_of, also in both older issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "17:45",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with Benediction, before Thanksgiving Eve Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 3,
+          "said": "Holy Hour and Eucharistic Adoration: 5:45 p.m. to 6:45 p.m. Benediction: 6:45 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Holy Hour and Eucharistic Adoration: 5:45 p.m. to 6:45 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Holy Hour on or after as_of; Benediction is noted per POLICY.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 3,
+          "said": "Mass on Thanksgiving Day will also be celebrated at 7:00 a.m. ... in addition to the 9:30 a.m. Family Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Mass on Thanksgiving Day will also be celebrated at 7:00 a.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Thanksgiving Day Masses on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 3,
+          "said": "Mass on Thanksgiving Day will also be celebrated at 7:00 a.m. ... in addition to the 9:30 a.m. Family Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Family Mass of Thanksgiving at 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Thanksgiving Day Masses on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 3,
+          "said": "Mass will not be celebrated at 8:00 a.m. on Thanksgiving Day."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Mass will not be celebrated at 8:00 a.m. on Thanksgiving Day.”"
+        }
+      ],
+      "rationale": "R1, R16: the bulletin cancels one date of the weekly 8:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 3,
+          "said": "Confessions will not be heard on Thanksgiving Day except for an urgent need"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Confessions will not be heard on Thanksgiving Day except for an urgent need; please contact the Parish Office if such a need occurs in order to schedule an appointment.”"
+        }
+      ],
+      "rationale": "R1, R16: the weekly Thursday confession after the 8:00 AM Mass is called off that day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 9,
+          "said": "MONDAY, December 7th 4:00 p.m., 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “MONDAY, December 7th 4:00 p.m., 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day vigil Mass outside the weekly schedule. The 7:00 PM is the weekly Monday Mass and is not duplicated (POLICY rule 6/7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 9,
+          "said": "TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses outside the weekly schedule; the 8:00 AM is the weekly Tuesday Mass and is not duplicated (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 9,
+          "said": "TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses outside the weekly schedule; the 8:00 AM is the weekly Tuesday Mass and is not duplicated (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 9,
+          "said": "TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses outside the weekly schedule; the 8:00 AM is the weekly Tuesday Mass and is not duplicated (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 9,
+          "said": "TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses outside the weekly schedule; the 8:00 AM is the weekly Tuesday Mass and is not duplicated (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-long-branch",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-18",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9922c080",
+          "page": 7,
+          "said": "Simbang Gabi 2026 ... 6:30 PM ROSARY 7:00 PM | MASS ... DECEMBER 18 ST. MICHAEL'S CHURCH - LONG BRANCH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “DECEMBER 18 ST. MICHAEL’S CHURCH – LONG BRANCH 6:30 PM ROSARY 7:00 PM | MASS”"
+        }
+      ],
+      "rationale": "R1, R16: a public novena Mass at this church on a printed date (image poster p7); the 6:30 Rosary is a devotion (R24) and the other nights are at other parishes (R22).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s43",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "da6786a8",
+          "page": 8,
+          "said": "will also very gladly make a hospital visit or home visit to hear a Confession"
+        }
+      ],
+      "rationale": "R26: confession by home or hospital visit on request has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0985d616c9bf85fff773b14f297ef926",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T04:48:32.505725+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "9922c08068de6272a377b335b597ff6cd141f759c24404370b970b5058fea3b8",
+        "fetched_at": "2026-11-24T00:09:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "da6786a8e8c26aec811132901dc26aee7d34e3d636d0c1787d9f032e13144270",
+        "fetched_at": "2026-11-15T16:50:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "27bf3d8000f1aaa637132e1d1d18969f6dfa4b72a6c63fffbcb9a394054d3b68",
+        "fetched_at": "2026-11-08T15:58:32Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005663,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon – Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon: 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon: 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon: 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Latin in Feb, Apr, June, Aug, Oct, Dec; English in Jan, Mar, May, July, Sept, Nov",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday 12:15 p.m. in Latin in Feb, Apr, June, Aug, Oct, Dec. In English in Jan, Mar, May, July, Sept, Nov."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday 12:15 p.m. in Latin in Feb, Apr, June, Aug, Oct, Dec. In English in Jan, Mar, May, July, Sept, Nov."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday 12:15 p.m. in Latin in Feb, Apr, June, Aug, Oct, Dec. In English in Jan, Mar, May, July, Sept, Nov."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "And 5:30 PM (on First Friday) in English in all months."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "And 5:30 PM (on First Friday) in English in all months."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "And 5:30 PM (on First Friday) in English in all months."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM, 5:30 PM, 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM, 8:30 AM, 10:00 AM, 12:00 PM, 4:00 PM, 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Saturday: after the 8:00 a.m. Mass until 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 7:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday Night: after the 7:00 p.m. Mass until 8:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday Night: after the 7:00 p.m. Mass until 8:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday Night: after the 7:00 p.m. Mass until 8:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 7:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: after the 7:00 a.m. Mass until 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: after the 7:00 a.m. Mass until 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: after the 7:00 a.m. Mass until 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:15",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:15 p.m. to 6:45 p.m. prior to the 7:00 p.m. Mass."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:15 p.m. to 6:45 p.m. prior to the 7:00 p.m. Mass."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:15 p.m. to 6:45 p.m. prior to the 7:00 p.m. Mass."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:45",
+          "end_time": "13:15",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 12:15 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Fridays: after the 12:15 p.m. Mass until 1:15 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Fridays: after the 12:15 p.m. Mass until 1:15 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Fridays: after the 12:15 p.m. Mass until 1:15 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 5:30 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "After the 5:30 Mass until 6:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "After the 5:30 Mass until 6:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "After the 5:30 Mass until 6:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:15",
+          "end_time": "19:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:15",
+          "end_time": "19:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Holy Hour for Vocations",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Mass on Thanksgiving Day Eve: 7:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Mass on Thanksgiving Day Eve: 7:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Mass on Thanksgiving Day Eve: 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Mass on Thanksgiving Day will also be celebrated at 7:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Mass on Thanksgiving Day will also be celebrated at 7:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Mass on Thanksgiving Day will also be celebrated at 7:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Family Mass of Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Family Mass of Thanksgiving at 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Family Mass of Thanksgiving at 9:30 a.m. on Thanksgiving Day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Family Mass of Thanksgiving at 9:30 a.m. on Thanksgiving Day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "MONDAY, December 7th 4:00 p.m., 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "TUESDAY, December 8th 7:00 am, 8:00 a.m., 12:15 p.m., 4:00 p.m., and 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o40",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-18",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "DECEMBER 18 ST. MICHAEL’S CHURCH – LONG BRANCH 6:30 PM ROSARY 7:00 PM | MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o41",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "17:45",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Holy Hour and Eucharistic Adoration: 5:45 p.m. to 6:45 p.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Benediction: 6:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Holy Hour and Eucharistic Adoration: 5:45 p.m. to 6:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Benediction: 6:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Holy Hour and Eucharistic Adoration: 5:45 p.m. to 6:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Benediction: 6:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o42",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Mass will not be celebrated at 8:00 a.m. on Thanksgiving Day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Mass will not be celebrated at 8:00 a.m. on Thanksgiving Day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Mass will not be celebrated at 8:00 a.m. on Thanksgiving Day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o43",
+        "entry": {
+          "church_slug": "st-michael-long-branch",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Confessions will not be heard on Thanksgiving Day except for an urgent need; please contact the Parish Office if such a need occurs in order to schedule an appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Confessions will not be heard on Thanksgiving Day except for an urgent need; please contact the Parish Office if such a need occurs in order to schedule an appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Confessions will not be heard on Thanksgiving Day except for an urgent need; please contact the Parish Office if such a need occurs in order to schedule an appointment."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "6b9107af37f558dfbea9538c12b5fe333c6f10a685d36c075902eeda2ea19903",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o30"
+        ],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "confession Thu 19:15-19:45 @st-michael-long-branch first",
+        "seed_said": "confession Thu 19:15-19:45 @st-michael-long-branch first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9922c080",
+              "page": 1,
+              "said": "On the Thursday evenings immediately preceding First Fridays, Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+            }
+          ],
+          "why": "R33: 'Thursday preceding First Friday' is not the first Thursday when the 1st is a Friday (Jan 1, 2027 gives Thu Dec 31, while 'first Thursday' would be Jan 7); the file can't express it and no dated occurrence is printed, so the recurring slot is excluded.",
+          "at": "2026-12-02T04:49:03Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o26"
+        ],
+        "slots": [],
+        "opinion_said": "confession Sun 08:00-08:00 @st-michael-long-branch",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9922c080",
+              "page": 1,
+              "said": "Sunday: after the 7:00 a.m. Mass until 8:00 a.m."
+            }
+          ],
+          "why": "R30: already an open question. R10's one-hour weekend offset puts the start at 8:00, the printed end, so 08:00-08:00 is a zero-length window and can't be offered as a real time. The question offers 7:30-8:00 (leaning), 8:00 with no end, or leave out.",
+          "at": "2026-12-02T04:49:11Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o31"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Thu 19:15-19:45 @st-michael-long-branch first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9922c080",
+              "page": 1,
+              "said": "Confessions are heard (7:15 p.m. to 7:45 p.m.) during the monthly Holy Hour for Vocations."
+            }
+          ],
+          "why": "R33 as for d1 (same unexpressible Thursday-before-First-Friday pattern); also POLICY Final source checks: the Holy Hour has no time of its own, and the 7:15-7:45 confession window doesn't give the Holy Hour's start or end.",
+          "at": "2026-12-02T04:49:07Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o43"
+        ],
+        "slots": [
+          "s36"
+        ],
+        "opinion_said": "confession 2026-11-26 08:30-09:00 cancelled @st-michael-long-branch",
+        "seed_said": "confession 2026-11-26 08:30 cancelled @st-michael-long-branch",
+        "resolution": {
+          "how": "changed"
+        }
+      }
+    ]
+  }
+}

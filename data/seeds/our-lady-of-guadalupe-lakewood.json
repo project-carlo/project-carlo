@@ -1,0 +1,3805 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-guadalupe-lakewood",
+  "status": "approved",
+  "as_of": "2026-11-15T16:48:50Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T05:21:01Z",
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:50:11Z",
+  "summary": "Three churches (Holy Family, St. Anthony Claret, St. Mary of the Lake); weekend, weekday, confession and Adoration schedules agree across both issues (Nov 8, Nov 15) and the website. Open: the Thursday Polish Mass time (box 7:30 vs intentions 7:00, grouped with its Thanksgiving cancellation), the Saturday confession end (4:45 vs website 5:00), and Monday evening Adoration at St. Anthony Claret. Thanksgiving Nov 26 dated Masses and cancellations included.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+      "fetched_at": "2026-11-15T16:48:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d604ae87884155c53750d3d344dcf3b07e2601a4477f0fbaffe09ff265c7abd7",
+      "fetched_at": "2026-11-08T22:01:48Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+      "bulletins": [
+        "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+        "d604ae87884155c53750d3d344dcf3b07e2601a4477f0fbaffe09ff265c7abd7"
+      ],
+      "cached": false,
+      "cost_usd": 0.005119,
+      "at": "2026-12-02T05:24:50.712129+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "HOLY FAMILY SATURDAY / SABADO / SOBOTA VIGIL 4:00 pm (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "HOLY FAMILY SATURDAY / SABADO / SOBOTA VIGIL 4:00 pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY / SABADO / SOBOTA VIGIL 4:00 pm (English / Inglés / Angielski)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; intentions list Sat 4:00 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "HOLY FAMILY SUNDAY 8:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "HOLY FAMILY SUNDAY 8:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 am (English / Inglés / Angielski)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "HOLY FAMILY SUNDAY 12:30 pm (Spanish) 3:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "HOLY FAMILY SUNDAY 12:30 pm (Spanish) 3:00 pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30 pm (Spanish / Español / Hiszpański)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "HOLY FAMILY SUNDAY 12:30 pm (Spanish) 3:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "HOLY FAMILY SUNDAY 12:30 pm (Spanish) 3:00 pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3:00 pm (Spanish / Español / Hiszpański)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "ST. ANTHONY CLARET SATURDAY VIGIL 5:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "ST. ANTHONY CLARET SATURDAY VIGIL 5:00 pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:00 pm (Spanish / Español / Hiszpański)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "ST. ANTHONY CLARET SUNDAY 10:30 am (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "ST. ANTHONY CLARET SUNDAY 10:30 am (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30 am (Spanish / Español / Hiszpański)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "ST. MARY OF THE LAKE SUNDAY 9:30 am (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "ST. MARY OF THE LAKE SUNDAY 9:30 am (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 am (Polish / Polaco / Polski)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "ST. MARY OF THE LAKE SUNDAY 11:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "ST. MARY OF THE LAKE SUNDAY 11:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 am (English / Inglés / Angielski)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 9:00 am every weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 9:00 am every weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 9:00 am every weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 9:00 am every weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 9:00 am every weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "DAILY St.Mary of the Lake - 9:00am Mon.-Sat. (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 9:00 am every weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 7:00 pm Tue-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 7:00 pm Tue-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 7:00 pm Tue-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the p3 intentions list 7:00 pm Tue-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 1,
+          "said": "7:30 pm Thursday / Jueves/Czwartek (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 1,
+          "said": "7:30 pm Thursday / Jueves/Czwartek (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 3,
+          "said": "Thursday, November 19 ... 7:00 pm + Ewa Sobotka, Msza Swieta za Dusze sp."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 3,
+          "said": "Thursday, November 12 ... 7:00 pm Wszyscy Zmarli z Parafii"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "ST. MARY OF THE LAKE: Thursday 6-7PM (English & Polish) confessions"
+        }
+      ],
+      "rationale": "R28: the p1 box of both issues says 7:30 PM, but both weeks' intentions give the Polish Mass at 7:00 PM and the English & Polish confession runs 6-7 PM, ending at 7. The website lists no Thursday Polish Mass. Leaning 7:00 PM per precedent jesus-the-good-shepherd-beverly s9 (intentions in every issue over the box line). Church: the box lists it under St. Mary of the Lake daily Masses.",
+      "question": "Thursday Polish evening Mass at St. Mary of the Lake: 7:00 PM (intentions) or 7:30 PM (schedule box)?",
+      "options": [
+        {
+          "label": "Thursdays 7:00 PM",
+          "entry": {
+            "church_slug": "st-mary-of-the-lake-lakewood",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Polish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Thursdays 7:30 PM",
+          "entry": {
+            "church_slug": "st-mary-of-the-lake-lakewood",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Polish"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:11Z"
+      },
+      "group": "polish-thu"
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "Thanksgiving Day Mass Schedule November 26, 2026 ... *No confessions/evening mass"
+        }
+      ],
+      "rationale": "R16, R18: the Thanksgiving card cancels the parish's evening Masses on Nov 26; this cancels the Thursday Polish Mass at whichever time the group's answer gives.",
+      "question": "Thursday Polish evening Mass at St. Mary of the Lake: 7:00 PM (intentions) or 7:30 PM (schedule box)?",
+      "options": [
+        {
+          "label": "Thursdays 7:00 PM",
+          "entry": {
+            "church_slug": "st-mary-of-the-lake-lakewood",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Thursdays 7:30 PM",
+          "entry": {
+            "church_slug": "st-mary-of-the-lake-lakewood",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:11Z"
+      },
+      "group": "polish-thu"
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English & Polish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "ST. MARY OF THE LAKE: Thursday, Jueves, Czwartek: 3:30-4:30PM (English & Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "ST. MARY OF THE LAKE: Thursday, Jueves, Czwartek: 3:30-4:30PM (English & Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, Jueves, Czwartek: 3:30-4:30PM (English & Polish / Inglés y Polaco / Polski)”"
+        }
+      ],
+      "rationale": "R1: printed in the confession box of both issues; the website gives Thursday 3:30-4:30 PM too.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English & Polish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "ST. MARY OF THE LAKE: Thursday, Jueves, Czwartek: 6-7PM (English & Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "ST. MARY OF THE LAKE: Thursday, Jueves, Czwartek: 6-7PM (English & Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, Jueves, Czwartek: 6-7PM (English & Polish/Ingles y Polaco/Angielski i Polski )”"
+        }
+      ],
+      "rationale": "R1: printed in the confession box of both issues; the website gives 6:00-7:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English & Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "ST. MARY OF THE LAKE: ... Friday, Viernes, Piątek: 8AM (English & Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "ST. MARY OF THE LAKE: ... Friday, Viernes, Piątek: 8AM (English & Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://olglakewood.org/news-bulletin/mass-and-confession-schedule/",
+          "said": "Friday: 8:00 AM – 8:45 AM"
+        }
+      ],
+      "rationale": "R1 for the start: the confession box of both issues lists Friday 8AM under St. Mary of the Lake. R6 for the 8:45 end: the parish's own schedule page gives 8:00-8:45 AM and its other times match the bulletin.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English & Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "ST. ANTHONY CLARET: Saturday, Sábado, Sobota: 4-4:45PM (English & Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "ST. ANTHONY CLARET: Saturday, Sábado, Sobota: 4-4:45PM (English & Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://olglakewood.org/news-bulletin/mass-and-confession-schedule/",
+          "said": "Saturday: 4:00 PM – 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Saturday, Sábado, Sobota : 4-4:45PM (English & Spanish / Inglés y Español / Angielski i Hiszpański)”"
+        }
+      ],
+      "rationale": "R28/R6: both issues' confession box end at 4:45, before the 5:00 PM vigil; the undated website runs to 5:00. Leaning to the bulletin as in catholic-community-of-hopewell-valley s25 (current issues over an undated page).",
+      "question": "Saturday confession at St. Anthony Claret: 4:00-4:45 PM (bulletin) or 4:00-5:00 PM (website)?",
+      "options": [
+        {
+          "label": "Saturdays 4:00-4:45 PM",
+          "entry": {
+            "church_slug": "st-anthony-claret-lakewood",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "16:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "English & Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Saturdays 4:00-5:00 PM",
+          "entry": {
+            "church_slug": "st-anthony-claret-lakewood",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "English & Spanish"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:11Z"
+      }
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am”"
+        }
+      ],
+      "rationale": "R1: the p2 Adoration box and the Polish page of both issues give Mon-Sat 6-8:30 AM. The p4 notice's '9pm-8:30pm' is a misprint (it ends at the same 8:30 and agrees on the days).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am”"
+        }
+      ],
+      "rationale": "R1: the p2 Adoration box and the Polish page of both issues give Mon-Sat 6-8:30 AM. The p4 notice's '9pm-8:30pm' is a misprint (it ends at the same 8:30 and agrees on the days).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am”"
+        }
+      ],
+      "rationale": "R1: the p2 Adoration box and the Polish page of both issues give Mon-Sat 6-8:30 AM. The p4 notice's '9pm-8:30pm' is a misprint (it ends at the same 8:30 and agrees on the days).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am”"
+        }
+      ],
+      "rationale": "R1: the p2 Adoration box and the Polish page of both issues give Mon-Sat 6-8:30 AM. The p4 notice's '9pm-8:30pm' is a misprint (it ends at the same 8:30 and agrees on the days).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am”"
+        }
+      ],
+      "rationale": "R1: the p2 Adoration box and the Polish page of both issues give Mon-Sat 6-8:30 AM. The p4 notice's '9pm-8:30pm' is a misprint (it ends at the same 8:30 and agrees on the days).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Monday-Saturday St. Mary of the Lake ~6am -8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "Adorację Najświętszego Sakramentu od poniedziałku do soboty w godz. od 6 do 8:30 rano w kościele St.Mary of the Lake"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Mon-Sat 9pm-8:30pm(SML)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am”"
+        }
+      ],
+      "rationale": "R1: the p2 Adoration box and the Polish page of both issues give Mon-Sat 6-8:30 AM. The p4 notice's '9pm-8:30pm' is a misprint (it ends at the same 8:30 and agrees on the days).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m.”"
+        }
+      ],
+      "rationale": "R1: every source gives evening Adoration at St. Anthony Claret Tuesday-Friday, ending 6:50 in the two English notices (the Polish page's 6:45 is the odd one), before the 7:00 PM Spanish Mass. Monday is a separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m.”"
+        }
+      ],
+      "rationale": "R1: every source gives evening Adoration at St. Anthony Claret Tuesday-Friday, ending 6:50 in the two English notices (the Polish page's 6:45 is the odd one), before the 7:00 PM Spanish Mass. Monday is a separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m.”"
+        }
+      ],
+      "rationale": "R1: every source gives evening Adoration at St. Anthony Claret Tuesday-Friday, ending 6:50 in the two English notices (the Polish page's 6:45 is the odd one), before the 7:00 PM Spanish Mass. Monday is a separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m.”"
+        }
+      ],
+      "rationale": "R1: every source gives evening Adoration at St. Anthony Claret Tuesday-Friday, ending 6:50 in the two English notices (the Polish page's 6:45 is the odd one), before the 7:00 PM Spanish Mass. Monday is a separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 2,
+          "said": "Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 2,
+          "said": "Monday-Friday Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 10,
+          "said": "od poniedziałku do piątek 5-6:45pm St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d604ae87",
+          "page": 4,
+          "said": "EUCARISTIC ADORATION Tues-Fri. 5pm-6:50PM (SAC)"
+        }
+      ],
+      "rationale": "R28: the p2 box and the Polish page say Monday-Friday, the p4 notice says Tues-Fri, in both issues. Leaning leave out: the Adoration precedes the 7:00 PM Spanish Mass, which runs Tuesday-Friday only (p1, website), and a wrong time is worse than a missing one.",
+      "question": "Add Monday evening Adoration 5:00-6:50 PM at St. Anthony Claret?",
+      "options": [
+        {
+          "label": "Mondays 5:00-6:50 PM",
+          "entry": {
+            "church_slug": "st-anthony-claret-lakewood",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": "18:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:11Z"
+      }
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "Thanksgiving Day Mass Schedule November 26, 2026 9am – St. Anthony Claret (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Mass Schedule / Horario de Misas November 26, 2026 9am – St. Anthony Claret (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass on or after as_of. The 9am St. Mary of the Lake Mass on the same card is the weekly Thursday slot (POLICY, Weekly or dated, rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "Thanksgiving Day Mass Schedule November 26, 2026 11am – St. Anthony Claret (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “11am – St. Anthony Claret (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "Thanksgiving Day ... *No confessions/evening mass *No misa/Adoracion de la tarde"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “No confessions/evening mass”"
+        }
+      ],
+      "rationale": "R1, R16: the Thanksgiving card cancels the evening Mass; the Thursday 7:00 PM Spanish Mass at St. Anthony Claret falls on Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-claret-lakewood",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "17:00",
+        "end_time": "18:50",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "*No misa/Adoracion de la tarde"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “No misa/Adoracion de la tarde”"
+        }
+      ],
+      "rationale": "R1, R16: the card cancels the evening Adoration, which is held only at St. Anthony Claret (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "Thanksgiving Day ... *No confessions/evening mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “No confessions/evening mass”"
+        }
+      ],
+      "rationale": "R1, R16: the card cancels confessions on Thanksgiving; both Thursday confession times at St. Mary of the Lake fall on Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-of-the-lake-lakewood",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "981f5791",
+          "page": 4,
+          "said": "Thanksgiving Day ... *No confessions/evening mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “No confessions/evening mass”"
+        }
+      ],
+      "rationale": "R1, R16: the card cancels confessions on Thanksgiving; both Thursday confession times at St. Mary of the Lake fall on Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "728b209382505b917388f98197e3d21c",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T05:24:50.712129+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "981f57918d13d44177f4ff05696c651f9b97bbc5567940bfb9fc5d5b37b24226",
+        "fetched_at": "2026-11-15T16:48:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d604ae87884155c53750d3d344dcf3b07e2601a4477f0fbaffe09ff265c7abd7",
+        "fetched_at": "2026-11-08T22:01:48Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005119,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-family-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY / SABADO / SOBOTA VIGIL 4:00 pm (English / Inglés / Angielski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY / SABADO / SOBOTA VIGIL 4:00 pm (English / Inglés / Angielski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-family-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 am (English / Inglés / Angielski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 am (English / Inglés / Angielski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-family-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30 pm (Spanish / Español / Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30 pm (Spanish / Español / Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-family-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3:00 pm (Spanish / Español / Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3:00 pm (Spanish / Español / Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00 pm (Spanish / Español / Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00 pm (Spanish / Español / Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30 am (Spanish / Español / Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30 am (Spanish / Español / Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Anthony Claret - 7:00pm Martes a Viernes / Tuesday-Friday /Wtorek-Piątek (Spanish / Español / Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 am (Polish / Polaco / Polski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 am (Polish / Polaco / Polski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 am (English / Inglés / Angielski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 am (English / Inglés / Angielski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St.Maryof theLake - 9:00am Mon.-Sat. / Lunes a Sábado/Poniedziałek-Sobota (English / Ingles / Angielski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30 pm Thursday / Jueves/Czwartek (Polish / Polaco / Polski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30 pm Thursday / Jueves/Czwartek (Polish / Polaco / Polski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English and Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, Jueves, Czwartek: 3:30-4:30PM (English & Polish / Inglés y Polaco / Polski)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday, Jueves, Czwartek: 3:30-4:30PM (English & Polish / Inglés y Polaco / Polski)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English and Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, Jueves, Czwartek: 6-7PM (English & Polish/Ingles y Polaco/Angielski i Polski )"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday, Jueves, Czwartek: 6-7PM (English & Polish/Ingles y Polaco/Angielski i Polski )"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English and Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, Viernes, Piątek: 8AM (English & Spanish / Inglés y Español / Angielski i Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday, Viernes, Piątek: 8AM (English & Spanish / Inglés y Español / Angielski i Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English and Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, Sábado, Sobota : 4-4:45PM (English & Spanish / Inglés y Español / Angielski i Hiszpański)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, Sábado, Sobota : 4-4:45PM (English & Spanish / Inglés y Español / Angielski i Hiszpański)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Saturday / Lunes a Sabado / Poniedziałek ~Sobota St. Mary of the Lake ~6am -8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday / Lunes-Viernes /Poniedziałek ~Piatek Saint Anthony Claret 5:00 p.m. -6:50 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Mass Schedule / Horario de Misas November 26, 2026 9am – St. Anthony Claret (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "11am – St. Anthony Claret (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat; Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "ST.MARY OF THE LAKE CHURCH; Czwartek 10: 7 pm Nowenna do MB i Msza św z nauką"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat; Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "ST.MARY OF THE LAKE CHURCH; Piątek 11: 7 pm Msza św z nauką"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat; Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "ST.MARY OF THE LAKE CHURCH; Sobota 12: 7 pm Msza św z nauką"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o40",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "No confessions/evening mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o41",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "No confessions/evening mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o42",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "No confessions/evening mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o43",
+        "entry": {
+          "church_slug": "st-mary-of-the-lake-lakewood",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "No confessions/evening mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o44",
+        "entry": {
+          "church_slug": "st-anthony-claret-lakewood",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "17:00",
+          "end_time": "18:50",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "No misa/Adoracion de la tarde"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "bd8ca43b6e295c30a57db455e09a51e1aa2f37aace98881012ce894e1a01adff",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o19"
+        ],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "mass Thu 19:30 @st-mary-of-the-lake-lakewood",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o30"
+        ],
+        "slots": [
+          "s35"
+        ],
+        "opinion_said": "adoration Mon 17:00-18:50 @st-anthony-claret-lakewood",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o41"
+        ],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "mass 2026-11-26 19:30 cancelled @st-mary-of-the-lake-lakewood",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "confession Fri 08:00 @st-mary-of-the-lake-lakewood",
+        "seed_said": "confession Fri 08:00-08:45 @st-mary-of-the-lake-lakewood",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o37"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-10 19:00 @st-mary-of-the-lake-lakewood",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "981f5791",
+              "page": 10,
+              "said": "Wielką Uroczystość Matki Bożej z Guadalupe 11 i 12 grudnia 2025 ... Więcej informacji wkrótce! St. Anthony Claret Church"
+            }
+          ],
+          "why": "POLICY, Skip anything without a definite start time; R16: re-read p10 (text and a 300 dpi render): it prints no 'Czwartek 10 / Piątek 11 / Sobota 12 7 pm Msza św z nauką' schedule. Its only December item is a Guadalupe celebration poster dated 2025, at St. Anthony Claret, with no times ('more information soon'); seed grep finds 'nauk'/'Nowenna' in neither issue.",
+          "at": "2026-12-02T05:25:37Z"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o38"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-11 19:00 @st-mary-of-the-lake-lakewood",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "981f5791",
+              "page": 10,
+              "said": "Wielką Uroczystość Matki Bożej z Guadalupe 11 i 12 grudnia 2025 ... Więcej informacji wkrótce! St. Anthony Claret Church"
+            }
+          ],
+          "why": "POLICY, Skip anything without a definite start time; R16: re-read p10 (text and a 300 dpi render): it prints no 'Czwartek 10 / Piątek 11 / Sobota 12 7 pm Msza św z nauką' schedule. Its only December item is a Guadalupe celebration poster dated 2025, at St. Anthony Claret, with no times ('more information soon'); seed grep finds 'nauk'/'Nowenna' in neither issue.",
+          "at": "2026-12-02T05:25:41Z"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o39"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-12 19:00 @st-mary-of-the-lake-lakewood",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "981f5791",
+              "page": 10,
+              "said": "Wielką Uroczystość Matki Bożej z Guadalupe 11 i 12 grudnia 2025 ... Więcej informacji wkrótce! St. Anthony Claret Church"
+            }
+          ],
+          "why": "POLICY, Skip anything without a definite start time; R16: re-read p10 (text and a 300 dpi render): it prints no 'Czwartek 10 / Piątek 11 / Sobota 12 7 pm Msza św z nauką' schedule. Its only December item is a Guadalupe celebration poster dated 2025, at St. Anthony Claret, with no times ('more information soon'); seed grep finds 'nauk'/'Nowenna' in neither issue.",
+          "at": "2026-12-02T05:25:45Z"
+        }
+      }
+    ]
+  }
+}

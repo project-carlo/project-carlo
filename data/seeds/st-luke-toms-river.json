@@ -1,0 +1,1712 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-luke-toms-river",
+  "status": "approved",
+  "as_of": "2026-11-15T16:49:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T05:58:38Z",
+  "reviewer": "agent:seed-review@a127908ba20d",
+  "approved_at": "2026-12-02T09:20:41Z",
+  "summary": "One church. Both issues read (Nov 8, Nov 15) print the same Mass and Saturday confession schedule, and the website agrees; the 2027 move of the Wed/Fri midday Masses to noon is left for update mode (R20). Open: two website-only services (Mon/Wed 8:05 confession, First Saturday Adoration) and the website's Christmas times, which share a widget with stale 2024 holy-day entries.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+      "fetched_at": "2026-11-15T16:49:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c4b488a928a2496bfe750ba7e7b2477d62bee0b25625ae7c0ccd06b4486b3e04",
+      "fetched_at": "2026-11-08T22:02:32Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+      "bulletins": [
+        "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+        "c4b488a928a2496bfe750ba7e7b2477d62bee0b25625ae7c0ccd06b4486b3e04"
+      ],
+      "cached": false,
+      "cost_usd": 0.003908,
+      "at": "2026-12-02T06:02:03.659870+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Vigil ---- 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Vigil ---- 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Sat. 4:00pm (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Sat. 4:00pm (Mass Intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil ------------------------------ 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box and the p2 intentions of both issues read (Nov 8, Nov 15); the website's Mass Times page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Sunday ---- 7:30, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Sunday ---- 7:30, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Sun. 7:30am 10:00am 12:00pm (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Sun. 7:30am 10:00am 12:00pm (Mass Intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday--------------- 7:30, 10:00 am & 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box and the p2 intentions of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Sunday ---- 7:30, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Sunday ---- 7:30, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Sun. 7:30am 10:00am 12:00pm (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Sun. 7:30am 10:00am 12:00pm (Mass Intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday--------------- 7:30, 10:00 am & 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box and the p2 intentions of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Sunday ---- 7:30, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Sunday ---- 7:30, 10:00 am & 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Sun. 7:30am 10:00am 12:00pm (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Sun. 7:30am 10:00am 12:00pm (Mass Intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday--------------- 7:30, 10:00 am & 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box and the p2 intentions of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Monday, Tuesday, Thursday ----7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Monday, Tuesday, Thursday ----7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Mon./Tues./Thurs. 7:30am (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Mon./Tues./Thurs. 7:30am (Mass Intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday ------------7:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box and the p2 intentions of both issues; website 'Mon Fri 7:30 AM'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Monday, Tuesday, Thursday ----7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Monday, Tuesday, Thursday ----7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Mon./Tues./Thurs. 7:30am (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Mon./Tues./Thurs. 7:30am (Mass Intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday ------------7:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box and the p2 intentions of both issues; website 'Mon Fri 7:30 AM'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Monday, Tuesday, Thursday ----7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Monday, Tuesday, Thursday ----7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Mon./Tues./Thurs. 7:30am (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Mon./Tues./Thurs. 7:30am (Mass Intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday ------------7:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box and the p2 intentions of both issues; website 'Mon Fri 7:30 AM'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Wednesday ---- 7:30 am & 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Wednesday ---- 7:30 am & 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Wed. 7:30am 12:30pm (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Wed. 7:30am 12:30pm (Mass Intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday ---------------- 7:30 am & 12:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box and p2 intentions of both issues; website 'Wednesday: 12:30 PM'. R20: p5 announces that in 2027 the Wed and Fri midday Mass becomes 12:00 noon; the current 12:30 is kept and update mode will read the change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Wednesday ---- 7:30 am & 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Wednesday ---- 7:30 am & 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Wed. 7:30am 12:30pm (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Wed. 7:30am 12:30pm (Mass Intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday ---------------- 7:30 am & 12:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box and p2 intentions of both issues; website 'Wednesday: 12:30 PM'. R20: p5 announces that in 2027 the Wed and Fri midday Mass becomes 12:00 noon; the current 12:30 is kept and update mode will read the change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Friday ---- 7:30 am &11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Friday ---- 7:30 am &11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Fri. 7:30am 11:00am (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Fri. 7:30am 11:00am (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 5,
+          "said": "Going forward in 2027, there will be changes to the time at daily mass on Wednesdays and Fridays ... There will now be a 12:00 noon mass on both Wednesday and Friday."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 5,
+          "said": "Going forward in 2027, there will be changes to the time at daily mass on Wednesdays and Fridays ... There will now be a 12:00 noon mass on both Wednesday and Friday."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday ———————————————————————7:30 am &11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box and p2 intentions of both issues; website 'Friday: 11:00 AM'. R20: the 2027 change to 12:00 noon is for later; keep the current 11:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Friday ---- 7:30 am &11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Friday ---- 7:30 am &11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 2,
+          "said": "Fri. 7:30am 11:00am (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 2,
+          "said": "Fri. 7:30am 11:00am (Mass Intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 5,
+          "said": "Going forward in 2027, there will be changes to the time at daily mass on Wednesdays and Fridays ... There will now be a 12:00 noon mass on both Wednesday and Friday."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 5,
+          "said": "Going forward in 2027, there will be changes to the time at daily mass on Wednesdays and Fridays ... There will now be a 12:00 noon mass on both Wednesday and Friday."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday ———————————————————————7:30 am &11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box and p2 intentions of both issues; website 'Friday: 11:00 AM'. R20: the 2027 change to 12:00 noon is for later; keep the current 11:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Sacrament of Reconciliation: Saturdays from 11:00 am to 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 1,
+          "said": "Sacrament of Reconciliation: Saturdays from 11:00 am to 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sacrament of Reconciliation: Saturdays from 11:00 am to 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Sacraments box of both issues; the website's Confession Times page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": "08:35",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 7:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/confession-times",
+          "said": "Saturday 11:00 AM to 12:00 PM Mondays, & Wednesdays after the 7:30 Mass from 8:05-8:35 am To prepare go to our Sacraments page"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Sacrament of Reconciliation: Saturdays from 11:00 am to 12:00 pm"
+        }
+      ],
+      "rationale": "R6/R29: only the website gives it. Its weekly Mass times and Saturday confession match e629123f p1 exactly, and the 7:30 Mass it follows runs Mon and Wed (R6: a missing mention is not a conflict; leaning per precedent st-veronica-howell s27). Doubt: the same site's 'Upcoming Holy Days' widget still carries 2024 entries (Immaculate Conception '**Monday December 9th'), so its upkeep is uneven, and the bulletin's Sacraments box lists only Saturdays.",
+      "question": "Add the website's confession on Mondays and Wednesdays, 8:05-8:35 AM after the 7:30 Mass?",
+      "options": [
+        {
+          "label": "Mon & Wed 8:05-8:35 AM",
+          "entry": {
+            "church_slug": "st-luke-toms-river",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:05",
+            "end_time": "08:35",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "after the 7:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
+      "group": "web-confession"
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": "08:35",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 7:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/confession-times",
+          "said": "Saturday 11:00 AM to 12:00 PM Mondays, & Wednesdays after the 7:30 Mass from 8:05-8:35 am To prepare go to our Sacraments page"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 1,
+          "said": "Sacrament of Reconciliation: Saturdays from 11:00 am to 12:00 pm"
+        }
+      ],
+      "rationale": "R6/R29: only the website gives it. Its weekly Mass times and Saturday confession match e629123f p1 exactly, and the 7:30 Mass it follows runs Mon and Wed (R6: a missing mention is not a conflict; leaning per precedent st-veronica-howell s27). Doubt: the same site's 'Upcoming Holy Days' widget still carries 2024 entries (Immaculate Conception '**Monday December 9th'), so its upkeep is uneven, and the bulletin's Sacraments box lists only Saturdays.",
+      "question": "Add the website's confession on Mondays and Wednesdays, 8:05-8:35 AM after the 7:30 Mass?",
+      "options": [
+        {
+          "label": "Mon & Wed 8:05-8:35 AM",
+          "entry": {
+            "church_slug": "st-luke-toms-river",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:05",
+            "end_time": "08:35",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "after the 7:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
+      "group": "web-confession"
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": "13:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/adoration",
+          "said": "We currently have Adoration on the First Saturday of each month from 12:30 pm-1:30 pm."
+        }
+      ],
+      "rationale": "R6/R11/R12: only the website gives it ('We currently have'); neither issue read (weeks of Nov 8-14 and Nov 15-22) holds a first Saturday, so their silence says nothing. It fits the bulletin: Saturday confession ends at 12:00. Leaning include per precedent st-anthony-of-padua-red-bank s39. Doubt: the site's holy-day widget is stale (2024 dates), and no issue confirms it continues.",
+      "question": "Add the website's First Saturday Adoration, 12:30-1:30 PM?",
+      "options": [
+        {
+          "label": "First Saturdays 12:30-1:30 PM",
+          "entry": {
+            "church_slug": "st-luke-toms-river",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "12:30",
+            "end_time": "13:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      }
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/mass-times",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM 6:00 PM December 25 : 12:00 AM 7:30 AM 10:00 AM 12:00 PM"
+        }
+      ],
+      "rationale": "R6/R29: no bulletin prints Christmas times (box: 'Holy Days & Holidays ---- As announced'). The website's 'Upcoming Holy Days' widget that lists them also lists Immaculate Conception 'December 8 : 7:30 AM ... 11:00 AM **Monday December 9th ... 4:00 PM **Monday, December 9th', which is 2024's transferred feast (Dec 8, 2026 is a Tuesday), so these Christmas entries may be 2024's too. Leaning leave out: update mode will read the bulletin that announces them. Unlike st-peter-point-pleasant-beach s14, this widget shows a past year.",
+      "question": "Add the website's Christmas Masses (Dec 24 4 and 6 PM; Dec 25 midnight, 10 AM, 12 PM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-luke-toms-river",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
+      "group": "web-christmas"
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/mass-times",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM 6:00 PM December 25 : 12:00 AM 7:30 AM 10:00 AM 12:00 PM"
+        }
+      ],
+      "rationale": "R6/R29: no bulletin prints Christmas times (box: 'Holy Days & Holidays ---- As announced'). The website's 'Upcoming Holy Days' widget that lists them also lists Immaculate Conception 'December 8 : 7:30 AM ... 11:00 AM **Monday December 9th ... 4:00 PM **Monday, December 9th', which is 2024's transferred feast (Dec 8, 2026 is a Tuesday), so these Christmas entries may be 2024's too. Leaning leave out: update mode will read the bulletin that announces them. Unlike st-peter-point-pleasant-beach s14, this widget shows a past year.",
+      "question": "Add the website's Christmas Masses (Dec 24 4 and 6 PM; Dec 25 midnight, 10 AM, 12 PM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-luke-toms-river",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
+      "group": "web-christmas"
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/mass-times",
+          "said": "December 25 : 12:00 AM 7:30 AM 10:00 AM 12:00 PM"
+        }
+      ],
+      "rationale": "R6/R29: see the Dec 24 slots of this group; the Dec 25 7:30 AM coincides with the weekly Friday 7:30 Mass and is not repeated (POLICY, Weekly or dated, rule 6).",
+      "question": "Add the website's Christmas Masses (Dec 24 4 and 6 PM; Dec 25 midnight, 10 AM, 12 PM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-luke-toms-river",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "00:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
+      "group": "web-christmas"
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/mass-times",
+          "said": "December 25 : 12:00 AM 7:30 AM 10:00 AM 12:00 PM"
+        }
+      ],
+      "rationale": "R6/R29: see the Dec 24 slots of this group; the Dec 25 7:30 AM coincides with the weekly Friday 7:30 Mass and is not repeated (POLICY, Weekly or dated, rule 6).",
+      "question": "Add the website's Christmas Masses (Dec 24 4 and 6 PM; Dec 25 midnight, 10 AM, 12 PM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-luke-toms-river",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
+      "group": "web-christmas"
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-luke-toms-river",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/mass-times",
+          "said": "December 25 : 12:00 AM 7:30 AM 10:00 AM 12:00 PM"
+        }
+      ],
+      "rationale": "R6/R29: see the Dec 24 slots of this group; the Dec 25 7:30 AM coincides with the weekly Friday 7:30 Mass and is not repeated (POLICY, Weekly or dated, rule 6).",
+      "question": "Add the website's Christmas Masses (Dec 24 4 and 6 PM; Dec 25 midnight, 10 AM, 12 PM)?",
+      "options": [
+        {
+          "label": "Include as the website lists",
+          "entry": {
+            "church_slug": "st-luke-toms-river",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:41Z"
+      },
+      "group": "web-christmas"
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/mass-times",
+          "said": "Immaculate Conception December 8 : 7:30 AM ... 11:00 AM **Monday December 9th ... 4:00 PM **Monday, December 9th"
+        }
+      ],
+      "rationale": "R6: stale. The site's Immaculate Conception times are for 'Monday December 9th', the 2024 transfer; Dec 8, 2026 is a Tuesday, and no bulletin prints 2026 holy-day times ('As announced').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e629123f",
+          "page": 5,
+          "said": "Blessing of the Food November 25, 2026 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c4b488a9",
+          "page": 5,
+          "said": "Blessing of the Food November 25, 2026 6:00pm"
+        }
+      ],
+      "rationale": "R24: a blessing of food, not called a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stlukestr.com/adoration",
+          "said": "For St. Michael's Lent there will be a Holy Hour for Men with Adoration & Compline"
+        }
+      ],
+      "rationale": "R26: no time given, and Lent is outside the current season.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c06837e7a2805bd75d64deede43e0973",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-02T06:02:03.659870+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "e629123f7e6ede9b0d5023b553d36dfb556b6720a2a89e8b07c61ebb984e0915",
+        "fetched_at": "2026-11-15T16:49:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c4b488a928a2496bfe750ba7e7b2477d62bee0b25625ae7c0ccd06b4486b3e04",
+        "fetched_at": "2026-11-08T22:02:32Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003908,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil ------------------------------ 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil ------------------------------ 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday--------------- 7:30, 10:00 am & 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday--------------- 7:30, 10:00 am & 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday--------------- 7:30, 10:00 am & 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday--------------- 7:30, 10:00 am & 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday--------------- 7:30, 10:00 am & 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday--------------- 7:30, 10:00 am & 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday ------------7:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday ------------7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday ------------7:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday ------------7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday ------------7:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday ------------7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday ---------------- 7:30 am & 12:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday ---------------- 7:30 am & 12:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday ---------------- 7:30 am & 12:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday ---------------- 7:30 am & 12:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday ———————————————————————7:30 am &11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday ———————————————————————7:30 am &11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday ———————————————————————7:30 am &11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday ———————————————————————7:30 am &11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-luke-toms-river",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation: Saturdays from 11:00 am to 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sacrament of Reconciliation: Saturdays from 11:00 am to 12:00 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "1826512c29472e8ea534ca78c5162c9b8b1239a98bd4ee27ae8c4e541fc7c8d5",
+    "differences": []
+  }
+}

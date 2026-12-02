@@ -1,0 +1,2153 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-eucharist-tabernacle",
+  "status": "approved",
+  "as_of": "2026-11-29T17:51:54Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T14:53:50Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:49:48Z",
+  "summary": "One church, Tabernacle. The weekend, weekday (Mon/Wed/Thu/Fri 9 AM; Tuesday is a Communion Service), Wednesday Adoration and Saturday Reconciliation times are the same in all four image-only issues. Dated Advent/Christmas items from the Nov 29 issue: Dec 8 holy day, Dec 9 extended Adoration, Dec 12 reconciliation service and cancelled 3:30, Dec 23 shortened Adoration, Christmas, Jan 1 and the Jan 4 Communion Service. Open: the Christmas Eve 4 PM Mass in Hoffman Hall.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+      "fetched_at": "2026-11-29T17:51:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "df5484c43d8e51bb8717e290cdffa8d322ddf1c523cec5d6eb1c0bc470b40b89",
+      "fetched_at": "2026-11-24T00:08:47Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6e4a9f628a3f8fa1c99c2aa4c39649afc28b53812d8bb8cd8b95935d20652acc",
+      "fetched_at": "2026-11-15T16:48:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ff18741b308974a4cb699fbb884a4d8dc19fe69de4c0f66892e978d0b3978bff",
+      "fetched_at": "2026-11-08T15:56:52Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+      "bulletins": [
+        "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+        "df5484c43d8e51bb8717e290cdffa8d322ddf1c523cec5d6eb1c0bc470b40b89",
+        "6e4a9f628a3f8fa1c99c2aa4c39649afc28b53812d8bb8cd8b95935d20652acc",
+        "ff18741b308974a4cb699fbb884a4d8dc19fe69de4c0f66892e978d0b3978bff"
+      ],
+      "cached": false,
+      "cost_usd": 0.006426,
+      "at": "2026-12-01T14:57:50.031230+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "SATURDAY, DECEMBER 5 ~ 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "SUNDAY, DECEMBER 6 8:30 am ... 10:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "SUNDAY, DECEMBER 6 8:30 am ... 10:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "MONDAY, NOVEMBER 30 - 9:00 AM; WEDNESDAY, DECEMBER 2 - 9:00 AM; FRIDAY, DECEMBER 4 ~ 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "MONDAY, NOVEMBER 30 - 9:00 AM; WEDNESDAY, DECEMBER 2 - 9:00 AM; FRIDAY, DECEMBER 4 ~ 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "MONDAY, NOVEMBER 30 - 9:00 AM; WEDNESDAY, DECEMBER 2 - 9:00 AM; FRIDAY, DECEMBER 4 ~ 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "THURSDAY, DECEMBER 3 ~ 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent”"
+        }
+      ],
+      "rationale": "R1: printed in all four issues. The Lent move to 7 PM is not in effect now and Lent's dates cannot be written as a season; update mode will read the Lent bulletins (R20, R33).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Lent"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "*Thursday Weekday Mass is moved to 7pm during Lent"
+        }
+      ],
+      "rationale": "R33, R20: Lent moves every year, so no season can express it; not in effect at as_of. The 9 AM Thursday slot stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Communion Service: Every Tuesday at 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Communion Service: Every Tuesday at 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Communion Service: Every Tuesday at 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Communion Service: Every Tuesday at 9:00 am"
+        }
+      ],
+      "rationale": "R24, POLICY: a Communion Service is not a Mass; the intentions list no Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Chapel; Benediction at 4 PM"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Eucharistic Adoration: Wednesdays 9:30am - 4:00pm. Benediction at 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Eucharistic Adoration: Wednesdays 9:30am - 4:00pm. Benediction at 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Eucharistic Adoration: Wednesdays 9:30am - 4:00pm. Benediction at 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Eucharistic Adoration: Wednesdays 9:30am - 4:00pm. Benediction at 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "Every Wednesday following 9:00am Mass until 4pm in the Daily Chapel. Benediction at 4pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Eucharistic Adoration: Wednesdays 9:30am - 4:00pm. Benediction at 4:00pm”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all four issues gives the clock times; the p4 notice places it in the Daily Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 10,
+          "said": "Reconciliation: Saturday 3:30pm - 4:15pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "df5484c4",
+          "page": 10,
+          "said": "Reconciliation: Saturday 3:30pm - 4:15pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6e4a9f62",
+          "page": 10,
+          "said": "Reconciliation: Saturday 3:30pm - 4:15pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff18741b",
+          "page": 10,
+          "said": "Reconciliation: Saturday 3:30pm - 4:15pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “Reconciliation: Saturday 3:30pm - 4:15pm or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues; 'by appointment' has no time (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 5,
+          "said": "*NO RECONCILIATION AT 3:30PM ON 12/12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “*NO RECONCILIATION AT 3:30PM ON 12/12”"
+        }
+      ],
+      "rationale": "R1, R16: the newest bulletin cancels one date of the weekly Saturday Reconciliation.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation Service"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 5,
+          "said": "Advent RECONCILIATION SERVICE SATURDAY, DECEMBER 12TH AT 10:00AM ... followed by individual confession with a priest"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “SATURDAY, DECEMBER 12TH AT 10:00AM”"
+        }
+      ],
+      "rationale": "R1: a dated public reconciliation service with individual confession; no end time is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 5,
+          "said": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed.”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: holy-day Masses on a day with no weekly Mass are dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 5,
+          "said": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed.”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: holy-day Masses on a day with no weekly Mass are dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "16:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration extended; evening Holy Hour 7-8 PM"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "Eucharistic Adoration HOLY HOUR Wednesday, December 9th 7:00pm - 8:00pm ... Eucharistic Adoration will be extended until 8:00pm on Wednesday, December 9th."
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "December 9th - Adoration will be extended until 8pm for Holy Hour Adoration."
+        }
+      ],
+      "rationale": "R40, POLICY (Holy Hour inside Adoration): a one-date extension of the weekly 9:30-4:00 Wednesday Adoration; the added hours are recorded as a dated slot and the Holy Hour lies inside them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction at noon"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 4,
+          "said": "December 23rd - Adoration will end at 12pm with Benediction."
+        }
+      ],
+      "rationale": "R40: a one-date change of the weekly Wednesday Adoration: on Dec 23 it ends at noon. A cancellation plus this entry would be the same slot (same start), so this dated entry carries the change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 6,
+          "said": "CHRISTMAS EVE - DECEMBER 24TH ... 4:15pm Mass in the main Worship Space ... 10:00pm Mass in the main Worship Space"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “4:15pm Mass in the main Worship Space”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: Christmas Masses outside the weekly schedule are dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 6,
+          "said": "CHRISTMAS EVE - DECEMBER 24TH ... 4:15pm Mass in the main Worship Space ... 10:00pm Mass in the main Worship Space"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “10:00pm Mass in the main Worship Space”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: Christmas Masses outside the weekly schedule are dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve family Mass in Hoffman Hall"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 6,
+          "said": "4:00pm Mass in Hoffman Hall A Mass perfect for families with children."
+        },
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 9,
+          "said": "Christmas Luncheon on Thursday, December 3rd at 1pm in Hoffman Hall"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p6 “4:00pm Mass in Hoffman Hall”"
+        }
+      ],
+      "rationale": "POLICY, Churches and chapels: a church hall belongs to its church, but no source gives Hoffman Hall's address. It is the parish's own hall used for its regular events (p9, p8 blood drive) and the parish prints only 520 Medford Lakes Road. Leaning per precedent st-james-red-bank s33.",
+      "question": "Add the Christmas Eve 4:00 PM family Mass in Hoffman Hall?",
+      "options": [
+        {
+          "label": "Include, note Hoffman Hall",
+          "entry": {
+            "church_slug": "holy-eucharist-tabernacle",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve family Mass in Hoffman Hall"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:49:48Z"
+      }
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 6,
+          "said": "CHRISTMAS DAY - DECEMBER 25TH 10:00am Mass in the main Worship Space"
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “10:00am Mass in the main Worship Space”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: a Christmas Mass outside the weekly schedule is dated. R17: no cancellation of the Friday 9 AM Mass is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 5,
+          "said": "Masses will be held at 5pm on Thursday, December 31st and 10:30am on Friday, January 1st."
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “The Solemnity of Mary, the Holy Mother of God (Holy day of Obligation) Masses will be held at 5pm on Thursday, December 31st and 10:30am on Friday, January 1st.”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: holy-day Masses outside the weekly schedule are dated; R17 leaves the weekday Masses alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 5,
+          "said": "Masses will be held at 5pm on Thursday, December 31st and 10:30am on Friday, January 1st."
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “The Solemnity of Mary, the Holy Mother of God (Holy day of Obligation) Masses will be held at 5pm on Thursday, December 31st and 10:30am on Friday, January 1st.”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: a holy-day Mass outside the weekly schedule is dated; R17: no cancellation of the Friday 9 AM Mass is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-eucharist-tabernacle",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-04",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service instead"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "54499703",
+          "page": 5,
+          "said": "A Communion Service will be held on Monday, January 4th at 9am."
+        },
+        {
+          "source": "c1",
+          "bulletin": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “A Communion Service will be held on Monday, January 4th at 9am.”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY: a Communion Service at the Monday Mass time replaces that Mass on Jan 4.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "479ab046a8655be0c9320c346229e25d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T14:57:50.031230+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "544997033ee1798c23ac0b36cf368881b7561896e09ec6c29fac02fc17beb3d2",
+        "fetched_at": "2026-11-29T17:51:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "df5484c43d8e51bb8717e290cdffa8d322ddf1c523cec5d6eb1c0bc470b40b89",
+        "fetched_at": "2026-11-24T00:08:47Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "6e4a9f628a3f8fa1c99c2aa4c39649afc28b53812d8bb8cd8b95935d20652acc",
+        "fetched_at": "2026-11-15T16:48:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "ff18741b308974a4cb699fbb884a4d8dc19fe69de4c0f66892e978d0b3978bff",
+        "fetched_at": "2026-11-08T15:56:52Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006426,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Weekend Mass Schedule: Saturday: 5:00pm, Sunday: 8:30am & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Weekday Masses: Monday, Wednesday, Thursday* and Friday at 9:00am *Thursday Weekday Mass is moved to 7pm during Lent"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Reconciliation: Saturday 3:30pm - 4:15pm or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Reconciliation: Saturday 3:30pm - 4:15pm or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Reconciliation: Saturday 3:30pm - 4:15pm or by appointment"
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Reconciliation: Saturday 3:30pm - 4:15pm or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "Eucharistic Adoration: Wednesdays 9:30am - 4:00pm. Benediction at 4:00pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Every Wednesday following 9:00am Mass until 4pm in the Daily Chapel. Benediction at 4pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "Eucharistic Adoration: Wednesdays 9:30am - 4:00pm. Benediction at 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Every Wednesday following 9:00am Mass until 4pm in the Daily Chapel. Benediction at 4pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Eucharistic Adoration: Wednesdays 9:30am - 4:00pm. Benediction at 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Every Wednesday following 9:00am Mass until 4pm in the Daily Chapel. Benediction at 4pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 10,
+            "quote": "Eucharistic Adoration: Wednesdays 9:30am - 4:00pm. Benediction at 4:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Every Wednesday following 9:00am Mass until 4pm in the Daily Chapel. Benediction at 4pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed."
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed."
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "Tuesday, December 8, 2026 (Holy day of Obligation) Masses will be celebrated at 9am & 7pm and the 9am Mass will be Live-streamed."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Hoffman Hall",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "4:00pm Mass in Hoffman Hall"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "4:00pm Mass in Hoffman Hall"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Worship Space",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "4:15pm Mass in the main Worship Space"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "4:15pm Mass in the main Worship Space"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Worship Space",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "10:00pm Mass in the main Worship Space"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "10:00pm Mass in the main Worship Space"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Worship Space",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "10:00am Mass in the main Worship Space"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "10:00am Mass in the main Worship Space"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "The Solemnity of Mary, the Holy Mother of God (Holy day of Obligation) Masses will be held at 5pm on Thursday, December 31st and 10:30am on Friday, January 1st."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "The Solemnity of Mary, the Holy Mother of God (Holy day of Obligation) Masses will be held at 5pm on Thursday, December 31st and 10:30am on Friday, January 1st."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reconciliation Service",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "SATURDAY, DECEMBER 12TH AT 10:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "SATURDAY, DECEMBER 12TH AT 10:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "SATURDAY, DECEMBER 12TH AT 10:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "SATURDAY, DECEMBER 12TH AT 10:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Holy Hour in the Worship Space",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "HOLY HOUR Wednesday, December 9th 7:00pm - 8:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "HOLY HOUR Wednesday, December 9th 7:00pm - 8:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "HOLY HOUR Wednesday, December 9th 7:00pm - 8:00pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "HOLY HOUR Wednesday, December 9th 7:00pm - 8:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-04",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Replaced by Communion Service",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "A Communion Service will be held on Monday, January 4th at 9am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "holy-eucharist-tabernacle",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "*NO RECONCILIATION AT 3:30PM ON 12/12"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "*NO RECONCILIATION AT 3:30PM ON 12/12"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "*NO RECONCILIATION AT 3:30PM ON 12/12"
+          },
+          {
+            "bulletin": "B4",
+            "page": 9,
+            "quote": "*NO RECONCILIATION AT 3:30PM ON 12/12"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "3e6aeeedf85acfbab6102d17d5b76d838d203b47fa7d5f0dbff8c42370446a82",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "start time"
+        ],
+        "opinion": [
+          "o19"
+        ],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "adoration 2026-12-09 19:00-20:00 @holy-eucharist-tabernacle",
+        "seed_said": "adoration 2026-12-09 16:00-20:00 @holy-eucharist-tabernacle",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "54499703",
+              "page": 4,
+              "said": "Eucharistic Adoration will be extended until 8:00pm on Wednesday, December 9th. ... December 9th - Adoration will be extended until 8pm for Holy Hour Adoration."
+            }
+          ],
+          "why": "R40, R37/POLICY (Holy Hour inside Adoration): the weekly Wednesday Adoration (9:30-4:00, p10) is extended without a break until 8 PM on Dec 9. The dated slot covers the added 4-8 PM, and the 7-8 PM Holy Hour lies inside it, so it is not a separate slot.",
+          "at": "2026-12-01T14:58:06Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-12-23 09:30-12:00 @holy-eucharist-tabernacle",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "54499703",
+              "page": 4,
+              "said": "December 23rd - Adoration will end at 12pm with Benediction."
+            }
+          ],
+          "why": "R40: a one-date change to the weekly Wednesday 9:30-4:00 Adoration (p10). On Dec 23 it ends at noon, and this dated entry records that occurrence.",
+          "at": "2026-12-01T14:58:10Z"
+        }
+      }
+    ]
+  }
+}

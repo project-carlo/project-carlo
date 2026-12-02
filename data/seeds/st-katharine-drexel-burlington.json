@@ -1,0 +1,1660 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-katharine-drexel-burlington",
+  "status": "approved",
+  "as_of": "2026-11-24T00:09:25Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:38:54Z",
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:13:01Z",
+  "summary": "Two churches (All Saints, St. Paul). Weekend Masses, the Mon-Sat 8:00 AM daily Mass at St. Paul and Saturday confessions agree in all three issues, except the newest box moves the 3:00-3:45 PM Saturday Confession to All Saints (beside the 4 PM vigil). The daily Mass moves to All Saints on Jan 1, 2027 (R20, left for update mode). Dated: Nov 26 Thanksgiving Mass, Dec 4 Holy Hour, Dec 5 vigil moved to St. Paul, Dec 7/8 holy-day Masses. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+      "fetched_at": "2026-11-24T00:09:25Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "15efd258d6e74b1ffb3a39901850ac6d8bb0e0d5a822e886e7f4f497f8a54282",
+      "fetched_at": "2026-11-15T16:18:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "68aee2a4da97fdd6a5d39261d63f77d56ac3ff4579e60291215d20d71152e0b1",
+      "fetched_at": "2026-11-08T15:43:39Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+      "bulletins": [
+        "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+        "15efd258d6e74b1ffb3a39901850ac6d8bb0e0d5a822e886e7f4f497f8a54282",
+        "68aee2a4da97fdd6a5d39261d63f77d56ac3ff4579e60291215d20d71152e0b1"
+      ],
+      "cached": false,
+      "cost_usd": 0.009744,
+      "at": "2026-12-02T00:41:58.166574+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-burlington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "MASS SCHEDULE: SATURDAY: 4:00 PM--All Saints Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "MASS SCHEDULE: SATURDAY: 4:00 PM--All Saints Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "MASS SCHEDULE: SATURDAY: 4:00 PM--All Saints Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “4:00 PM--All Saints Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-burlington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "SUNDAY: 8:00 AM--All Saints Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "SUNDAY: 8:00 AM--All Saints Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "SUNDAY: 8:00 AM--All Saints Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00 AM--All Saints Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-burlington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "SUNDAY: 10:30 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "SUNDAY: 10:30 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "SUNDAY: 10:30 AM--St. Paul Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:30 AM--St. Paul Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-burlington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 8:00 AM Eric Battaglia"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Mass Location Schedule ... Now-Dec. 31, 2026 – Daily 8:00 AM Mass moves to St. Paul Church; Jan. 1-Apr. 30, 2027 – Daily 8:00 AM Mass moves to All Saints Church"
+        }
+      ],
+      "rationale": "R1: the box of all three issues prints Daily 8:00 AM at St. Paul, and the intentions list 8:00 AM Monday through Saturday. R20: the Nov 8 issue announces the daily Mass moves to All Saints on Jan 1, 2027 (and all Masses to St. Paul May-Oct 2027); that change is later, so the current St. Paul slot is kept and update mode will read the bulletins that show the move. The website's 'St. Paul November-April and All Saints May-October' is the old arrangement the pastor's letter reverses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-burlington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 8:00 AM Eric Battaglia"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Mass Location Schedule ... Now-Dec. 31, 2026 – Daily 8:00 AM Mass moves to St. Paul Church; Jan. 1-Apr. 30, 2027 – Daily 8:00 AM Mass moves to All Saints Church"
+        }
+      ],
+      "rationale": "R1: the box of all three issues prints Daily 8:00 AM at St. Paul, and the intentions list 8:00 AM Monday through Saturday. R20: the Nov 8 issue announces the daily Mass moves to All Saints on Jan 1, 2027 (and all Masses to St. Paul May-Oct 2027); that change is later, so the current St. Paul slot is kept and update mode will read the bulletins that show the move. The website's 'St. Paul November-April and All Saints May-October' is the old arrangement the pastor's letter reverses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-burlington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 8:00 AM Eric Battaglia"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Mass Location Schedule ... Now-Dec. 31, 2026 – Daily 8:00 AM Mass moves to St. Paul Church; Jan. 1-Apr. 30, 2027 – Daily 8:00 AM Mass moves to All Saints Church"
+        }
+      ],
+      "rationale": "R1: the box of all three issues prints Daily 8:00 AM at St. Paul, and the intentions list 8:00 AM Monday through Saturday. R20: the Nov 8 issue announces the daily Mass moves to All Saints on Jan 1, 2027 (and all Masses to St. Paul May-Oct 2027); that change is later, so the current St. Paul slot is kept and update mode will read the bulletins that show the move. The website's 'St. Paul November-April and All Saints May-October' is the old arrangement the pastor's letter reverses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-burlington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 8:00 AM Eric Battaglia"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Mass Location Schedule ... Now-Dec. 31, 2026 – Daily 8:00 AM Mass moves to St. Paul Church; Jan. 1-Apr. 30, 2027 – Daily 8:00 AM Mass moves to All Saints Church"
+        }
+      ],
+      "rationale": "R1: the box of all three issues prints Daily 8:00 AM at St. Paul, and the intentions list 8:00 AM Monday through Saturday. R20: the Nov 8 issue announces the daily Mass moves to All Saints on Jan 1, 2027 (and all Masses to St. Paul May-Oct 2027); that change is later, so the current St. Paul slot is kept and update mode will read the bulletins that show the move. The website's 'St. Paul November-April and All Saints May-October' is the old arrangement the pastor's letter reverses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-burlington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 8:00 AM Eric Battaglia"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Mass Location Schedule ... Now-Dec. 31, 2026 – Daily 8:00 AM Mass moves to St. Paul Church; Jan. 1-Apr. 30, 2027 – Daily 8:00 AM Mass moves to All Saints Church"
+        }
+      ],
+      "rationale": "R1: the box of all three issues prints Daily 8:00 AM at St. Paul, and the intentions list 8:00 AM Monday through Saturday. R20: the Nov 8 issue announces the daily Mass moves to All Saints on Jan 1, 2027 (and all Masses to St. Paul May-Oct 2027); that change is later, so the current St. Paul slot is kept and update mode will read the bulletins that show the move. The website's 'St. Paul November-April and All Saints May-October' is the old arrangement the pastor's letter reverses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-burlington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Daily: 8:00 AM--St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 8:00 AM Eric Battaglia"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Mass Location Schedule ... Now-Dec. 31, 2026 – Daily 8:00 AM Mass moves to St. Paul Church; Jan. 1-Apr. 30, 2027 – Daily 8:00 AM Mass moves to All Saints Church"
+        }
+      ],
+      "rationale": "R1: the box of all three issues prints Daily 8:00 AM at St. Paul, and the intentions list 8:00 AM Monday through Saturday. R20: the Nov 8 issue announces the daily Mass moves to All Saints on Jan 1, 2027 (and all Masses to St. Paul May-Oct 2027); that change is later, so the current St. Paul slot is kept and update mode will read the bulletins that show the move. The website's 'St. Paul November-April and All Saints May-October' is the old arrangement the pastor's letter reverses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-burlington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "Reconciliation: Saturdays: 3:00--3:45 PM at All Saints Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "Reconciliation: Saturdays: 3:00--3:45 PM at St. Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Reconciliation: Saturdays: 3:00--3:45 PM at St. Paul Church"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stkatharinedrexel-nj.org/",
+          "said": "Confessions are on Saturday mornings after the 8:00 am daily Mass and Saturday afternoon 3:00-3:45 before the vigil Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturdays: 3:00--3:45 PM at All Saints Church”"
+        }
+      ],
+      "rationale": "R1, R40: the newest box puts Saturday 3:00-3:45 PM Confession at All Saints; the two older boxes said St. Paul. The website ties it to 'before the vigil Mass', and the 4:00 PM vigil is at All Saints in every issue, so the newest issue's church corrects the older box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-burlington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "Reconciliation: ... Saturday: After Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 2,
+          "said": "Reconciliation: ... Saturday: After Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "68aee2a4",
+          "page": 2,
+          "said": "Reconciliation: ... Saturday: After Daily Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stkatharinedrexel-nj.org/",
+          "said": "Confessions are on Saturday mornings after the 8:00 am daily Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: After Daily Mass”"
+        }
+      ],
+      "rationale": "R1, R10: after the Saturday 8:00 AM weekday Mass at St. Paul is 8:30 AM, no end time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-burlington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved to St. Paul Church for the Christmas parade"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "MASS AT 4 PM MOVED TO ST. PAUL CHURCH DUE TO CHRISTMAS PARADE DOWNTOWN-BURLINGTON CITY"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “MASS AT 4 PM MOVED TO ST. PAUL CHURCH DUE TO\nCHRISTMAS PARADE DOWNTOWN-BURLINGTON CITY”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated: a moved Mass is a cancellation of the original occurrence plus a dated Mass at the new church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-burlington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved from All Saints for the Christmas parade"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "MASS AT 4 PM MOVED TO ST. PAUL CHURCH ... 4:00 PM For All Parishioners Living & Deceased"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “MASS AT 4 PM MOVED TO ST. PAUL CHURCH DUE TO\nCHRISTMAS PARADE DOWNTOWN-BURLINGTON CITY\n4:00 PM For All Parishioners Living & Deceased”"
+        }
+      ],
+      "rationale": "R1, R16: the Dec 5 vigil is moved to St. Paul Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-burlington",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Friday Holy Hour"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "FRIDAY, DECEMBER 4 ... 7:00 PM HOLY HOUR AT ALL SAINTS CHURCH"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stkatharinedrexel-nj.org/",
+          "said": "First Friday Holy Hour - 7 pm at alternating churches, please see the bulletin for details."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “7:00 PM   HOLY HOUR AT ALL SAINTS CHURCH”"
+        }
+      ],
+      "rationale": "R1, R13, R16: printed as a dated item in the Dec 4 intentions; Holy Hour is Adoration (POLICY). The website says the First Friday Holy Hour alternates churches, so it is recorded only on the printed date (R33).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-burlington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Friday Holy Hour"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stkatharinedrexel-nj.org/",
+          "said": "First Friday Holy Hour - 7 pm at alternating churches, please see the bulletin for details."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 2,
+          "said": "7:00 PM HOLY HOUR AT ALL SAINTS CHURCH"
+        }
+      ],
+      "rationale": "R33: the monthly Holy Hour alternates between the two churches, which a weekly first-Friday slot at one church cannot express; only the printed Dec 4 occurrence is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-burlington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception (vigil)"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 3,
+          "said": "Mass for the Holy Day of Obligation as follows: Monday-December 7th: 7:30 PM All Saints Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday-December 7th:\n7:30 PM All Saints Church”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule is dated (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-burlington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 3,
+          "said": "Tuesday-December 8th: 8:00 AM St. Paul Church 7:30 PM All Saints Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “7:30 PM All Saints Church”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule is dated; the 8:00 AM St. Paul Mass that day is the weekly daily Mass (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 7,
+          "said": "Young Adult Advent Reflection December 2, 2026 7pm-9pm St. Francis House of Prayer, 84 Walnford Rd, Allentown ... an evening of Adoration"
+        }
+      ],
+      "rationale": "R22: held at a retreat house in Allentown, not at the parish's churches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 6,
+          "said": "9:00AM Mass ... December 12, 2026 Where: Our Lady of Good Counsel Parish: 42 West Main Street, Moorestown"
+        }
+      ],
+      "rationale": "R22: another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e32fc677",
+          "page": 9,
+          "said": "Mass for Life 11:00 a.m. Friday, January 22, 2027 Co-Cathedral of St. Robert Bellarmine, Freehold"
+        }
+      ],
+      "rationale": "R22: another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-burlington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "15efd258",
+          "page": 3,
+          "said": "Join Us This Thanksgiving Thursday-November 26th Mass of Thanksgiving For All Parishioners 9:00 AM at All Saints Church. All Are Welcome!"
+        },
+        {
+          "source": "c1",
+          "bulletin": "15efd258d6e74b1ffb3a39901850ac6d8bb0e0d5a822e886e7f4f497f8a54282",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Mass of Thanksgiving For All Parishioners\n9:00 AM at All Saints Church.”"
+        }
+      ],
+      "rationale": "R19, R16: an older issue announces this dated Mass on or after as_of; nothing newer contradicts it. No cancellation of the Thursday 8:00 AM St. Paul Mass is printed, so the weekly slot stands (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "511ef821773b5c055b65bc8579183bf5",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T00:41:58.166574+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "e32fc6777e6f81ad106cb3e87f714558a96f4768fe74304adc444d177ddc218d",
+        "fetched_at": "2026-11-24T00:09:25Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "15efd258d6e74b1ffb3a39901850ac6d8bb0e0d5a822e886e7f4f497f8a54282",
+        "fetched_at": "2026-11-15T16:18:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "68aee2a4da97fdd6a5d39261d63f77d56ac3ff4579e60291215d20d71152e0b1",
+        "fetched_at": "2026-11-08T15:43:39Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.009744,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "all-saints-burlington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "4:00 PM--All Saints Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "4:00 PM--All Saints Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "4:00 PM--All Saints Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "all-saints-burlington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00 AM--All Saints Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:00 AM--All Saints Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:00 AM--All Saints Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:30 AM--St. Paul Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "10:30 AM--St. Paul Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "10:30 AM--St. Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "all-saints-burlington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays: 3:00--3:45 PM at All Saints Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: After Daily Mass"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: 8:00 AM--St. Paul Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: After Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily: 8:00 AM--St. Paul Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: After Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily: 8:00 AM--St. Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "all-saints-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Mass of Thanksgiving For All Parishioners\n9:00 AM at All Saints Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-30",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "MONDAY, NOVEMBER 30\n8:00 AM Alex Punchello, Jr. r/o The Punchello Family"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: 8:00 AM--St. Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "TUESDAY, DECEMBER 1\n8:00 AM Francesco & Rose Dileo r/o Grandson"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: 8:00 AM--St. Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEDNESDAY, DECEMBER 2\n8:00 AM Yvorne Robergueau r/o Roosevelt & Ursula"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: 8:00 AM--St. Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THURSDAY, DECEMBER 3\n8:00 AM Xavier Taylor r/o Charles Guarnieri, Jr."
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: 8:00 AM--St. Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "FRIDAY, DECEMBER 4\n8:00 AM Florence A. Konrad r/o Family"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: 8:00 AM--St. Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY, DECEMBER 5\n8:00 AM Eric Battaglia r/o Charles Guarnieri, Jr."
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: 8:00 AM--St. Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Moved from All Saints due to the Christmas parade",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "MASS AT 4 PM MOVED TO ST. PAUL CHURCH DUE TO\nCHRISTMAS PARADE DOWNTOWN-BURLINGTON CITY\n4:00 PM For All Parishioners Living & Deceased"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "all-saints-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday-December 7th:\n7:30 PM All Saints Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-paul-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday-December 8th:\n8:00 AM St. Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "all-saints-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "7:30 PM All Saints Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "all-saints-burlington",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "7:00 PM   HOLY HOUR AT ALL SAINTS CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "all-saints-burlington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Moved to St. Paul due to the Christmas parade",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "MASS AT 4 PM MOVED TO ST. PAUL CHURCH DUE TO\nCHRISTMAS PARADE DOWNTOWN-BURLINGTON CITY"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0782d102960c4acb4b267caeb44fd612df139c74b1272f5db8aa517eedfc3d47",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o6"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-26 09:00 @all-saints-burlington",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Mon,Tue,Wed,Thu,Fri,Sat 08:00 @st-paul-burlington",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "e32fc677",
+              "page": 2,
+              "said": "Daily: 8:00 AM--St. Paul Church"
+            }
+          ],
+          "why": "R1: the Mass schedule box of all three issues prints Daily 8:00 AM at St. Paul, and the newest issue's intentions list an 8:00 AM Mass Monday through Saturday (Nov 30-Dec 5).",
+          "at": "2026-12-02T00:42:20Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1674 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-innocents-neptune",
+  "status": "approved",
+  "as_of": "2026-11-29T17:51:55Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T04:55:35Z",
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:59Z",
+  "summary": "One church. Weekend, weekday, Saturday confession, Thursday and first-Friday Adoration and the third-Sunday Latin Mass agree in the two newest issues (image-only PDFs, rendered) and on the parish website. The Dec 8 holy-day evening Mass has no printed time and is not recorded. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+      "fetched_at": "2026-11-29T17:51:55Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3543c22188eb7fce3f9d06831fb342979779fe509330be3b8455faa1b5954d38",
+      "fetched_at": "2026-11-24T00:08:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "1f6e1ad397811874cf19f613b647b73d68e34137a6c9708df0473be65b88d63e",
+      "fetched_at": "2026-11-15T16:48:36Z",
+      "published_date": null,
+      "read": false
+    },
+    {
+      "content_hash": "2175bf2578cd29c5d486a222c97329eb705bd3ef25037b55a31172786cd8c98a",
+      "fetched_at": "2026-11-08T15:56:53Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+      "bulletins": [
+        "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+        "3543c22188eb7fce3f9d06831fb342979779fe509330be3b8455faa1b5954d38",
+        "1f6e1ad397811874cf19f613b647b73d68e34137a6c9708df0473be65b88d63e",
+        "2175bf2578cd29c5d486a222c97329eb705bd3ef25037b55a31172786cd8c98a"
+      ],
+      "cached": false,
+      "cost_usd": 0.00915,
+      "at": "2026-12-02T04:58:28.431948+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 3,
+          "said": "MONDAY, November 30, 2026 9:00 A.M. ... SATURDAY, December 5, 2026 9:00 A.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 9:00 AM (except some holidays)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in each weekday's intentions (p3); the website gives 'Daily Mass (M-Sa) 9:00 a.m.'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 3,
+          "said": "MONDAY, November 30, 2026 9:00 A.M. ... SATURDAY, December 5, 2026 9:00 A.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 9:00 AM (except some holidays)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in each weekday's intentions (p3); the website gives 'Daily Mass (M-Sa) 9:00 a.m.'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 3,
+          "said": "MONDAY, November 30, 2026 9:00 A.M. ... SATURDAY, December 5, 2026 9:00 A.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 9:00 AM (except some holidays)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in each weekday's intentions (p3); the website gives 'Daily Mass (M-Sa) 9:00 a.m.'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 3,
+          "said": "MONDAY, November 30, 2026 9:00 A.M. ... SATURDAY, December 5, 2026 9:00 A.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 9:00 AM (except some holidays)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in each weekday's intentions (p3); the website gives 'Daily Mass (M-Sa) 9:00 a.m.'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 3,
+          "said": "MONDAY, November 30, 2026 9:00 A.M. ... SATURDAY, December 5, 2026 9:00 A.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 9:00 AM (except some holidays)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in each weekday's intentions (p3); the website gives 'Daily Mass (M-Sa) 9:00 a.m.'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Monday thru Saturday: 9:00 AM (except some holidays)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 3,
+          "said": "MONDAY, November 30, 2026 9:00 A.M. ... SATURDAY, December 5, 2026 9:00 A.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday: 9:00 AM (except some holidays)\nTraditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in each weekday's intentions (p3); the website gives 'Daily Mass (M-Sa) 9:00 a.m.'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Saturday Vigil: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Saturday Vigil: 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil: 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read, with intentions on p3.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read, with intentions on p3; the website's Mass Schedule page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read, with intentions on p3; the website's Mass Schedule page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read, with intentions on p3; the website's Mass Schedule page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read, with intentions on p3; the website's Mass Schedule page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Traditional Latin Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Traditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Traditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 6,
+          "said": "Traditional Latin Mass with Gregorian Chant ... These masses are offered every third Sunday of the month. December 20th at 3 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Traditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 2: a named third-Sunday Mass; the dated Dec 20 poster is that slot, not a separate entry.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Traditional Latin Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Traditional Latin Mass: 9:00 AM every first Saturday"
+        }
+      ],
+      "rationale": "R1: the first-Saturday 9:00 AM Latin Mass is the weekly Saturday 9:00 AM Mass at the same church and hour (s1 Saturday slot), so it gets no slot of its own; the form of the Mass is not something the slot records.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 2,
+          "said": "Reconciliation: 2:30 - 3:30 PM on Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 2,
+          "said": "Reconciliation: 2:30 - 3:30 PM on Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 6,
+          "said": "Sat., Dec. 5 2:30 pm Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Reconciliation: 2:30 - 3:30 PM on Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the website's Reconciliation page gives 'Saturday 2:30 p.m'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 6,
+          "said": "Eucharistic Adoration ... Thursday Holy Innocents, Neptune 9:30 am - 9:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 6,
+          "said": "Eucharistic Adoration ... Thursday Holy Innocents, Neptune 9:30 am - 9:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 6,
+          "said": "Thur., Dec. 3 9:30 am-9:00 pm Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “THURSDAY\nHOLY INNOCENTS, NEPTUNE\n9:30 am - 9:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Eucharistic Adoration box of both issues and in the coming-week schedule; the website gives 'every Thursday (except holidays and holy days) 9:30 am-9 pm'. Thanksgiving's 'NO Adoration today' (3543c22188eb p6) is past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 6,
+          "said": "First Friday Holy Innocents, Neptune 9:30 am - 2:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 6,
+          "said": "First Friday Holy Innocents, Neptune 9:30 am - 2:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 6,
+          "said": "Fri., Dec. 4 9:30 am-2:00 pm Adoration"
+        }
+      ],
+      "rationale": "R1, POLICY rule 2: a named first-Friday slot in the Adoration box of both issues; the newest issue's week holds Dec 4 and lists it; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 5,
+          "said": "There will be NO Tuesday Rosary on Dec. 8th due to the Holy Day evening Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 6,
+          "said": "Tue., Dec. 8 Immaculate Conception"
+        }
+      ],
+      "rationale": "R26: the Dec 8 holy-day evening Mass has no time in either issue read or on the website (Mass Schedule page, events list); nothing to record until a bulletin prints it. The weekly Tuesday 9:00 AM Mass covers the morning.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-innocents-neptune",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Millions of Monicas, chapel of Bldg 2"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 4,
+          "said": "Millions of Monicas One Hour One Purpose Our Children First Mondays 6:30-7:30 pm in the Chapel of Bldg 2 on Holy Innocents Church campus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3543c221",
+          "page": 4,
+          "said": "Millions of Monicas One Hour One Purpose Our Children First Mondays 6:30-7:30 pm in the Chapel of Bldg 2 on Holy Innocents Church campus"
+        }
+      ],
+      "rationale": "R24: a prayer group's hour; neither issue calls it Adoration, a Holy Hour or Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 5,
+          "said": "You can also pray in-person Rosary (begins at 8:25 am) Monday thru Saturday before 9 am Mass in the Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "49c72c88",
+          "page": 6,
+          "said": "7:00 pm K of C Rosary in the chapel"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion POLICY leaves out.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "10b8bd9a7f1161df4f8d74cec7c6a2a3",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T04:58:28.431948+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "49c72c881043f1564c9e520504cac2d7e87f723013dd38bd4d743beddaa5a6ed",
+        "fetched_at": "2026-11-29T17:51:55Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3543c22188eb7fce3f9d06831fb342979779fe509330be3b8455faa1b5954d38",
+        "fetched_at": "2026-11-24T00:08:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "1f6e1ad397811874cf19f613b647b73d68e34137a6c9708df0473be65b88d63e",
+        "fetched_at": "2026-11-15T16:48:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "2175bf2578cd29c5d486a222c97329eb705bd3ef25037b55a31172786cd8c98a",
+        "fetched_at": "2026-11-08T15:56:53Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00915,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)\nTraditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)\nTraditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)\nTraditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday thru Saturday: 9:00 AM (except some holidays)\nTraditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12:00 Noon, 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Traditional Latin Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Traditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Traditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Traditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Traditional Latin Mass: 9:00 AM every first Saturday & 3:00 PM every third Sunday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Reconciliation: 2:30 - 3:30 PM on Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Reconciliation: 2:30 - 3:30 PM on Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Reconciliation: 2:30 - 3:30 PM on Saturday"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Reconciliation: 2:30 - 3:30 PM on Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "THURSDAY\nHOLY INNOCENTS, NEPTUNE\n9:30 am - 9:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "THURSDAY\nHOLY INNOCENTS, NEPTUNE\n9:30 am - 9:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "THURSDAY\nHOLY INNOCENTS, NEPTUNE\n9:30 am - 9:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "THURSDAY\nHOLY INNOCENTS, NEPTUNE\n9:30 am - 9:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "FIRST FRIDAY\nHOLY INNOCENTS, NEPTUNE\n9:00 am - 2:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "FIRST FRIDAY\nHOLY INNOCENTS, NEPTUNE\n9:00 am - 2:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "FIRST FRIDAY\nHOLY INNOCENTS, NEPTUNE\n9:00 am - 2:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "FIRST FRIDAY\nHOLY INNOCENTS, NEPTUNE\n9:00 am - 2:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-innocents-neptune",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "09:30",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Fri., Dec. 4 9:30 am-2:00 pm Adoration"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "77382e6757fca35096771d96fe5d19013514156debd1b325058b70df8553dcd3",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "start time"
+        ],
+        "opinion": [
+          "o15"
+        ],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "adoration Fri 09:00-14:00 @holy-innocents-neptune first",
+        "seed_said": "adoration Fri 09:30-14:00 @holy-innocents-neptune first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "49c72c88",
+              "page": 6,
+              "said": "Fri., Dec. 4 9:30 am-2:00 pm Adoration"
+            },
+            {
+              "source": "agent",
+              "bulletin": "49c72c88",
+              "page": 6,
+              "said": "FIRST FRIDAY Holy Innocents, Neptune 9:30 am - 2:00 pm"
+            }
+          ],
+          "why": "R1: a 300 dpi zoom of the p6 Adoration box reads 9:30 (the same as St. Denis's line below it), and the same page's coming-week schedule prints 'Fri., Dec. 4 9:30 am-2:00 pm Adoration'. The website's Adoration page gives 'First Fridays from 9:30 am-2 pm'. gpt-6-luna misread the small print as 9:00.",
+          "at": "2026-12-02T04:58:49Z"
+        }
+      }
+    ]
+  }
+}

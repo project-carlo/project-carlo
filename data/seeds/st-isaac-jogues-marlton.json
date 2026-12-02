@@ -1,0 +1,2817 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-isaac-jogues-marlton",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:39Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T18:00:39Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:49:56Z",
+  "summary": "One church. Weekend, weekday (Tue-Fri chapel), Friday Latin Mass, Saturday Confession and the Adoration Chapel's daily 8 AM-8 PM hours agree in all four image-only issues and on cosij.org. Added First Saturday Confession/Latin Mass, Advent Tuesday Adoration with Confession (Dec 1, 15, 22), Immaculate Conception Masses and website Christmas Masses. Open: First Friday Exposition inside the chapel hours.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+      "fetched_at": "2026-11-29T17:52:39Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4902c433361a4d7e3c4add5ceb7b4ea7b5f8f21b8403de1b14b3d269fd6435ff",
+      "fetched_at": "2026-11-24T00:09:19Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7b0937a07c69ae3e86c3d9e69a510c29758e4d65b9586b2a04b614ec4802475a",
+      "fetched_at": "2026-11-15T16:49:29Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a3b897b026968a00ff555421219703bc1ec3f08b68ca9937f9eece3e367b32c1",
+      "fetched_at": "2026-11-08T15:57:57Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+      "bulletins": [
+        "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+        "4902c433361a4d7e3c4add5ceb7b4ea7b5f8f21b8403de1b14b3d269fd6435ff",
+        "7b0937a07c69ae3e86c3d9e69a510c29758e4d65b9586b2a04b614ec4802475a",
+        "a3b897b026968a00ff555421219703bc1ec3f08b68ca9937f9eece3e367b32c1"
+      ],
+      "cached": false,
+      "cost_usd": 0.005807,
+      "at": "2026-12-01T18:06:27.876037+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Saturday | 5:00pm (After 3:30pm Confessions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "Saturday | 5:00pm (After 3:30pm Confessions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "SATURDAY, NOVEMBER 28 3:30pm—Confessions 5:00pm—Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0937a0",
+          "page": 4,
+          "said": "5:00pm—Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "5:00pm—Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 5:00pm (After 3:30pm Confessions)”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Masses box and the This Week calendar of every issue read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "9:00am—Mass 11:00am—Solemn Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 4,
+          "said": "9:00am—Mass 11:00am—Solemn Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0937a0",
+          "page": 4,
+          "said": "9:00am—Mass 11:00am—Solemn Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "9:00am—Mass 11:00am—Solemn Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 9:00am & 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Masses box and the calendar of every issue read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "9:00am—Mass 11:00am—Solemn Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 4,
+          "said": "9:00am—Mass 11:00am—Solemn Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0937a0",
+          "page": 4,
+          "said": "9:00am—Mass 11:00am—Solemn Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "9:00am—Mass 11:00am—Solemn Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 9:00am & 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Masses box and the calendar of every issue read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0937a0",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday – Friday | 8:30am (Monday - Communion Service)”"
+        }
+      ],
+      "rationale": "R1: the Weekly Masses box and every week's calendar; the calendar places it in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0937a0",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday – Friday | 8:30am (Monday - Communion Service)”"
+        }
+      ],
+      "rationale": "R1: the Weekly Masses box and every week's calendar; the calendar places it in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0937a0",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday – Friday | 8:30am (Monday - Communion Service)”"
+        }
+      ],
+      "rationale": "R1: the Weekly Masses box and every week's calendar; the calendar places it in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0937a0",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "8:30am—Mass/Rosary (Chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday – Friday | 8:30am (Monday - Communion Service)”"
+        }
+      ],
+      "rationale": "R1: the Weekly Masses box and every week's calendar; the calendar places it in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Ordinary Form of the Mass in Latin; Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Friday | 7:00pm (Ordinary Form of the Mass in Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "Friday | 7:00pm (Ordinary Form of the Mass in Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "7:00pm—OF Mass in Latin (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 4,
+          "said": "7:00pm—OF Mass in Latin (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0937a0",
+          "page": 4,
+          "said": "7:00pm—OF Mass in Latin (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "7:00pm—OF Mass in Latin (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 3,
+          "said": "The Ordinary Form of the Mass continues to be offered in Latin every Friday evening at 7PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday | 7:00pm (Ordinary Form of the Mass in Latin)”"
+        }
+      ],
+      "rationale": "R1: Weekly Masses box, every calendar, and the pastor's letter.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "(Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "(Monday - Communion Service)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "8:30am—Communion Service/Rosary (Chapel)"
+        }
+      ],
+      "rationale": "POLICY, What to extract: a Communion Service is not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Room"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Reconciliation: Saturdays | 3:30pm-4:30pm | Reconciliation Room"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 1,
+          "said": "Reconciliation: Saturdays | 3:30pm-4:30pm | Reconciliation Room"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "3:30pm—Confessions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4902c433",
+          "page": 4,
+          "said": "3:30pm—Confessions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0937a0",
+          "page": 4,
+          "said": "3:30pm—Confessions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "3:30pm—Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays | 3:30pm-4:30pm | Reconciliation Room”"
+        }
+      ],
+      "rationale": "R1: printed in the Reconciliation box and every calendar; the website gives 3:30PM - 4:30PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel of the Sacred Heart; access code from the Parish Office"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 8,
+          "said": "Candles are located throughout the church, our new Marian Shrine, and in our Adoration Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "Adoration Chapel of the Sacred Heart open daily 8AM - 8PM. Contact parish office for passcode"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish names it its Adoration Chapel and prints daily hours; the devotional-lamp notice places it with the church, and the website lists it under the church's own Mass times at its one address. Exposition is not claimed. Not 24 hours, so weekly slots (R46 does not apply).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel of the Sacred Heart; access code from the Parish Office"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 8,
+          "said": "Candles are located throughout the church, our new Marian Shrine, and in our Adoration Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "Adoration Chapel of the Sacred Heart open daily 8AM - 8PM. Contact parish office for passcode"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish names it its Adoration Chapel and prints daily hours; the devotional-lamp notice places it with the church, and the website lists it under the church's own Mass times at its one address. Exposition is not claimed. Not 24 hours, so weekly slots (R46 does not apply).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel of the Sacred Heart; access code from the Parish Office"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 8,
+          "said": "Candles are located throughout the church, our new Marian Shrine, and in our Adoration Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "Adoration Chapel of the Sacred Heart open daily 8AM - 8PM. Contact parish office for passcode"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish names it its Adoration Chapel and prints daily hours; the devotional-lamp notice places it with the church, and the website lists it under the church's own Mass times at its one address. Exposition is not claimed. Not 24 hours, so weekly slots (R46 does not apply).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel of the Sacred Heart; access code from the Parish Office"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 8,
+          "said": "Candles are located throughout the church, our new Marian Shrine, and in our Adoration Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "Adoration Chapel of the Sacred Heart open daily 8AM - 8PM. Contact parish office for passcode"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish names it its Adoration Chapel and prints daily hours; the devotional-lamp notice places it with the church, and the website lists it under the church's own Mass times at its one address. Exposition is not claimed. Not 24 hours, so weekly slots (R46 does not apply).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel of the Sacred Heart; access code from the Parish Office"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 8,
+          "said": "Candles are located throughout the church, our new Marian Shrine, and in our Adoration Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "Adoration Chapel of the Sacred Heart open daily 8AM - 8PM. Contact parish office for passcode"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish names it its Adoration Chapel and prints daily hours; the devotional-lamp notice places it with the church, and the website lists it under the church's own Mass times at its one address. Exposition is not claimed. Not 24 hours, so weekly slots (R46 does not apply).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel of the Sacred Heart; access code from the Parish Office"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 8,
+          "said": "Candles are located throughout the church, our new Marian Shrine, and in our Adoration Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "Adoration Chapel of the Sacred Heart open daily 8AM - 8PM. Contact parish office for passcode"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish names it its Adoration Chapel and prints daily hours; the devotional-lamp notice places it with the church, and the website lists it under the church's own Mass times at its one address. Exposition is not claimed. Not 24 hours, so weekly slots (R46 does not apply).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel of the Sacred Heart; access code from the Parish Office"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 1,
+          "said": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 8,
+          "said": "Candles are located throughout the church, our new Marian Shrine, and in our Adoration Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "Adoration Chapel of the Sacred Heart open daily 8AM - 8PM. Contact parish office for passcode"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish names it its Adoration Chapel and prints daily hours; the devotional-lamp notice places it with the church, and the website lists it under the church's own Mass times at its one address. Exposition is not claimed. Not 24 hours, so weekly slots (R46 does not apply).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:45",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition and Benediction, First Friday Devotion"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 7,
+          "said": "First Friday Devotion to the Sacred Heart of Jesus Friday, December 4 | Chapel/Church 5:45pm - Exposition of the Blessed Sacrament 6pm - Vespers 6:45pm - Benediction/Reposition"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 5,
+          "said": "First Friday Devotion Friday, November 6 | Chapel 5:45pm - Exposition of the Blessed Sacrament ... 6:45pm - Benediction/Reposition"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "5:45pm—First Friday Devotions (Chapel)"
+        }
+      ],
+      "rationale": "R30: POLICY rule 2 makes the named First Friday service weekly (first week), printed in both issues whose weeks hold a first Friday (R11). R37 drops a Holy Hour inside an Adoration period, but the chapel hours do not claim exposition and this hour is Exposition with Benediction in the Chapel/Church, a distinct public service. Leaning to keep it.",
+      "question": "Add First Friday Exposition 5:45-6:45 PM with Benediction, though the Adoration Chapel is open 8 AM-8 PM daily?",
+      "options": [
+        {
+          "label": "First Fridays 5:45-6:45 PM",
+          "entry": {
+            "church_slug": "st-isaac-jogues-marlton",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "17:45",
+            "end_time": "18:45",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Exposition and Benediction, First Friday Devotion"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (inside the chapel hours, R37)",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:49:56Z"
+      }
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Saturday Devotion"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 7,
+          "said": "First Saturday Devotion to the Immaculate Heart of Mary Saturday, December 5 | Chapel/Church 9:00am - Confessions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 5,
+          "said": "First Saturday Devotion Saturday, November 7 | Chapel/Church 9:00am - Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “First Saturday Devotion to the Immaculate Heart of Mary Saturday, December 5 | Chapel/Church 9:00am - Confessions”"
+        }
+      ],
+      "rationale": "POLICY rule 2: named First Saturday service, printed in both issues whose weeks hold a first Saturday (R11). No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Ordinary Form of the Mass in Latin; Church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 7,
+          "said": "10:00am - Ordinary Form of the Mass (in Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 4,
+          "said": "10:00am—Ordinary Form of the Mass in Latin (Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3b897b0",
+          "page": 4,
+          "said": "10:00am—Ordinary Form of the Mass in Latin (Church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “First Saturday Devotion to the Immaculate Heart of Mary Saturday, December 5 | Chapel/Church 10:00am - Ordinary Form of the Mass (in Latin)”"
+        }
+      ],
+      "rationale": "POLICY rule 2: part of the named First Saturday Devotion; printed in both issues whose weeks hold a first Saturday (R11).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Adoration in the Church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 7,
+          "said": "O come, let us adore Him. December 1, 15 & 22 | 7pm | Church All are invited to join us for an evening of Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 3,
+          "said": "Adoration of the Blessed Sacrament with Confessions every Tuesday evening at 7PM"
+        }
+      ],
+      "rationale": "R1, POLICY rule 3: dated Advent evenings (Dec 8 is the holy day's 7 PM Mass). No end time printed, so not inside the chapel hours (R37).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Adoration in the Church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 7,
+          "said": "O come, let us adore Him. December 1, 15 & 22 | 7pm | Church All are invited to join us for an evening of Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 3,
+          "said": "Adoration of the Blessed Sacrament with Confessions every Tuesday evening at 7PM"
+        }
+      ],
+      "rationale": "R1, POLICY rule 3: dated Advent evenings (Dec 8 is the holy day's 7 PM Mass). No end time printed, so not inside the chapel hours (R37).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Adoration in the Church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 7,
+          "said": "O come, let us adore Him. December 1, 15 & 22 | 7pm | Church All are invited to join us for an evening of Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 3,
+          "said": "Adoration of the Blessed Sacrament with Confessions every Tuesday evening at 7PM"
+        }
+      ],
+      "rationale": "R1, POLICY rule 3: dated Advent evenings (Dec 8 is the holy day's 7 PM Mass). No end time printed, so not inside the chapel hours (R37).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 7,
+          "said": "December 1, 15 & 22 | 7pm | Church ... The Sacrament of Reconciliation will also be offered."
+        }
+      ],
+      "rationale": "R10, POLICY Times: Confession during Adoration takes the Adoration's times (7 PM, no end).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 7,
+          "said": "December 1, 15 & 22 | 7pm | Church ... The Sacrament of Reconciliation will also be offered."
+        }
+      ],
+      "rationale": "R10, POLICY Times: Confession during Adoration takes the Adoration's times (7 PM, no end).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 7,
+          "said": "December 1, 15 & 22 | 7pm | Church ... The Sacrament of Reconciliation will also be offered."
+        }
+      ],
+      "rationale": "R10, POLICY Times: Confession during Adoration takes the Adoration's times (7 PM, no end).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 5,
+          "said": "Solemnity of the Immaculate Conception TUESDAY, DECEMBER 8 Mass Times: 8:30am | 12pm | 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 3,
+          "said": "Masses will be celebrated at 8:30AM, 12PM, and 7PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “TUESDAY, DECEMBER 8 (HOLY DAY OF OBLIGATION) Mass Times: 8:30am | 12pm | 7pm”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: holy-day Masses outside the weekly schedule are dated; 8:30 AM is the weekly Tuesday Mass (rule 6). No 7 PM vigil on Dec 7 is printed, which cancels nothing weekly.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 5,
+          "said": "Solemnity of the Immaculate Conception TUESDAY, DECEMBER 8 Mass Times: 8:30am | 12pm | 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 3,
+          "said": "Masses will be celebrated at 8:30AM, 12PM, and 7PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “TUESDAY, DECEMBER 8 (HOLY DAY OF OBLIGATION) Mass Times: 8:30am | 12pm | 7pm”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: holy-day Masses outside the weekly schedule are dated; 8:30 AM is the weekly Tuesday Mass (rule 6). No 7 PM vigil on Dec 7 is printed, which cancels nothing weekly.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Parish Mission"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9a8c5dfa",
+          "page": 5,
+          "said": "Advent Parish Mission Friday, December 11 | 6pm ... Ordinary Form of the Mass in Latin will be celebrated at 7pm."
+        }
+      ],
+      "rationale": "R24: a mission talk is not Mass, Confession or Adoration; the 7 PM Mass after it is the weekly Friday Latin Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 5:00 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:05:31Z",
+            "current_because": "The homepage's Upcoming Holy Days list gives Immaculate Conception December 8 at 8:30 AM, 12:00 PM and 7:00 PM, the 2026 times the newest bulletin prints, and its weekly times match the bulletin.",
+            "bulletin": "9a8c5dfa",
+            "fits_because": "The newest bulletin (Nov 29) prints no Christmas schedule yet; the site's Christmas times sit outside the weekly schedule and conflict with nothing printed."
+          }
+        }
+      ],
+      "rationale": "R6: the parish website's current holy-day list supplies the Christmas Mass the bulletin has not printed yet.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "December 25 : 12:00 AM ... 9:00 AM ... 11:00 AM Solemn Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:05:35Z",
+            "current_because": "The homepage's Upcoming Holy Days list gives Immaculate Conception December 8 at 8:30 AM, 12:00 PM and 7:00 PM, the 2026 times the newest bulletin prints, and its weekly times match the bulletin.",
+            "bulletin": "9a8c5dfa",
+            "fits_because": "The newest bulletin (Nov 29) prints no Christmas schedule yet; the site's Christmas times sit outside the weekly schedule and conflict with nothing printed."
+          }
+        }
+      ],
+      "rationale": "R6: the parish website's current holy-day list supplies the Christmas Masses the bulletin has not printed yet. The weekly Friday 8:30 AM and 7 PM Masses are left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "December 25 : 12:00 AM ... 9:00 AM ... 11:00 AM Solemn Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:05:35Z",
+            "current_because": "The homepage's Upcoming Holy Days list gives Immaculate Conception December 8 at 8:30 AM, 12:00 PM and 7:00 PM, the 2026 times the newest bulletin prints, and its weekly times match the bulletin.",
+            "bulletin": "9a8c5dfa",
+            "fits_because": "The newest bulletin (Nov 29) prints no Christmas schedule yet; the site's Christmas times sit outside the weekly schedule and conflict with nothing printed."
+          }
+        }
+      ],
+      "rationale": "R6: the parish website's current holy-day list supplies the Christmas Masses the bulletin has not printed yet. The weekly Friday 8:30 AM and 7 PM Masses are left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-isaac-jogues-marlton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://cosij.org/",
+          "said": "December 25 : 12:00 AM ... 9:00 AM ... 11:00 AM Solemn Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-01T18:05:35Z",
+            "current_because": "The homepage's Upcoming Holy Days list gives Immaculate Conception December 8 at 8:30 AM, 12:00 PM and 7:00 PM, the 2026 times the newest bulletin prints, and its weekly times match the bulletin.",
+            "bulletin": "9a8c5dfa",
+            "fits_because": "The newest bulletin (Nov 29) prints no Christmas schedule yet; the site's Christmas times sit outside the weekly schedule and conflict with nothing printed."
+          }
+        }
+      ],
+      "rationale": "R6: the parish website's current holy-day list supplies the Christmas Masses the bulletin has not printed yet. The weekly Friday 8:30 AM and 7 PM Masses are left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "04099e7f1537671c8d81ac4afbfcd1f6",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T18:06:27.876037+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "9a8c5dfa1341c46644a8b770a966dc9222262e607330266cc20ab7afd1ec54dc",
+        "fetched_at": "2026-11-29T17:52:39Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4902c433361a4d7e3c4add5ceb7b4ea7b5f8f21b8403de1b14b3d269fd6435ff",
+        "fetched_at": "2026-11-24T00:09:19Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "7b0937a07c69ae3e86c3d9e69a510c29758e4d65b9586b2a04b614ec4802475a",
+        "fetched_at": "2026-11-15T16:49:29Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "a3b897b026968a00ff555421219703bc1ec3f08b68ca9937f9eece3e367b32c1",
+        "fetched_at": "2026-11-08T15:57:57Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005807,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday – Friday | 8:30am (Monday - Communion Service)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Latin",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday | 7:00pm (Ordinary Form of the Mass in Latin)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday | 7:00pm (Ordinary Form of the Mass in Latin)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday | 7:00pm (Ordinary Form of the Mass in Latin)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Friday | 7:00pm (Ordinary Form of the Mass in Latin)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 5:00pm (After 3:30pm Confessions)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 5:00pm (After 3:30pm Confessions)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 5:00pm (After 3:30pm Confessions)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday | 5:00pm (After 3:30pm Confessions)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Latin, Chapel/Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "First Saturday Devotion to the Immaculate Heart of Mary Saturday, December 5 | Chapel/Church 10:00am - Ordinary Form of the Mass (in Latin)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "First Saturday Devotion to the Immaculate Heart of Mary Saturday, November 7 | Chapel/Church 10:00am - Ordinary Form of the Mass (in Latin)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Reconciliation Room",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays | 3:30pm-4:30pm | Reconciliation Room"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays | 3:30pm-4:30pm | Reconciliation Room"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays | 3:30pm-4:30pm | Reconciliation Room"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturdays | 3:30pm-4:30pm | Reconciliation Room"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel/Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "First Saturday Devotion to the Immaculate Heart of Mary Saturday, December 5 | Chapel/Church 9:00am - Confessions"
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "First Saturday Devotion to the Immaculate Heart of Mary Saturday, November 7 | Chapel/Church 9:00am - Confessions"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel of the Sacred Heart",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel of the Sacred Heart",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel of the Sacred Heart",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel of the Sacred Heart",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel of the Sacred Heart",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel of the Sacred Heart",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel of the Sacred Heart",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Adoration Chapel of the Sacred Heart Open 8am-8pm daily Please contact the Parish Office for access code."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "TUESDAY, DECEMBER 8 (HOLY DAY OF OBLIGATION) Mass Times: 8:30am | 12pm | 7pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "TUESDAY, DECEMBER 8 (HOLY DAY OF OBLIGATION) Mass Times: 8:30am | 12pm | 7pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-isaac-jogues-marlton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "PLEASE NOTE: THERE WILL BE NO 7PM VIGIL MASS CELEBRATED ON MONDAY, DECEMBER 7."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8455b53c1e0600e861b2640aad0322f74b8062bad4596570341d266b1b8c52c1",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-12-01 19:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9a8c5dfa",
+              "page": 7,
+              "said": "December 1, 15 & 22 | 7pm | Church All are invited to join us for an evening of Adoration and spiritual reflection."
+            }
+          ],
+          "why": "R1, POLICY rule 3: a dated public Adoration evening in the church at 7 PM, also in the pastor's letter (p3 'Adoration of the Blessed Sacrament with Confessions every Tuesday evening at 7PM') and the p4 calendar ('7:00pm—Advent & Confession (Church)' on Dec 1). It has no end time, so it is not shown to fall inside the chapel hours (R37).",
+          "at": "2026-12-01T18:07:00Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-12-15 19:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9a8c5dfa",
+              "page": 7,
+              "said": "December 1, 15 & 22 | 7pm | Church All are invited to join us for an evening of Adoration and spiritual reflection."
+            }
+          ],
+          "why": "R1, POLICY rule 3: a dated public Adoration evening in the church at 7 PM, also in the pastor's letter (p3 'Adoration of the Blessed Sacrament with Confessions every Tuesday evening at 7PM') and the p4 calendar ('7:00pm—Advent & Confession (Church)' on Dec 1). It has no end time, so it is not shown to fall inside the chapel hours (R37).",
+          "at": "2026-12-01T18:07:04Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-12-22 19:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9a8c5dfa",
+              "page": 7,
+              "said": "December 1, 15 & 22 | 7pm | Church All are invited to join us for an evening of Adoration and spiritual reflection."
+            }
+          ],
+          "why": "R1, POLICY rule 3: a dated public Adoration evening in the church at 7 PM, also in the pastor's letter (p3 'Adoration of the Blessed Sacrament with Confessions every Tuesday evening at 7PM') and the p4 calendar ('7:00pm—Advent & Confession (Church)' on Dec 1). It has no end time, so it is not shown to fall inside the chapel hours (R37).",
+          "at": "2026-12-01T18:07:08Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-01 19:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9a8c5dfa",
+              "page": 7,
+              "said": "December 1, 15 & 22 | 7pm | Church ... The Sacrament of Reconciliation will also be offered."
+            }
+          ],
+          "why": "R10, POLICY Times: Confession offered during the dated Adoration takes its 7 PM start; p3 'Adoration of the Blessed Sacrament with Confessions every Tuesday evening at 7PM' and p4 '7:00pm—Advent & Confession (Church)' confirm it.",
+          "at": "2026-12-01T18:07:12Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s25"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-15 19:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9a8c5dfa",
+              "page": 7,
+              "said": "December 1, 15 & 22 | 7pm | Church ... The Sacrament of Reconciliation will also be offered."
+            }
+          ],
+          "why": "R10, POLICY Times: Confession offered during the dated Adoration takes its 7 PM start; p3 'Adoration of the Blessed Sacrament with Confessions every Tuesday evening at 7PM' and p4 '7:00pm—Advent & Confession (Church)' confirm it.",
+          "at": "2026-12-01T18:07:15Z"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s26"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-22 19:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "9a8c5dfa",
+              "page": 7,
+              "said": "December 1, 15 & 22 | 7pm | Church ... The Sacrament of Reconciliation will also be offered."
+            }
+          ],
+          "why": "R10, POLICY Times: Confession offered during the dated Adoration takes its 7 PM start; p3 'Adoration of the Blessed Sacrament with Confessions every Tuesday evening at 7PM' and p4 '7:00pm—Advent & Confession (Church)' confirm it.",
+          "at": "2026-12-01T18:07:19Z"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 17:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 00:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s32"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 09:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d10",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s33"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 11:00 @st-isaac-jogues-marlton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

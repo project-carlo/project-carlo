@@ -1,0 +1,2072 @@
+{
+  "schema_version": 1,
+  "parish_slug": "jesus-the-good-shepherd-beverly",
+  "status": "approved",
+  "as_of": "2026-11-29T17:51:56Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T18:36:30Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:50:09Z",
+  "summary": "One church, St. Joseph, Beverly; all four bulletins (image-only) print the same trilingual schedule box: Sat 5 PM English and 7:30 PM Portuguese, Sun 9 AM English and 11 AM Spanish, weekday Mass 9 AM, Holy Hours Tue/Wed/Thu, Saturday confession. Dated: Dec 4 Simbang Gabi, Dec 8 7 PM Portuñol Mass, Christmas Masses. Open: a Monday 9 AM Mass, missing from the box but in every week's intentions and on the website.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+      "fetched_at": "2026-11-29T17:51:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "81322cfe3350a6735498a825a536da992f59b0d9eb1f6f8dfa9fb4983116b8a0",
+      "fetched_at": "2026-11-24T00:08:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5730939c83584caec3ccf0a111ecacd36fc4f6a044fd34721782223630cb73a1",
+      "fetched_at": "2026-11-15T16:48:36Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6b911bb5eac196c603dcdd452a21839ef957855d7c4ba41bcf0be0a450081346",
+      "fetched_at": "2026-11-08T15:56:57Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+      "bulletins": [
+        "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+        "81322cfe3350a6735498a825a536da992f59b0d9eb1f6f8dfa9fb4983116b8a0",
+        "5730939c83584caec3ccf0a111ecacd36fc4f6a044fd34721782223630cb73a1",
+        "6b911bb5eac196c603dcdd452a21839ef957855d7c4ba41bcf0be0a450081346"
+      ],
+      "cached": false,
+      "cost_usd": 0.003912,
+      "at": "2026-12-01T18:42:21.463731+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "SUNDAY MASS IN ENGLISH SATURDAY VIGIL | 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "SUNDAY MASS IN ENGLISH SATURDAY VIGIL | 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "SUNDAY MASS IN ENGLISH SATURDAY VIGIL | 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "SUNDAY MASS IN ENGLISH SATURDAY VIGIL | 5 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY VIGIL | 5 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions list Saturday 5:00 pm each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "MISSA DOMINICAL EM PORTUGUÊS SÁBADOS | 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "MISSA DOMINICAL EM PORTUGUÊS SÁBADOS | 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "MISSA DOMINICAL EM PORTUGUÊS SÁBADOS | 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "MISSA DOMINICAL EM PORTUGUÊS SÁBADOS | 7:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SÁBADOS | 7:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the intentions list Saturday 7:30 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "SUNDAY MASS IN ENGLISH ... SUNDAYS | 9 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "SUNDAY MASS IN ENGLISH ... SUNDAYS | 9 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "SUNDAY MASS IN ENGLISH ... SUNDAYS | 9 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "SUNDAY MASS IN ENGLISH ... SUNDAYS | 9 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAYS | 9 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "MISA DOMINICAL EN ESPAÑOL DOMINGOS | 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "MISA DOMINICAL EN ESPAÑOL DOMINGOS | 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "MISA DOMINICAL EN ESPAÑOL DOMINGOS | 11 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "MISA DOMINICAL EN ESPAÑOL DOMINGOS | 11 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DOMINGOS | 11 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the p7 intentions list 9:00 am Tuesday to Friday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the p7 intentions list 9:00 am Tuesday to Friday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the p7 intentions list 9:00 am Tuesday to Friday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all four issues read; the p7 intentions list 9:00 am Tuesday to Friday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 7,
+          "said": "MONDAY, NOVEMBER 30 / 23 / 16 / 9 — 9:00 am † [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 7,
+          "said": "MONDAY, NOVEMBER 30 / 23 / 16 / 9 — 9:00 am † [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 7,
+          "said": "MONDAY, NOVEMBER 30 / 23 / 16 / 9 — 9:00 am † [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 7,
+          "said": "MONDAY, NOVEMBER 30 / 23 / 16 / 9 — 9:00 am † [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "DAILY MASS IN ENGLISH TUESDAY TO FRIDAY | 9AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.jesusthegoodshepherd.org/home/mass-times",
+          "said": "Weekday Mass | Misa diaria | Missa diária Monday/ Lunes/ Segunda-feira - Friday/ Viernes /S exta-feira - 9:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.jesusthegoodshepherd.org/",
+          "said": "Daily Mass Mon-Fri - 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 7,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p7 “MONDAY, NOVEMBER 30\n9:00 am † Sammuel Calderon r/b Fr. Jorge”"
+        }
+      ],
+      "rationale": "R28/C1: the p1 box of all four issues says Tuesday to Friday, but the p7 intentions of all four (Nov 9, 16, 23, 30) list a 9:00 am Monday Mass with a named intention, and both website pages say Mon-Fri 9:00am (otherwise matching the bulletin). Leaning include: four weeks of intentions plus the parish site outweigh the box line (R35, R6); C1 leans out only where the conflict is unresolved, and here the site sides with the intentions.",
+      "question": "Add a Monday 9:00 AM Mass? The schedule box says Tuesday to Friday, but every week's intentions and the website include Monday.",
+      "options": [
+        {
+          "label": "Mondays 9:00 AM",
+          "entry": {
+            "church_slug": "st-joseph-beverly",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2cdf23e7afe1",
+        "at": "2026-12-01T23:50:09Z"
+      }
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour in English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "HOLY HOUR IN ENGLISH TUESDAYS | 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "HOLY HOUR IN ENGLISH TUESDAYS | 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "HOLY HOUR IN ENGLISH TUESDAYS | 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "HOLY HOUR IN ENGLISH TUESDAYS | 7 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.jesusthegoodshepherd.org/",
+          "said": "Adoration Tues - 7:00pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “HOLY HOUR\nIN ENGLISH\nTUESDAYS | 7 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY (a Holy Hour is Adoration): p1 box of all four issues; the website lists it under Adoration. No end time printed, so none recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour in Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "HORA SANTA EN ESPAÑOL MIÉRCOLES | 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "HORA SANTA EN ESPAÑOL MIÉRCOLES | 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "HORA SANTA EN ESPAÑOL MIÉRCOLES | 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "HORA SANTA EN ESPAÑOL MIÉRCOLES | 7 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.jesusthegoodshepherd.org/",
+          "said": "Adoration Wed - 7:00pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “HORA SANTA\nEN ESPAÑOL\nMIÉRCOLES | 7 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY (a Holy Hour is Adoration): p1 box of all four issues; the website lists it under Adoration. No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour in Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "HORA SANTA EM PORTUGUÊS QUINTA-FEIRA | 8 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "HORA SANTA EM PORTUGUÊS QUINTA-FEIRA | 8 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "HORA SANTA EM PORTUGUÊS QUINTA-FEIRA | 8 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "HORA SANTA EM PORTUGUÊS QUINTA-FEIRA | 8 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.jesusthegoodshepherd.org/",
+          "said": "Adoration Thurs - 8:00pm (Português)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “HORA SANTA\nEM PORTUGUÊS\nQUINTA-FEIRA | 8 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY (a Holy Hour is Adoration): p1 box of all four issues; the website lists it under Adoration. No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:45",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "CONFESSIONS SATURDAY | 3:45 - 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 1,
+          "said": "CONFESSIONS SATURDAY | 3:45 - 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5730939c",
+          "page": 1,
+          "said": "CONFESSIONS SATURDAY | 3:45 - 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6b911bb5",
+          "page": 1,
+          "said": "CONFESSIONS SATURDAY | 3:45 - 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 2,
+          "said": "Every Saturday from 3:45 to 4:45 pm, and anytime by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Every Saturday from 3:45 pm to 4:45 pm, and anytime by appointment.”"
+        }
+      ],
+      "rationale": "R1: p1 box and p2 sacraments column of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 1,
+          "said": "And anytime, by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; Spanish/Portuguese"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 6,
+          "said": "Solemnity of the Immaculate Conception December 8 ... Misa en Portuñol a las 7 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Solemnity of the Immaculate Conception\nDecember 8\nMisa en Portugués a las 7 pm”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule is dated (POLICY rule 7). 'Portuñol' is a bilingual Spanish/Portuguese Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 6,
+          "said": "December 8 Mass in English at 9 am"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: Dec 8 is a Tuesday and 9 AM is the weekly Tuesday Mass, which covers it; not recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 6,
+          "said": "Simbang Gabi 2026 SCHEDULE ... Fri. Dec. 4, 2026 | Jesus the Good Shepherd | Beverly | 7:00 PM | Fr. Jorge A. Bedoya"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81322cfe",
+          "page": 6,
+          "said": "same Simbang Gabi 2026 schedule"
+        }
+      ],
+      "rationale": "R1, R16: the Simbang Gabi novena Mass (celebrant named) hosted at the parish church on Dec 4; open to all. The other nights are at other parishes (R22).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 6,
+          "said": "Simbang Gabi 2026: Nov 28-Dec 6 at St. Charles Borromeo Cinnaminson, Christ the King Haddonfield, St. Mary of the Lakes Medford, St. Casimir Riverside, St. Joan of Arc Marlton"
+        }
+      ],
+      "rationale": "R22: the other Simbang Gabi nights are at other parishes' churches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; English; Christmas Pageant"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 3,
+          "said": "Christmas Mass Schedule in English Christmas Eve, December 24 — 4:00 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 6,
+          "said": "Christmas Pageant Thursday, December 24, at 4 pm during our Christmas Eve Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Christmas Eve,\nDecember 24 —\n4:00 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule (dated, outside the weekly schedule).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 4,
+          "said": "Horario de las Misas de Navidad en Español Misa de Nochebuena, Diciembre 24 — 6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Misa de Nochebuena,\nDiciembre 24 —\n6:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; Portuguese"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 5,
+          "said": "Horários das Missas de Natal em Português Missa da Vigília do Natal, Dezembro 24 — 8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Missa da Vigília do Natal,\nDezembro 24 —\n8:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 3,
+          "said": "Christmas Day, December 25 — 8:00 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Christmas Day,\nDecember 25 —\n8:00 AM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule. Dec 25 is a Friday; the 9 AM weekday Mass is not said to be cancelled, so none is recorded (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 4,
+          "said": "Misa de Navidad, Diciembre 25 — 10:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Misa de Navidad,\nDiciembre 25 —\n10:00 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-beverly",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; Portuguese"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5738c200",
+          "page": 5,
+          "said": "Missa de Natal, Dezembro 25 — 12 do meio-dia"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Missa de Natal,\nDezembro 25 —\n12 do meio-dia”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule; 'meio-dia' is noon.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "694b83c9cab43df6acdaad10a533e36a",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T18:42:21.463731+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5738c20075ff15cde55fdb5ddd940927fe2886aebb7300df056a22fd435a8de8",
+        "fetched_at": "2026-11-29T17:51:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "81322cfe3350a6735498a825a536da992f59b0d9eb1f6f8dfa9fb4983116b8a0",
+        "fetched_at": "2026-11-24T00:08:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "5730939c83584caec3ccf0a111ecacd36fc4f6a044fd34721782223630cb73a1",
+        "fetched_at": "2026-11-15T16:48:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "6b911bb5eac196c603dcdd452a21839ef957855d7c4ba41bcf0be0a450081346",
+        "fetched_at": "2026-11-08T15:56:57Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003912,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "MONDAY, NOVEMBER 30\n9:00 am † Sammuel Calderon r/b Fr. Jorge"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "MONDAY, NOVEMBER 23\n9:00 am † Elizabeth Johnson r/b Family"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "MONDAY, NOVEMBER 16\n9:00 am † Cristina Imparato r/b Fr. Jorge"
+          },
+          {
+            "bulletin": "B4",
+            "page": 7,
+            "quote": "MONDAY, NOVEMBER 9\n9:00 am † Roberto López r/b Fr. Jorge"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "DAILY MASS\nIN ENGLISH\nTUESDAY TO FRIDAY | 9AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY VIGIL | 5 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY VIGIL | 5 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY VIGIL | 5 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SATURDAY VIGIL | 5 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SÁBADOS | 7:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SÁBADOS | 7:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SÁBADOS | 7:30 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SÁBADOS | 7:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAYS | 9 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAYS | 9 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAYS | 9 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SUNDAYS | 9 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DOMINGOS | 11 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DOMINGOS | 11 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DOMINGOS | 11 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "DOMINGOS | 11 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:45",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Every Saturday from 3:45 pm to 4:45 pm, and anytime by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Every Saturday from 3:45 pm to 4:45 pm, and anytime by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Every Saturday from 3:45 pm to 4:45 pm, and anytime by appointment."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Every Saturday from 3:45 pm to 4:45 pm, and anytime by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "HOLY HOUR\nIN ENGLISH\nTUESDAYS | 7 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HOLY HOUR\nIN ENGLISH\nTUESDAYS | 7 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "HOLY HOUR\nIN ENGLISH\nTUESDAYS | 7 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "HOLY HOUR\nIN ENGLISH\nTUESDAYS | 7 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "HORA SANTA\nEN ESPAÑOL\nMIÉRCOLES | 7 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HORA SANTA\nEN ESPAÑOL\nMIÉRCOLES | 7 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "HORA SANTA\nEN ESPAÑOL\nMIÉRCOLES | 7 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "HORA SANTA\nEN ESPAÑOL\nMIÉRCOLES | 7 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "HORA SANTA\nEM PORTUGUÊS\nQUINTA-FEIRA | 8 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HORA SANTA\nEM PORTUGUÊS\nQUINTA-FEIRA | 8 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "HORA SANTA\nEM PORTUGUÊS\nQUINTA-FEIRA | 8 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "HORA SANTA\nEM PORTUGUÊS\nQUINTA-FEIRA | 8 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese; Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Solemnity of the Immaculate Conception\nDecember 8\nMisa en Portugués a las 7 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Christmas Eve,\nDecember 24 —\n4:00 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Misa de Nochebuena,\nDiciembre 24 —\n6:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese; Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Missa da Vigília do Natal,\nDezembro 24 —\n8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Christmas Day,\nDecember 25 —\n8:00 AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Misa de Navidad,\nDiciembre 25 —\n10:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-joseph-beverly",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese; Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Missa de Natal,\nDezembro 25 —\n12 do meio-dia"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ee213e45b6faa178170cb252731441751f800754ee0082fd67055b381fbae04d",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-04 19:00 @st-joseph-beverly",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "5738c200",
+              "page": 6,
+              "said": "Simbang Gabi 2026 SCHEDULE — DATE | HOST PARISH | LOCATION | TIME | CELEBRANT — Fri. Dec. 4, 2026 | Jesus the Good Shepherd | Beverly | 7:00 PM | Fr. Jorge A. Bedoya"
+            }
+          ],
+          "why": "R1, R16: Simbang Gabi is the Filipino Advent novena of Masses, and the poster gives each night a celebrant priest. The Dec 4 night is hosted at the parish's own church at 7:00 PM, it is a public parish-promoted event, and the date is after as_of. The word 'Mass' isn't printed, but the celebrant column shows it is a Mass, not a devotion.",
+          "at": "2026-12-01T18:42:41Z"
+        }
+      }
+    ]
+  }
+}

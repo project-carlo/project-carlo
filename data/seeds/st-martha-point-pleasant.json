@@ -1,0 +1,1954 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-martha-point-pleasant",
+  "status": "approved",
+  "as_of": "2026-11-29T17:52:47Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T14:47:34Z",
+  "reviewer": "agent:seed-review@2cdf23e7afe1",
+  "approved_at": "2026-12-01T23:49:44Z",
+  "summary": "One church. Weekend (Sat 4:30 PM; Sun 7:30, 10, 12), Tue-Fri 9 AM Masses and Saturday 3-4 PM Confession agree in all four bulletins. The newest issue replaces the Dec 1-4 weekday Masses with Communion Services (cancelled) and prints the Advent confessions and Christmas Masses (dated). No Adoration is printed in any issue. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+      "fetched_at": "2026-11-29T17:52:47Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "bfca88b02e2d6d7ba1156d9d1c85eb332eac413191aaf7dc3cab08bb308d795a",
+      "fetched_at": "2026-11-24T00:09:31Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "1dacc82ab8b25fb2562e6e49d907386324b19a7e90a58850b10cfbcb4e0aed13",
+      "fetched_at": "2026-11-15T16:49:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f2061cbe4dbc6a82da65bc78bffc0f149c62e6a707b8750d0a2e1ae4af710b73",
+      "fetched_at": "2026-11-08T15:58:16Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+      "bulletins": [
+        "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+        "bfca88b02e2d6d7ba1156d9d1c85eb332eac413191aaf7dc3cab08bb308d795a",
+        "1dacc82ab8b25fb2562e6e49d907386324b19a7e90a58850b10cfbcb4e0aed13",
+        "f2061cbe4dbc6a82da65bc78bffc0f149c62e6a707b8750d0a2e1ae4af710b73"
+      ],
+      "cached": false,
+      "cost_usd": 0.008999,
+      "at": "2026-12-01T14:50:17.551786+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Saturday Vigil 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfca88b0",
+          "page": 1,
+          "said": "Saturday Vigil 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1dacc82a",
+          "page": 1,
+          "said": "Saturday Vigil 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f2061cbe",
+          "page": 1,
+          "said": "Saturday Vigil 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil           4:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the intentions (p2) list it each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfca88b0",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1dacc82a",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f2061cbe",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday                   7:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the intentions (p2) list each Sunday time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfca88b0",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1dacc82a",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f2061cbe",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the intentions (p2) list each Sunday time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfca88b0",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1dacc82a",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f2061cbe",
+          "page": 1,
+          "said": "Sunday 7:30 am 10:00 am 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00 noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the intentions (p2) list each Sunday time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfca88b0",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1dacc82a",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f2061cbe",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday - Friday         9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the older issues' intentions list 9:00 am Masses Tue-Fri. No Monday Mass (Nov 9's 9:00 line is a novena prayed in private).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfca88b0",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1dacc82a",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f2061cbe",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday - Friday         9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the older issues' intentions list 9:00 am Masses Tue-Fri. No Monday Mass (Nov 9's 9:00 line is a novena prayed in private).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfca88b0",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1dacc82a",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f2061cbe",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday - Friday         9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the older issues' intentions list 9:00 am Masses Tue-Fri. No Monday Mass (Nov 9's 9:00 line is a novena prayed in private).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfca88b0",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1dacc82a",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f2061cbe",
+          "page": 1,
+          "said": "Daily Mass: Tuesday - Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday - Friday         9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all four bulletins read; the older issues' intentions list 9:00 am Masses Tue-Fri. No Monday Mass (Nov 9's 9:00 line is a novena prayed in private).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Confessions: Saturday, 3:00 - 4:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfca88b0",
+          "page": 1,
+          "said": "Confessions: Saturday, 3:00 - 4:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "1dacc82a",
+          "page": 1,
+          "said": "Confessions: Saturday, 3:00 - 4:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f2061cbe",
+          "page": 1,
+          "said": "Confessions: Saturday, 3:00 - 4:00 pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: Saturday, 3:00 - 4:00 pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments box of all four bulletins read; p2's December list (Dec 5, 12, 19, 3:00-4:00 pm) repeats it, so no dated duplicates (POLICY, Weekly or dated 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Tuesday, December 1, 2026 9:00 am Communion Service (likewise Wednesday Dec 2, Thursday Dec 3, Friday Dec 4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, December 1, 2026\n 9:00 am Communion Service”"
+        }
+      ],
+      "rationale": "POLICY, What to extract; R16: the intentions replace each weekday 9:00 am Mass of Dec 1-4 with a Communion Service, which is not a Mass, so each date's Mass is cancelled. The prior issue did the same for Tue Nov 24 (bfca88b0 p2), now before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Tuesday, December 1, 2026 9:00 am Communion Service (likewise Wednesday Dec 2, Thursday Dec 3, Friday Dec 4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, December 2, 2026\n 9:00 am Communion Service”"
+        }
+      ],
+      "rationale": "POLICY, What to extract; R16: the intentions replace each weekday 9:00 am Mass of Dec 1-4 with a Communion Service, which is not a Mass, so each date's Mass is cancelled. The prior issue did the same for Tue Nov 24 (bfca88b0 p2), now before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Tuesday, December 1, 2026 9:00 am Communion Service (likewise Wednesday Dec 2, Thursday Dec 3, Friday Dec 4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, December 3, 2026\n   9:00 am    Communion Service”"
+        }
+      ],
+      "rationale": "POLICY, What to extract; R16: the intentions replace each weekday 9:00 am Mass of Dec 1-4 with a Communion Service, which is not a Mass, so each date's Mass is cancelled. The prior issue did the same for Tue Nov 24 (bfca88b0 p2), now before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Tuesday, December 1, 2026 9:00 am Communion Service (likewise Wednesday Dec 2, Thursday Dec 3, Friday Dec 4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday, December 4, 2026\n   9:00 am    Communion Service”"
+        }
+      ],
+      "rationale": "POLICY, What to extract; R16: the intentions replace each weekday 9:00 am Mass of Dec 1-4 with a Communion Service, which is not a Mass, so each date's Mass is cancelled. The prior issue did the same for Tue Nov 24 (bfca88b0 p2), now before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Confessions in December: Wednesday, Dec. 2,9 & 16th - 6:30 pm to 7:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, Dec. 2,9 & 16th - 6:30 pm to 7:30 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 3: dated Advent confessions printed with their dates in the Christmas schedule; on or after as_of (R16). Not in the older issues, which predate the Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Confessions in December: Wednesday, Dec. 2,9 & 16th - 6:30 pm to 7:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, Dec. 2,9 & 16th - 6:30 pm to 7:30 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 3: dated Advent confessions printed with their dates in the Christmas schedule; on or after as_of (R16). Not in the older issues, which predate the Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Confessions in December: Wednesday, Dec. 2,9 & 16th - 6:30 pm to 7:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, Dec. 2,9 & 16th - 6:30 pm to 7:30 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 3: dated Advent confessions printed with their dates in the Christmas schedule; on or after as_of (R16). Not in the older issues, which predate the Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-18",
+        "start_time": "16:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Friday, Dec.18th 4:00 pm to 8:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday, Dec.18th 4:00 pm to 8:00 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 3: a dated confession in the Christmas schedule's December confession list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Christmas Eve Mass Times: 4:00 pm, 5:45 pm & Midnight Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Eve Mass Times:\n4:00 pm, 5:45 pm & Midnight Mass”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: Christmas Eve Masses outside the weekly schedule, dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Christmas Eve Mass Times: 4:00 pm, 5:45 pm & Midnight Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Eve Mass Times:\n4:00 pm, 5:45 pm & Midnight Mass”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: Christmas Eve Masses outside the weekly schedule, dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Christmas Eve Mass Times: 4:00 pm, 5:45 pm & Midnight Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Eve Mass Times:\n4:00 pm, 5:45 pm & Midnight Mass”"
+        }
+      ],
+      "rationale": "R1: the Midnight Mass begins at 12:00 AM on December 25 (recorded as other seeds here record it).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Christmas Day Mass Time: 7:30 am, 10:00 am & 12 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Day Mass Time:\n7:30 am, 10:00 am & 12 noon”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: Christmas Day Masses, dated. The Friday 9:00 am weekly Mass is left alone (R17: no cancellation is stated).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Christmas Day Mass Time: 7:30 am, 10:00 am & 12 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Day Mass Time:\n7:30 am, 10:00 am & 12 noon”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: Christmas Day Masses, dated. The Friday 9:00 am weekly Mass is left alone (R17: no cancellation is stated).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martha-point-pleasant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 2,
+          "said": "Christmas Day Mass Time: 7:30 am, 10:00 am & 12 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Day Mass Time:\n7:30 am, 10:00 am & 12 noon”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: Christmas Day Masses, dated. The Friday 9:00 am weekly Mass is left alone (R17: no cancellation is stated).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ce5321f",
+          "page": 1,
+          "said": "Rosary: Tuesday-Friday, 8:30 am"
+        }
+      ],
+      "rationale": "R24, R26: the Rosary and the Wednesday/Thursday novenas are devotions, not Mass, Confession or Adoration; nothing to record.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e8a9aec4bd71aaac3722341034f3ced7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-01T14:50:17.551786+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1ce5321fd2f036a4a6595f29dd839ef4cd34a6bc34463a6e35e87209c30273c9",
+        "fetched_at": "2026-11-29T17:52:47Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "bfca88b02e2d6d7ba1156d9d1c85eb332eac413191aaf7dc3cab08bb308d795a",
+        "fetched_at": "2026-11-24T00:09:31Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "1dacc82ab8b25fb2562e6e49d907386324b19a7e90a58850b10cfbcb4e0aed13",
+        "fetched_at": "2026-11-15T16:49:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "f2061cbe4dbc6a82da65bc78bffc0f149c62e6a707b8750d0a2e1ae4af710b73",
+        "fetched_at": "2026-11-08T15:58:16Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008999,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil           4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil           4:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil           4:30 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday Vigil           4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday                   7:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday                   7:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday                   7:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday                   7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00 noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:00 noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "12:00 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tuesday - Friday         9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Saturday, 3:00 - 4:00 pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Saturday, 3:00 - 4:00 pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: Saturday, 3:00 - 4:00 pm."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confessions: Saturday, 3:00 - 4:00 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Eve Mass Times:\n4:00 pm, 5:45 pm & Midnight Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Eve Mass Times:\n4:00 pm, 5:45 pm & Midnight Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Eve Mass Times:\n4:00 pm, 5:45 pm & Midnight Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Day Mass Time:\n7:30 am, 10:00 am & 12 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Day Mass Time:\n7:30 am, 10:00 am & 12 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Day Mass Time:\n7:30 am, 10:00 am & 12 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, Dec. 2,9 & 16th - 6:30 pm to 7:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, Dec. 2,9 & 16th - 6:30 pm to 7:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, Dec. 2,9 & 16th - 6:30 pm to 7:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-18",
+          "start_time": "16:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, Dec.18th 4:00 pm to 8:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, December 1, 2026\n 9:00 am Communion Service"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, December 2, 2026\n 9:00 am Communion Service"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3, 2026\n   9:00 am    Communion Service"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-martha-point-pleasant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, December 4, 2026\n   9:00 am    Communion Service"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a16f3dd1332897725c2d2f6b60ff162e986c0f8c7b297d0a704e2d7f40229932",
+    "differences": []
+  }
+}

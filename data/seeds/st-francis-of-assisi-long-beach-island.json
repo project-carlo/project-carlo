@@ -1,0 +1,1871 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-francis-of-assisi-long-beach-island",
+  "status": "approved",
+  "as_of": "2026-11-24T00:09:18Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T06:16:36Z",
+  "reviewer": "agent:seed-review@a127908ba20d",
+  "approved_at": "2026-12-02T09:20:49Z",
+  "summary": "One open church (Brant Beach); the other three are closed for the off-season. All three issues and the website give the same times: daily 9 AM Mon-Sat, Sat 5 PM, Sun 8:30, 10, 11:30, Sat Confession 3:30-4:30. Open: whether to limit them to the printed Oct 17/18-Dec 19/20 dates (leaning every week), and the church of the Dec 12 Reconciliation Service. Wednesday Adoration moved to Beach Haven but no time is printed.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "83dbd7b3dacd1d1b019e8287096df06b0e8d7982ac297acd3257dc6b99ea11d3",
+      "fetched_at": "2026-11-24T00:09:18Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "fc472294f8e7350fb2edf700986d522e5341f882b3b697135c8d660833cebeab",
+      "fetched_at": "2026-11-15T16:49:33Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d52213b263d6a33df32ce4238582b68739c3ea4304112178c9d0cec3e7d6fb46",
+      "fetched_at": "2026-11-08T15:57:48Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "83dbd7b3dacd1d1b019e8287096df06b0e8d7982ac297acd3257dc6b99ea11d3",
+      "bulletins": [
+        "83dbd7b3dacd1d1b019e8287096df06b0e8d7982ac297acd3257dc6b99ea11d3",
+        "fc472294f8e7350fb2edf700986d522e5341f882b3b697135c8d660833cebeab",
+        "d52213b263d6a33df32ce4238582b68739c3ea4304112178c9d0cec3e7d6fb46"
+      ],
+      "cached": false,
+      "cost_usd": 0.004185,
+      "at": "2026-12-02T06:20:02.111493+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "-Sat.: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "-Sat.: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "-Sat.: 5:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "November 28/29- December 19/20, 2026 ST. FRANCIS OF ASSISI - Brant Beach 9:00 AM Daily Mass (Mon.-Sat.) - Sat .: 5:00 PM | Confession: 3:30-4:30 PM - Sun .: 8:30 AM, *10:00 AM (Livestream), 11:30 AM"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "-Sat.: 5:00 PM | Confession: 3:30-4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc472294",
+          "page": 5,
+          "said": "-Sat.: 5:00 PM | Confession: 3:30-4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d52213b2",
+          "page": 5,
+          "said": "-Sat.: 5:00 PM | Confession: 3:30-4:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stfrancisparishlbi.org/mass-schedule",
+          "said": "Confession are Saturdays 3:30 - 4:30 pm in the Brant Beach Church"
+        }
+      ],
+      "rationale": "R30: the newest box (p5) is headed \"Mass Schedule Oct. 17/18-Dec. 19/20\"; the Nov 8 and 15 issues head the same times \"Oct. 17/18-Nov. 21/22\", and the website prints identical blocks for Oct 17/18-Nov 21/22 and Nov 28/29-Dec 19/20. The end date is extended as each block is published, so it reads as a publishing horizon; the Oct 17 start marks the off-season switch (the other three churches CLOSED). Leaning every week: a season would drop all times after Dec 20 and recur each year. Doubt: nothing says what the Christmas and winter schedule after Dec 20 is.",
+      "question": "Record the Brant Beach weekly schedule every week, or only for its printed dates (Oct 17/18-Dec 19/20)?",
+      "options": [
+        {
+          "label": "Every week",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Oct 17-Dec 20 only",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 10,
+              "start_day": 17,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      },
+      "group": "season"
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Communal Reconciliation Service with individual absolution"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 4,
+          "said": "Saturday, December 12 ... 10:00 AM Advent Communal Reconciliation Service with Individual Penance and Absolution"
+        },
+        {
+          "source": "c1",
+          "bulletin": "83dbd7b3dacd1d1b019e8287096df06b0e8d7982ac297acd3257dc6b99ea11d3",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “10:00 AM Advent Communal Reconciliation Service with Individual Penance and Absolution”"
+        }
+      ],
+      "rationale": "R32: the p4 'Coming Up in Our Liturgy Schedule' card names no church. Brant Beach is the only church open (p5: the other three CLOSED) and holds every Mass, including the 9:00 AM Guadalupe liturgy listed just above it. Doubt: the repointing project at the Brant Beach Church moved Wednesday Adoration to Beach Haven (p5), so a weekday service could be there too. Individual confession is offered, so it is a Confession (POLICY); no end time is printed.",
+      "question": "Where is the Advent Communal Reconciliation Service (individual absolution), Saturday December 12, 10:00 AM?",
+      "options": [
+        {
+          "label": "Brant Beach",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-brant-beach",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-12",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Communal Reconciliation Service with individual absolution"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@a127908ba20d",
+        "at": "2026-12-02T09:20:49Z"
+      }
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 5,
+          "said": "Wednesday Adoration will temporarily move to the Beach Haven Church beginning Wednesday, November 25, 2026, until further notice."
+        }
+      ],
+      "rationale": "R26: Wednesday Adoration (now at St. Thomas Aquinas, Beach Haven, during the Brant Beach repointing) has no time in any of the three issues read or on the website's Mass and Confession page, so there is nothing to record. Update mode should pick up a time if one is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-brant-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "83dbd7b3",
+          "page": 4,
+          "said": "Saturday, December 12 9:00 AM Special Daily Liturgy for Our Lady of Guadalupe"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: the feast is kept at the regular Saturday 9:00 AM Mass, which the weekly slot covers.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "7203329946dcd0841efe249b146ee8cb",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T06:20:02.111493+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "83dbd7b3dacd1d1b019e8287096df06b0e8d7982ac297acd3257dc6b99ea11d3",
+        "fetched_at": "2026-11-24T00:09:18Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "fc472294f8e7350fb2edf700986d522e5341f882b3b697135c8d660833cebeab",
+        "fetched_at": "2026-11-15T16:49:33Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "d52213b263d6a33df32ce4238582b68739c3ea4304112178c9d0cec3e7d6fb46",
+        "fetched_at": "2026-11-08T15:57:48Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004185,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n9:00 AM Daily Mass (Mon.-Sat.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n-Sat.: 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sat.: 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sat.: 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sun.: 8:30 AM, *10:00 AM, 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 10,
+            "start_day": 17,
+            "end_month": 12,
+            "end_day": 20
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Dec. 19/20\nST. FRANCIS OF ASSISI - Brant Beach\n-Sat.: 5:00 PM | Confession: 3:30-4:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sat.: 5:00 PM | Confession: 3:30-4:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Mass Schedule\nOct. 17/18-Nov. 21/22\nST. FRANCIS OF ASSISI - Brant Beach\n-Sat.: 5:00 PM | Confession: 3:30-4:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-brant-beach",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent communal service",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "10:00 AM Advent Communal Reconciliation Service with Individual Penance and Absolution"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f5560365ef5d8c110fc6221ec7663e372187c3ea9e7c032daf5335256bbbe6be",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o1",
+          "o2",
+          "o3",
+          "o4",
+          "o5",
+          "o6"
+        ],
+        "slots": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
+        ],
+        "opinion_said": "mass Mon,Tue,Wed,Thu,Fri,Sat 09:00 @st-francis-of-assisi-brant-beach season=10-12",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o7"
+        ],
+        "slots": [
+          "s7"
+        ],
+        "opinion_said": "mass Sat 17:00 @st-francis-of-assisi-brant-beach season=10-12",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o8"
+        ],
+        "slots": [
+          "s8"
+        ],
+        "opinion_said": "mass Sun 08:30 @st-francis-of-assisi-brant-beach season=10-12",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [
+          "s9"
+        ],
+        "opinion_said": "mass Sun 10:00 @st-francis-of-assisi-brant-beach season=10-12",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o10"
+        ],
+        "slots": [
+          "s10"
+        ],
+        "opinion_said": "mass Sun 11:30 @st-francis-of-assisi-brant-beach season=10-12",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o11"
+        ],
+        "slots": [
+          "s11"
+        ],
+        "opinion_said": "confession Sat 15:30-16:30 @st-francis-of-assisi-brant-beach season=10-12",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

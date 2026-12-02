@@ -1,0 +1,2223 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-catherine-laboure-north-middletown",
+  "status": "approved",
+  "as_of": "2026-11-29T17:30:22Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T04:20:30Z",
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:49:46Z",
+  "summary": "One church. Weekend, weekday, Monday Adoration and Confession times agree in the schedule box of all four issues (Nov 8-29) and the parish website. Dated: Advent/Holy Family Vespers Adoration (Dec 13, 27), Dec 21 confessions, Christmas Masses. Open: whether the intentions' 9:00 AM Thursday Dec 3 Mass replaces the weekly 8:00.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+      "fetched_at": "2026-11-29T17:30:22Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "801d0eda47b7bebb3d1b823df0a9657b12a2ef9b33cffcc7a4ec102145342054",
+      "fetched_at": "2026-11-23T23:55:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "308b111fdd012c6712c00278a8ce683d25b036f60264c65330d9bb58dd94d646",
+      "fetched_at": "2026-11-15T15:41:14Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7dfb4b437737103db4ed06b22480447f8495039409bb619cf7733217a3ff972f",
+      "fetched_at": "2026-11-08T15:14:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+      "bulletins": [
+        "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+        "801d0eda47b7bebb3d1b823df0a9657b12a2ef9b33cffcc7a4ec102145342054",
+        "308b111fdd012c6712c00278a8ce683d25b036f60264c65330d9bb58dd94d646",
+        "7dfb4b437737103db4ed06b22480447f8495039409bb619cf7733217a3ff972f"
+      ],
+      "cached": false,
+      "cost_usd": 0.004036,
+      "at": "2026-12-02T04:24:48.795142+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Weekly Schedule Saturday Vigil 5:30 pm (Sung Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Weekly Schedule Saturday Vigil 5:30 pm (Sung Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Weekly Schedule Saturday Vigil 5:30 pm (Sung Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Weekly Schedule Saturday Vigil 5:30 pm (Sung Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil\n5:30 pm (Sung Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues; the website's schedule page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Sunday Morning 7:30 am (Spoken Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Sunday Morning 7:30 am (Spoken Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Sunday Morning 7:30 am (Spoken Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Sunday Morning 7:30 am (Spoken Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Morning\n7:30 am (Spoken Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Traditional Latin Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "9:00 am (Traditional Latin Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "9:00 am (Traditional Latin Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "9:00 am (Traditional Latin Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "9:00 am (Traditional Latin Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Morning\n9:00 am (Traditional Latin Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "11:00 am (Sung Mass with Incense)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "11:00 am (Sung Mass with Incense)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "11:00 am (Sung Mass with Incense)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "11:00 am (Sung Mass with Incense)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday Morning\n11:00 am (Sung Mass with Incense)”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Weekday Mass Mon 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Weekday Mass Mon 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Weekday Mass Mon 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Weekday Mass Mon 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekday Mass\nMon 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues; the intentions list a Monday 7:00 PM Mass every week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tue, Thu, Fri, Sat 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues; no Wednesday Mass (intentions: 'Wednesday - No Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tue, Thu, Fri, Sat 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues; no Wednesday Mass (intentions: 'Wednesday - No Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tue, Thu, Fri, Sat 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues; no Wednesday Mass (intentions: 'Wednesday - No Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tue, Thu, Fri, Sat 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues; no Wednesday Mass (intentions: 'Wednesday - No Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Traditional Latin Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Fri 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Fri 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Fri 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Fri 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 4,
+          "said": "12:00 PM - No Latin Mass today"
+        },
+        {
+          "source": "website",
+          "url": "https://stcathlaboure.org/?page_id=392",
+          "said": "Friday 12:00pm (Latin/TLM)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Fri 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues; the Nov 27 intentions and the website call it the Latin Mass. Its occasional 'No Latin Mass today' dates (Nov 13, Nov 27) are before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Confession Mon 6:00 pm - 6:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Confession Mon 6:00 pm - 6:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Confession Mon 6:00 pm - 6:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Confession Mon 6:00 pm - 6:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confession\nMon 6:00 pm - 6:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Sat 4:00 pm - 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Sat 4:00 pm - 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Sat 4:00 pm - 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Sat 4:00 pm - 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confession\nSat 4:00 pm - 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Eucharistic Adoration Monday 11:00 am - 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 2,
+          "said": "Eucharistic Adoration Monday 11:00 am - 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 2,
+          "said": "Eucharistic Adoration Monday 11:00 am - 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 2,
+          "said": "Eucharistic Adoration Monday 11:00 am - 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 3,
+          "said": "We have Eucharistic Adoration every Monday from 11:00 AM – 7:00 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration\nMonday 11:00 am - 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Weekly Schedule box of all four issues and in the pastor's letter.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Vespers"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 9,
+          "said": "Advent Vespers: Prepare for the Birth of our Savior with Evening Prayer and Eucharistic Adoration Sunday, December 13th 4:00 Adoration begins, 5:00 Vespers"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 6,
+          "said": "Advent Vespers ... Sunday, December 13th 4:00 Adoration begins, 5:00 Vespers"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 3: a dated Adoration; no end is printed (Adoration continues into Vespers), so end_time is null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-27",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Family Sunday Vespers"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 9,
+          "said": "Holy Family Sunday Vespers: Continue to welcome the birth of our Savior with Evening Prayer and Eucharistic Adoration Sunday, December 27th 4:00 Adoration begins, 5:00 Vespers"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 6,
+          "said": "Holy Family Sunday Vespers ... Sunday, December 20th 4:00 Adoration begins, 5:00 Vespers"
+        }
+      ],
+      "rationale": "R1, R40: the newest issue corrects the older poster's 'December 20th' to December 27th, which is Holy Family Sunday in 2026. Dated; no end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Last Confessions before Christmas"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 9,
+          "said": "Last Confessions before Christmas Day: Monday, December 21 5:30 – 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 6,
+          "said": "Last Confessions before Christmas Day: Monday, December 21 5:30 – 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Last Confessions before Christmas Day:\nMonday, December 21\n5:30 – 6:30 PM”"
+        }
+      ],
+      "rationale": "R1: a dated confession that starts before the weekly Monday 6:00-6:30 PM slot, so it is recorded on its own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 10,
+          "said": "Christmas Eve: 4:00 PM – The “Early Bird” Mass ... 5:30 PM – The “Silent Night” Mass ... 10:00 PM – The “Midnight” Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “4:00 PM – The “Early Bird” Mass; packed Church, great music, and incense used. Arrive early.”"
+        }
+      ],
+      "rationale": "R1: the Christmas Schedule poster; holy-day Masses outside the weekly schedule are dated (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 10,
+          "said": "Christmas Eve: 4:00 PM – The “Early Bird” Mass ... 5:30 PM – The “Silent Night” Mass ... 10:00 PM – The “Midnight” Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “5:30 PM – The “Silent Night” Mass; less crowded, quiet Mass with no music and no incense.”"
+        }
+      ],
+      "rationale": "R1: the Christmas Schedule poster; holy-day Masses outside the weekly schedule are dated (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 10,
+          "said": "Christmas Eve: 4:00 PM – The “Early Bird” Mass ... 5:30 PM – The “Silent Night” Mass ... 10:00 PM – The “Midnight” Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “10:00 PM – The “Midnight” Mass; full choir singing, instruments, and incense used.”"
+        }
+      ],
+      "rationale": "R1: the Christmas Schedule poster; holy-day Masses outside the weekly schedule are dated (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; Traditional Latin Mass"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 10,
+          "said": "Christmas Day: 9:30 AM – The “Traditional Latin” Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “9:30 AM – The “Traditional Latin” Mass; organist with a singer, no incense.”"
+        }
+      ],
+      "rationale": "R1: the Christmas Schedule poster. The weekly Friday Masses are not stated cancelled, so they are left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 10,
+          "said": "11:00 AM – The “Midday” Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “11:00 AM – The “Midday” Mass; organist with a singer and incense.”"
+        }
+      ],
+      "rationale": "R1: the Christmas Schedule poster (R17 as above).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 4,
+          "said": "Thursday, December 3 - St. Francis Xavier 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "801d0eda",
+          "page": 4,
+          "said": "Thursday, November 26 - Thanksgiving! 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "308b111f",
+          "page": 4,
+          "said": "Thursday, November 19 / November 12 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7dfb4b43",
+          "page": 4,
+          "said": "Thursday, November 19 / November 12 8:00 AM"
+        }
+      ],
+      "rationale": "R39/R40, leaning per precedent incarnation-st-james-ewing s14: only the intentions print 9:00, in the line where last week's Thanksgiving 9:00 AM stood; every schedule box and the website give Thursday 8:00 AM and no notice announces a change. Against the lean: the box says 'Please check Mass intentions page or website for any changes', and the line carries a new feast heading.",
+      "question": "Thursday, December 3: is the Mass at 9:00 AM instead of the weekly 8:00 AM?",
+      "options": [
+        {
+          "label": "No: a carried-over line, weekly 8 AM stands",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes: 9 AM Mass, 8 AM cancelled",
+          "entry": {
+            "church_slug": "st-catherine-laboure-north-middletown",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:46Z"
+      },
+      "group": "dec3"
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-laboure-north-middletown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 4,
+          "said": "Thursday, December 3 - St. Francis Xavier 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "32b9c3db",
+          "page": 2,
+          "said": "Tue, Thu, Fri, Sat 8:00 am"
+        }
+      ],
+      "rationale": "R39/R40, leaning per precedent incarnation-st-james-ewing s14: the cancellation half of the same question; see the 9 AM slot.",
+      "question": "Thursday, December 3: is the Mass at 9:00 AM instead of the weekly 8:00 AM?",
+      "options": [
+        {
+          "label": "No: a carried-over line, weekly 8 AM stands",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Yes: 9 AM Mass, 8 AM cancelled",
+          "entry": {
+            "church_slug": "st-catherine-laboure-north-middletown",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:49:46Z"
+      },
+      "group": "dec3"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "bc994744317e6495ba60e9cb900a04e8",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T04:24:48.795142+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "32b9c3db31ca2dd028290772cb03ef0cf3ed1c190b3c02d861478232d6f70177",
+        "fetched_at": "2026-11-29T17:30:22Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "801d0eda47b7bebb3d1b823df0a9657b12a2ef9b33cffcc7a4ec102145342054",
+        "fetched_at": "2026-11-23T23:55:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "308b111fdd012c6712c00278a8ce683d25b036f60264c65330d9bb58dd94d646",
+        "fetched_at": "2026-11-15T15:41:14Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "7dfb4b437737103db4ed06b22480447f8495039409bb619cf7733217a3ff972f",
+        "fetched_at": "2026-11-08T15:14:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004036,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil\n5:30 pm (Sung Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil\n5:30 pm (Sung Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil\n5:30 pm (Sung Mass)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil\n5:30 pm (Sung Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Morning\n7:30 am (Spoken Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Morning\n7:30 am (Spoken Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Morning\n7:30 am (Spoken Mass)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Morning\n7:30 am (Spoken Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Morning\n9:00 am (Traditional Latin Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Morning\n9:00 am (Traditional Latin Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Morning\n9:00 am (Traditional Latin Mass)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Morning\n9:00 am (Traditional Latin Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday Morning\n11:00 am (Sung Mass with Incense)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday Morning\n11:00 am (Sung Mass with Incense)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday Morning\n11:00 am (Sung Mass with Incense)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday Morning\n11:00 am (Sung Mass with Incense)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekday Mass\nMon 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekday Mass\nMon 7:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Weekday Mass\nMon 7:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Weekday Mass\nMon 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tue, Thu, Fri, Sat 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Fri 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Fri 12:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Fri 12:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Fri 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confession\nMon 6:00 pm - 6:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confession\nMon 6:00 pm - 6:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confession\nMon 6:00 pm - 6:30 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confession\nMon 6:00 pm - 6:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confession\nSat 4:00 pm - 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confession\nSat 4:00 pm - 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confession\nSat 4:00 pm - 5:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Confession\nSat 4:00 pm - 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration\nMonday 11:00 am - 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration\nMonday 11:00 am - 7:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration\nMonday 11:00 am - 7:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Eucharistic Adoration\nMonday 11:00 am - 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Thursday, December 3 - St. Francis Xavier\n9:00 AM Salvatrice Provenza R/O The Provenza Family"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "4:00 PM – The “Early Bird” Mass; packed Church, great music, and incense used. Arrive early."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "5:30 PM – The “Silent Night” Mass; less crowded, quiet Mass with no music and no incense."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "10:00 PM – The “Midnight” Mass; full choir singing, instruments, and incense used."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "9:30 AM – The “Traditional Latin” Mass; organist with a singer, no incense."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "11:00 AM – The “Midday” Mass; organist with a singer and incense."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Last Confessions before Christmas Day:\nMonday, December 21\n5:30 – 6:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Last Confessions before Christmas Day:\nMonday, December 21\n5:30 – 6:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Last Confessions before Christmas Day:\nMonday, December 21\n5:30 – 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-13",
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before Advent Vespers",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Sunday, December 13th\n4:00 Adoration begins, 5:00 Vespers"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Sunday, December 13th\n4:00 Adoration begins, 5:00 Vespers"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Sunday, December 13th\n4:00 Adoration begins, 5:00 Vespers"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-catherine-laboure-north-middletown",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-27",
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before Holy Family Sunday Vespers",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Sunday, December 27th\n4:00 Adoration begins, 5:00 Vespers"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "2d5f8303f619fff776f1236e4282417c7a31cd16835918338adeb270e11b29c7",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "mass 2026-12-03 09:00 @st-catherine-laboure-north-middletown",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "adoration 2026-12-13 16:00-17:00 @st-catherine-laboure-north-middletown",
+        "seed_said": "adoration 2026-12-13 16:00 @st-catherine-laboure-north-middletown",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "32b9c3db",
+              "page": 9,
+              "said": "Advent Vespers: Prepare for the Birth of our Savior with Evening Prayer and Eucharistic Adoration Sunday, December 13th 4:00 Adoration begins, 5:00 Vespers"
+            }
+          ],
+          "why": "POLICY Times: the poster joins Evening Prayer with Eucharistic Adoration, so 5:00 starts Vespers within Adoration rather than ending it; no end time is printed, so end_time stays null.",
+          "at": "2026-12-02T04:25:05Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "adoration 2026-12-27 16:00-17:00 @st-catherine-laboure-north-middletown",
+        "seed_said": "adoration 2026-12-27 16:00 @st-catherine-laboure-north-middletown",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "32b9c3db",
+              "page": 9,
+              "said": "Holy Family Sunday Vespers: Continue to welcome the birth of our Savior with Evening Prayer and Eucharistic Adoration Sunday, December 27th 4:00 Adoration begins, 5:00 Vespers"
+            }
+          ],
+          "why": "POLICY Times: Evening Prayer is held with Eucharistic Adoration, so 5:00 is when Vespers begins, not when Adoration ends; no end is printed, so end_time stays null.",
+          "at": "2026-12-02T04:25:09Z"
+        }
+      }
+    ]
+  }
+}

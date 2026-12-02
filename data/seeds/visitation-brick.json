@@ -1,0 +1,1946 @@
+{
+  "schema_version": 1,
+  "parish_slug": "visitation-brick",
+  "status": "approved",
+  "as_of": "2026-11-29T17:19:33Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T05:30:55Z",
+  "reviewer": "agent:seed-review@4158ca79e6bb",
+  "approved_at": "2026-12-02T05:50:15Z",
+  "summary": "One church (Church of the Visitation, Brick). Weekend Masses in the church, weekday and Saturday morning Masses and Adoration in the on-site Daily Chapel, all agreeing across four issues (Nov 8-29). Open: Monday morning Adoration (bulletin Mon-Fri vs website Tue-Fri) and the Dec 4 Cursillo Diocesan Mass. No holy-day times printed yet.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+      "fetched_at": "2026-11-29T17:19:33Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e92fc231c703e8996085da74a6f24e8174311d5261f05c0fa3986eea489c395e",
+      "fetched_at": "2026-11-24T00:18:16Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "08c71b3d3507f30aa4a0f060bcda382ce50e1c45c925808982f5a5b63025a0fd",
+      "fetched_at": "2026-11-15T16:02:20Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ce07fc008550ab2625b8ccb886567d98c2e74c45271bb4c6f2e515f3ba10185f",
+      "fetched_at": "2026-11-08T15:29:59Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+      "bulletins": [
+        "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+        "e92fc231c703e8996085da74a6f24e8174311d5261f05c0fa3986eea489c395e",
+        "08c71b3d3507f30aa4a0f060bcda382ce50e1c45c925808982f5a5b63025a0fd",
+        "ce07fc008550ab2625b8ccb886567d98c2e74c45271bb4c6f2e515f3ba10185f"
+      ],
+      "cached": false,
+      "cost_usd": 0.009857,
+      "at": "2026-12-02T05:34:27.783982+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "LITURGY OF THE EUCHARIST Weekend: Saturday 4:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "LITURGY OF THE EUCHARIST Weekend: Saturday 4:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "LITURGY OF THE EUCHARIST Weekend: Saturday 4:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "LITURGY OF THE EUCHARIST Weekend: Saturday 4:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "Vigil Mass 4:00 PM Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekend: Saturday 4:00”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy of the Eucharist box of all four issues and the newest calendar (Church); the website gives Saturday 4:00 PM too.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Sunday: 9:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "Sunday: 9:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Sunday: 9:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Sunday: 9:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "Masses 9:00 & 11:00 AM Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 9:00 & 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy of the Eucharist box of all four issues and the newest calendar; the website matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Sunday: 9:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "Sunday: 9:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Sunday: 9:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Sunday: 9:00 & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "Masses 9:00 & 11:00 AM Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 9:00 & 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgy of the Eucharist box of all four issues and the newest calendar; the website matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "MONDAY NOVEMBER 30 7:30 AM Carmella Fusco"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 3,
+          "said": "Weekday & Saturday Morning Masses will resume in the Daily Chapel beginning Monday, November 9th at 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily: Monday – Friday 7:30 (Chapel)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: in all four issues' box. The Daily Chapel is the parish's own on-site chapel: the calendars list it among the church's rooms (Church, Parish Hall, Rms. A-D), and p10 names one set of grounds (existing church, former church, rectory). The website says 'Chapel - Live Streamed'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "MONDAY NOVEMBER 30 7:30 AM Carmella Fusco"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 3,
+          "said": "Weekday & Saturday Morning Masses will resume in the Daily Chapel beginning Monday, November 9th at 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily: Monday – Friday 7:30 (Chapel)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: in all four issues' box. The Daily Chapel is the parish's own on-site chapel: the calendars list it among the church's rooms (Church, Parish Hall, Rms. A-D), and p10 names one set of grounds (existing church, former church, rectory). The website says 'Chapel - Live Streamed'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "MONDAY NOVEMBER 30 7:30 AM Carmella Fusco"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 3,
+          "said": "Weekday & Saturday Morning Masses will resume in the Daily Chapel beginning Monday, November 9th at 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily: Monday – Friday 7:30 (Chapel)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: in all four issues' box. The Daily Chapel is the parish's own on-site chapel: the calendars list it among the church's rooms (Church, Parish Hall, Rms. A-D), and p10 names one set of grounds (existing church, former church, rectory). The website says 'Chapel - Live Streamed'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "MONDAY NOVEMBER 30 7:30 AM Carmella Fusco"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 3,
+          "said": "Weekday & Saturday Morning Masses will resume in the Daily Chapel beginning Monday, November 9th at 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily: Monday – Friday 7:30 (Chapel)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: in all four issues' box. The Daily Chapel is the parish's own on-site chapel: the calendars list it among the church's rooms (Church, Parish Hall, Rms. A-D), and p10 names one set of grounds (existing church, former church, rectory). The website says 'Chapel - Live Streamed'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Daily: Monday – Friday 7:30 (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "MONDAY NOVEMBER 30 7:30 AM Carmella Fusco"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 3,
+          "said": "Weekday & Saturday Morning Masses will resume in the Daily Chapel beginning Monday, November 9th at 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily: Monday – Friday 7:30 (Chapel)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: in all four issues' box. The Daily Chapel is the parish's own on-site chapel: the calendars list it among the church's rooms (Church, Parish Hall, Rms. A-D), and p10 names one set of grounds (existing church, former church, rectory). The website says 'Chapel - Live Streamed'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Daily Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Saturday - 8:15 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "Saturday - 8:15 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Saturday - 8:15 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Saturday - 8:15 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "SATURDAY DECEMBER 5 8:15 AM Jeff Lubanski"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday - 8:15 AM (Chapel)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: in all four issues' box and the intentions; the Daily Chapel is on the parish grounds (see the weekday Mass slots).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Penance/Reconciliation Saturday from 3:00 to 3:45 PM in the Church or anytime by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Saturday from 3:00 to 3:45 PM in the Daily Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Saturday from 3:00 to 3:45 PM in the Daily Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "Confession 3:00 PM Daily Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationrcchurch.org/",
+          "said": "Saturday 3:00 PM to 3:45 PM Rectory Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday from 3:00 to 3:45 PM in the Church”"
+        }
+      ],
+      "rationale": "R1: Saturday 3:00-3:45 PM in all four issues and the website. Where on the grounds varies (Church, Daily Chapel, Rectory Chapel), so no note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationrcchurch.org/",
+          "said": "Tue Fri 8:00 AM to 9:00 AM Live Streamed Following the 7:30 Live Streamed Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)”"
+        }
+      ],
+      "rationale": "R1: Mon-Fri 8-9 AM in the newest box and two older ones; the website gives Tue-Fri. The Nov 22 box (e92fc231 p2) printed 'Every Wed.-Fri.', but the newest issue prints Mon-Fri again, so that was one week's variant. Monday is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationrcchurch.org/",
+          "said": "Tue Fri 8:00 AM to 9:00 AM Live Streamed Following the 7:30 Live Streamed Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)”"
+        }
+      ],
+      "rationale": "R1: Mon-Fri 8-9 AM in the newest box and two older ones; the website gives Tue-Fri. The Nov 22 box (e92fc231 p2) printed 'Every Wed.-Fri.', but the newest issue prints Mon-Fri again, so that was one week's variant. Monday is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationrcchurch.org/",
+          "said": "Tue Fri 8:00 AM to 9:00 AM Live Streamed Following the 7:30 Live Streamed Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)”"
+        }
+      ],
+      "rationale": "R1: Mon-Fri 8-9 AM in the newest box and two older ones; the website gives Tue-Fri. The Nov 22 box (e92fc231 p2) printed 'Every Wed.-Fri.', but the newest issue prints Mon-Fri again, so that was one week's variant. Monday is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationrcchurch.org/",
+          "said": "Tue Fri 8:00 AM to 9:00 AM Live Streamed Following the 7:30 Live Streamed Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)”"
+        }
+      ],
+      "rationale": "R1: Mon-Fri 8-9 AM in the newest box and two older ones; the website gives Tue-Fri. The Nov 22 box (e92fc231 p2) printed 'Every Wed.-Fri.', but the newest issue prints Mon-Fri again, so that was one week's variant. Monday is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "Eucharistic Adoration: Every Wed.-Fri. 8:00 - 9:00 AM (Chapel)"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationrcchurch.org/",
+          "said": "Tue Fri 8:00 AM to 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)”"
+        }
+      ],
+      "rationale": "R28/R6: the newest box and two older ones say Mon-Fri, but the homepage widget (read 2026-12-02) says Tue-Fri and the Nov 22 box said Wed-Fri. Leaning include: the newest issue is the latest statement, and the undated widget may be old. The doubt: two sources omit Monday, perhaps because of the Monday evening hour.",
+      "question": "Add Monday 8:00-9:00 AM Adoration in the Chapel? The bulletin box says Mon-Fri, the website Tue-Fri.",
+      "options": [
+        {
+          "label": "Mondays 8-9 AM",
+          "entry": {
+            "church_slug": "visitation-brick",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "09:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:15Z"
+      }
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "& Monday evening 7:30 – 8:30 PM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e92fc231",
+          "page": 2,
+          "said": "& Monday evening 7:30 – 8:30 PM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "08c71b3d",
+          "page": 2,
+          "said": "& Monday evening 7:30 – 8:30 PM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce07fc00",
+          "page": 2,
+          "said": "& Monday evening 7:30 – 8:30 PM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "MONDAY NOVEMBER 30 Adoration 7:30 PM Daily Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “& Monday evening 7:30 – 8:30 PM (Chapel)”"
+        }
+      ],
+      "rationale": "R1: in all four issues' box and each week's calendar. The website lists only morning Adoration; a missing mention is no conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Trenton Cursillo Diocesan Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 3,
+          "said": "FRIDAY DECEMBER 4 Trenton Cursillo Diocesan Mass 7:00 PM Church; Cursillo Hospitality 7:00 PM Parish Hall"
+        }
+      ],
+      "rationale": "R30: a Mass at the church on a date, listed in the parish's weekly calendar with nothing limiting it (POLICY: open unless limited). The doubt: it is a diocesan movement's event in a room-use calendar, not a parish announcement, and may be meant for Cursillistas.",
+      "question": "Add the Trenton Cursillo Diocesan Mass, Friday December 4, 7:00 PM in the church?",
+      "options": [
+        {
+          "label": "Dec 4 7 PM",
+          "entry": {
+            "church_slug": "visitation-brick",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Trenton Cursillo Diocesan Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@4158ca79e6bb",
+        "at": "2026-12-02T05:50:15Z"
+      }
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-brick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 5,
+          "said": "The Rosary will be said in English and Spanish on Saturday, December 12, 2026 at 3:30 in Visitation Church Worship Space followed by Mass at 4:00 PM"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 7: the feast is celebrated at the regular Saturday 4:00 PM Mass, so only the weekly slot is recorded. The Rosary is a devotion (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "A Penance Service is held during Advent and Lent."
+        }
+      ],
+      "rationale": "R26: no date or time printed in any issue read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b41c8c79",
+          "page": 2,
+          "said": "Holy Days: See Current Bulletin"
+        }
+      ],
+      "rationale": "R26/R45: no issue read prints Immaculate Conception (Dec 8) or Christmas times; update mode will read them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "8a93244e5101374287b43d561415d73c",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T05:34:27.783982+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "b41c8c79d7e7625b1f82ed6e7ba53ba3f37529e50b0f855182d6094e3846a3c7",
+        "fetched_at": "2026-11-29T17:19:33Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e92fc231c703e8996085da74a6f24e8174311d5261f05c0fa3986eea489c395e",
+        "fetched_at": "2026-11-24T00:18:16Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "08c71b3d3507f30aa4a0f060bcda382ce50e1c45c925808982f5a5b63025a0fd",
+        "fetched_at": "2026-11-15T16:02:20Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "ce07fc008550ab2625b8ccb886567d98c2e74c45271bb4c6f2e515f3ba10185f",
+        "fetched_at": "2026-11-08T15:29:59Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.009857,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekend: Saturday 4:00"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekend: Saturday 4:00"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Weekend: Saturday 4:00"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Weekend: Saturday 4:00"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 9:00 & 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 9:00 & 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 9:00 & 11:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 9:00 & 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 9:00 & 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 9:00 & 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 9:00 & 11:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 9:00 & 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Daily: Monday – Friday 7:30 (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday - 8:15 AM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday - 8:15 AM (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday - 8:15 AM (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday - 8:15 AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday from 3:00 to 3:45 PM in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday from 3:00 to 3:45 PM in the Church or anytime by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday from 3:00 to 3:45 PM in the Daily Chapel"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday from 3:00 to 3:45 PM in the Daily Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Wed.-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Wed.-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Wed.-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Eucharistic Adoration: Every Mon-Fri. 8:00 - 9:00 AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "visitation-brick",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": "20:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Daily Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "& Monday evening 7:30 – 8:30 PM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "& Monday evening 7:30 – 8:30 PM (Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "& Monday evening 7:30 – 8:30 PM (Chapel)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "& Monday evening 7:30 – 8:30 PM (Chapel)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "dc10e6a1869ec9ffd4d7ec43f3de98bf9b020266b7e5c7d6880c09332fe79ba6",
+    "differences": []
+  }
+}

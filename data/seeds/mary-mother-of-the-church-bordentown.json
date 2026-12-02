@@ -1,0 +1,2868 @@
+{
+  "schema_version": 1,
+  "parish_slug": "mary-mother-of-the-church-bordentown",
+  "status": "approved",
+  "as_of": "2026-11-29T17:51:57Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:36:19Z",
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:12:59Z",
+  "summary": "Two churches, St. Mary (Bordentown) and Holy Assumption (Roebling). The schedule box on p2 is word-for-word the same in all four bulletins (Nov 8-29); the Nov 29 issue adds the Dec 8 holy-day card, special Advent confessions and the Christmas schedule. No open questions; the Christmas Day 9:30 AM Mass at Holy Assumption and the Dec 8 morning Masses fall at weekly slots and are not duplicated.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+      "fetched_at": "2026-11-29T17:51:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "01c963759be768321708c3e0263c81c62e7e6cae6c41fede5ded034683706549",
+      "fetched_at": "2026-11-24T00:08:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e944bbdec206eef7719183354e7be358bb1676e45dab64d1434b28e0d8ee837d",
+      "fetched_at": "2026-11-15T16:48:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0ae35d68e48d8bb1d63d1fa09ceb030385f8f1db0ef02ac72fe6135e495dd1e1",
+      "fetched_at": "2026-11-08T15:56:59Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+      "bulletins": [
+        "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+        "01c963759be768321708c3e0263c81c62e7e6cae6c41fede5ded034683706549",
+        "e944bbdec206eef7719183354e7be358bb1676e45dab64d1434b28e0d8ee837d",
+        "0ae35d68e48d8bb1d63d1fa09ceb030385f8f1db0ef02ac72fe6135e495dd1e1"
+      ],
+      "cached": false,
+      "cost_usd": 0.005897,
+      "at": "2026-12-02T00:38:41.047532+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-assumption-roebling",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Saturday Vigil: Holy Assumption 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Saturday Vigil: Holy Assumption 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Saturday Vigil: Holy Assumption 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Saturday Vigil: Holy Assumption 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil: Holy Assumption 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Saturday Vigil: St. Mary 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Saturday Vigil: St. Mary 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Saturday Vigil: St. Mary 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Saturday Vigil: St. Mary 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil: St. Mary 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-assumption-roebling",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Sunday: Holy Assumption 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Sunday: Holy Assumption 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Sunday: Holy Assumption 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Sunday: Holy Assumption 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: Holy Assumption 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Sunday: St. Mary 9:45 AM and 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Sunday: St. Mary 9:45 AM and 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Sunday: St. Mary 9:45 AM and 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Sunday: St. Mary 9:45 AM and 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary 9:45 AM and 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Sunday: St. Mary 9:45 AM and 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Sunday: St. Mary 9:45 AM and 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Sunday: St. Mary 9:45 AM and 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Sunday: St. Mary 9:45 AM and 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary 9:45 AM and 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-assumption-roebling",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 4,
+          "said": "Tuesday, Dec 1 - 9:30am ... Wednesday, Dec 2 - 9:30am ... Friday, Dec 4 - 9:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)”"
+        }
+      ],
+      "rationale": "R1: weekday box of all four bulletins; the p4 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-assumption-roebling",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 4,
+          "said": "Tuesday, Dec 1 - 9:30am ... Wednesday, Dec 2 - 9:30am ... Friday, Dec 4 - 9:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)”"
+        }
+      ],
+      "rationale": "R1: weekday box of all four bulletins; the p4 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-assumption-roebling",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 4,
+          "said": "Tuesday, Dec 1 - 9:30am ... Wednesday, Dec 2 - 9:30am ... Friday, Dec 4 - 9:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)”"
+        }
+      ],
+      "rationale": "R1: weekday box of all four bulletins; the p4 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 4,
+          "said": "Monday, Nov 30 - 12:30pm ... Friday, Dec 4 - 12:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary - Bordentown 12:30 PM (Mon.-Fri.)”"
+        }
+      ],
+      "rationale": "R1: weekday box of all four bulletins; the p4 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 4,
+          "said": "Monday, Nov 30 - 12:30pm ... Friday, Dec 4 - 12:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary - Bordentown 12:30 PM (Mon.-Fri.)”"
+        }
+      ],
+      "rationale": "R1: weekday box of all four bulletins; the p4 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 4,
+          "said": "Monday, Nov 30 - 12:30pm ... Friday, Dec 4 - 12:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary - Bordentown 12:30 PM (Mon.-Fri.)”"
+        }
+      ],
+      "rationale": "R1: weekday box of all four bulletins; the p4 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 4,
+          "said": "Monday, Nov 30 - 12:30pm ... Friday, Dec 4 - 12:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary - Bordentown 12:30 PM (Mon.-Fri.)”"
+        }
+      ],
+      "rationale": "R1: weekday box of all four bulletins; the p4 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 4,
+          "said": "Monday, Nov 30 - 12:30pm ... Friday, Dec 4 - 12:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary - Bordentown 12:30 PM (Mon.-Fri.)”"
+        }
+      ],
+      "rationale": "R1: weekday box of all four bulletins; the p4 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-assumption-roebling",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Holy Assumption Saturday 3:00-3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Holy Assumption Saturday 3:00-3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Holy Assumption Saturday 3:00-3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Holy Assumption Saturday 3:00-3:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Assumption Saturday 3:00-3:45 PM”"
+        }
+      ],
+      "rationale": "R1: the Reconciliation box (layout checked on the rendered page) puts Saturday 3:00-3:45 on the Holy Assumption line.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": "17:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary Saturday 4:30-5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "St. Mary Saturday 4:30-5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "St. Mary Saturday 4:30-5:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "St. Mary Saturday 4:30-5:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary Saturday 4:30-5:15 PM”"
+        }
+      ],
+      "rationale": "R1: the Reconciliation box puts Saturday 4:30-5:15 on the St. Mary line.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary ... Thursday 1:00-2:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "St. Mary ... Thursday 1:00-2:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "St. Mary ... Thursday 1:00-2:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "St. Mary ... Thursday 1:00-2:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) Confessions - 1pm-2pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary Thursday 1:00-2:00 PM (Also by Appointment)”"
+        }
+      ],
+      "rationale": "R1: Reconciliation box of all four bulletins and the p5 Holy Hour box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament in the Chapel of Saints, Wednesdays from 1:00 PM to 7:00 PM. (Use Chapel entrance through the side door.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament in the Chapel of Saints, Wednesdays from 1:00 PM to 7:00 PM. (Use Chapel entrance through the side door.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament in the Chapel of Saints, Wednesdays from 1:00 PM to 7:00 PM. (Use Chapel entrance through the side door.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament in the Chapel of Saints, Wednesdays from 1:00 PM to 7:00 PM. (Use Chapel entrance through the side door.)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Exposition of the Blessed Sacrament in the Chapel of Saints, Wednesdays from 1:00 PM to 7:00 PM.”"
+        }
+      ],
+      "rationale": "R1: Exposition with clock times, printed under Hours for Prayer in all four bulletins; the chapel is entered from St. Mary Church's side door.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "Holy Hour every Thursday at 1:00 PM, St. Mary (Main Church), Bordentown."
+        },
+        {
+          "source": "agent",
+          "bulletin": "01c96375",
+          "page": 2,
+          "said": "Holy Hour every Thursday at 1:00 PM, St. Mary (Main Church), Bordentown."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e944bbde",
+          "page": 2,
+          "said": "Holy Hour every Thursday at 1:00 PM, St. Mary (Main Church), Bordentown."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ae35d68",
+          "page": 2,
+          "said": "Holy Hour every Thursday at 1:00 PM, St. Mary (Main Church), Bordentown."
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) ... Rosary, Novena to Our Lady of the Miraculous Medal, & Benediction"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Hour every Thursday at 1:00 PM, St. Mary (Main Church), Bordentown.”"
+        }
+      ],
+      "rationale": "R1, POLICY What to extract: a Holy Hour with Benediction is Adoration; the clock time 1:00 PM is printed; no end time is printed, so none is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary Church, Bordentown, is open daily from 7:00 AM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Chapel of Saints Open Daily 7am - 7pm for Personal Prayer"
+        }
+      ],
+      "rationale": "R38: the church and chapel being open for personal prayer is not an Adoration schedule; only the Wednesday hours are called Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary Church, Bordentown, is open daily from 7:00 AM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Chapel of Saints Open Daily 7am - 7pm for Personal Prayer"
+        }
+      ],
+      "rationale": "R38: the church and chapel being open for personal prayer is not an Adoration schedule; only the Wednesday hours are called Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary Church, Bordentown, is open daily from 7:00 AM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Chapel of Saints Open Daily 7am - 7pm for Personal Prayer"
+        }
+      ],
+      "rationale": "R38: the church and chapel being open for personal prayer is not an Adoration schedule; only the Wednesday hours are called Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary Church, Bordentown, is open daily from 7:00 AM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Chapel of Saints Open Daily 7am - 7pm for Personal Prayer"
+        }
+      ],
+      "rationale": "R38: the church and chapel being open for personal prayer is not an Adoration schedule; only the Wednesday hours are called Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary Church, Bordentown, is open daily from 7:00 AM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Chapel of Saints Open Daily 7am - 7pm for Personal Prayer"
+        }
+      ],
+      "rationale": "R38: the church and chapel being open for personal prayer is not an Adoration schedule; only the Wednesday hours are called Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary Church, Bordentown, is open daily from 7:00 AM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Chapel of Saints Open Daily 7am - 7pm for Personal Prayer"
+        }
+      ],
+      "rationale": "R38: the church and chapel being open for personal prayer is not an Adoration schedule; only the Wednesday hours are called Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Saints"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "St. Mary Church, Bordentown, is open daily from 7:00 AM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Chapel of Saints Open Daily 7am - 7pm for Personal Prayer"
+        }
+      ],
+      "rationale": "R38: the church and chapel being open for personal prayer is not an Adoration schedule; only the Wednesday hours are called Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-assumption-roebling",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Saturday Devotion"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 10,
+          "said": "First Saturday of Each Month - Holy Assumption Church Rosary-2:30pm Confessions-3:00pm"
+        }
+      ],
+      "rationale": "POLICY, What to extract (no duplicate availability): covered by the weekly Holy Assumption Saturday 3:00-3:45 PM Confession; the Rosary is a devotion (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 10,
+          "said": "Recitation of the Rosary St. Mary Church Daily Monday thru Friday 12:00 pm; Holy Assumption Church Tuesday, Wednesday, Friday 9:00 am"
+        }
+      ],
+      "rationale": "R24: the Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION ... (Also by Appointment)"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 5,
+          "said": "Feast of the Immaculate Conception Mass Schedule December 8, 2026 ... St. Mary - 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “December 8, 2026\nHoly Assumption - 9:30 AM\nSt. Mary - 12:30 PM\nSt. Mary - 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a holy-day Mass outside the weekly schedule. The card's Holy Assumption 9:30 AM and St. Mary 12:30 PM fall at the weekly Tuesday Masses, so they are not duplicated (rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 9,
+          "said": "Sacrament of Reconciliation/Confession Special Christmas Schedule Tuesday, December 15, from 7-8pm St. Mary Church, Bordentown"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Tuesday, December 15, from 7-8pm\nSt. Mary Church, Bordentown”"
+        }
+      ],
+      "rationale": "R1, R16: a dated special confession on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-assumption-roebling",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 9,
+          "said": "Thursday, December 17, from 7-8pm Holy Assumption Church, Roebling"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Thursday, December 17, from 7-8pm\nHoly Assumption Church, Roebling”"
+        }
+      ],
+      "rationale": "R1, R16: a dated special confession on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Children's Mass"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 9,
+          "said": "Christmas Eve St. Mary Church 4:00 pm (Children's Mass) & 8:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “St. Mary Church\n4:00 pm (Children’s Mass)”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule; the children's Mass is a public parish Mass, not a school Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 9,
+          "said": "Christmas Eve St. Mary Church 4:00 pm (Children's Mass) & 8:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “St. Mary Church\n& 8:00 pm”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-assumption-roebling",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 9,
+          "said": "Christmas Eve ... Holy Assumption Church 6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Holy Assumption Church\n6:00 pm”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 9,
+          "said": "Christmas Day St. Mary Church 8:00 am & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “St. Mary Church\n8:00 am & 11:00 am”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-bordentown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "77c8f0c5",
+          "page": 9,
+          "said": "Christmas Day St. Mary Church 8:00 am & 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “St. Mary Church\n8:00 am & 11:00 am”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Christmas Mass schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "969e4bbfd04b00fe3e4664f1df313f12",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T00:38:41.047532+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "77c8f0c5d8e2553d365d0fb6b0ac72a3d6ac4779d515dc81233d7767ae5b5e29",
+        "fetched_at": "2026-11-29T17:51:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "01c963759be768321708c3e0263c81c62e7e6cae6c41fede5ded034683706549",
+        "fetched_at": "2026-11-24T00:08:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e944bbdec206eef7719183354e7be358bb1676e45dab64d1434b28e0d8ee837d",
+        "fetched_at": "2026-11-15T16:48:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "0ae35d68e48d8bb1d63d1fa09ceb030385f8f1db0ef02ac72fe6135e495dd1e1",
+        "fetched_at": "2026-11-08T15:56:59Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005897,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-assumption-roebling",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil: Holy Assumption 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil: Holy Assumption 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil: Holy Assumption 4:00 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil: Holy Assumption 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil: St. Mary 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil: St. Mary 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil: St. Mary 5:30 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday Vigil: St. Mary 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-assumption-roebling",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: Holy Assumption 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: Holy Assumption 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: Holy Assumption 8:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: Holy Assumption 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary 9:45 AM and 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary 9:45 AM and 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Mary 9:45 AM and 11:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "St. Mary 9:45 AM and 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary 9:45 AM and 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary 9:45 AM and 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Mary 9:45 AM and 11:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "St. Mary 9:45 AM and 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "St. Mary - Bordentown 12:30 PM (Mon.-Fri.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-assumption-roebling",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-assumption-roebling",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-assumption-roebling",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Holy Assumption - Roebling 9:30 AM (Tues., Wed., & Fri.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-assumption-roebling",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Assumption Saturday 3:00-3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Holy Assumption Saturday 3:00-3:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Holy Assumption Saturday 3:00-3:45 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Holy Assumption Saturday 3:00-3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": "17:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary Saturday 4:30-5:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary Saturday 4:30-5:15 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Mary Saturday 4:30-5:15 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "St. Mary Saturday 4:30-5:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary Thursday 1:00-2:00 PM (Also by Appointment)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) Confessions - 1pm-2pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary Thursday 1:00-2:00 PM (Also by Appointment)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) Confessions - 1pm-2pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "St. Mary Thursday 1:00-2:00 PM (Also by Appointment)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) Confessions - 1pm-2pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "St. Mary Thursday 1:00-2:00 PM (Also by Appointment)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) Confessions - 1pm-2pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Saints",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament in the Chapel of Saints, Wednesdays from 1:00 PM to 7:00 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament in the Chapel of Saints, Wednesdays from 1:00 PM to 7:00 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament in the Chapel of Saints, Wednesdays from 1:00 PM to 7:00 PM."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament in the Chapel of Saints, Wednesdays from 1:00 PM to 7:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Main Church; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Hour every Thursday at 1:00 PM, St. Mary (Main Church), Bordentown."
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) Rosary, Novena to Our Lady of the Miraculous Medal, & Benediction"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Holy Hour every Thursday at 1:00 PM, St. Mary (Main Church), Bordentown."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) Rosary, Novena to Our Lady of the Miraculous Medal, & Benediction"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Holy Hour every Thursday at 1:00 PM, St. Mary (Main Church), Bordentown."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) Rosary, Novena to Our Lady of the Miraculous Medal, & Benediction"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Holy Hour every Thursday at 1:00 PM, St. Mary (Main Church), Bordentown."
+          },
+          {
+            "bulletin": "B4",
+            "page": 5,
+            "quote": "Holy Hour - St. Mary Church Thursday 1pm (Following 12:30pm Mass) Rosary, Novena to Our Lady of the Miraculous Medal, & Benediction"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "December 8, 2026\nHoly Assumption - 9:30 AM\nSt. Mary - 12:30 PM\nSt. Mary - 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Children’s Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "St. Mary Church\n4:00 pm (Children’s Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "St. Mary Church\n& 8:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "holy-assumption-roebling",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Holy Assumption Church\n6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "St. Mary Church\n8:00 am & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "St. Mary Church\n8:00 am & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-mary-bordentown",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-15",
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Tuesday, December 15, from 7-8pm\nSt. Mary Church, Bordentown"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "holy-assumption-roebling",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Thursday, December 17, from 7-8pm\nHoly Assumption Church, Roebling"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0c1881bf98374eb1ca81cc06e277c09693142032b88d084e29ec2924eb9e91b4",
+    "differences": []
+  }
+}
