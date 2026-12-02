@@ -1,0 +1,2029 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sts-peter-and-paul-easton",
+  "status": "ready",
+  "as_of": "2026-11-29T17:29:41Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T14:31:20Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Three churches: Sts. Peter and Paul (Easton) and the St. Michael and St. Joseph missions. The weekly Masses and Saturday confession are the same in all four issues (Nov 8-29). Dated entries: Adoration Tue Dec 1 9-7 at SSPP, the Immaculate Conception Masses on Dec 7-8, and the 4 PM Christmas Eve Mass at SSPP that older issues announce. The missions' 'confessions before Mass upon request' are left out because no time is given. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+      "fetched_at": "2026-11-29T17:29:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ca3b3cdb64d79f43fbfbedca8c29eb24644eab07312bfeb4fad710289dc9e946",
+      "fetched_at": "2026-11-24T00:08:26Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b69f5b2aae6898220353c0de2da24416f6832bf8774d52dd042ffc91d4d878bb",
+      "fetched_at": "2026-11-15T16:16:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6f092203dda6ee4083446f2d05784163c1d8e0750d6feaa38fc592ee139fbbbb",
+      "fetched_at": "2026-11-08T15:41:16Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+      "bulletins": [
+        "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+        "ca3b3cdb64d79f43fbfbedca8c29eb24644eab07312bfeb4fad710289dc9e946",
+        "b69f5b2aae6898220353c0de2da24416f6832bf8774d52dd042ffc91d4d878bb",
+        "6f092203dda6ee4083446f2d05784163c1d8e0750d6feaa38fc592ee139fbbbb"
+      ],
+      "cached": false,
+      "cost_usd": 0.003985,
+      "at": "2026-12-02T14:34:19.444305+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "Monday, November 30 8:30 am (SSPP) ... Friday, December 4 8:30 am (SSPP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the SSPP schedule box of all four issues; the newest intentions list each weekday at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "Monday, November 30 8:30 am (SSPP) ... Friday, December 4 8:30 am (SSPP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the SSPP schedule box of all four issues; the newest intentions list each weekday at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "Monday, November 30 8:30 am (SSPP) ... Friday, December 4 8:30 am (SSPP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the SSPP schedule box of all four issues; the newest intentions list each weekday at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "Monday, November 30 8:30 am (SSPP) ... Friday, December 4 8:30 am (SSPP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the SSPP schedule box of all four issues; the newest intentions list each weekday at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Saints Peter and Paul Church ... Mass Schedule Monday-Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "Monday, November 30 8:30 am (SSPP) ... Friday, December 4 8:30 am (SSPP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the SSPP schedule box of all four issues; the newest intentions list each weekday at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "Saturday, December 5 5:30 pm (SSPP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 5:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the SSPP schedule box of all four issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Spanish Mass • Saturday: 7:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Spanish Mass • Saturday: 7:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Spanish Mass • Saturday: 7:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Spanish Mass • Saturday: 7:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "7:30 pm (SSPP-Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Spanish Mass • Saturday: 7:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the SSPP schedule box of all four issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Sunday: 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Sunday: 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Sunday: 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Sunday: 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "Sunday, December 6 ... 8:30 am (SSPP) ... 10:30 am (SSPP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:30am and 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the SSPP schedule box of all four issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Sunday: 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Sunday: 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Sunday: 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Sunday: 8:30am and 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "Sunday, December 6 ... 8:30 am (SSPP) ... 10:30 am (SSPP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:30am and 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the SSPP schedule box of all four issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English and Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "Confessions Saturday: 9:00 - 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "Confessions Saturday: 9:00 - 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "Confessions Saturday: 9:00 - 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "Confessions Saturday: 9:00 - 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 3,
+          "said": "Confessions - Saturdays from 9am till 10am. Every Saturday two priests are available ... one for the English community and Fr. Pedro for those who wish confession in Spanish."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturdays from 9am till 10am”"
+        }
+      ],
+      "rationale": "R1: the SSPP schedule box and the p3 notice of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-st-michaels",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Mass Schedule Wednesday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Mass Schedule Wednesday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Mass Schedule Wednesday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Mass Schedule Wednesday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "Wednesday, December 2 ... 12:00 pm (SM)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday: 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Michael box of all four issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-st-michaels",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Saturday: 5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "5:30 pm (SM)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 5:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Michael box of all four issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-st-michaels",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Sunday: 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Sunday: 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Sunday: 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "St. Michael Mission Church ... Sunday: 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "10:30 am (SM)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Michael box of all four issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-cordova",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "St. Joseph Mission Church ... Mass Schedule Sunday: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "St. Joseph Mission Church ... Mass Schedule Sunday: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "St. Joseph Mission Church ... Mass Schedule Sunday: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "St. Joseph Mission Church ... Mass Schedule Sunday: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 5,
+          "said": "8:00 am (SJ)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Joseph box of all four issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 2,
+          "said": "St. Michael Mission Church / St. Joseph Mission Church ... Confessions before Mass Upon Request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca3b3cdb",
+          "page": 2,
+          "said": "St. Michael Mission Church / St. Joseph Mission Church ... Confessions before Mass Upon Request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 2,
+          "said": "St. Michael Mission Church / St. Joseph Mission Church ... Confessions before Mass Upon Request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 2,
+          "said": "St. Michael Mission Church / St. Joseph Mission Church ... Confessions before Mass Upon Request"
+        }
+      ],
+      "rationale": "R26, POLICY Times: 'before Mass upon request' gives no clock time and no number of minutes, so POLICY works out no start; nothing to record at either mission.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "09:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 3,
+          "said": "Adoration of the Blessed Sacrament SS. Peter and Paul Church Tuesday, December 1, 2026, 9am- 7pm All are welcome"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SS. Peter and Paul Church\nTuesday, December 1, 2026, 9am- 7pm”"
+        }
+      ],
+      "rationale": "R1, R13, R16: a dated notice on or after as_of; the bulletin does not call it a first-Tuesday service, so it is dated (POLICY, Weekly or dated, rule 3). No older issue mentions Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-cordova",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 7,
+          "said": "Feast of the Immaculate Conception Mass Schedule December 7 7:00 PM St. Joseph Mission Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “December 7\n7:00 PM St. Joseph Mission Church”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day vigil Mass outside the weekly schedule, dated after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-st-michaels",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 7,
+          "said": "December 8 ... 12 Noon St. Michael Mission Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “December 8\n12 Noon St. Michael Mission Church”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass on Tue Dec 8, outside St. Michael's weekly schedule (Wed noon only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 7,
+          "said": "December 8 ... 5:30 PM SS Peter and Paul Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “December 8\n5:30 PM SS Peter and Paul Church”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule. The 8:30 AM listed the same day is the weekly Tuesday Mass, so it gets no dated slot (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; Spanish"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a8da52f1",
+          "page": 7,
+          "said": "December 8 ... 7:30 PM SS Peter and Paul Church - Spanish Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “7:30 PM SS Peter and Paul Church - Spanish Mass”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Spanish Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-peter-and-paul-easton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b69f5b2a",
+          "page": 5,
+          "said": "SSPP PARISH CHILDREN'S CHRISTMAS CHORUS 2026 ... at the 4:00pm MASS this CHRISTMAS EVE! ... sing for the 4pm Christmas Eve Mass on 12/24/2026 at Saints Peter & Paul Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f092203",
+          "page": 7,
+          "said": "at the 4:00pm MASS this CHRISTMAS EVE! ... 4pm Christmas Eve Mass on12/24/2026 at Saints Peter & Paul Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b69f5b2aae6898220353c0de2da24416f6832bf8774d52dd042ffc91d4d878bb",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B3 p5 “and sing for the 4pm Christmas Eve Mass on 12/24/2026 at Saints Peter and Paul Church.”"
+        }
+      ],
+      "rationale": "R19: two older issues announce a dated Christmas Eve Mass after as_of, with date, time and church; nothing newer contradicts it. Other Christmas Masses are not printed yet; update mode will add them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0c1035c55366a14a39eb3923e72064b1",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T14:34:19.444305+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a8da52f1ba808043d3a305aa46a28de8cd8beb866573fe7b2aeeaafb18bd8fdf",
+        "fetched_at": "2026-11-29T17:29:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "ca3b3cdb64d79f43fbfbedca8c29eb24644eab07312bfeb4fad710289dc9e946",
+        "fetched_at": "2026-11-24T00:08:26Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "b69f5b2aae6898220353c0de2da24416f6832bf8774d52dd042ffc91d4d878bb",
+        "fetched_at": "2026-11-15T16:16:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "6f092203dda6ee4083446f2d05784163c1d8e0750d6feaa38fc592ee139fbbbb",
+        "fetched_at": "2026-11-08T15:41:16Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003985,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Monday-Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 5:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 5:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 5:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: 5:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Spanish Mass • Saturday: 7:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Spanish Mass • Saturday: 7:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Spanish Mass • Saturday: 7:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Spanish Mass • Saturday: 7:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 8:30am and 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:30am and 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 8:30am and 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-michael-st-michaels",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Wednesday: 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-michael-st-michaels",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 5:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 5:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 5:30pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday: 5:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-michael-st-michaels",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 10:30am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-cordova",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday: 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturdays from 9am till 10am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Confessions - Saturdays from 9am till 10am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Saturday: 9:00 - 10:00am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Confessions - Saturdays from 9am till 10am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-joseph-cordova",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "December 7\n7:00 PM St. Joseph Mission Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-michael-st-michaels",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "December 8\n12 Noon St. Michael Mission Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "December 8\n5:30 PM SS Peter and Paul Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "7:30 PM SS Peter and Paul Church - Spanish Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "and sing for the 4pm Christmas Eve Mass on 12/24/2026 at Saints Peter and Paul Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "sts-peter-and-paul-easton",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "09:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SS. Peter and Paul Church\nTuesday, December 1, 2026, 9am- 7pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7d319320d4350abea1da2c94e73757df648a4e5f2902c92aa5d9b639ef72e0fd",
+    "differences": []
+  }
+}
