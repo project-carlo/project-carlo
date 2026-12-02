@@ -1,0 +1,1668 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-ann-browns-mills",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:09:05Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:50:25Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. Ann. Masses, Saturday confession and last-Monday Spanish Adoration agree in all three November 2026 bulletins and the homepage. The dated entries are the Nov 26 Thanksgiving Mass, the Dec 8 9 AM holy-day Mass and the Dec 14 Advent Confessions. First-Friday 9 AM-9 AM Adoration comes from the homepage and the Dec 4 'Adoration 24hrs' listing. Open: the homepage's Thursday 6-7 PM Holy Hour, which no schedule box lists.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+      "fetched_at": "2026-11-24T00:09:05Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e09e95586ffa6eef8a33cc08d4a6a33a59abe3251b369bf68e5ed0ac95b487a8",
+      "fetched_at": "2026-11-15T16:49:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "269277e69085da7cd4a15713607a55c83e73675eeb9a94ae7e621b308bd1efcf",
+      "fetched_at": "2026-11-08T15:57:13Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+      "bulletins": [
+        "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+        "e09e95586ffa6eef8a33cc08d4a6a33a59abe3251b369bf68e5ed0ac95b487a8",
+        "269277e69085da7cd4a15713607a55c83e73675eeb9a94ae7e621b308bd1efcf"
+      ],
+      "cached": false,
+      "cost_usd": 0.006047,
+      "at": "2026-12-02T00:53:50.096864+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "SATURDAY : 5:15PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "SATURDAY : 5:15PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "SATURDAY : 5:15PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY : 5:15PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins; the intentions list it each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "SUNDAY: (Livestream) 8:00, (Eng) 10:30AM, (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "SUNDAY: (Livestream) 8:00, (Eng) 10:30AM, (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "SUNDAY: (Livestream) 8:00, (Eng) 10:30AM, (Eng)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00, (Eng)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins; the intentions list both each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "SUNDAY: (Livestream) 8:00, (Eng) 10:30AM, (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "SUNDAY: (Livestream) 8:00, (Eng) 10:30AM, (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "SUNDAY: (Livestream) 8:00, (Eng) 10:30AM, (Eng)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30AM, (Eng)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins; the intentions list both each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "12:00 N (Spanish) ... MISA EN ESPAÑOL: Domingo a las 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "12:00 N (Spanish) ... MISA EN ESPAÑOL: Domingo a las 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "12:00 N (Spanish) ... MISA EN ESPAÑOL: Domingo a las 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00 N (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "WEEKLY: MON., WED., FRI. 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "WEEKLY: MON., WED., FRI. 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "WEEKLY: MON., WED., FRI. 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKLY: MON., WED., FRI. 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "WEEKLY: MON., WED., FRI. 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "WEEKLY: MON., WED., FRI. 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "WEEKLY: MON., WED., FRI. 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKLY: MON., WED., FRI. 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "WEEKLY: MON., WED., FRI. 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "WEEKLY: MON., WED., FRI. 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "WEEKLY: MON., WED., FRI. 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKLY: MON., WED., FRI. 9:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "TUES. & THURS.: 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "TUES. & THURS.: 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "TUES. & THURS.: 7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUES. & THURS.: 7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English and Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "TUES. & THURS.: 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "TUES. & THURS.: 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "TUES. & THURS.: 7:00PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannschurch.org/",
+          "said": "Thursday at 7:00 pm (Bilingual- Eng/Sp)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUES. & THURS.: 7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the homepage adds that it is bilingual.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "First Saturday - Devotions to the Sorrowful and Immaculate Heart of Mary - At 9:00 AM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 2,
+          "said": "Saturday, December 5th: 9:00 AM +Anthony Duckett"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 2,
+          "said": "Saturday, November 7th: 9:00 AM +Stephen Saccone"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannschurch.org/",
+          "said": "1st Saturday of the month at 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Saturday - Devotions to the Sorrowful and Immaculate Heart of Mary - At 9:00 am Mass”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the devotions box names a First Saturday 9:00 AM Mass; the intentions list it on Dec 5 and Nov 7 (both first Saturdays) and the homepage gives it monthly.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English and Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "SACRAMENT OF PENANCE: Saturdays 4:30-5:00 PM (English & Spanish). Or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "SACRAMENT OF PENANCE: Saturdays 4:30-5:00 PM (English & Spanish). Or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "SACRAMENT OF PENANCE: Saturdays 4:30-5:00 PM (English & Spanish). Or by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SACRAMENT OF PENANCE: Saturdays 4:30-5:00 PM (English & Spanish).”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins; the website's reconciliation page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "Or by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "last"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "Last Monday - Adoration (Spanish) 6:30 PM - Led by the Grupo Carismatico"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "Last Monday - Adoration (Spanish) 6:30 PM - Led by the Grupo Carismatico"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "Last Monday - Adoration (Spanish) 6:30 PM - Led by the Grupo Carismatico"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 4,
+          "said": "ADORACION AL Santisimo TODOS LOS ULTIMOS LUNES DEL MES 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Last Monday - Adoration (Spanish) 6:30 PM - Led by the Grupo Carismatico”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a last-Monday Adoration printed in all three bulletins; no end time is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "18:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Confessions"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 4,
+          "said": "ADVENT CONFESSIONS Monday December 14th, 2026 Advent Confessions will be Held from 6:30pm to 8:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday December 14th, 2026 Advent Confessions will be Held from 6:30pm to 8:00pm”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Advent penance time after as_of; St. Ann is the parish's only church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 1,
+          "said": "Monday - Novena in honor of Our Lady of Miraculous Medal - After 9:00 AM Mass; Friday - Sacred Heart Novena - After 9:00 AM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 1,
+          "said": "Monday - Novena in honor of Our Lady of Miraculous Medal - After 9:00 AM Mass; Friday - Sacred Heart Novena - After 9:00 AM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 1,
+          "said": "Monday - Novena in honor of Our Lady of Miraculous Medal - After 9:00 AM Mass; Friday - Sacred Heart Novena - After 9:00 AM Mass"
+        }
+      ],
+      "rationale": "R24: novenas are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 2,
+          "said": "Novena Guadalupana, 6:30pm, Church (Dec 4); Novena Guadalupana, 4:30pm, Church (Dec 5); Antorcha Guadalupana, 6:30pm, Church"
+        }
+      ],
+      "rationale": "R24: Guadalupe novena and torch prayer/rosary are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Communion Penance"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 2,
+          "said": "Sat, Dec 5 First Comunion Penance, 10am, Church"
+        }
+      ],
+      "rationale": "R25, POLICY What to extract: a penance service for First Communion children, limited to that group.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Until Saturday 9:00 AM"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 2,
+          "said": "Friday Dec 4 ... Adoration 24hrs"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannschurch.org/",
+          "said": "PERPETUAL ADORATION Every first Friday of the month from Friday at 9 AM to Saturday at 9 AM. Please Contact the Rectory to register.",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:52:38Z",
+            "current_because": "Homepage read 2026-12-01: it carries the 2026 food pantry schedule through December 21, and its Mass times match all three November 2026 bulletins.",
+            "bulletin": "1cf3676e",
+            "fits_because": "The newest bulletin (1cf3676e p2) lists 'Adoration 24hrs' on Friday Dec 4, the first Friday, which is the homepage's monthly first-Friday 9 AM-9 AM Adoration."
+          }
+        }
+      ],
+      "rationale": "R6, POLICY Weekly or dated rule 2: the homepage names a monthly first-Friday Adoration from Friday 9 AM to Saturday 9 AM; the newest bulletin shows it on Dec 4. Round-the-clock on one day a month is weekly, not R46. Registration is for sign-up hours, not access (as in st-gabriel-marlboro s25).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stannschurch.org/",
+          "said": "HOLY HOURS Every Thursday, we will have Adoration of the Blessed Sacrament before mass from 6:00-7:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "269277e6",
+          "page": 4,
+          "said": "Antorcha Guadalupana ... DEC 3rd 6:00 PM Blessed Sacrament, Rosary Emmaus Hombres/Mujeres"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 3,
+          "said": "Antorcha Guadalupana ... DEC 3rd 6:00 PM Blessed Sacrament, Rosary Emmaus Hombres/Mujeres"
+        }
+      ],
+      "rationale": "R6/R29, leaning per precedent st-veronica-howell s27: the homepage (current: 2026 food pantry dates, Mass times matching 1cf3676e p1) gives a weekly Thursday 6-7 PM Adoration; the Nov 8 issue's torch poster puts 'Blessed Sacrament' at 6:00 PM on Thursday Dec 3, which fits. Doubt: no bulletin's devotions box lists it, though that box lists the last-Monday Adoration.",
+      "question": "Add the website's Thursday Holy Hour (Adoration) 6:00-7:00 PM before the 7 PM Mass?",
+      "options": [
+        {
+          "label": "Thursdays 6:00-7:00 PM",
+          "entry": {
+            "church_slug": "st-ann-browns-mills",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour before the 7:00 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving, bilingual"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e09e9558",
+          "page": 3,
+          "said": "Thanksgiving Mass Bilingual Mass Misa Bilingüe Thursday, November 26th, 2026 9:00 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e09e95586ffa6eef8a33cc08d4a6a33a59abe3251b369bf68e5ed0ac95b487a8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “Thanksgiving Mass ... Thursday, November 26th, 2026 ... 9:00 AM Mass”"
+        }
+      ],
+      "rationale": "R19, R16: the Nov 15 issue's poster announces a dated Thanksgiving Mass after as_of; the newest issue's intentions start Nov 28 and do not contradict it. No cancellation of the Thursday 7 PM Mass is printed (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1cf3676e",
+          "page": 3,
+          "said": "Immaculate Conception Mass ... Holy Day of Obligation Tuesday, December 8th Mass 9:00 am English / Misa 7:00 pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, December 8th ... Mass 9:00 am English”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: a holy-day Mass outside the weekly schedule. The poster's 7:00 PM Misa falls at the weekly Tuesday 7 PM Mass (s8), so it is not recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c64402c702e645bffebfe6e10f833c4c",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T00:53:50.096864+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1cf3676eeafa049215429e0374b328dc73e5812fca3e74a73b63297795d18245",
+        "fetched_at": "2026-11-24T00:09:05Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e09e95586ffa6eef8a33cc08d4a6a33a59abe3251b369bf68e5ed0ac95b487a8",
+        "fetched_at": "2026-11-15T16:49:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "269277e69085da7cd4a15713607a55c83e73675eeb9a94ae7e621b308bd1efcf",
+        "fetched_at": "2026-11-08T15:57:13Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006047,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Saturday - Devotions to the Sorrowful and Immaculate Heart of Mary - At 9:00 am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Saturday - Devotions to the Sorrowful and Immaculate Heart of Mary - At 9:00 am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Saturday - Devotions to the Sorrowful and Immaculate Heart of Mary - At 9:00 am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY : 5:15PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY : 5:15PM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY : 5:15PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00, (Eng)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00, (Eng)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00, (Eng)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30AM, (Eng)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30AM, (Eng)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:30AM, (Eng)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00 N (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00 N (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:00 N (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKLY: MON., WED., FRI. 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKLY: MON., WED., FRI. 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKLY: MON., WED., FRI. 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKLY: MON., WED., FRI. 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKLY: MON., WED., FRI. 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKLY: MON., WED., FRI. 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKLY: MON., WED., FRI. 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKLY: MON., WED., FRI. 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKLY: MON., WED., FRI. 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUES. & THURS.: 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUES. & THURS.: 7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUES. & THURS.: 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUES. & THURS.: 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUES. & THURS.: 7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUES. & THURS.: 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English & Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SACRAMENT OF PENANCE: Saturdays 4:30-5:00 PM (English & Spanish)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SACRAMENT OF PENANCE: Saturdays 4:30-5:00 PM (English & Spanish)."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SACRAMENT OF PENANCE: Saturdays 4:30-5:00 PM (English & Spanish)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "last"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Last Monday - Adoration (Spanish) 6:30 PM - Led by the Grupo Carismatico"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Last Monday - Adoration (Spanish) 6:30 PM - Led by the Grupo Carismatico"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Last Monday - Adoration (Spanish) 6:30 PM - Led by the Grupo Carismatico"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thanksgiving Mass ... Thursday, November 26th, 2026 ... 9:00 AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, December 8th ... Mass 9:00 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "First Communion Penance",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Comunion Penance, 10am, Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-ann-browns-mills",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "18:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday December 14th, 2026 Advent Confessions will be Held from 6:30pm to 8:00pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4c7ad1c6883c4ef72148816c8cb7f13a1540c390347abdf7eb356d0cd923a5e4",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o15"
+        ],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "confession 2026-12-05 10:00 @st-ann-browns-mills",
+        "seed_said": "confession 2026-12-05 10:00 @st-ann-browns-mills",
+        "resolution": {
+          "how": "auto",
+          "reason": "policy-exclusion"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-26 09:00 @st-ann-browns-mills",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-08 09:00 @st-ann-browns-mills",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Fri 09:00-09:00 @st-ann-browns-mills first",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
