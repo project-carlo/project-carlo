@@ -1,0 +1,1744 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-clement-matawan",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:25Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T01:13:28Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend (Sat 5 PM; Sun 8, 11 AM), weekday (Mon/Tue/Wed/Fri 8 AM) and Saturday 3:30-4 PM Confession agree in all four issues and the website; holy-day and Christmas Masses from the newest issue. Open: a Thursday 8 AM and a Saturday 7:45 AM Mass seen only in the intentions (C1). No Adoration found in bulletins or website.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+      "fetched_at": "2026-11-29T17:52:25Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e8a4e45a1cd4e8b75e63029b19c9e3b0d721f352e0827efeba0b95e31085febc",
+      "fetched_at": "2026-11-24T00:09:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "413b5bba1621bd1ba0d1ff2c1d6b811635b213f9486ab68e9c5e7208ead22d27",
+      "fetched_at": "2026-11-15T16:49:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f52650fe8534b8c67e627499989b6426f04a61b6e9a33c8d6e280de2068e3d82",
+      "fetched_at": "2026-11-08T15:57:30Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+      "bulletins": [
+        "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+        "e8a4e45a1cd4e8b75e63029b19c9e3b0d721f352e0827efeba0b95e31085febc",
+        "413b5bba1621bd1ba0d1ff2c1d6b811635b213f9486ab68e9c5e7208ead22d27",
+        "f52650fe8534b8c67e627499989b6426f04a61b6e9a33c8d6e280de2068e3d82"
+      ],
+      "cached": false,
+      "cost_usd": 0.003392,
+      "at": "2026-12-02T01:18:19.094201+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 1,
+          "said": "Mass Schedule: Saturday: 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e8a4e45a",
+          "page": 1,
+          "said": "Mass Schedule: Saturday: 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 1,
+          "said": "Mass Schedule: Saturday: 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 1,
+          "said": "Mass Schedule: Saturday: 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule line of all four issues; every week's intentions list a 5pm Saturday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 1,
+          "said": "Sunday 8:00, & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e8a4e45a",
+          "page": 1,
+          "said": "Sunday 8:00, & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 1,
+          "said": "Sunday 8:00, & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 1,
+          "said": "Sunday 8:00, & 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule line of all four issues and in every week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 1,
+          "said": "Sunday 8:00, & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e8a4e45a",
+          "page": 1,
+          "said": "Sunday 8:00, & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 1,
+          "said": "Sunday 8:00, & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 1,
+          "said": "Sunday 8:00, & 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule line of all four issues and in every week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e8a4e45a",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule line of all four issues; the intentions list 8am Masses on these days each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e8a4e45a",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule line of all four issues; the intentions list 8am Masses on these days each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e8a4e45a",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule line of all four issues; the intentions list 8am Masses on these days each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e8a4e45a",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule line of all four issues; the intentions list 8am Masses on these days each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 1,
+          "said": "Sacrament Reconciliation Saturday: 3:30PM-4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e8a4e45a",
+          "page": 1,
+          "said": "Sacrament Reconciliation Saturday: 3:30PM-4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 1,
+          "said": "Sacrament Reconciliation Saturday: 3:30PM-4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 1,
+          "said": "Sacrament Reconciliation Saturday: 3:30PM-4:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sacrament Reconciliation Saturday: 3:30PM-4:00PM”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "IMMACULATE CONCEPTION Masses will be held : Monday, December 7th at 7:30pm (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “IMMACULATE CONCEPTION Masses will be held : Monday, December 7th at 7:30pm (Vigil)”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day Mass outside the weekly schedule. The Monday 8 AM weekly Mass is untouched (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "Tuesday, December 8th at 8am & 11am This is a Holy Day of Obligation."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “IMMACULATE CONCEPTION Masses will be held : Tuesday, December 8th at 8am & 11am”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass. The 8am that day is the weekly Tuesday 8 AM Mass, not duplicated (POLICY, Weekly or dated rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "CHRISTMAS EVE Thursday, December 24,2026 5:00pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “CHRISTMAS EVE Thursday, December 24, 2026 5:00pm Mass”"
+        }
+      ],
+      "rationale": "R1, R16: Christmas Mass schedule on p2.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, Solemn Midnight Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "11:00pm Solemn Midnight Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “CHRISTMAS EVE Thursday, December 24, 2026 11:00pm Solemn Midnight Mass”"
+        }
+      ],
+      "rationale": "R1, R16: Christmas Mass schedule on p2; printed as 11:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "CHRISTMAS DAY Friday, December 25, 2026 8:00am, 9:30am, 11:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “CHRISTMAS DAY Friday, December 25, 2026 8:00am, 9:30am, 11:00am Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses. The 8:00am falls on the weekly Friday 8 AM Mass and is not duplicated (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "CHRISTMAS DAY Friday, December 25, 2026 8:00am, 9:30am, 11:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “CHRISTMAS DAY Friday, December 25, 2026 8:00am, 9:30am, 11:00am Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses. The 8:00am falls on the weekly Friday 8 AM Mass and is not duplicated (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "NEW YEAR'S EVE Thursday, December 31st, 2026 5:00pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “NEW YEAR’S EVE Thursday, December 31st, 2026 5:00pm Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Mass on the p2 Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "NEW YEAR'S DAY Friday, January 1, 2027 8:00am & 11:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “NEW YEAR’S DAY Friday, January 1, 2027 8:00am & 11:00am Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass. The 8:00am falls on the weekly Friday 8 AM Mass and is not duplicated (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "THURSDAY, DECEMBER 3, 2026 8am PEOPLE OF THE PARISH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 2,
+          "said": "THURSDAY, NOVEMBER 19, 2026 8am LAURA INSOLERA & MARY JOAN LAZARUS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 2,
+          "said": "(no Thursday listed between WEDNESDAY, NOVEMBER 11 and FRIDAY, NOVEMBER 13)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 1,
+          "said": "Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+        },
+        {
+          "source": "website",
+          "url": "https://stclementmatawan.org/",
+          "said": "Monday, Tuesday, Wednesday, Friday 8:00 AM (no Thursday morning mass)"
+        }
+      ],
+      "rationale": "Leaning per C1: the Thursday 8am appears only in intentions (Nov 19, Dec 3; none for Nov 12; Nov 26 was a 10am Thanksgiving Mass) and conflicts with the p1 schedule line in all four issues and the website's explicit 'no Thursday morning mass'. Unlike jesus-the-good-shepherd-beverly s9, it is not in every week's intentions, and the website agrees with the box. A dated Dec 3 entry is offered since POLICY dates intention lines.",
+      "question": "Add the 8 AM Thursday Mass the intentions list for December 3? The schedule line and website say there is no Thursday Mass.",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Dec 3 8 AM only",
+          "entry": {
+            "church_slug": "st-clement-matawan",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Thursdays 8 AM weekly",
+          "entry": {
+            "church_slug": "st-clement-matawan",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5, 2026 7:45am ANNE MARIE ANNIBALE by Thomas & Laura Herman"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e8a4e45a",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 21, 2026 7:45am VIDUTE SNIRIENE"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f52650fe",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 7, 2026 7:45am DONALD DUET"
+        },
+        {
+          "source": "agent",
+          "bulletin": "413b5bba",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 14, 2026 5pm JAMES GREENE (no morning Mass)"
+        },
+        {
+          "source": "website",
+          "url": "https://stclementmatawan.org/",
+          "said": "Weekend Mass Schedule Saturday: 5:00 PM"
+        }
+      ],
+      "rationale": "Leaning per C1: a Mass only in the intentions (Nov 7, Nov 21, Dec 5; none on Nov 14 or 28), absent from the p1 schedule line and the website, which give Saturday 5:00 PM only. It may be a group's Mass; nothing says it is public. The every-other-week pattern is not written down (1st/3rd Saturday is only a guess), so no weekly option is offered (R33).",
+      "question": "Add the Saturday 7:45 AM Mass the intentions list for December 5? It is in no schedule line and appears only on alternate Saturdays.",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Dec 5 7:45 AM only",
+          "entry": {
+            "church_slug": "st-clement-matawan",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "07:45",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 3,
+          "said": "Come join the Wednesday Rosary Group at 7pm inside the church or at Our Lady's Grotto."
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion POLICY leaves out.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a6e52c7",
+          "page": 3,
+          "said": "PRO-LIFE ROSARY Join us on the second Saturday of every month at 12 Noon to pray the rosary in the church."
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion POLICY leaves out.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e50a3bb463e5ace394b805845cadcb0f",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T01:18:19.094201+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5a6e52c79842d94d5f99b25f1fa3430a4f2b7b094df846094992bad79aef45b8",
+        "fetched_at": "2026-11-29T17:52:25Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e8a4e45a1cd4e8b75e63029b19c9e3b0d721f352e0827efeba0b95e31085febc",
+        "fetched_at": "2026-11-24T00:09:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "413b5bba1621bd1ba0d1ff2c1d6b811635b213f9486ab68e9c5e7208ead22d27",
+        "fetched_at": "2026-11-15T16:49:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "f52650fe8534b8c67e627499989b6426f04a61b6e9a33c8d6e280de2068e3d82",
+        "fetched_at": "2026-11-08T15:57:30Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003392,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mass Schedule: Saturday: 5:00PM | Sunday 8:00, & 11:00AM Daily Mass: Mon, Tues, Wed, Fri 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sacrament Reconciliation Saturday: 3:30PM-4:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sacrament Reconciliation Saturday: 3:30PM-4:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sacrament Reconciliation Saturday: 3:30PM-4:00PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sacrament Reconciliation Saturday: 3:30PM-4:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THURSDAY, DECEMBER 3, 2026 8am PEOPLE OF THE PARISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "7:45am ANNE MARIANNIBALI by Thomas & Laura Herman"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception Vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "IMMACULATE CONCEPTION Masses will be held : Monday, December 7th at 7:30pm (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "IMMACULATE CONCEPTION Masses will be held : Tuesday, December 8th at 8am & 11am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "CHRISTMAS EVE Thursday, December 24, 2026 5:00pm Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "CHRISTMAS EVE Thursday, December 24, 2026 5:00pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "CHRISTMAS EVE Thursday, December 24, 2026 11:00pm Solemn Midnight Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "CHRISTMAS EVE Thursday, December 24, 2026 11:00pm Solemn Midnight Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "CHRISTMAS DAY Friday, December 25, 2026 8:00am, 9:30am, 11:00am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "CHRISTMAS DAY Friday, December 25, 2026 8:00am, 9:30am, 11:00am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "CHRISTMAS DAY Friday, December 25, 2026 8:00am, 9:30am, 11:00am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "CHRISTMAS DAY Friday, December 25, 2026 8:00am, 9:30am, 11:00am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "NEW YEAR’S EVE Thursday, December 31st, 2026 5:00pm Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "NEW YEAR’S EVE Thursday, December 31st, 2026 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-clement-matawan",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "NEW YEAR’S DAY Friday, January 1, 2027 8:00am & 11:00am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "NEW YEAR’S DAY Friday, January 1, 2027 8:00am & 11:00am Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8f109353f945d5c94c63d0e380c941072c94de0aba1ffc61a58363c43e2e044e",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "mass 2026-12-03 08:00 @st-clement-matawan",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o10"
+        ],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "mass 2026-12-05 07:45 @st-clement-matawan",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
