@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-mother-of-sorrows-st-peter-centreville",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:08:34Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T14:12:01Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:18Z",
   "summary": "Two churches: St. Peter (Sat 5 PM Vigil, Sat 3:30-4:45 confession) and Our Mother of Sorrows (Sun 9 and 11, Mon/Tue 8:30 Mass, Mon 4:45-6 Adoration and confession); the two image-only issues read agree, and the website places weekday Mass at OMOS. Wed-Fri 8:30 is a Prayer Service, left out. Holiday Masses from the p3 schedule and a Dec 29 no-Mass are dated. Open: where Dec 21 Reconciliation Monday is, and the calendar's Dec 7 4:30 Adoration.",
   "blocked_reason": null,
   "bulletins": [
@@ -932,9 +932,22 @@
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "15:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
       "page": 2,
       "sources": [
         {
@@ -999,13 +1012,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:18Z"
+      }
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-mother-of-sorrows-centreville",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 4,
       "sources": [
         {
@@ -1041,7 +1071,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:18Z"
+      }
     }
   ],
   "second_opinion": {

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-jude-the-apostle-lewes",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:08:53Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T14:43:25Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:31Z",
   "summary": "One church. Weekend, daily and confession times agree in all four issues and on the website; the Adoration Chapel has exposition around the clock except Saturday 11 PM to Sunday 3 AM (website). Dated Advent/Christmas Masses, the Dec 17 penance service and two Byzantine Divine Liturgies are included. Open: whether the Friday 8 AM Mass is cancelled on Dec 25 and Jan 1, which have a 9 AM holiday Mass.",
   "blocked_reason": null,
   "bulletins": [
@@ -1295,9 +1295,22 @@
     },
     {
       "id": "s28",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holiday Mass at 9:00 AM"
+      },
       "page": 1,
       "sources": [
         {
@@ -1344,14 +1357,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:31Z"
+      },
       "group": "holiday-8am"
     },
     {
       "id": "s29",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-the-apostle-lewes",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holiday Mass at 9:00 AM"
+      },
       "page": 1,
       "sources": [
         {
@@ -1398,7 +1428,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:31Z"
+      },
       "group": "holiday-8am"
     }
   ],

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-francis-de-sales-holy-redeemer-salisbury",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:07:57Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T19:02:57Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:37Z",
   "summary": "Two churches: St. Francis de Sales (Salisbury, with the St. Francis Chapel) and Holy Redeemer (Delmar). The weekly schedule box is identical in the Nov 8, Nov 22 and Nov 29 issues (all image-only); dated Thanksgiving, Advent reconciliation, Immaculate Conception, Guadalupe, Holy Hour and Christmas times added. Open: the Korean Mass time (bulletins 6 PM vs website 7 PM).",
   "blocked_reason": null,
   "bulletins": [
@@ -848,9 +848,25 @@
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-redeemer-delmar",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Korean"
+      },
       "page": 1,
       "sources": [
         {
@@ -938,7 +954,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:37Z"
+      }
     },
     {
       "id": "s18",

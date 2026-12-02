@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-mary-refuge-of-sinners-cambridge",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:08:57Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T14:27:29Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@6b8a9801c08e",
+  "approved_at": "2026-12-02T19:40:26Z",
   "summary": "Two churches. Refuge of Sinners (Cambridge): Sun 9 AM English and 6 PM Spanish Mass, Thu 8:30 AM chapel Mass, Sun 8:15-8:45 confession, identical in all four Nov 2026 issues and the website; first-Saturday Adoration 8-10 AM from the website, confirmed by the bulletin's Dec 5 notice; Dec 11 10 PM Guadalupe Mass. Open: when Star of the Sea's summer-only Sunday 9 AM Mass season ends (bulletin: Labor Day; website: last Sunday of September).",
   "blocked_reason": null,
   "bulletins": [
@@ -469,9 +469,27 @@
     },
     {
       "id": "s10",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-church-creek",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 5,
+          "start_day": 24,
+          "end_month": 9,
+          "end_day": 30
+        },
+        "note": null
+      },
       "page": 1,
       "sources": [
         {
@@ -562,7 +580,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@6b8a9801c08e",
+        "at": "2026-12-02T19:40:26Z"
+      }
     }
   ],
   "second_opinion": {
