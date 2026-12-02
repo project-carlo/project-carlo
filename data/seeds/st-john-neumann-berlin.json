@@ -1,0 +1,1139 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-neumann-berlin",
+  "status": "ready",
+  "as_of": "2026-11-29T17:08:38Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T19:13:39Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. John Neumann, Berlin MD. The p1 schedule box is identical in all four issues: Sat 4 PM, Sun 9 and 11 AM, Mon/Tue/Fri 9 AM, Friday Adoration after the 9 AM Mass to 10:30, Saturday confession 3-3:45. Dated: Dec 7 6 PM Advent Reconciliation Service (Nov 22 issue) and Dec 8 6 PM Immaculate Conception Mass. No open questions; no history stored.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+      "fetched_at": "2026-11-29T17:08:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b6004855707fd4433bbd1bf041c80a135bc604924bfae33baa18f782f6d4d338",
+      "fetched_at": "2026-11-24T00:08:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e3519323b7f32ae52374964f7a84deabf08faa5292f4b292be1184a63c0c1a50",
+      "fetched_at": "2026-11-15T16:15:03Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "aa340154618fb74b47d0f832f87b9e6bfbb239b4ca8bad3838bd8a9971262b2d",
+      "fetched_at": "2026-11-08T15:40:15Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+      "bulletins": [
+        "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+        "b6004855707fd4433bbd1bf041c80a135bc604924bfae33baa18f782f6d4d338",
+        "e3519323b7f32ae52374964f7a84deabf08faa5292f4b292be1184a63c0c1a50",
+        "aa340154618fb74b47d0f832f87b9e6bfbb239b4ca8bad3838bd8a9971262b2d"
+      ],
+      "cached": false,
+      "cost_usd": 0.003622,
+      "at": "2026-12-02T19:16:16.390755+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 1,
+          "said": "Saturday (Vigil): 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 1,
+          "said": "Saturday (Vigil): 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3519323",
+          "page": 1,
+          "said": "Saturday (Vigil): 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa340154",
+          "page": 1,
+          "said": "Saturday (Vigil): 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; the intentions list Saturday 4:00 PM each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 1,
+          "said": "Sunday: 9:00 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 1,
+          "said": "Sunday: 9:00 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3519323",
+          "page": 1,
+          "said": "Sunday: 9:00 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa340154",
+          "page": 1,
+          "said": "Sunday: 9:00 AM and 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; matches the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 1,
+          "said": "Sunday: 9:00 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 1,
+          "said": "Sunday: 9:00 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3519323",
+          "page": 1,
+          "said": "Sunday: 9:00 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa340154",
+          "page": 1,
+          "said": "Sunday: 9:00 AM and 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; matches the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3519323",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa340154",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Friday: 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; the weekly intentions (latest p3) list 9:00 AM on Mon, Tue and Fri only.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3519323",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa340154",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Friday: 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; the weekly intentions (latest p3) list 9:00 AM on Mon, Tue and Fri only.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3519323",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa340154",
+          "page": 1,
+          "said": "Monday, Tuesday, Friday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Friday: 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues read; the weekly intentions (latest p3) list 9:00 AM on Mon, Tue and Fri only.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 1,
+          "said": "Eucharistic Adoration: Friday after 9:00 AM Mass until 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 1,
+          "said": "Eucharistic Adoration: Friday after 9:00 AM Mass until 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3519323",
+          "page": 1,
+          "said": "Eucharistic Adoration: Friday after 9:00 AM Mass until 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa340154",
+          "page": 1,
+          "said": "Eucharistic Adoration: Friday after 9:00 AM Mass until 10:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Eucharistic Adoration: Friday after 9:00 AM Mass until 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all four issues; after a weekday Mass starts 30 minutes after its 9:00 start, ending at the printed 10:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 1,
+          "said": "Saturday: 3:00 PM to 3:45 PM and by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 1,
+          "said": "Saturday: 3:00 PM to 3:45 PM and by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e3519323",
+          "page": 1,
+          "said": "Saturday: 3:00 PM to 3:45 PM and by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa340154",
+          "page": 1,
+          "said": "Saturday: 3:00 PM to 3:45 PM and by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:00 PM to 3:45 PM and by appointment.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Reconciliation box of all four issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 1,
+          "said": "Saturday: 3:00 PM to 3:45 PM and by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 3,
+          "said": "Tuesday, December 8, 2026 Mass will be celebrated at 9:00 AM and 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 2,
+          "said": "Mass will be celebrated in our church at 9:00 AM and 6:00 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday, December 8, 2026 Mass will be celebrated at 9:00 AM and 6:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule, after as_of. The 9:00 AM that day is the weekly Tuesday 9:00 AM slot (POLICY, Weekly or dated, rule 6), so it gets no dated entry.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation Service"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 2,
+          "said": "On Monday evening, 7 December, St. John Neumann Parish will host an Advent Reconciliation Service at 6:00 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b6004855707fd4433bbd1bf041c80a135bc604924bfae33baa18f782f6d4d338",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “On Monday evening, 7 December, St. John Neumann Parish will host an Advent Reconciliation Service at 6:00 PM.”"
+        }
+      ],
+      "rationale": "R19, R16: announced in the Nov 22 issue for a date after as_of; the newest issue is silent but does not contradict it. No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Joint Reconciliation Service at St. Luke/Holy Savior"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 2,
+          "said": "St. Luke/Holy Savior will have a joint Reconciliation Service on Wednesday, 9 December, at 6:00 PM. St. Ann (Bethany Beach) will have theirs on Tuesday, 15 December, at 5:00 PM and St. Jude (Lewes) will follow suit on Thursday, 17 December, at 5:00 PM."
+        }
+      ],
+      "rationale": "R22: these deanery penance services (St. Luke/Holy Savior Dec 9, St. Ann Bethany Beach Dec 15, St. Jude Lewes Dec 17) are at other parishes' churches; their events belong to those parishes.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-neumann-berlin",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Taize Tuesday, Advent"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "26c1f473",
+          "page": 6,
+          "said": "Taizé Tuesday - A meditative candle-lit opportunity during this Advent Season that centers on music, private prayer, and silence."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6004855",
+          "page": 2,
+          "said": "The church will be open, Taizé chant will be playing over the sound system, and you are invited to bring and light a candle"
+        }
+      ],
+      "rationale": "R24, R38: a candle-lit prayer time with the church open; neither issue mentions Exposition or Adoration, and a church open for prayer is not an Adoration schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "ce4285d751da268faf05a626e778b172",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T19:16:16.390755+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "26c1f473bad897ce9127260fc12d2d9613fa749bd28b74d6592d26bb5589455d",
+        "fetched_at": "2026-11-29T17:08:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b6004855707fd4433bbd1bf041c80a135bc604924bfae33baa18f782f6d4d338",
+        "fetched_at": "2026-11-24T00:08:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e3519323b7f32ae52374964f7a84deabf08faa5292f4b292be1184a63c0c1a50",
+        "fetched_at": "2026-11-15T16:15:03Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "aa340154618fb74b47d0f832f87b9e6bfbb239b4ca8bad3838bd8a9971262b2d",
+        "fetched_at": "2026-11-08T15:40:15Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003622,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday (Vigil): 4:00 PM; Sunday: 9:00 AM and 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Monday, Tuesday, Friday: 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM to 3:45 PM and by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM to 3:45 PM and by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM to 3:45 PM and by appointment."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday: 3:00 PM to 3:45 PM and by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Friday after 9:00 AM Mass until 10:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Friday after 9:00 AM Mass until 10:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Friday after 9:00 AM Mass until 10:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Friday after 9:00 AM Mass until 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8, 2026 Mass will be celebrated at 9:00 AM and 6:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-john-neumann-berlin",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent reconciliation service",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "On Monday evening, 7 December, St. John Neumann Parish will host an Advent Reconciliation Service at 6:00 PM."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "fcaf38f24cba4dd3110b67a756b216df2b77326b303170e30623ff5a6745bf20",
+    "differences": []
+  }
+}
