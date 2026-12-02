@@ -1,0 +1,2354 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-monica-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:46:34Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T08:37:33Z",
+  "reviewer": "agent:seed-review@5f94fe9f9ef6",
+  "approved_at": "2026-12-01T09:19:03Z",
+  "summary": "Two churches (St. Monica, St. Edmond). Weekend and weekday Mass times agree in both November issues and the website; the website adds Monday Adoration (Sept-May, R6). Open: how to record the weekday 6:30 AM Mass limited to the school year, and St. Monica's Saturday confession time (bulletin 9-9:45 AM vs website 4-4:45 PM). St. Edmond's 'Saturday after First Friday' confession is left out (R33).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+      "fetched_at": "2026-11-15T16:46:34Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9fe1cc365f088b6fb3a1d07c0026750f1134e6ada21ea4820bb2e244034958ce",
+      "fetched_at": "2026-11-08T15:55:08Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+      "bulletins": [
+        "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+        "9fe1cc365f088b6fb3a1d07c0026750f1134e6ada21ea4820bb2e244034958ce"
+      ],
+      "cached": false,
+      "cost_usd": 0.005303,
+      "at": "2026-12-01T08:41:49.962959+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "St. Monica Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "St. Monica Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "5:00 PM – (intentions, Sat Nov 14/21; Nov 7/14)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "5:00 PM – (intentions, Sat Nov 14/21; Nov 7/14)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and intentions of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "St. Monica Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "St. Monica Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "Saturday ... 8:30 AM – (intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "Saturday ... 8:30 AM – (intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and intentions of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "St. Monica Sun: 8:30 AM | 10 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "St. Monica Sun: 8:30 AM | 10 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "Sunday ... 8:30 AM, 10:00 AM, 11:30 AM (intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "Sunday ... 8:30 AM, 10:00 AM, 11:30 AM (intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sun: 8:30 AM | 10 AM | 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and intentions of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "St. Monica Sun: 8:30 AM | 10 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "St. Monica Sun: 8:30 AM | 10 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "Sunday ... 8:30 AM, 10:00 AM, 11:30 AM (intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "Sunday ... 8:30 AM, 10:00 AM, 11:30 AM (intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sun: 8:30 AM | 10 AM | 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and intentions of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "St. Monica Sun: 8:30 AM | 10 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "St. Monica Sun: 8:30 AM | 10 AM | 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "Sunday ... 8:30 AM, 10:00 AM, 11:30 AM (intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "Sunday ... 8:30 AM, 10:00 AM, 11:30 AM (intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sun: 8:30 AM | 10 AM | 11:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and intentions of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "St. Edmond Sat: 4 PM (anticipated Sunday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "St. Edmond Sat: 4 PM (anticipated Sunday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "**4:00 PM ... ** Saint Edmond Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "**4:00 PM ... ** Saint Edmond Masses"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sat: 4 PM (anticipated Sunday Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and intentions (marked ** Saint Edmond) of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "St. Edmond Sun: 10 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "St. Edmond Sun: 10 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "**10:00 AM ... ** Saint Edmond Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "**10:00 AM ... ** Saint Edmond Masses"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sun: 10 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and intentions (marked ** Saint Edmond) of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 AM”"
+        }
+      ],
+      "rationale": "R1: weekday schedule box and every weekday's intentions in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 AM”"
+        }
+      ],
+      "rationale": "R1: weekday schedule box and every weekday's intentions in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 AM”"
+        }
+      ],
+      "rationale": "R1: weekday schedule box and every weekday's intentions in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 AM”"
+        }
+      ],
+      "rationale": "R1: weekday schedule box and every weekday's intentions in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "Monday-Friday 8:30 AM intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 AM”"
+        }
+      ],
+      "rationale": "R1: weekday schedule box and every weekday's intentions in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During the school year"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "website",
+          "url": "https://saintmonicaparish.net/",
+          "said": "St. Monica: 6:30 AM Mon-Fri (only when school in session) & 8:30 AM Mon-Sat"
+        }
+      ],
+      "rationale": "R30, R15/R33: the Mass runs now (intentions every weekday of both weeks), but its limit is the school calendar, which names no months, so any season would be approximated (school also breaks at Christmas and Easter). Leaning per precedent st-rose-of-lima-north-wales s10 (no months named, kept year-round; update mode will read the summer bulletins), with a note. The September-June option approximates the school year as st-alphonsus-maple-glen s15 approximated mid-June.",
+      "question": "Weekday 6:30 AM Mass at St. Monica is 'during school year' with no months printed. How to record it?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, no season",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During the school year"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM, September-June",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 6,
+              "end_day": null
+            },
+            "note": "During the school year"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:03Z"
+      },
+      "group": "school630"
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During the school year"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "website",
+          "url": "https://saintmonicaparish.net/",
+          "said": "St. Monica: 6:30 AM Mon-Fri (only when school in session) & 8:30 AM Mon-Sat"
+        }
+      ],
+      "rationale": "R30, R15/R33: the Mass runs now (intentions every weekday of both weeks), but its limit is the school calendar, which names no months, so any season would be approximated (school also breaks at Christmas and Easter). Leaning per precedent st-rose-of-lima-north-wales s10 (no months named, kept year-round; update mode will read the summer bulletins), with a note. The September-June option approximates the school year as st-alphonsus-maple-glen s15 approximated mid-June.",
+      "question": "Weekday 6:30 AM Mass at St. Monica is 'during school year' with no months printed. How to record it?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, no season",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During the school year"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM, September-June",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 6,
+              "end_day": null
+            },
+            "note": "During the school year"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:03Z"
+      },
+      "group": "school630"
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During the school year"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "website",
+          "url": "https://saintmonicaparish.net/",
+          "said": "St. Monica: 6:30 AM Mon-Fri (only when school in session) & 8:30 AM Mon-Sat"
+        }
+      ],
+      "rationale": "R30, R15/R33: the Mass runs now (intentions every weekday of both weeks), but its limit is the school calendar, which names no months, so any season would be approximated (school also breaks at Christmas and Easter). Leaning per precedent st-rose-of-lima-north-wales s10 (no months named, kept year-round; update mode will read the summer bulletins), with a note. The September-June option approximates the school year as st-alphonsus-maple-glen s15 approximated mid-June.",
+      "question": "Weekday 6:30 AM Mass at St. Monica is 'during school year' with no months printed. How to record it?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, no season",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During the school year"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM, September-June",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 6,
+              "end_day": null
+            },
+            "note": "During the school year"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:03Z"
+      },
+      "group": "school630"
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During the school year"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "website",
+          "url": "https://saintmonicaparish.net/",
+          "said": "St. Monica: 6:30 AM Mon-Fri (only when school in session) & 8:30 AM Mon-Sat"
+        }
+      ],
+      "rationale": "R30, R15/R33: the Mass runs now (intentions every weekday of both weeks), but its limit is the school calendar, which names no months, so any season would be approximated (school also breaks at Christmas and Easter). Leaning per precedent st-rose-of-lima-north-wales s10 (no months named, kept year-round; update mode will read the summer bulletins), with a note. The September-June option approximates the school year as st-alphonsus-maple-glen s15 approximated mid-June.",
+      "question": "Weekday 6:30 AM Mass at St. Monica is 'during school year' with no months printed. How to record it?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, no season",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During the school year"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM, September-June",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 6,
+              "end_day": null
+            },
+            "note": "During the school year"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:03Z"
+      },
+      "group": "school630"
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During the school year"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Weekdays St. Monica 6:30 AM (during school year) | 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 3,
+          "said": "6:30 AM intentions every weekday Nov 9-13 and Nov 16-20"
+        },
+        {
+          "source": "website",
+          "url": "https://saintmonicaparish.net/",
+          "said": "St. Monica: 6:30 AM Mon-Fri (only when school in session) & 8:30 AM Mon-Sat"
+        }
+      ],
+      "rationale": "R30, R15/R33: the Mass runs now (intentions every weekday of both weeks), but its limit is the school calendar, which names no months, so any season would be approximated (school also breaks at Christmas and Easter). Leaning per precedent st-rose-of-lima-north-wales s10 (no months named, kept year-round; update mode will read the summer bulletins), with a note. The September-June option approximates the school year as st-alphonsus-maple-glen s15 approximated mid-June.",
+      "question": "Weekday 6:30 AM Mass at St. Monica is 'during school year' with no months printed. How to record it?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, no season",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During the school year"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM, September-June",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 6,
+              "end_day": null
+            },
+            "note": "During the school year"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:03Z"
+      },
+      "group": "school630"
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "09:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "CONFESSIONS St. Monica Saturday, 9-9:45 AM St. Edmond Saturday after First Friday 3-3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "CONFESSIONS St. Monica Saturday, 9-9:45 AM St. Edmond Saturday after First Friday 3-3:45 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://saintmonicaparish.net/",
+          "said": "St. Monica: All other Saturdays 4:00 PM-4:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Saturday, 9-9:45 AM”"
+        }
+      ],
+      "rationale": "R28/C8: the two current sources disagree on the time. Leaning to the bulletin as annunciation-bvm-havertown s9 and st-agnes-sellersville s12 did: both issues' box print 9-9:45 AM, right after the Saturday 8:30 AM Mass, and the bulletin is the weekly-edited source. The website's Mass times match the box exactly, so its 4 PM may be either the newer or an older schedule. 'All other Saturdays' can't be written exactly either (the Saturday after First Friday is not always the first Saturday, R33), so that option skips no week and says so in a note.",
+      "question": "St. Monica Saturday confession: bulletin 9:00-9:45 AM every Saturday, or website 4:00-4:45 PM on Saturdays other than the one after First Friday?",
+      "options": [
+        {
+          "label": "Saturdays 9:00-9:45 AM (bulletin)",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "09:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Saturdays 4:00-4:45 PM except after First Friday (website)",
+          "entry": {
+            "church_slug": "st-monica-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "16:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Not on the Saturday after First Friday"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:03Z"
+      },
+      "group": "monica-conf"
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmond-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Saturday after First Friday"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "St. Edmond Saturday after First Friday 3-3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "St. Edmond Saturday after First Friday 3-3:45 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://saintmonicaparish.net/",
+          "said": "St. Edmond: Saturday after First Friday 3:00 PM-3:45 PM"
+        }
+      ],
+      "rationale": "R33: 'Saturday after First Friday' is not always the first Saturday (in a month beginning on a Saturday it is the second), and the format can't express it. No read source prints a dated occurrence on or after as_of, so nothing is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "15:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": "Exposition; enter by the side door on the parking lot side"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://saintmonicaparish.net/",
+          "said": "Exposition & Adoration of the Most Blessed Sacrament St. Monica : September thru May on Mondays from 9 AM-3 PM (enter church by side door on parking lot side)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T08:40:06Z",
+            "current_because": "Homepage read 2026-12-01: its Saturday, Sunday, daily and holy-day Mass times for both churches and the St. Edmond confession line match the Nov 15 bulletin box word for word.",
+            "bulletin": "86a219cd",
+            "fits_because": "86a219cd prints no Adoration anywhere, a missing mention (R6), not a conflict; Mondays from 9 AM follows the 8:30 AM weekday Mass."
+          }
+        }
+      ],
+      "rationale": "R6: website-only Adoration on a page whose other times match the bulletin, included as in st-basil-the-great-kimberton s19; the site names the months, kept as the season (st-alphonsus-maple-glen s15).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-monica-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Mass, Upper Church"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 6,
+          "said": "THANKSGIVING MASS WEDNESDAY NOVEMBER 25TH 6:30 PM SAINT MONICA UPPER CHURCH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 6,
+          "said": "THANKSGIVING MASS WEDNESDAY NOVEMBER 25TH 6:30 PM SAINT MONICA UPPER CHURCH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “THANKSGIVING MASS\nWEDNESDAY\nNOVEMBER 25TH\n6:30 PM\nSAINT MONICA UPPER CHURCH”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a dated holiday Mass outside the weekly schedule, on or after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 2,
+          "said": "Holy Days St. Monica 6:30 AM | 8:30 AM | 10 AM | 7 PM St. Edmond 10 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fe1cc36",
+          "page": 2,
+          "said": "Holy Days St. Monica 6:30 AM | 8:30 AM | 10 AM | 7 PM St. Edmond 10 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://saintmonicaparish.net/",
+          "said": "Holy Days ... For Christmas, Holy Week, and Easter please consult the parish bulletin."
+        }
+      ],
+      "rationale": "POLICY, Dates: a standing holy-day line with no date; no read issue names Dec 8 or another holy day, as st-isaac-jogues-wayne s27 left out an undated box. Update mode will read the December issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86a219cd",
+          "page": 4,
+          "said": "online parish rosary every Wednesday at 7:00 PM ... on Zoom"
+        }
+      ],
+      "rationale": "R24: a Rosary, online, not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "854f608aab8a02943a53453e604aae41",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T08:41:49.962959+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "86a219cdcdd790cf85cbfd453613e06f510912db2da9739cde6eeaf8930c4d04",
+        "fetched_at": "2026-11-15T16:46:34Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "9fe1cc365f088b6fb3a1d07c0026750f1134e6ada21ea4820bb2e244034958ce",
+        "fetched_at": "2026-11-08T15:55:08Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005303,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sat: 8:30 AM | 5 PM (anticipated Sunday Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sun: 8:30 AM | 10 AM | 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sun: 8:30 AM | 10 AM | 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sun: 8:30 AM | 10 AM | 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sun: 8:30 AM | 10 AM | 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sun: 8:30 AM | 10 AM | 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sun: 8:30 AM | 10 AM | 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-edmond-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sat: 4 PM (anticipated Sunday Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sat: 4 PM (anticipated Sunday Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-edmond-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sun: 10 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sun: 10 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "09:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, 9-9:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, 9-9:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-edmond-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday after First Friday 3-3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday after First Friday 3-3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-16",
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6:30 AM – William “Billy” Schmidt"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-17",
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6:30 AM – William “Billy” Schmidt"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-18",
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6:30 AM – Ralph Aversa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-19",
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6:30 AM – William “Billy” Schmidt"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-20",
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6:30 AM – William Hennessy"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-monica-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "THANKSGIVING MASS\nWEDNESDAY\nNOVEMBER 25TH\n6:30 PM\nSAINT MONICA UPPER CHURCH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "THANKSGIVING MASS\nWEDNESDAY,\nNOVEMBER 25TH\n6:30 PM\nSAINT MONICA UPPER CHURCH"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "dfd7f5f886111db25da10cb59932f7fd9f49efa833e43001677dc820e293395b",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "confession Sat 15:00-15:45 @st-edmond-philadelphia first",
+        "seed_said": "confession Sat 15:00-15:45 @st-edmond-philadelphia first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "86a219cd",
+              "page": 2,
+              "said": "St. Edmond Saturday after First Friday 3-3:45 PM"
+            }
+          ],
+          "why": "R33: the Saturday after First Friday is not always the first Saturday (a month starting on Saturday makes it the second); the format can't express it, and no dated occurrence on or after as_of is printed, so the recurring entry stays excluded.",
+          "at": "2026-12-01T08:42:07Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o15"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-16 06:30 @st-monica-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "86a219cd",
+              "page": 3,
+              "said": "Monday-Friday November 16-20, 6:30 AM intentions each day; 9fe1cc36 p3: the same 6:30 AM every weekday Nov 9-13"
+            }
+          ],
+          "why": "POLICY Weekly or dated rules 4 and 6, R35: the 6:30 AM Mass appears every weekday of both issues and the p2 box lists it as the weekday schedule ('6:30 AM (during school year)'), so it is the weekly slot asked in group school630 (s13-s17), not dated Masses; duplicating it as single events is what rule 6 forbids.",
+          "at": "2026-12-01T08:42:10Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-17 06:30 @st-monica-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "86a219cd",
+              "page": 3,
+              "said": "Monday-Friday November 16-20, 6:30 AM intentions each day; 9fe1cc36 p3: the same 6:30 AM every weekday Nov 9-13"
+            }
+          ],
+          "why": "POLICY Weekly or dated rules 4 and 6, R35: the 6:30 AM Mass appears every weekday of both issues and the p2 box lists it as the weekday schedule ('6:30 AM (during school year)'), so it is the weekly slot asked in group school630 (s13-s17), not dated Masses; duplicating it as single events is what rule 6 forbids.",
+          "at": "2026-12-01T08:42:14Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-18 06:30 @st-monica-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "86a219cd",
+              "page": 3,
+              "said": "Monday-Friday November 16-20, 6:30 AM intentions each day; 9fe1cc36 p3: the same 6:30 AM every weekday Nov 9-13"
+            }
+          ],
+          "why": "POLICY Weekly or dated rules 4 and 6, R35: the 6:30 AM Mass appears every weekday of both issues and the p2 box lists it as the weekday schedule ('6:30 AM (during school year)'), so it is the weekly slot asked in group school630 (s13-s17), not dated Masses; duplicating it as single events is what rule 6 forbids.",
+          "at": "2026-12-01T08:42:18Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o18"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-19 06:30 @st-monica-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "86a219cd",
+              "page": 3,
+              "said": "Monday-Friday November 16-20, 6:30 AM intentions each day; 9fe1cc36 p3: the same 6:30 AM every weekday Nov 9-13"
+            }
+          ],
+          "why": "POLICY Weekly or dated rules 4 and 6, R35: the 6:30 AM Mass appears every weekday of both issues and the p2 box lists it as the weekday schedule ('6:30 AM (during school year)'), so it is the weekly slot asked in group school630 (s13-s17), not dated Masses; duplicating it as single events is what rule 6 forbids.",
+          "at": "2026-12-01T08:42:22Z"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o19"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-20 06:30 @st-monica-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "86a219cd",
+              "page": 3,
+              "said": "Monday-Friday November 16-20, 6:30 AM intentions each day; 9fe1cc36 p3: the same 6:30 AM every weekday Nov 9-13"
+            }
+          ],
+          "why": "POLICY Weekly or dated rules 4 and 6, R35: the 6:30 AM Mass appears every weekday of both issues and the p2 box lists it as the weekday schedule ('6:30 AM (during school year)'), so it is the weekly slot asked in group school630 (s13-s17), not dated Masses; duplicating it as single events is what rule 6 forbids.",
+          "at": "2026-12-01T08:42:26Z"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Mon 09:00-15:00 @st-monica-philadelphia season=9-5",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

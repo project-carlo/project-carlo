@@ -1,0 +1,1307 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-francis-de-sales-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:45:19Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T10:00:45Z",
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:40Z",
+  "summary": "One church. Weekend Masses (Sat 5 PM; Sun 7 and 10:15 AM), weekday 7 AM Mon-Fri and Saturday 8:30 AM agree across both issues' intentions and the website; Sunday confession 9:30-10. Open: the Saturday confession end (three sources, three ends), whether Thanksgiving's 9 AM Mass cancels the 7 AM, and a key-access Blessed Sacrament chapel the website doesn't call Adoration.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+      "fetched_at": "2026-11-15T16:45:19Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cf43cb2ab1ab317d4ccfc5d477eba4462934b8789656a60522e64edb1c432f23",
+      "fetched_at": "2026-11-08T15:54:08Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+      "bulletins": [
+        "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+        "cf43cb2ab1ab317d4ccfc5d477eba4462934b8789656a60522e64edb1c432f23"
+      ],
+      "cached": false,
+      "cost_usd": 0.004049,
+      "at": "2026-12-01T10:04:19.778146+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Mass Schedule: Saturday Vigil: 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Saturday, November 14, 2026 ... 5:00PM (Living) Michael and Melissa Nevadomski"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 2,
+          "said": "Saturday, November 14, 2026 ... 5:00PM (Living) Michael and Melissa Nevadomski"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "5pm Saturday (Anticipated Mass for Sunday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil: 5 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the newest issue's Mass Schedule box and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Sundays: 7 AM and 10:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 2,
+          "said": "Mass Times: 5pm, 7am and 10:15am"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "7am Sunday / 10:15am (Principal Mass, with choir and organ)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sundays: 7 AM and 10:15 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the newest issue's Mass Schedule box and both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Sundays: 7 AM and 10:15 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 2,
+          "said": "Mass Times: 5pm, 7am and 10:15am"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "7am Sunday / 10:15am (Principal Mass, with choir and organ)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sundays: 7 AM and 10:15 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the newest issue's Mass Schedule box and both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 2,
+          "said": "Monday, November 9 ... Friday, November 13, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Daily Mass Monday through Friday, 7am (all year around)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, November 16, 2026 Saint Margaret of Scotland Saint Gertrude 7:00AM All Souls in Purgatory from our Parish”"
+        }
+      ],
+      "rationale": "R35: each weekday has a 7:00 AM Mass in the intentions of two different weeks (Nov 9-13 and Nov 16-20), unmarked as special; the box lists only weekend Masses, and the website's daily schedule matches (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 2,
+          "said": "Monday, November 9 ... Friday, November 13, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Daily Mass Monday through Friday, 7am (all year around)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, November 17, 2026 Saint Elizabeth of Hungary 7:00AM Edith Secoda”"
+        }
+      ],
+      "rationale": "R35: each weekday has a 7:00 AM Mass in the intentions of two different weeks (Nov 9-13 and Nov 16-20), unmarked as special; the box lists only weekend Masses, and the website's daily schedule matches (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 2,
+          "said": "Monday, November 9 ... Friday, November 13, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Daily Mass Monday through Friday, 7am (all year around)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, November 18, 2026 The Dedication of the Basilicas of Saints Peter and Paul, Apostles 7:00AM John Cooney”"
+        }
+      ],
+      "rationale": "R35: each weekday has a 7:00 AM Mass in the intentions of two different weeks (Nov 9-13 and Nov 16-20), unmarked as special; the box lists only weekend Masses, and the website's daily schedule matches (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 2,
+          "said": "Monday, November 9 ... Friday, November 13, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Daily Mass Monday through Friday, 7am (all year around)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, November 19, 2026 7:00AM (Living) Andrew Francis Nevadomski”"
+        }
+      ],
+      "rationale": "R35: each weekday has a 7:00 AM Mass in the intentions of two different weeks (Nov 9-13 and Nov 16-20), unmarked as special; the box lists only weekend Masses, and the website's daily schedule matches (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Monday, November 16 ... Friday, November 20, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 2,
+          "said": "Monday, November 9 ... Friday, November 13, 2026: 7:00AM (each day)"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Daily Mass Monday through Friday, 7am (all year around)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday, November 20, 2026 7:00AM Kevin Lyons”"
+        }
+      ],
+      "rationale": "R35: each weekday has a 7:00 AM Mass in the intentions of two different weeks (Nov 9-13 and Nov 16-20), unmarked as special; the box lists only weekend Masses, and the website's daily schedule matches (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Saturday, November 21, 2026 ... 8:30AM Mary Ferro"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 2,
+          "said": "Saturday, November 14, 2026 ... 8:30AM People of the Parish"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Saturdays and National Holidays, 8:30am (*new time effective May 1, 2023)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, November 21, 2026 The Presentation of the Blessed Virgin Mary 8:30AM Mary Ferro”"
+        }
+      ],
+      "rationale": "R35: an 8:30 AM Saturday Mass in the intentions for Nov 14 and Nov 21, and the website's daily schedule gives it every Saturday (R6). The Nov 7 intentions list no 8:30, which alone proves nothing (R39) against the website's standing schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Sunday 9:30AM-10AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 3,
+          "said": "Sunday, 9:30am-10am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 3,
+          "said": "Sunday, 9:30am-10am"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Sundays from 9:30-10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday, 9:30am-10am”"
+        }
+      ],
+      "rationale": "R1: printed in both confession lines of the newest issue and in the older issue; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Anytime by Appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "THURSDAY, November 26 is Thanksgiving Day ... come to the 9:00AM Mass on Thanksgiving Day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00AM Mass on Thanksgiving Day”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass outside the weekly schedule (POLICY, Weekly or dated rule 7), on or after as_of. The website's 'National Holidays, 8:30am' is a standing line; the newest bulletin's dated notice gives 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "Confessions: Saturday 9–9:30AM - Sunday 9:30AM-10AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 3,
+          "said": "Saturday, 9:00 AM-9:45AM ~ Sunday, 9:30am-10am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cf43cb2a",
+          "page": 3,
+          "said": "Saturday, 9:00 AM-9:45AM ~ Sunday, 9:30am-10am"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Saturdays from 9am-10am (**Note: New Sat. time**) and Sundays from 9:30-10:00am"
+        }
+      ],
+      "rationale": "R28: the newest issue contradicts itself on the end (p2's new Mass Schedule box 9:30; p3's confession box, repeated from the Nov 8 issue, 9:45) and the website gives 10:00 as a 'new' time. All agree on a 9:00 start after the 8:30 AM Saturday Mass. Leaning to 9:30: the p2 box is new in the newest issue, and it is the window every source covers, so it claims nothing false; a wrong time is worse than a missing one (POLICY).",
+      "question": "Saturday confession: 9:00-9:30 AM (p2 schedule box), 9:00-9:45 AM (p3 confession box) or 9:00-10:00 AM (website)?",
+      "options": [
+        {
+          "label": "Saturdays 9:00-9:30 AM",
+          "entry": {
+            "church_slug": "st-francis-de-sales-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "09:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Saturdays 9:00-9:45 AM",
+          "entry": {
+            "church_slug": "st-francis-de-sales-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "09:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Saturdays 9:00-10:00 AM",
+          "entry": {
+            "church_slug": "st-francis-de-sales-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "10:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Saturdays from 9:00 AM, no end",
+          "entry": {
+            "church_slug": "st-francis-de-sales-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:40Z"
+      }
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "927511a4",
+          "page": 2,
+          "said": "THURSDAY, November 26 is Thanksgiving Day ... come to the 9:00AM Mass on Thanksgiving Day"
+        },
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Monday through Friday, 7am (all year around) / Saturdays and National Holidays, 8:30am"
+        }
+      ],
+      "rationale": "R17 records a cancellation only when one is stated, and the bulletin doesn't say the 7:00 is cancelled. But the website's standing schedule moves daily Mass on national holidays to the later slot, so the 7:00 doesn't run on holidays. Leaning to cancel, as nativity-bvm-media s22 and our-lady-help-of-christians-abington s19 recorded a standing holiday time in place of the weekday Mass; st-joseph-warrington s13 left it alone when nothing indicated a replacement.",
+      "question": "Record the Thanksgiving 9:00 AM Mass as replacing the weekday 7:00 AM Mass on Thu Nov 26?",
+      "options": [
+        {
+          "label": "Cancel the 7:00 AM on Nov 26",
+          "entry": {
+            "church_slug": "st-francis-de-sales-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "07:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the 7:00 AM alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:40Z"
+      }
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Most Blessed Sacrament Chapel; key for registered parishioners",
+        "access": "arrangement",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://desalesphilly.com/mass-times/",
+          "said": "Most Blessed Sacrament Chapel: Those who wish to pray before the Blessed Sacrament reserved in the tabernacle in a quiet space may sign up at the Rectory and receive a key to access the chapel at any time, day or night. At this time, keys can only be given to registered parishioners of St. Francis de Sales Parish."
+        }
+      ],
+      "rationale": "R38/R46 judgment (R30): the site describes prayer before the reserved Sacrament but never calls it Adoration, and access is limited to registered parishioners, so a visitor couldn't use it. Neither bulletin mentions the chapel, and no page says where it is (R32). Leaning to leave out: R38 needs the parish to call the hours Adoration; stella-maris-philadelphia s11 included a key-fob chapel that the parish called Perpetual Adoration and sold fobs to anyone.",
+      "question": "Record the Most Blessed Sacrament Chapel (key from the Rectory, registered parishioners only, any time) as a 24-hour Adoration chapel?",
+      "options": [
+        {
+          "label": "Include: 24-hour chapel, by arrangement",
+          "entry": {
+            "church_slug": "st-francis-de-sales-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Most Blessed Sacrament Chapel; key for registered parishioners",
+            "access": "arrangement",
+            "open_from": null,
+            "open_until": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:40Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "34b69b5dc4d49fbd4e8f30d60b2c6a05",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T10:04:19.778146+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "927511a44461d1cb00a6793c37435641342e4edc3524a6defda743808909cd2c",
+        "fetched_at": "2026-11-15T16:45:19Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "cf43cb2ab1ab317d4ccfc5d477eba4462934b8789656a60522e64edb1c432f23",
+        "fetched_at": "2026-11-08T15:54:08Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004049,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, November 16, 2026 Saint Margaret of Scotland Saint Gertrude 7:00AM All Souls in Purgatory from our Parish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, November 9, 2026 The Dedication of the Lateran Basilica 7:00AM All Souls"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, November 17, 2026 Saint Elizabeth of Hungary 7:00AM Edith Secoda"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, November 10, 2026 Saint Leo the Great 7:00AM John Cooney"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, November 18, 2026 The Dedication of the Basilicas of Saints Peter and Paul, Apostles 7:00AM John Cooney"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday, November 11, 2026 Saint Martin of Tours Veteran’s Day 7:00AM All Veterans"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, November 19, 2026 7:00AM (Living) Andrew Francis Nevadomski"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday, November 12, 2026 Saint Josaphat 7:00AM All Souls in Purgatory from Our Parish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, November 20, 2026 7:00AM Kevin Lyons"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday, November 13, 2026 Saint Frances Xavier Cabrini 7:00AM Peter Nguyen"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, November 21, 2026 The Presentation of the Blessed Virgin Mary 8:30AM Mary Ferro"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, November 14, 2026 Blessed Virgin Mary 8:30AM People of the Parish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil: 5 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekend November 7th -8th Mass Times: 5pm, 7am and 10:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sundays: 7 AM and 10:15 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekend November 7th -8th Mass Times: 5pm, 7am and 10:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sundays: 7 AM and 10:15 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekend November 7th -8th Mass Times: 5pm, 7am and 10:15am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "09:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions: Saturday 9–9:30AM - Sunday 9:30AM-10AM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, 9:00 AM-9:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday, 9:00 AM-9:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday, 9:30am-10am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday, 9:30am-10am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-francis-de-sales-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00AM Mass on Thanksgiving Day"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a75918a411cc4f2bf74288e22df7152d8f10a308c3d6d94a75d6d1acf6d36647",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o10"
+        ],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "confession Sat 09:00-09:45 @st-francis-de-sales-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

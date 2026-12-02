@@ -1,0 +1,2793 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-cecilia-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:44:48Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T03:37:05Z",
+  "reviewer": "agent:seed-review@ff0bb41e949e",
+  "approved_at": "2026-12-01T04:41:03Z",
+  "summary": "One church, image-only bulletins (Nov 8, Nov 15) read by render. Weekend Masses from the weekend Mass schedule (p3), weekday Masses from two weeks of intentions, Adoration (Mon noon-7, first Sundays noon-5) and confessions from p2; the website matches. Open: seasons the website adds (Sunday 5 PM, weekday 6:30), Saturday confession end (4:50 vs 4:45), Forty Hours start, and website holy-day/Christmas Masses.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+      "fetched_at": "2026-11-15T16:44:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "64dbb4b53c10b8017a0789885417c7ac530bf34715ad006ab580b3d094ed2182",
+      "fetched_at": "2026-11-08T15:53:44Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+      "bulletins": [
+        "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+        "64dbb4b53c10b8017a0789885417c7ac530bf34715ad006ab580b3d094ed2182"
+      ],
+      "cached": false,
+      "cost_usd": 0.003841,
+      "at": "2026-12-01T03:45:56.359910+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 3,
+          "said": "Schedule for Nov. 21st & Nov. 22nd 5:00 pm Father Phong"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 3,
+          "said": "Schedule for Nov. 14th & Nov. 15th 5:00 pm Father Chris"
+        },
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "SATURDAY ... 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "SATURDAY ... 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Schedule for Nov. 21st & Nov. 22nd\n5:00 pm Father Phong”"
+        }
+      ],
+      "rationale": "R1: the weekend Mass schedule of both issues opens with the Saturday 5:00 pm; the intentions list it both Saturdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 3,
+          "said": "Schedule for Nov. 21st & Nov. 22nd ... 6:30 am Father Phong / 8:00 am Father Phong / 9:30 am Father Chris / 11:00 am Father David"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 3,
+          "said": "Schedule for Nov. 14th & Nov. 15th ... 6:30 am / 8:00 am / 9:30 am / 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Schedule for Nov. 21st & Nov. 22nd\n6:30 am Father Phong”"
+        }
+      ],
+      "rationale": "R1, R35: the weekend Mass schedule of both issues prints these Sunday Masses; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 3,
+          "said": "Schedule for Nov. 21st & Nov. 22nd ... 6:30 am Father Phong / 8:00 am Father Phong / 9:30 am Father Chris / 11:00 am Father David"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 3,
+          "said": "Schedule for Nov. 14th & Nov. 15th ... 6:30 am / 8:00 am / 9:30 am / 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Schedule for Nov. 21st & Nov. 22nd\n8:00 am Father Phong”"
+        }
+      ],
+      "rationale": "R1, R35: the weekend Mass schedule of both issues prints these Sunday Masses; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 3,
+          "said": "Schedule for Nov. 21st & Nov. 22nd ... 6:30 am Father Phong / 8:00 am Father Phong / 9:30 am Father Chris / 11:00 am Father David"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 3,
+          "said": "Schedule for Nov. 14th & Nov. 15th ... 6:30 am / 8:00 am / 9:30 am / 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Schedule for Nov. 21st & Nov. 22nd\n9:30 am Father Chris”"
+        }
+      ],
+      "rationale": "R1, R35: the weekend Mass schedule of both issues prints these Sunday Masses; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 3,
+          "said": "Schedule for Nov. 21st & Nov. 22nd ... 6:30 am Father Phong / 8:00 am Father Phong / 9:30 am Father Chris / 11:00 am Father David"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 3,
+          "said": "Schedule for Nov. 14th & Nov. 15th ... 6:30 am / 8:00 am / 9:30 am / 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Schedule for Nov. 21st & Nov. 22nd\n11:00 am Father David”"
+        }
+      ],
+      "rationale": "R1, R35: the weekend Mass schedule of both issues prints these Sunday Masses; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 3,
+          "said": "Schedule for Nov. 21st & Nov. 22nd ... 5:00 pm Father Phong"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 3,
+          "said": "... 5:00 pm Father Chris"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Sunday : ... 5:00 PM English not in June, July & August"
+        }
+      ],
+      "rationale": "R6: both issues print the Sunday 5:00 pm; the current mass-times page (its other times match both issues exactly) says 'not in June, July & August', a break a November issue can't show. Leaning per precedent st-maria-goretti-hatfield s11 and st-genevieve-flourtown s15.",
+      "question": "Sunday 5:00 PM Mass: year-round, or not in June-August as the website says?",
+      "options": [
+        {
+          "label": "Sundays 5:00 PM, Sept-May",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 5,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sundays 5:00 PM year-round",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      }
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 7,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 6:30 am ... FRIDAY, November 20 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 6:30 am ... FRIDAY, November 13 6:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri 6:30 AM English not in August"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list a 6:30 am Mass Monday to Friday. The current mass-times page (matches both issues) adds 'not in August', a break a November issue can't show (R6). Leaning per precedent st-genevieve-flourtown s15 and st-maria-goretti-hatfield s11.",
+      "question": "Weekday 6:30 AM Mass (Mon-Fri): year-round, or not in August as the website says?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, Sept-July",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 7,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM year-round",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "wk630"
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 7,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 6:30 am ... FRIDAY, November 20 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 6:30 am ... FRIDAY, November 13 6:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri 6:30 AM English not in August"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list a 6:30 am Mass Monday to Friday. The current mass-times page (matches both issues) adds 'not in August', a break a November issue can't show (R6). Leaning per precedent st-genevieve-flourtown s15 and st-maria-goretti-hatfield s11.",
+      "question": "Weekday 6:30 AM Mass (Mon-Fri): year-round, or not in August as the website says?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, Sept-July",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 7,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM year-round",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "wk630"
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 7,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 6:30 am ... FRIDAY, November 20 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 6:30 am ... FRIDAY, November 13 6:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri 6:30 AM English not in August"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list a 6:30 am Mass Monday to Friday. The current mass-times page (matches both issues) adds 'not in August', a break a November issue can't show (R6). Leaning per precedent st-genevieve-flourtown s15 and st-maria-goretti-hatfield s11.",
+      "question": "Weekday 6:30 AM Mass (Mon-Fri): year-round, or not in August as the website says?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, Sept-July",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 7,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM year-round",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "wk630"
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 7,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 6:30 am ... FRIDAY, November 20 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 6:30 am ... FRIDAY, November 13 6:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri 6:30 AM English not in August"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list a 6:30 am Mass Monday to Friday. The current mass-times page (matches both issues) adds 'not in August', a break a November issue can't show (R6). Leaning per precedent st-genevieve-flourtown s15 and st-maria-goretti-hatfield s11.",
+      "question": "Weekday 6:30 AM Mass (Mon-Fri): year-round, or not in August as the website says?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, Sept-July",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 7,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM year-round",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "wk630"
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 7,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 6:30 am ... FRIDAY, November 20 6:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 6:30 am ... FRIDAY, November 13 6:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri 6:30 AM English not in August"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list a 6:30 am Mass Monday to Friday. The current mass-times page (matches both issues) adds 'not in August', a break a November issue can't show (R6). Leaning per precedent st-genevieve-flourtown s15 and st-maria-goretti-hatfield s11.",
+      "question": "Weekday 6:30 AM Mass (Mon-Fri): year-round, or not in August as the website says?",
+      "options": [
+        {
+          "label": "Mon-Fri 6:30 AM, Sept-July",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 7,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mon-Fri 6:30 AM year-round",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "wk630"
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 ... 8:30 am ... SATURDAY, November 21 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 ... 8:30 am ... SATURDAY, November 14 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri ... 8:30 AM ... Saturday : 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY, November 16\n8:30 am - Josephine K. Smalarz”"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list an 8:30 am Mass every day Monday to Saturday; the website's daily schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 ... 8:30 am ... SATURDAY, November 21 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 ... 8:30 am ... SATURDAY, November 14 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri ... 8:30 AM ... Saturday : 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY, November 17\n8:30 am - Mathilda and Joseph Uricher”"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list an 8:30 am Mass every day Monday to Saturday; the website's daily schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 ... 8:30 am ... SATURDAY, November 21 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 ... 8:30 am ... SATURDAY, November 14 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri ... 8:30 AM ... Saturday : 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEDNESDAY, November 18\n8:30 am - John and Eleanor Winterberger”"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list an 8:30 am Mass every day Monday to Saturday; the website's daily schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 ... 8:30 am ... SATURDAY, November 21 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 ... 8:30 am ... SATURDAY, November 14 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri ... 8:30 AM ... Saturday : 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “THURSDAY, November 19\n8:30 am - Giuseppe Salvatore”"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list an 8:30 am Mass every day Monday to Saturday; the website's daily schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 ... 8:30 am ... SATURDAY, November 21 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 ... 8:30 am ... SATURDAY, November 14 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri ... 8:30 AM ... Saturday : 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “FRIDAY, November 20\n8:30 am - Joseph A. Berg”"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list an 8:30 am Mass every day Monday to Saturday; the website's daily schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "MONDAY, November 16 ... 8:30 am ... SATURDAY, November 21 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 1,
+          "said": "MONDAY, November 9 ... 8:30 am ... SATURDAY, November 14 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/mass-times",
+          "said": "Mon Fri ... 8:30 AM ... Saturday : 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY, November 21\n8:30 am - Tom Corcoran”"
+        }
+      ],
+      "rationale": "R35: both weeks' intentions list an 8:30 am Mass every day Monday to Saturday; the website's daily schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Mondays Noon to 7 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Mondays Noon to 7 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 6,
+          "said": "There will still be confessions and Benediction at 7 pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “EUCHARISTIC ADORATION Mondays Noon to 7 pm”"
+        }
+      ],
+      "rationale": "R1: printed in both issues; the website gives Monday 12:00-7:00 PM. The Nov 16 6 pm Holy Hour for young disciples lies inside it (R37).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... First Sundays Noon to 5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION ... First Sundays Noon to 5 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Sundays Noon to 5 pm”"
+        }
+      ],
+      "rationale": "R1, R12: named by its week (POLICY Weekly rule 2); the website gives 'Sunday 12:00 PM to 5:00 PM First Sunday of the Month ONLY'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 2,
+          "said": "RECONCILIATION ~ Mondays (6pm-7pm)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 2,
+          "said": "RECONCILIATION ~ Mondays (6pm-7pm)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "Nov. 16 Adoration from Noon to 7 pm Confessions from 6 pm to 7 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “RECONCILIATION ~ Mondays (6pm-7pm)”"
+        }
+      ],
+      "rationale": "R1: both issues' clock times; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 2,
+          "said": "RECONCILIATION ~ ... Wednesdays (7am-8am)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 2,
+          "said": "RECONCILIATION ~ ... Wednesdays (7am-8am)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesdays (7am-8am)”"
+        }
+      ],
+      "rationale": "R1: both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 2,
+          "said": "RECONCILIATION ~ ... Saturdays (4pm-4:50pm)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 2,
+          "said": "RECONCILIATION ~ ... Saturdays (4pm-4:50pm)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/",
+          "said": "Saturday 4:00 PM to 4:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Saturdays (4pm-4:50pm)”"
+        }
+      ],
+      "rationale": "C8: both issues print 4pm-4:50pm; the website's confession block ends at 4:45. Leaning to the weekly-edited bulletin, per precedent annunciation-bvm-havertown s9 and st-agnes-sellersville s12.",
+      "question": "Saturday confession: bulletin 4:00-4:50 PM or website 4:00-4:45 PM?",
+      "options": [
+        {
+          "label": "Saturdays 4:00-4:50 PM (bulletin)",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "16:50",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Saturdays 4:00-4:45 PM (website)",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "16:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      }
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-22",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Forty Hours Devotion"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "64dbb4b5",
+          "page": 4,
+          "said": "We need people to adore Jesus in our Church from Sunday at Noon until Tuesday evening."
+        },
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "Nov. 22-24 Forty Hours Devotion ... Plan to be with us each night at 7 pm"
+        }
+      ],
+      "rationale": "R19, R16: announced in the Nov 8 issue for dates after as_of; the start (Sunday noon, in the church) is printed, so only the start is recorded, as st-colman-ardmore s14 recorded a start without an end. Unlike our-lady-of-calvary-philadelphia s24, the exposition's start is printed. The 7 pm nightly sessions are mission talks, not exposition starts. Hard because it runs overnight to an unprinted end; the dates have passed.",
+      "question": "Add the Forty Hours Adoration in the church from Sun Nov 22 at noon (until 'Tuesday evening', no end time)?",
+      "options": [
+        {
+          "label": "Nov 22 from 12:00 PM, no end",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-22",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Forty Hours Devotion"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      }
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "Dec. 8th Immaculate Conception Holy Day"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/",
+          "said": "Immaculate Conception December 7 : 5:00 PM ... December 8 : 6:30 AM ... 8:30 AM ... 10:00 AM"
+        }
+      ],
+      "rationale": "R6: the homepage's Upcoming Holy Days list sits beside weekly times that match both issues exactly, and the bulletin names Dec 8 as a holy day without times, so nothing contradicts it. Leaning per precedent st-matthias-bala-cynwyd s17. Dec 8's 6:30 and 8:30 are the weekly Tuesday slots (POLICY rule 6). Hard because the list prints no year.",
+      "question": "Add the Immaculate Conception Masses from the website's Upcoming Holy Days (Mon Dec 7 5:00 PM vigil; Tue Dec 8 10:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "dec8"
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 1,
+          "said": "Dec. 8th Immaculate Conception Holy Day"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/",
+          "said": "Immaculate Conception December 7 : 5:00 PM ... December 8 : 6:30 AM ... 8:30 AM ... 10:00 AM"
+        }
+      ],
+      "rationale": "R6: the homepage's Upcoming Holy Days list sits beside weekly times that match both issues exactly, and the bulletin names Dec 8 as a holy day without times, so nothing contradicts it. Leaning per precedent st-matthias-bala-cynwyd s17. Dec 8's 6:30 and 8:30 are the weekly Tuesday slots (POLICY rule 6). Hard because the list prints no year.",
+      "question": "Add the Immaculate Conception Masses from the website's Upcoming Holy Days (Mon Dec 7 5:00 PM vigil; Tue Dec 8 10:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "dec8"
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM ... There is an overflow Mass (without Music) in the Auditorium at 4:15 pm December 25 : 6:30 AM ... 8:00 AM ... 9:30 AM ... 11:00 AM"
+        }
+      ],
+      "rationale": "R6: no read bulletin prints Christmas times. The homepage's Upcoming Holy Days list sits beside weekly times that match both issues exactly, and its Dec 7/8 lines fit 2026's weekdays; nothing contradicts it. Leaning per precedent st-margaret-narberth s28. Dec 25's 6:30 AM is the weekly Friday slot (POLICY rule 6) and the Friday 8:30 stays (R17). The Auditorium is the parish's hall on the church grounds (POLICY: a hall of the church). Hard because the list prints no year, unlike st-joseph-coatesville s45 nothing marks it stale.",
+      "question": "Add the Christmas Masses from the website's Upcoming Holy Days (Dec 24 4:00 PM and 4:15 PM overflow in the Auditorium; Dec 25 8:00, 9:30, 11:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "xmas"
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve overflow Mass in the Auditorium"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM ... There is an overflow Mass (without Music) in the Auditorium at 4:15 pm December 25 : 6:30 AM ... 8:00 AM ... 9:30 AM ... 11:00 AM"
+        }
+      ],
+      "rationale": "R6: no read bulletin prints Christmas times. The homepage's Upcoming Holy Days list sits beside weekly times that match both issues exactly, and its Dec 7/8 lines fit 2026's weekdays; nothing contradicts it. Leaning per precedent st-margaret-narberth s28. Dec 25's 6:30 AM is the weekly Friday slot (POLICY rule 6) and the Friday 8:30 stays (R17). The Auditorium is the parish's hall on the church grounds (POLICY: a hall of the church). Hard because the list prints no year, unlike st-joseph-coatesville s45 nothing marks it stale.",
+      "question": "Add the Christmas Masses from the website's Upcoming Holy Days (Dec 24 4:00 PM and 4:15 PM overflow in the Auditorium; Dec 25 8:00, 9:30, 11:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve overflow Mass in the Auditorium"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "xmas"
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM ... There is an overflow Mass (without Music) in the Auditorium at 4:15 pm December 25 : 6:30 AM ... 8:00 AM ... 9:30 AM ... 11:00 AM"
+        }
+      ],
+      "rationale": "R6: no read bulletin prints Christmas times. The homepage's Upcoming Holy Days list sits beside weekly times that match both issues exactly, and its Dec 7/8 lines fit 2026's weekdays; nothing contradicts it. Leaning per precedent st-margaret-narberth s28. Dec 25's 6:30 AM is the weekly Friday slot (POLICY rule 6) and the Friday 8:30 stays (R17). The Auditorium is the parish's hall on the church grounds (POLICY: a hall of the church). Hard because the list prints no year, unlike st-joseph-coatesville s45 nothing marks it stale.",
+      "question": "Add the Christmas Masses from the website's Upcoming Holy Days (Dec 24 4:00 PM and 4:15 PM overflow in the Auditorium; Dec 25 8:00, 9:30, 11:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "xmas"
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM ... There is an overflow Mass (without Music) in the Auditorium at 4:15 pm December 25 : 6:30 AM ... 8:00 AM ... 9:30 AM ... 11:00 AM"
+        }
+      ],
+      "rationale": "R6: no read bulletin prints Christmas times. The homepage's Upcoming Holy Days list sits beside weekly times that match both issues exactly, and its Dec 7/8 lines fit 2026's weekdays; nothing contradicts it. Leaning per precedent st-margaret-narberth s28. Dec 25's 6:30 AM is the weekly Friday slot (POLICY rule 6) and the Friday 8:30 stays (R17). The Auditorium is the parish's hall on the church grounds (POLICY: a hall of the church). Hard because the list prints no year, unlike st-joseph-coatesville s45 nothing marks it stale.",
+      "question": "Add the Christmas Masses from the website's Upcoming Holy Days (Dec 24 4:00 PM and 4:15 PM overflow in the Auditorium; Dec 25 8:00, 9:30, 11:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "xmas"
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/",
+          "said": "Nativity of Our Lord Jesus Christ December 24 : 4:00 PM ... There is an overflow Mass (without Music) in the Auditorium at 4:15 pm December 25 : 6:30 AM ... 8:00 AM ... 9:30 AM ... 11:00 AM"
+        }
+      ],
+      "rationale": "R6: no read bulletin prints Christmas times. The homepage's Upcoming Holy Days list sits beside weekly times that match both issues exactly, and its Dec 7/8 lines fit 2026's weekdays; nothing contradicts it. Leaning per precedent st-margaret-narberth s28. Dec 25's 6:30 AM is the weekly Friday slot (POLICY rule 6) and the Friday 8:30 stays (R17). The Auditorium is the parish's hall on the church grounds (POLICY: a hall of the church). Hard because the list prints no year, unlike st-joseph-coatesville s45 nothing marks it stale.",
+      "question": "Add the Christmas Masses from the website's Upcoming Holy Days (Dec 24 4:00 PM and 4:15 PM overflow in the Auditorium; Dec 25 8:00, 9:30, 11:00 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      },
+      "group": "xmas"
+    },
+    {
+      "id": "s31",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stceciliafc.org/",
+          "said": "December 25 : 6:30 AM ... 8:00 AM ... 9:30 AM ... 11:00 AM ... 7:00 PM"
+        }
+      ],
+      "rationale": "R6, R30: the 7:00 PM comes last under December 25, after 11:00 AM; an evening Mass on Christmas Day is unusual and it may belong to Dec 24 (a later Christmas Eve Mass) in a widget that lists times out of order. A wrong time is worse than a missing one (POLICY). December bulletins will settle it.",
+      "question": "Add a 7:00 PM Mass on Dec 25, which the website's holy-day list prints after the Dec 25 morning Masses?",
+      "options": [
+        {
+          "label": "Dec 25 7:00 PM",
+          "entry": {
+            "church_slug": "st-cecilia-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:03Z"
+      }
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "830f12aa",
+          "page": 2,
+          "said": "ANOINTING OF THE SICK ~ First Saturday of the month following 8:30 am Mass"
+        }
+      ],
+      "rationale": "R24: Anointing of the Sick is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "75a859ca5156bc4046806c4f4f43b9ce",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T03:45:56.359910+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "830f12aa1a333053040cbcedcf14aa7ceacb1186adeb318aac7f2eb3ecef0c8b",
+        "fetched_at": "2026-11-15T16:44:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "64dbb4b53c10b8017a0789885417c7ac530bf34715ad006ab580b3d094ed2182",
+        "fetched_at": "2026-11-08T15:53:44Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003841,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY, November 16\n6:30 am - Luis Martinez"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY, November 9\n6:30 am - Jack O'Donnell"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY, November 16\n8:30 am - Josephine K. Smalarz"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY, November 9\n8:30 am - Ria Ross"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY, November 17\n6:30 am - James P. Callahan"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY, November 10\n6:30 am - Margaret McGlone"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY, November 17\n8:30 am - Mathilda and Joseph Uricher"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY, November 10\n8:30 am - John Vannote"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEDNESDAY, November 18\n6:30 am - James Knotwell"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEDNESDAY, November 11\n6:30 am - Brian Sullivan"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEDNESDAY, November 18\n8:30 am - John and Eleanor Winterberger"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEDNESDAY, November 11\n8:30 am - Regina Curran"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "THURSDAY, November 19\n6:30am - Frank Rowley"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "THURSDAY, November 12\n6:30am - Dorothy Vaughan"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "THURSDAY, November 19\n8:30 am - Giuseppe Salvatore"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "THURSDAY, November 12\n8:30 am - Eddie Polec"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "FRIDAY, November 20\n6:30 am - Harry C. Cunningham"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "FRIDAY, November 13\n6:30 am - The Intentions of Mr. & Mrs. Michael & Michaelene Lodise"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "FRIDAY, November 20\n8:30 am - Joseph A. Berg"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "FRIDAY, November 13\n8:30 am - Frank Decembrino"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY, November 21\n8:30 am - Tom Corcoran"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY, November 14\n8:30 am - Brenda Zellner"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Schedule for Nov. 21st & Nov. 22nd\n5:00 pm Father Phong"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Schedule for Nov. 14th & Nov. 15th\n5:00 pm Father Chris"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Schedule for Nov. 21st & Nov. 22nd\n6:30 am Father Phong"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Schedule for Nov. 14th & Nov. 15th\n6:30 am Father Phong"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Schedule for Nov. 21st & Nov. 22nd\n8:00 am Father Phong"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Schedule for Nov. 14th & Nov. 15th\n8:00 am Father David"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Schedule for Nov. 21st & Nov. 22nd\n9:30 am Father Chris"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Schedule for Nov. 14th & Nov. 15th\n9:30 am Father Chris"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Schedule for Nov. 21st & Nov. 22nd\n11:00 am Father David"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Schedule for Nov. 14th & Nov. 15th\n11:00 am Father Phong"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Schedule for Nov. 21st & Nov. 22nd\n5:00 pm Father Phong"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Schedule for Nov. 14th & Nov. 15th\n5:00 pm Father Chris"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "RECONCILIATION ~ Mondays (6pm-7pm)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "RECONCILIATION ~ Mondays (6pm-7pm)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesdays (7am-8am)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesdays (7am-8am)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays (4pm-4:50pm)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturdays (4pm-4:50pm)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "EUCHARISTIC ADORATION Mondays Noon to 7 pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "There will still be confessions and Benediction at 7 pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "EUCHARISTIC ADORATION Mondays Noon to 7 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-cecilia-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Sundays Noon to 5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Sundays Noon to 5 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0f331e22d7043f99c370d8d79fdf359287b773c3e0707bccbd11152b8366360f",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o1",
+          "o3",
+          "o5",
+          "o7",
+          "o9"
+        ],
+        "slots": [
+          "s7",
+          "s8",
+          "s9",
+          "s10",
+          "s11"
+        ],
+        "opinion_said": "mass Mon,Tue,Wed,Thu,Fri 06:30 @st-cecilia-church-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [
+          "s6"
+        ],
+        "opinion_said": "mass Sun 17:00 @st-cecilia-church-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

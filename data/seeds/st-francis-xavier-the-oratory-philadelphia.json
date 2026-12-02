@@ -1,0 +1,1728 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-francis-xavier-the-oratory-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:45:27Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T05:00:52Z",
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:23Z",
+  "summary": "One church (St. Francis Xavier, The Oratory). Weekend and Mon-Sat 8 AM Masses, the weekday 5:10-6:00 PM Oratory Prayer holy hour and Monday Adoration after the 8 AM Mass match in both issues (Nov 1, Nov 15); Sunday confession clock times come from the website. Open: Saturday confession end (bulletin 5:30 vs website 5:00) and the website's Thanksgiving 9 AM Mass and 8 AM cancellation.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+      "fetched_at": "2026-11-15T16:45:27Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "66577f47e8e974399cbc2c3670b7b5551a32f0df22c549d61c3ec7ee8cfb6217",
+      "fetched_at": "2026-11-08T15:54:15Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+      "bulletins": [
+        "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+        "66577f47e8e974399cbc2c3670b7b5551a32f0df22c549d61c3ec7ee8cfb6217"
+      ],
+      "cached": false,
+      "cost_usd": 0.002188,
+      "at": "2026-12-01T05:05:41.881762+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 2,
+          "said": "Saturday ... 5:30 p.m. – Deceased and Living Members of the St. Francis Xavier The Oratory Sanctuary Fund."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 2,
+          "said": "Saturday ... 5:30 p.m. – Deceased and Living Members of the St. Francis Xavier The Oratory Sanctuary Fund."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the intentions of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 2,
+          "said": "MASSES FOR THE WEEK ... 8:00 a.m. (each day Mon Nov 16-Sat Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: 8:00 A.M. only”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday of the Nov 15 intentions lists the 8:00 a.m. Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 2,
+          "said": "MASSES FOR THE WEEK ... 8:00 a.m. (each day Mon Nov 16-Sat Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: 8:00 A.M. only”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday of the Nov 15 intentions lists the 8:00 a.m. Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 2,
+          "said": "MASSES FOR THE WEEK ... 8:00 a.m. (each day Mon Nov 16-Sat Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: 8:00 A.M. only”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday of the Nov 15 intentions lists the 8:00 a.m. Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 2,
+          "said": "MASSES FOR THE WEEK ... 8:00 a.m. (each day Mon Nov 16-Sat Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: 8:00 A.M. only”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday of the Nov 15 intentions lists the 8:00 a.m. Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 2,
+          "said": "MASSES FOR THE WEEK ... 8:00 a.m. (each day Mon Nov 16-Sat Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: 8:00 A.M. only”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday of the Nov 15 intentions lists the 8:00 a.m. Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Monday through Saturday: 8:00 A.M. only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 2,
+          "said": "MASSES FOR THE WEEK ... 8:00 a.m. (each day Mon Nov 16-Sat Nov 21)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday: 8:00 A.M. only”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; each weekday of the Nov 15 intentions lists the 8:00 a.m. Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:10",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Oratory Prayer, holy hour before the Blessed Sacrament"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament.”"
+        }
+      ],
+      "rationale": "R1, POLICY (What to extract): a Holy Hour is Adoration unless the Sacrament is said not to be exposed; both issues print it weekly in church. Exposition not claimed (R38). The website gives the same 5:10-6:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:10",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Oratory Prayer, holy hour before the Blessed Sacrament"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament.”"
+        }
+      ],
+      "rationale": "R1, POLICY (What to extract): a Holy Hour is Adoration unless the Sacrament is said not to be exposed; both issues print it weekly in church. Exposition not claimed (R38). The website gives the same 5:10-6:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:10",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Oratory Prayer, holy hour before the Blessed Sacrament"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament.”"
+        }
+      ],
+      "rationale": "R1, POLICY (What to extract): a Holy Hour is Adoration unless the Sacrament is said not to be exposed; both issues print it weekly in church. Exposition not claimed (R38). The website gives the same 5:10-6:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:10",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Oratory Prayer, holy hour before the Blessed Sacrament"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament.”"
+        }
+      ],
+      "rationale": "R1, POLICY (What to extract): a Holy Hour is Adoration unless the Sacrament is said not to be exposed; both issues print it weekly in church. Exposition not claimed (R38). The website gives the same 5:10-6:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:10",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Oratory Prayer, holy hour before the Blessed Sacrament"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament.”"
+        }
+      ],
+      "rationale": "R1, POLICY (What to extract): a Holy Hour is Adoration unless the Sacrament is said not to be exposed; both issues print it weekly in church. Exposition not claimed (R38). The website gives the same 5:10-6:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parish Rosary and Adoration, after the 8:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 2,
+          "said": "We welcome all to join us for Parish Rosary and Adoration immediately following the 8:00 a.m. Mass each Monday."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 2,
+          "said": "We welcome all to join us for Parish Rosary and Adoration immediately following the 8:00 a.m. Mass each Monday."
+        }
+      ],
+      "rationale": "R1, R10: weekly in both issues; after a weekday Mass is 30 minutes after it starts, no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 8:00 AM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "on Sunday morning before the 8:00 A.M. and before the 10:30 A.M. Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.philadelphiaoratory.org/sacraments",
+          "said": "Sunday : 7:45-8:00am and 10:15-10:30am",
+          "schedule_check": {
+            "checked_at": "2026-12-01T05:03:18Z",
+            "current_because": "Checked 2026-12-01: the homepage and sacraments page give the same schedule, and its Sat 5:30 PM, Sun 8:00/10:30, Mon-Sat 8:00 AM Masses, holy-day times and 5:10-6:00 PM Oratory Prayer match both bulletins; the announcements page links Nov 2026 bulletins.",
+            "bulletin": "1f46af6e",
+            "fits_because": "The bulletin box says confessions are heard on Sunday morning before the 8:00 and 10:30 Masses without a clock time; the site's 7:45-8:00 and 10:15-10:30 supply it."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletin (p1) gives confession before each Sunday Mass with no clock time; the current website supplies 7:45-8:00 and 10:15-10:30, which fit it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:15",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 10:30 AM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "on Sunday morning before the 8:00 A.M. and before the 10:30 A.M. Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.philadelphiaoratory.org/sacraments",
+          "said": "Sunday : 7:45-8:00am and 10:15-10:30am",
+          "schedule_check": {
+            "checked_at": "2026-12-01T05:03:18Z",
+            "current_because": "Checked 2026-12-01: the homepage and sacraments page give the same schedule, and its Sat 5:30 PM, Sun 8:00/10:30, Mon-Sat 8:00 AM Masses, holy-day times and 5:10-6:00 PM Oratory Prayer match both bulletins; the announcements page links Nov 2026 bulletins.",
+            "bulletin": "1f46af6e",
+            "fits_because": "The bulletin box says confessions are heard on Sunday morning before the 8:00 and 10:30 Masses without a clock time; the site's 7:45-8:00 and 10:15-10:30 supply it."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletin (p1) gives confession before each Sunday Mass with no clock time; the current website supplies 7:45-8:00 and 10:15-10:30, which fit it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Confessions will be heard on Saturday afternoon from 4:00 P.M. to 5:30 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Confessions will be heard on Saturday afternoon from 4:00 P.M. to 5:30 P.M."
+        },
+        {
+          "source": "website",
+          "url": "https://www.philadelphiaoratory.org/sacraments",
+          "said": "CONFESSION Saturday : 4:00pm-5:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.philadelphiaoratory.org/sacraments",
+          "said": "4:00 - 5:30 pm - The church will be open for private prayer. 5:30 pm - Vigil Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Confessions will be heard on Saturday afternoon from 4:00 P.M. to 5:30 P.M.”"
+        }
+      ],
+      "rationale": "R28/R6: both issues' box prints 4:00-5:30, the website 4:00-5:00. Leaning per precedent annunciation-bvm-havertown s9 and st-agnes-sellersville s12 (bulletin, the weekly-edited source, over the website); the site's own 'church open for private prayer 4:00-5:30' fits a window running to the Vigil. Hard because the website matches the bulletin everywhere else, so either could be newer.",
+      "question": "Saturday confession: 4:00-5:30 PM (bulletin) or 4:00-5:00 PM (website)?",
+      "options": [
+        {
+          "label": "Saturdays 4:00-5:30 PM (bulletin)",
+          "entry": {
+            "church_slug": "st-francis-xavier-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "17:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Saturdays 4:00-5:00 PM (website)",
+          "entry": {
+            "church_slug": "st-francis-xavier-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:23Z"
+      }
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.philadelphiaoratory.org/sacraments",
+          "said": "On July 4th, Labour Day, and Thanksgiving Day our Masses are celebrated at 9:00 am."
+        }
+      ],
+      "rationale": "R6, POLICY rule 7: a standing website footnote naming one day this year (Nov 26); neither bulletin mentions Thanksgiving Masses. Leaning per precedent nativity-bvm-media s22 (same standing footnote, recorded 9 AM). Hard because it is not a dated notice. The date has passed.",
+      "question": "Thanksgiving, Thu Nov 26: add the website's 9:00 AM Mass?",
+      "options": [
+        {
+          "label": "Nov 26 9:00 AM",
+          "entry": {
+            "church_slug": "st-francis-xavier-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:23Z"
+      }
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-xavier-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day; Mass at 9:00 AM"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.philadelphiaoratory.org/sacraments",
+          "said": "On July 4th, Labour Day, and Thanksgiving Day our Masses are celebrated at 9:00 am."
+        }
+      ],
+      "rationale": "R17: 'cancelled' isn't printed, but the line states the day's whole schedule. Leaning per precedent nativity-bvm-media s22 ('9 AM instead of 8 AM') and our-lady-of-mount-carmel-doylestown s15. Separate from the 9 AM question (R27). The date has passed.",
+      "question": "Thanksgiving, Thu Nov 26: record the weekly 8:00 AM Mass as cancelled (website: 'our Masses are celebrated at 9:00 am')?",
+      "options": [
+        {
+          "label": "Record the cancellation",
+          "entry": {
+            "church_slug": "st-francis-xavier-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving Day; Mass at 9:00 AM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the weekly slot alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:23Z"
+      }
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Holy Days: 8:00, 10:00 A.M., & 7:30 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Holy Days: 8:00, 10:00 A.M., & 7:30 P.M."
+        },
+        {
+          "source": "website",
+          "url": "https://www.philadelphiaoratory.org/sacraments",
+          "said": "On Holy Days of Obligation, our Masses are at 8:00 am, 10:00 am, & 7:30 pm."
+        }
+      ],
+      "rationale": "POLICY, Dates: a standing holy-day line with no dated notice pins no date; as st-isaac-jogues-wayne s27, Dec 8 and Jan 1 are left for update mode to read from December issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f46af6e",
+          "page": 1,
+          "said": "Confessions may also be heard by appointment with one of the priests."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 1,
+          "said": "Confessions may also be heard by appointment with one of the priests."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.philadelphiaoratory.org/sacraments",
+          "said": "Saturday ... 4:00 - 5:30 pm - The church will be open for private prayer."
+        }
+      ],
+      "rationale": "R38: the church being open for private prayer is not an Adoration schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "66577f47",
+          "page": 2,
+          "said": "the Blessed Sacrament will be exposed, and the church will remain open from the 8:00 a.m. Mass until Benediction at 7:30 p.m. (Forty Hours, Nov 8-10)"
+        }
+      ],
+      "rationale": "R16: the Forty Hours (Nov 8-10) and the Nov 2 All Souls 7:30 p.m. Mass are dated before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "64a152e519b2924c6d03167e2c93a952",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T05:05:41.881762+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1f46af6ea7c3315fa86f902ca23836e4a45d81237e1c7039d29f332f12e42bdc",
+        "fetched_at": "2026-11-15T16:45:27Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "66577f47e8e974399cbc2c3670b7b5551a32f0df22c549d61c3ec7ee8cfb6217",
+        "fetched_at": "2026-11-08T15:54:15Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002188,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-01",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: the 5:30 P.M. Vigil on Saturday, 8:00 and 10:30 on Sunday morning."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday: 8:00 A.M. only"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions will be heard on Saturday afternoon from 4:00 P.M. to 5:30 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions will be heard on Saturday afternoon from 4:00 P.M. to 5:30 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:10",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:10",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:10",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:10",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-francis-xavier-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:10",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Join the Oratory Community each Monday through Friday from 5:10 to 6:00 P.M. in Church for this holy hour of prayer before the Blessed Sacrament."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "886c7ec0ca90a1a6086149f39c64a1009c5e8301bdcbe8d418fc203f1feef85c",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Mon 08:30 @st-francis-xavier-philadelphia",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "1f46af6e",
+              "page": 2,
+              "said": "We welcome all to join us for Parish Rosary and Adoration immediately following the 8:00 a.m. Mass each Monday."
+            }
+          ],
+          "why": "R1, R10: the newest issue (and 66577f47 p2) invites all to Adoration every Monday right after the 8:00 a.m. weekday Mass; POLICY's permitted relative-to-Mass anchor times it at 8:30 AM, with no end.",
+          "at": "2026-12-01T05:06:02Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sun 07:45-08:00 @st-francis-xavier-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sun 10:15-10:30 @st-francis-xavier-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

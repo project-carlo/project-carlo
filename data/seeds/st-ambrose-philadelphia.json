@@ -1,0 +1,1590 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-ambrose-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T15:39:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T04:05:26Z",
+  "reviewer": "agent:seed-review@ff0bb41e949e",
+  "approved_at": "2026-12-01T04:41:15Z",
+  "summary": "One church; two image-only bulletins (Nov 8 and Nov 15 issues), parish website unreadable. Weekend Masses, Saturday confession and Tue-Fri Adoration come from the newest schedule box and both weeks' intentions. Open: whether Our Lady of Fatima Chapel (weekday 8:05 AM Masses) is at the church, and whether the Nov 15 single bilingual Mass cancels the 9:00 and 10:30.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+      "fetched_at": "2026-11-15T15:39:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "849b0e7b70a8415481b148a1b8e6c2e11c6f1d886c0bde9b532512ebcfe481c2",
+      "fetched_at": "2026-11-08T15:12:08Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+      "bulletins": [
+        "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+        "849b0e7b70a8415481b148a1b8e6c2e11c6f1d886c0bde9b532512ebcfe481c2"
+      ],
+      "cached": false,
+      "cost_usd": 0.002347,
+      "at": "2026-12-01T04:12:22.011865+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Weekend Masses: Saturday 4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "SATURDAY: 4:00 P.M. John Lavorini, Jr."
+        },
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 3,
+          "said": "SATURDAY: 4:00 P.M. Tomas Velasquez"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekend Masses Saturday 4:00PM”"
+        }
+      ],
+      "rationale": "R1, R35: the newest bulletin's schedule box prints it, and both weeks' intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Sunday 9:00AM in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 3,
+          "said": "SUNDAY 9:00 A.M. Tomas Velasquez"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 9:00AM in English”"
+        }
+      ],
+      "rationale": "R1: the newest bulletin's schedule box prints it; the Nov 7-13 intentions list it. The Nov 14-20 intentions list only a 10:00 AM Sunday Mass because Nov 15 had one bilingual Mass (849b0e7b p1), a one-date exception (R40).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "10:30AM en Espanol"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "SUNDAY, NOVEMBER 22ND, 2026 10:30 AM | MASS | ST. AMBROSE"
+        },
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 3,
+          "said": "10:30 A.M. Juan Emilio Gomez"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30AM en Español”"
+        }
+      ],
+      "rationale": "R1: the newest bulletin's schedule box prints it, and the Sazon Sunday flyer confirms 10:30 AM Mass at St. Ambrose on Nov 22. The Nov 15 exception is handled separately (R40).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Confession: Saturday 3:30PM to 4:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession: Saturday 3:30PM to 4:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's schedule box, in English and Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's schedule box; no place is named, so it is the parish's one church. The box's heading 'Deacon Jose Mendez Pastoral Center Hours' also covers the weekend Masses, which are plainly in the church, so it is not read as placing these hours elsewhere. Exposition is not claimed beyond the box's words.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's schedule box; no place is named, so it is the parish's one church. The box's heading 'Deacon Jose Mendez Pastoral Center Hours' also covers the weekend Masses, which are plainly in the church, so it is not read as placing these hours elsewhere. Exposition is not claimed beyond the box's words.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's schedule box; no place is named, so it is the parish's one church. The box's heading 'Deacon Jose Mendez Pastoral Center Hours' also covers the weekend Masses, which are plainly in the church, so it is not read as placing these hours elsewhere. Exposition is not claimed beyond the box's words.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's schedule box; no place is named, so it is the parish's one church. The box's heading 'Deacon Jose Mendez Pastoral Center Hours' also covers the weekend Masses, which are plainly in the church, so it is not read as placing these hours elsewhere. Exposition is not claimed beyond the box's words.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-15",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "One bilingual Sunday Mass; blessing of the new food pantry"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 1,
+          "said": "NOVEMBER 15, 2026 ONE BILINGUAL SUNDAY MASS AT 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "SUNDAY 10:00 A.M. The Sibri, Deleg and Ortiz Deceased Family Members"
+        },
+        {
+          "source": "c1",
+          "bulletin": "849b0e7b70a8415481b148a1b8e6c2e11c6f1d886c0bde9b532512ebcfe481c2",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “NOVEMBER 15, 2026\nONE BILINGUAL SUNDAY MASS AT 10:00AM”"
+        }
+      ],
+      "rationale": "R19, R16: the older issue announces a dated 10:00 AM Mass on Nov 15 (as_of's date) and the newest issue's intentions list it; outside the weekly schedule, so dated (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving; bilingual"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 2,
+          "said": "THANKSGIVING MASS 2026 Thursday, November 26 • 9:00 AM St. Ambrose Church • 401 E. Roosevelt Blvd. All Are Welcome!"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, November 26 • 9:00 AM\nSt. Ambrose Church • 401 E. Roosevelt Blvd., Philly”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass at the church, open to all. The Thursday 8:05 AM weekday Mass is left alone because no cancellation is printed (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Fatima Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Weekday Masses: Monday through Friday 8:05AM In Our Lady of Fatima Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "Monday 8:05 A.M. ... Friday 8:05 A.M. Brumilda Diaz (Birthday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 3,
+          "said": "Monday 8:05 A.M. Julio Quinones ... Friday 8:05 A.M. Hamilton Brown Jr. (Living)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel”"
+        }
+      ],
+      "rationale": "R32 (POLICY: a chapel elsewhere or unclear is left out). Leaning per precedent ss-philip-and-james-exton s15 and our-lady-of-consolation-philadelphia s9: the chapel is named in the parish's own schedule box beside the church's weekend Masses, both weeks' 'Masses for the Week' list the 8:05 AM Masses with the Saturday and Sunday ones, and the parish has one church. 'Our Lady of Fatima Philadelphia' matches no listed church (seed church). Hard because no page gives the chapel's address, and the parish website could not be read (tunnel error, 2026-12-01).",
+      "question": "Weekday 8:05 AM Mass is 'In Our Lady of Fatima Chapel': is that chapel at St. Ambrose Church, so the Masses go there?",
+      "options": [
+        {
+          "label": "Mon-Fri 8:05 AM at the church, in Our Lady of Fatima Chapel",
+          "entry": {
+            "church_slug": "st-ambrose-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:05",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Fatima Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:15Z"
+      },
+      "group": "fatima-chapel"
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Fatima Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Weekday Masses: Monday through Friday 8:05AM In Our Lady of Fatima Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "Monday 8:05 A.M. ... Friday 8:05 A.M. Brumilda Diaz (Birthday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 3,
+          "said": "Monday 8:05 A.M. Julio Quinones ... Friday 8:05 A.M. Hamilton Brown Jr. (Living)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel”"
+        }
+      ],
+      "rationale": "R32 (POLICY: a chapel elsewhere or unclear is left out). Leaning per precedent ss-philip-and-james-exton s15 and our-lady-of-consolation-philadelphia s9: the chapel is named in the parish's own schedule box beside the church's weekend Masses, both weeks' 'Masses for the Week' list the 8:05 AM Masses with the Saturday and Sunday ones, and the parish has one church. 'Our Lady of Fatima Philadelphia' matches no listed church (seed church). Hard because no page gives the chapel's address, and the parish website could not be read (tunnel error, 2026-12-01).",
+      "question": "Weekday 8:05 AM Mass is 'In Our Lady of Fatima Chapel': is that chapel at St. Ambrose Church, so the Masses go there?",
+      "options": [
+        {
+          "label": "Mon-Fri 8:05 AM at the church, in Our Lady of Fatima Chapel",
+          "entry": {
+            "church_slug": "st-ambrose-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:05",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Fatima Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:15Z"
+      },
+      "group": "fatima-chapel"
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Fatima Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Weekday Masses: Monday through Friday 8:05AM In Our Lady of Fatima Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "Monday 8:05 A.M. ... Friday 8:05 A.M. Brumilda Diaz (Birthday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 3,
+          "said": "Monday 8:05 A.M. Julio Quinones ... Friday 8:05 A.M. Hamilton Brown Jr. (Living)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel”"
+        }
+      ],
+      "rationale": "R32 (POLICY: a chapel elsewhere or unclear is left out). Leaning per precedent ss-philip-and-james-exton s15 and our-lady-of-consolation-philadelphia s9: the chapel is named in the parish's own schedule box beside the church's weekend Masses, both weeks' 'Masses for the Week' list the 8:05 AM Masses with the Saturday and Sunday ones, and the parish has one church. 'Our Lady of Fatima Philadelphia' matches no listed church (seed church). Hard because no page gives the chapel's address, and the parish website could not be read (tunnel error, 2026-12-01).",
+      "question": "Weekday 8:05 AM Mass is 'In Our Lady of Fatima Chapel': is that chapel at St. Ambrose Church, so the Masses go there?",
+      "options": [
+        {
+          "label": "Mon-Fri 8:05 AM at the church, in Our Lady of Fatima Chapel",
+          "entry": {
+            "church_slug": "st-ambrose-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:05",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Fatima Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:15Z"
+      },
+      "group": "fatima-chapel"
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Fatima Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Weekday Masses: Monday through Friday 8:05AM In Our Lady of Fatima Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "Monday 8:05 A.M. ... Friday 8:05 A.M. Brumilda Diaz (Birthday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 3,
+          "said": "Monday 8:05 A.M. Julio Quinones ... Friday 8:05 A.M. Hamilton Brown Jr. (Living)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel”"
+        }
+      ],
+      "rationale": "R32 (POLICY: a chapel elsewhere or unclear is left out). Leaning per precedent ss-philip-and-james-exton s15 and our-lady-of-consolation-philadelphia s9: the chapel is named in the parish's own schedule box beside the church's weekend Masses, both weeks' 'Masses for the Week' list the 8:05 AM Masses with the Saturday and Sunday ones, and the parish has one church. 'Our Lady of Fatima Philadelphia' matches no listed church (seed church). Hard because no page gives the chapel's address, and the parish website could not be read (tunnel error, 2026-12-01).",
+      "question": "Weekday 8:05 AM Mass is 'In Our Lady of Fatima Chapel': is that chapel at St. Ambrose Church, so the Masses go there?",
+      "options": [
+        {
+          "label": "Mon-Fri 8:05 AM at the church, in Our Lady of Fatima Chapel",
+          "entry": {
+            "church_slug": "st-ambrose-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:05",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Fatima Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:15Z"
+      },
+      "group": "fatima-chapel"
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Fatima Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 1,
+          "said": "Weekday Masses: Monday through Friday 8:05AM In Our Lady of Fatima Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "Monday 8:05 A.M. ... Friday 8:05 A.M. Brumilda Diaz (Birthday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 3,
+          "said": "Monday 8:05 A.M. Julio Quinones ... Friday 8:05 A.M. Hamilton Brown Jr. (Living)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel”"
+        }
+      ],
+      "rationale": "R32 (POLICY: a chapel elsewhere or unclear is left out). Leaning per precedent ss-philip-and-james-exton s15 and our-lady-of-consolation-philadelphia s9: the chapel is named in the parish's own schedule box beside the church's weekend Masses, both weeks' 'Masses for the Week' list the 8:05 AM Masses with the Saturday and Sunday ones, and the parish has one church. 'Our Lady of Fatima Philadelphia' matches no listed church (seed church). Hard because no page gives the chapel's address, and the parish website could not be read (tunnel error, 2026-12-01).",
+      "question": "Weekday 8:05 AM Mass is 'In Our Lady of Fatima Chapel': is that chapel at St. Ambrose Church, so the Masses go there?",
+      "options": [
+        {
+          "label": "Mon-Fri 8:05 AM at the church, in Our Lady of Fatima Chapel",
+          "entry": {
+            "church_slug": "st-ambrose-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:05",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Fatima Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:15Z"
+      },
+      "group": "fatima-chapel"
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-15",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Replaced by one bilingual 10:00 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 1,
+          "said": "NOVEMBER 15, 2026 ONE BILINGUAL SUNDAY MASS AT 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "SUNDAY 10:00 A.M. The Sibri, Deleg and Ortiz Deceased Family Members"
+        },
+        {
+          "source": "c1",
+          "bulletin": "849b0e7b70a8415481b148a1b8e6c2e11c6f1d886c0bde9b532512ebcfe481c2",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p2 “ONE BILINGUAL SUNDAY MASS AT 10:00AM”"
+        }
+      ],
+      "rationale": "R17 wants a stated cancellation; 'cancelled' isn't printed. Leaning per precedent our-mother-of-good-counsel-bryn-mawr s21, which recorded 'One Mass' wording as cancelling the other Masses. The newest intentions list only the 10:00 AM that Sunday. The date has passed, so it has little effect on the site.",
+      "question": "Record the Sun Nov 15 9:00 AM and 10:30 AM Masses as cancelled, since the parish announced 'one bilingual Sunday Mass at 10:00AM' that day?",
+      "options": [
+        {
+          "label": "Record the cancellations",
+          "entry": {
+            "church_slug": "st-ambrose-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-15",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Replaced by one bilingual 10:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:15Z"
+      },
+      "group": "nov15"
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ambrose-church-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-15",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Replaced by one bilingual 10:00 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "849b0e7b",
+          "page": 1,
+          "said": "NOVEMBER 15, 2026 ONE BILINGUAL SUNDAY MASS AT 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e2543c72",
+          "page": 3,
+          "said": "SUNDAY 10:00 A.M. The Sibri, Deleg and Ortiz Deceased Family Members"
+        },
+        {
+          "source": "c1",
+          "bulletin": "849b0e7b70a8415481b148a1b8e6c2e11c6f1d886c0bde9b532512ebcfe481c2",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p2 “ONE BILINGUAL SUNDAY MASS AT 10:00AM”"
+        }
+      ],
+      "rationale": "R17 wants a stated cancellation; 'cancelled' isn't printed. Leaning per precedent our-mother-of-good-counsel-bryn-mawr s21, which recorded 'One Mass' wording as cancelling the other Masses. The newest intentions list only the 10:00 AM that Sunday. The date has passed, so it has little effect on the site.",
+      "question": "Record the Sun Nov 15 9:00 AM and 10:30 AM Masses as cancelled, since the parish announced 'one bilingual Sunday Mass at 10:00AM' that day?",
+      "options": [
+        {
+          "label": "Record the cancellations",
+          "entry": {
+            "church_slug": "st-ambrose-church-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-15",
+            "start_time": "10:30",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Replaced by one bilingual 10:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:15Z"
+      },
+      "group": "nov15"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e0cbe6de87bff1fd3870137ecd415f9b",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T04:12:22.011865+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "e2543c725b29bd9ebd02ec6fa627b4bf63bb017e5dc1fc0ea48848d543e53fb0",
+        "fetched_at": "2026-11-15T15:39:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "849b0e7b70a8415481b148a1b8e6c2e11c6f1d886c0bde9b532512ebcfe481c2",
+        "fetched_at": "2026-11-08T15:12:08Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002347,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": null,
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekend Masses Saturday 4:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekend Masses Saturday 4:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 9:00AM in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 9:00AM in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30AM en Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30AM en Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Fatima Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Fatima Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Fatima Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Fatima Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Fatima Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses Monday through Friday 8:05AM in Our Lady of Fatima Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession: Saturday 3:30PM to 4:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession: Saturday 3:30PM to 4:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament: Tuesday through Friday 8:30AM to 6:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-15",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual Mass; pantry blessing",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "NOVEMBER 15, 2026\nONE BILINGUAL SUNDAY MASS AT 10:00AM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUNDAY\n10:00 A.M. The Sibri, Deleg and Ortiz Deceased Family Members"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, November 26 • 9:00 AM\nSt. Ambrose Church • 401 E. Roosevelt Blvd., Philly"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-15",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "ONE BILINGUAL SUNDAY MASS AT 10:00AM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUNDAY\n10:00 A.M. The Sibri, Deleg and Ortiz Deceased Family Members"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-ambrose-church-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-15",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "ONE BILINGUAL SUNDAY MASS AT 10:00AM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUNDAY\n10:00 A.M. The Sibri, Deleg and Ortiz Deceased Family Members"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "72a727c339ab26c546bdf02461a5d71ce7bf1f5ccec441dff4fb27ddfd493877",
+    "differences": []
+  }
+}

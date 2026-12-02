@@ -1,0 +1,988 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-barbara-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T15:59:49Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T09:42:04Z",
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:32Z",
+  "summary": "One church, two issues (Nov 8, Nov 15) with identical schedule boxes: Sun 10 AM English and 1 PM Creole, Sat 4 PM vigil, Tue-Fri 9 AM, confession Sat 3:15-3:45 and Sun from 9:15 AM; no Adoration printed. Thanksgiving Mass Nov 26 10 AM is dated. Open: whether it cancels that day's 9 AM weekday Mass (leaning yes per precedent).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+      "fetched_at": "2026-11-15T15:59:49Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8d1f43725a5bd4882b18caf02465dc23b158133f0ad539cf675c3ffc3ed0409d",
+      "fetched_at": "2026-11-08T15:28:20Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+      "bulletins": [
+        "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+        "8d1f43725a5bd4882b18caf02465dc23b158133f0ad539cf675c3ffc3ed0409d"
+      ],
+      "cached": false,
+      "cost_usd": 0.00255,
+      "at": "2026-12-01T09:45:05.019868+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Sunday 10:00 AM - English ~ 1:00 PM - Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Sunday 10:00 AM - English ~ 1:00 PM - Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 10:00 AM - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both issues; both weeks' calendars (p2) list Sunday 10:00 am - English.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Sunday 10:00 AM - English ~ 1:00 PM - Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Sunday 10:00 AM - English ~ 1:00 PM - Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:00 PM - Creole”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both issues; both weeks' calendars (p2) list Sunday 1:00 pm - Creole.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Saturday 4:00 PM - Vigil Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Saturday 4:00 PM - Vigil Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:00 PM - Vigil Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of both issues and in both weeks' calendars (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 2,
+          "said": "Tuesday, November 17 9:00 am - Mass ... Friday, November 20 9:00 am - Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday”"
+        }
+      ],
+      "rationale": "R1: the Masses box of both issues gives 9:00 AM Tuesday-Friday, and both weeks' calendars list a 9:00 am Mass Tue-Fri (none Monday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 2,
+          "said": "Tuesday, November 17 9:00 am - Mass ... Friday, November 20 9:00 am - Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday”"
+        }
+      ],
+      "rationale": "R1: the Masses box of both issues gives 9:00 AM Tuesday-Friday, and both weeks' calendars list a 9:00 am Mass Tue-Fri (none Monday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 2,
+          "said": "Tuesday, November 17 9:00 am - Mass ... Friday, November 20 9:00 am - Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday”"
+        }
+      ],
+      "rationale": "R1: the Masses box of both issues gives 9:00 AM Tuesday-Friday, and both weeks' calendars list a 9:00 am Mass Tue-Fri (none Monday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 2,
+          "said": "Tuesday, November 17 9:00 am - Mass ... Friday, November 20 9:00 am - Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday”"
+        }
+      ],
+      "rationale": "R1: the Masses box of both issues gives 9:00 AM Tuesday-Friday, and both weeks' calendars list a 9:00 am Mass Tue-Fri (none Monday).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Confessions Saturdays 3:15 to 3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Confessions Saturdays 3:15 to 3:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions Saturdays 3:15 to 3:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "before the 10:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Confessions ... Sundays 9:15 am or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Confessions ... Sundays 9:15 am or by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays 9:15 am or by appointment.”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock start with no end of its own, running toward the 10:00 AM Mass, so no end_time. 'Or by appointment' is an alternative, not a condition on the 9:15 time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 2,
+          "said": "Thanksgiving Day Mass Will be celebrated on Thursday, November 26th at 10:00 am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 2,
+          "said": "As every Thanksgiving Day, we will celebrate it with Mass at 10:00 AM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thanksgiving Day Mass Will be celebrated on Thursday, November 26th at 10:00 am.”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly rule 7: a holiday Mass outside the weekly schedule, dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-barbara-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day: Mass at 10:00 AM"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 2,
+          "said": "As every Thanksgiving Day, we will celebrate it with Mass at 10:00 AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 2,
+          "said": "Thanksgiving Day Mass Will be celebrated on Thursday, November 26th at 10:00 am."
+        }
+      ],
+      "rationale": "R17 records a cancellation only when stated; 'cancelled' isn't printed. Leaning per precedent our-lady-of-mount-carmel-doylestown s15 and our-lady-help-of-christians-abington s19: the pastor's notice gives the day's one Mass ('we will celebrate it with Mass at 10:00 AM'), which reads as the holiday Mass in place of the weekday 9:00. The date has passed (Dec 1), so it has little effect on the site.",
+      "question": "Record Thanksgiving's 10:00 AM Mass as replacing the Thursday Nov 26 9:00 AM weekday Mass (cancel the 9:00)?",
+      "options": [
+        {
+          "label": "Cancel Nov 26 9:00 AM",
+          "entry": {
+            "church_slug": "st-barbara-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving Day: Mass at 10:00 AM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave the 9:00 AM alone",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:32Z"
+      }
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 2,
+          "said": "Pray the Rosary, Saturdays at 3:30pm, Sundays at 9:30am, in the front pews of Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 2,
+          "said": "Pray the Rosary, Saturdays at 3:30pm, Sundays at 9:30am, in the front pews of Church."
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f078fe8",
+          "page": 1,
+          "said": "Holy Day Mass 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8d1f4372",
+          "page": 1,
+          "said": "Holy Day Mass 9:00 AM"
+        }
+      ],
+      "rationale": "R24, POLICY Dates: a standing holy-day line with no date (like st-isaac-jogues-wayne s27). The next holy day, Tue Dec 8, falls on the weekly 9:00 AM Tuesday Mass anyway.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "d246bc6647e8adcc3f642dda509b0421",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:45:05.019868+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5f078fe89b85e4765183d9f79920f014e3ddd7d931c6bd16552700c35a9cdc89",
+        "fetched_at": "2026-11-15T15:59:49Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "8d1f43725a5bd4882b18caf02465dc23b158133f0ad539cf675c3ffc3ed0409d",
+        "fetched_at": "2026-11-08T15:28:20Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00255,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 10:00 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 10:00 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00 PM - Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00 PM - Creole"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:00 PM - Vigil Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:00 PM - Vigil Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 9:00 AM Tuesday, Wednesday, Thursday. Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions Saturdays 3:15 to 3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions Saturdays 3:15 to 3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays 9:15 am or by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays 9:15 am or by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-barbara-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thanksgiving Day Mass Will be celebrated on Thursday, November 26th at 10:00 am."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9b17f2a0cc69fd40b439a426a9895adafbe2285cf3ea43a0de128670bdfb48aa",
+    "differences": []
+  }
+}

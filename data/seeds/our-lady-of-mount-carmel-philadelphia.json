@@ -1,0 +1,962 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-mount-carmel-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:43:43Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T08:59:42Z",
+  "reviewer": "agent:seed-review@5f94fe9f9ef6",
+  "approved_at": "2026-12-01T09:19:15Z",
+  "summary": "One church (OLMC, 2319 S. 3rd St.). Two image-only November issues read in full; the schedule box, the intentions and the website agree: Sat 4 PM, Sun 8 and 10:30 AM, Mon-Fri 7:30 AM, Saturday confession 3:15-3:45 PM. No Adoration is printed. Open: whether to add Dec 8 6:30 AM from the undated holy-day line (leaning leave out).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+      "fetched_at": "2026-11-15T16:43:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5f805ac47c4b355448cd60dc1149692e52a64be87973d17fb172951f8a0a723d",
+      "fetched_at": "2026-11-08T15:53:06Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+      "bulletins": [
+        "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+        "5f805ac47c4b355448cd60dc1149692e52a64be87973d17fb172951f8a0a723d"
+      ],
+      "cached": false,
+      "cost_usd": 0.00213,
+      "at": "2026-12-01T09:03:03.533561+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 4PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 2,
+          "said": "Saturday Vigil Mass ... 4:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 2,
+          "said": "Saturday Vigil Mass ... 4:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekend Masses\nSaturday: 4PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the intentions of both issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Sunday: 8AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Sunday: 8AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 2,
+          "said": "Sunday ... 8:00 ... 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 2,
+          "said": "Sunday ... 8:00 ... 10:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekend Masses\nSunday: 8AM, 10:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the intentions of both issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Sunday: 8AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Sunday: 8AM, 10:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 2,
+          "said": "Sunday ... 8:00 ... 10:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 2,
+          "said": "Sunday ... 8:00 ... 10:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekend Masses\nSunday: 8AM, 10:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the intentions of both issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses\nMon - Fri: 7:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and every weekday's intentions in both issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses\nMon - Fri: 7:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and every weekday's intentions in both issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses\nMon - Fri: 7:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and every weekday's intentions in both issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses\nMon - Fri: 7:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and every weekday's intentions in both issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Weekday Masses Mon - Fri: 7:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 2,
+          "said": "Monday ... Friday 7:30 intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses\nMon - Fri: 7:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and every weekday's intentions in both issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Reconciliation (Confession) Saturdays: 3:15 - 3:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Reconciliation (Confession) Saturdays: 3:15 - 3:45PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Reconciliation (Confession)\nSaturdays: 3:15 - 3:45PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the website and its Deanery 8 Confession Schedule give the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 1,
+          "said": "Holy Day Masses Holy Day: 6:30AM & 7:30AM (Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f805ac4",
+          "page": 1,
+          "said": "Holy Day Masses Holy Day: 6:30AM & 7:30AM (Church)"
+        },
+        {
+          "source": "website",
+          "url": "https://ourladymountcarmel.net/",
+          "said": "Holy Day: 6:30 AM & 7:30 AM (Church)"
+        }
+      ],
+      "rationale": "POLICY, Dates: the holy-day line is a standing line with no date, and no read issue or website page names Dec 8 or gives this year's holy-day times. Leaning per precedent st-isaac-jogues-wayne s27 (undated standing box left out), unlike our-lady-of-consolation-parkesburg s12, where a current dated notice tied the holy day to this year. The 7:30 AM is the weekly Tuesday Mass in any case. Hard because Dec 8 is a Tuesday a week after as_of and the line is surely meant to apply; update mode will read the December issues.",
+      "question": "Add a 6:30 AM Mass on Tue Dec 8 (Immaculate Conception) from the standing holy-day line?",
+      "options": [
+        {
+          "label": "Dec 8 6:30 AM",
+          "entry": {
+            "church_slug": "our-lady-of-mount-carmel-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:15Z"
+      }
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "14fd58d0",
+          "page": 2,
+          "said": "ADVENT SERIES ... Wednesdays, December 2, 9 and 16 at 1:00 P.M. in the classroom ... Convent Building"
+        }
+      ],
+      "rationale": "R24: a Bible-study series, not Mass, Confession or Adoration; recorded so a reviewer sees it was considered.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "ab6a765aa74ccf3d3601093df662d028",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:03:03.533561+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "14fd58d076df80e4d97176b546ffc98109fbe4015ae33bf5503b8703530cf53a",
+        "fetched_at": "2026-11-15T16:43:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5f805ac47c4b355448cd60dc1149692e52a64be87973d17fb172951f8a0a723d",
+        "fetched_at": "2026-11-08T15:53:06Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00213,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses\nMon - Fri: 7:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekend Masses\nSaturday: 4PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekend Masses\nSaturday: 4PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekend Masses\nSunday: 8AM, 10:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekend Masses\nSunday: 8AM, 10:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekend Masses\nSunday: 8AM, 10:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekend Masses\nSunday: 8AM, 10:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Reconciliation (Confession)\nSaturdays: 3:15 - 3:45PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Reconciliation (Confession)\nSaturdays: 3:15 - 3:45PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f307a475e8461956a7f570ce97667a28c32d0509ae322e9529003a6652f6f9c9",
+    "differences": []
+  }
+}

@@ -1,0 +1,1673 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sacred-heart-of-jesus-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:44:18Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T09:19:38Z",
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:22Z",
+  "summary": "One church. Both November issues print the same Schedule of Services box (Sat 4:15 vigil; Sun 8, 9:15 Spanish, 11:30; Mon-Fri 7 AM; Tue and first-Friday 7 PM Spanish; Sat 8 AM; Thu 6-7 PM Adoration and confession; Sat and Sun confessions), and the website agrees. Open: a Monday 7 PM Spanish Mass printed only in the intentions, and the undated holy-day vigil for Dec 7.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+      "fetched_at": "2026-11-15T16:44:18Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "95eccb52bd1984587d68c95a245189ae13148fc39ecd31b1853fa27e74b0d56e",
+      "fetched_at": "2026-11-08T15:53:20Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+      "bulletins": [
+        "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+        "95eccb52bd1984587d68c95a245189ae13148fc39ecd31b1853fa27e74b0d56e"
+      ],
+      "cached": false,
+      "cost_usd": 0.003647,
+      "at": "2026-12-01T09:23:08.629286+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Saturday Vigil: 4:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Saturday Vigil: 4:15 pm"
+        },
+        {
+          "source": "website",
+          "url": "http://www.sacredheartchurchsp.com/index.php/mass-schedule",
+          "said": "4:15 PM VIGIL MASS (ENGLISH)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil: 4:15 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Services box of both issues and in both weeks' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Sunday: 8:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Sunday: 8:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "9:15 am (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "9:15 am (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:15 am (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "11:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "11:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:30 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: (Monday to Friday) 7:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues; each weekday's intentions list a 7:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: (Monday to Friday) 7:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues; each weekday's intentions list a 7:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: (Monday to Friday) 7:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues; each weekday's intentions list a 7:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: (Monday to Friday) 7:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues; each weekday's intentions list a 7:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Daily Mass: (Monday to Friday) 7:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Daily Mass: (Monday to Friday) 7:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues; each weekday's intentions list a 7:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Saturday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Saturday: 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues; both Saturdays' intentions list 8:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Tuesday Mass: 7:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Tuesday Mass: 7:00 pm (Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "http://www.sacredheartchurchsp.com/index.php/mass-schedule",
+          "said": "TUESDAY 7:00 PM MASS (SPANISH)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday Mass: 7:00 pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and both Tuesdays' intentions ('7:00 PM SPANISH'); the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "First Friday Mass: 7:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "First Friday Mass: 7:00 pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Friday Mass: 7:00 pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: the newest issue's schedule box names it by its week. Neither issue's week holds a first Friday (R11), so the intentions can't show it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Adoration: Thursday 6:00 to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Adoration: Thursday 6:00 to 7:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "http://www.sacredheartchurchsp.com/index.php/mass-schedule",
+          "said": "THURSDAY 6:00 PM to 7:00 PM HOLY HOUR"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Adoration: Thursday 6:00 to 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website calls it a Holy Hour at the same time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Sacrament of Reconciliation: Thursday: 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Sacrament of Reconciliation: Thursday: 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 5,
+          "said": "Jueves: 6:00 p. m. a 7:00 p. m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 5,
+          "said": "Jueves: 6:00 p. m. a 7:00 p. m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday: 6:00 pm to 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed with its own clock times in the English box and the Spanish page of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Saturday: 3:15 pm to 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Saturday: 3:15 pm to 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 5,
+          "said": "Sábado: 3:15 p. m. a 4:00 p. m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 5,
+          "said": "Sábado: 3:15 p. m. a 4:00 p. m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 3:15 pm to 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: English box and Spanish page of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:40",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Sunday: 7:40 am to 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "Sunday: 7:40 am to 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 7:40 am to 8:00 am”"
+        }
+      ],
+      "rationale": "R1: the English schedule box of both issues, before the 8:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:40",
+        "end_time": "09:10",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "8:40 am to 9:10 am (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "8:40 am to 9:10 am (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 5,
+          "said": "Domingo: 8:40 a. m. a 9:10 a. m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 5,
+          "said": "Domingo: 8:40 a. m. a 9:10 a. m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:40 am to 9:10 am (Spanish)”"
+        }
+      ],
+      "rationale": "R1: English box and Spanish page of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "or by appointment – call the Rectory"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Annual Thanksgiving Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 3,
+          "said": "Annual Thanksgiving Mass will be held on Wednesday, November 25th at 7 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 5,
+          "said": "La misa anual de acción de gracias se celebrará el miércoles 25 de noviembre a las 7 p. m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Annual Thanksgiving Mass will be held on Wednesday, November 25th at 7 pm.”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly rule 7: a dated holiday Mass outside the weekly schedule, on or after as_of; printed in English and Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 16, 2026 ... 7:00 pm SPANISH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "95eccb52",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 9, 2026 ... 7:00 pm SPANISH"
+        },
+        {
+          "source": "website",
+          "url": "http://www.sacredheartchurchsp.com/index.php/mass-schedule",
+          "said": "MONDAY TO FRIDAY 7:00 AM MASS (ENGLISH) TUESDAY 7:00 PM MASS (SPANISH)"
+        }
+      ],
+      "rationale": "R28, leaning per C1: both weeks' intentions print '7:00 pm SPANISH' under Monday (as R35 would count), but the Schedule of Services box in both issues names only 'Tuesday Mass: 7:00 pm (Spanish)', and the website's Mass Schedule page gives Tuesday only. The Monday line has no intention and repeats the Tuesday line's wording, so it may be a carried-over template line (R39). Two schedule statements against the intentions; a wrong time is worse than a missing one (POLICY). Hard because R35 would make two weeks' matching listings weekly.",
+      "question": "Add a weekly Monday 7:00 PM Spanish Mass, which both weeks' intentions list but the schedule box and website don't?",
+      "options": [
+        {
+          "label": "Mondays 7:00 PM, Spanish",
+          "entry": {
+            "church_slug": "sacred-heart-of-jesus-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:22Z"
+      }
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception, English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60cc0dc8",
+          "page": 2,
+          "said": "Holydays: 7:00 pm Vigil (English) 7:00 am (English) 7:00 pm (Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "http://www.sacredheartchurchsp.com/",
+          "said": "Next Holy Day of Obligation Tuesday, December 8, 2026 Solemnity of the Immaculate Conception"
+        }
+      ],
+      "rationale": "R30, leaning per precedent st-isaac-jogues-wayne s27: the Holydays line is a standing line in the year-round box with no date or this-year notice; the homepage names Dec 8, 2026 as the next holy day but gives no times. On Dec 8 (a Tuesday) the line's 7:00 AM and 7:00 PM Spanish coincide with the weekly Tuesday Masses, so only the Dec 7 vigil would be new. Unlike our-lady-of-consolation-parkesburg s12, no dated notice ties the line to this year. Dec 31's vigil (for Jan 1) is left out on the same reasoning; December issues will print the times for update mode.",
+      "question": "Add the box's holy-day vigil, Mon Dec 7, 7:00 PM (English), for the Immaculate Conception?",
+      "options": [
+        {
+          "label": "Dec 7 7:00 PM",
+          "entry": {
+            "church_slug": "sacred-heart-of-jesus-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Vigil of the Immaculate Conception, English"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:22Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "bf827f8c1a6fa8ca1da683f3b630417f",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:23:08.629286+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "60cc0dc8e84ed0e265c39e97e041152f0dc382d7bb16bd2f6cd20a6b079c9aee",
+        "fetched_at": "2026-11-15T16:44:18Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "95eccb52bd1984587d68c95a245189ae13148fc39ecd31b1853fa27e74b0d56e",
+        "fetched_at": "2026-11-08T15:53:20Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003647,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:15 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil: 4:15 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:15 am (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:15 am (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:30 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:30 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily Mass: (Monday to Friday) 7:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday Mass: 7:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday Mass: 7:00 pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Friday Mass: 7:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Friday Mass: 7:00 pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday: 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday: 6:00 pm to 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 3:15 pm to 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 3:15 pm to 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:40",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 7:40 am to 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 7:40 am to 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:40",
+          "end_time": "09:10",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:40 am to 9:10 am (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:40 am to 9:10 am (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Adoration: Thursday 6:00 to 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Adoration: Thursday 6:00 to 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Annual Thanksgiving Mass will be held on Wednesday, November 25th at 7 pm."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f87dff97e28955185f8144ba9b0a2259c64dd2ce50ad8d0969a105c1c6bfd4da",
+    "differences": []
+  }
+}

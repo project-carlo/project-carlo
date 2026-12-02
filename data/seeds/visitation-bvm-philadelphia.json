@@ -1,0 +1,1580 @@
+{
+  "schema_version": 1,
+  "parish_slug": "visitation-bvm-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:47:13Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T04:26:11Z",
+  "reviewer": "agent:seed-review@ff0bb41e949e",
+  "approved_at": "2026-12-01T04:41:25Z",
+  "summary": "One church (Visitation BVM, Kensington), English/Spanish/Vietnamese. Both November issues print the same schedule box and matching intentions, and the website agrees on weekends: Sat 5 PM; Sun 8 (Sp), 9:30, 10 (Sp, upper church), 11 (Viet); Mon-Sat 8 AM; Tue/Wed 7 PM Spanish; Confession Sat 4-5 PM and Sun 10:30 AM (Vietnamese). Open: whether the Vietnamese column's ambiguous line means a first-Saturday 7 PM Spanish Mass (leaning leave out).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+      "fetched_at": "2026-11-15T16:47:13Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6219a48dbfd82bd9b2142ebab167abb916971c9bd618e2780092609127e28e29",
+      "fetched_at": "2026-11-08T15:55:36Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+      "bulletins": [
+        "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+        "6219a48dbfd82bd9b2142ebab167abb916971c9bd618e2780092609127e28e29"
+      ],
+      "cached": false,
+      "cost_usd": 0.002506,
+      "at": "2026-12-01T04:30:26.795333+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Vigil Sunday Mass 5 pm Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Vigil Sunday Mass 5 pm Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 5,
+          "said": "Sat. ... 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 5,
+          "said": "Sat. ... 5:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationbvm.net/",
+          "said": "Saturday ... 5:00 pm – English – Lower Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Vigil Sunday Mass 5 pm Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box (English and Spanish columns) and the intentions of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Sunday Masses: 8 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Sunday Masses: 8 am Spanish"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationbvm.net/",
+          "said": "8:00 am – Spanish – Lower Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8 am Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Sunday intentions of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Sunday Masses: ... 9:30 English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Sunday Masses: ... 9:30 English"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationbvm.net/",
+          "said": "9:30 am – English – Lower Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Sunday intentions of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Upper Church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "10 am Español (de Arriba)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "10 am Español (de Arriba)"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationbvm.net/",
+          "said": "10:00 am – Spanish – Upper Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10 am Español (de Arriba)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Sunday intentions of both issues; the website agrees and places it in the upper church, so it can overlap the 9:30 in the lower church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "11 Vietnamese / Thánh Lễ Chúa Nhật 11 giờ trưa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "11 Vietnamese / Thánh Lễ Chúa Nhật 11 giờ trưa"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationbvm.net/",
+          "said": "11:00 am – Vietnamese – Lower Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11 Vietnamese”"
+        }
+      ],
+      "rationale": "R1: printed in all three columns of the schedule box and the Sunday intentions of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 5,
+          "said": "Nov. 16 Mon. 8:00 am ... Nov. 21 Sat. 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 5,
+          "said": "Nov. 9 Mon. 8:00 am ... Nov. 14 Sat. 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass 8:00 am Mon - Sat”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues and both weeks' intentions list 8:00 AM Monday to Saturday; the website gives Saturday 8:00 AM (bilingual).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 5,
+          "said": "Nov. 16 Mon. 8:00 am ... Nov. 21 Sat. 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 5,
+          "said": "Nov. 9 Mon. 8:00 am ... Nov. 14 Sat. 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass 8:00 am Mon - Sat”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues and both weeks' intentions list 8:00 AM Monday to Saturday; the website gives Saturday 8:00 AM (bilingual).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 5,
+          "said": "Nov. 16 Mon. 8:00 am ... Nov. 21 Sat. 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 5,
+          "said": "Nov. 9 Mon. 8:00 am ... Nov. 14 Sat. 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass 8:00 am Mon - Sat”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues and both weeks' intentions list 8:00 AM Monday to Saturday; the website gives Saturday 8:00 AM (bilingual).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 5,
+          "said": "Nov. 16 Mon. 8:00 am ... Nov. 21 Sat. 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 5,
+          "said": "Nov. 9 Mon. 8:00 am ... Nov. 14 Sat. 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass 8:00 am Mon - Sat”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues and both weeks' intentions list 8:00 AM Monday to Saturday; the website gives Saturday 8:00 AM (bilingual).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 5,
+          "said": "Nov. 16 Mon. 8:00 am ... Nov. 21 Sat. 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 5,
+          "said": "Nov. 9 Mon. 8:00 am ... Nov. 14 Sat. 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass 8:00 am Mon - Sat”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues and both weeks' intentions list 8:00 AM Monday to Saturday; the website gives Saturday 8:00 AM (bilingual).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Weekday Mass 8:00 am Mon - Sat"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 5,
+          "said": "Nov. 16 Mon. 8:00 am ... Nov. 21 Sat. 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 5,
+          "said": "Nov. 9 Mon. 8:00 am ... Nov. 14 Sat. 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Mass 8:00 am Mon - Sat”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues and both weeks' intentions list 8:00 AM Monday to Saturday; the website gives Saturday 8:00 AM (bilingual).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "7:00 pm Tuesday Spanish / 7:00 pm Wednesday Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "7:00 pm Tuesday Spanish / 7:00 pm Wednesday Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 5,
+          "said": "Nov. 17 Tues ... 7:00; Nov. 18 Weds. ... 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 5,
+          "said": "Nov. 10 Tues ... 7:00 pm; Nov. 11 Weds. ... 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 pm Tuesday Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in both weeks' intentions. The website's schedule lists only weekends, which is a missing mention (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "7:00 pm Tuesday Spanish / 7:00 pm Wednesday Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "7:00 pm Tuesday Spanish / 7:00 pm Wednesday Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 5,
+          "said": "Nov. 17 Tues ... 7:00; Nov. 18 Weds. ... 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 5,
+          "said": "Nov. 10 Tues ... 7:00 pm; Nov. 11 Weds. ... 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 pm Wednesday Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in both weeks' intentions. The website's schedule lists only weekends, which is a missing mention (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower Church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Confessions Saturdays 4 - 5pm Lower Church Or By Appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Confessions Saturdays 4 - 5pm Lower Church Or By Appointment"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationbvm.net/",
+          "said": "Confessions Saturday 4-5 pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions Saturdays 4 - 5pm Lower Church”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Giải Tội 10:30 sáng Chúa Nhật"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Giải Tội 10:30 sáng Chúa Nhật"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Giải Tội 10:30 sáng Chúa Nhật”"
+        }
+      ],
+      "rationale": "R1: the Vietnamese column of both issues' schedule box gives Confession (Giải Tội) at 10:30 AM Sunday, before the 11 AM Vietnamese Mass. No end is printed (POLICY, Times). The English column and website give only Saturday, a missing mention for this Vietnamese-community time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Confessions ... Or By Appointment / Confesiones ... O con Cita Previa"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Lễ Trọng: 8:00 sáng (tiếng Anh) 7 giờ chiều (tiếng Mễ)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Lễ Trọng: 8:00 sáng (tiếng Anh) 7 giờ chiều (tiếng Mễ)"
+        }
+      ],
+      "rationale": "R24, POLICY Dates: a standing holy-day line (8 AM English, 7 PM Spanish) with no dates; decided like st-isaac-jogues-wayne s27. The next holy day, Tue Dec 8, falls on a day whose weekly 8 AM and 7 PM Spanish Masses already match it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Preciosa Sangre"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Preciosa Sangre El Lunes 7 – 8 pm (Varia)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Preciosa Sangre El Lunes 7 – 8 pm (Varia)"
+        }
+      ],
+      "rationale": "R24: a Precious Blood prayer group ('varies'), not called Mass, Confession or Adoration; like the prayer circle, Juan XXIII and Legion of Mary meetings in the same column.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c83e6663",
+          "page": 1,
+          "said": "Thứ Bảy đầu tháng có Thánh Lễ / Trọng: / 8:00 sáng (tiếng Anh) / 7 giờ chiều (tiếng Mễ)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6219a48d",
+          "page": 1,
+          "said": "Thứ Bảy đầu tháng có Thánh Lễ / Trọng: / 8:00 sáng (tiếng Anh) / 7 giờ chiều (tiếng Mễ)"
+        }
+      ],
+      "rationale": "R31/R30: the Vietnamese column's lines can read as 'First Saturday of the month there is Mass' (no time) followed by 'Lễ Trọng' (holy days): 8 AM English, 7 PM Spanish, or as one sentence giving first-Saturday Masses at 8 AM and 7 PM. The 8 AM is the weekly Saturday Mass either way. Leaning leave out: 'Lễ Trọng' is the usual heading for holy days, the 8 AM/7 PM pair is a typical holy-day schedule, and neither the English nor Spanish column nor the website mentions a first-Saturday 7 PM Mass. Neither read issue's week holds a first Saturday (Nov 9-14, 16-21), so the intentions can't show it (R11). A wrong time is worse than a missing one (POLICY).",
+      "question": "Is there a first-Saturday 7:00 PM Spanish Mass, per the Vietnamese column's 'Thứ Bảy đầu tháng có Thánh Lễ Trọng: 8:00 sáng (tiếng Anh) 7 giờ chiều (tiếng Mễ)'?",
+      "options": [
+        {
+          "label": "First Saturdays 7:00 PM Spanish",
+          "entry": {
+            "church_slug": "visitation-bvm-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@ff0bb41e949e",
+        "at": "2026-12-01T04:41:25Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "4a36dc903ef72d48507d63d407a64c6f",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T04:30:26.795333+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c83e6663b29089f5345a58088e22ec0538b069a722f264aab75753d58da8bddf",
+        "fetched_at": "2026-11-15T16:47:13Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "6219a48dbfd82bd9b2142ebab167abb916971c9bd618e2780092609127e28e29",
+        "fetched_at": "2026-11-08T15:55:36Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002506,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Vigil Sunday Mass 5 pm Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Vigil Sunday Mass 5 pm Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8 am Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8 am Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Upstairs; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10 am Español (de Arriba)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10 am Español (de Arriba)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11 Vietnamese"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11 Vietnamese"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 pm Tuesday Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 pm Tuesday Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 pm Wednesday Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 pm Wednesday Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Mass 8:00 am Mon - Sat"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thứ Bảy đầu tháng có Thánh Lễ Trọng: 8:00 sáng (tiếng Anh) 7 giờ chiều (tiếng Mễ)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thứ Bảy đầu tháng có Thánh Lễ Trọng: 8:00 sáng (tiếng Anh) 7 giờ chiều (tiếng Mễ)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions Saturdays 4 - 5pm Lower Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions Saturdays 4 - 5pm Lower Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "visitation-bvm-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Giải Tội 10:30 sáng Chúa Nhật"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Giải Tội 10:30 sáng Chúa Nhật"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7e7e918c542bbdcab9dbc2aedaabf952c0ad5c026e4b9623cd51e38376701260",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "mass Sat 19:00 @visitation-bvm-philadelphia first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

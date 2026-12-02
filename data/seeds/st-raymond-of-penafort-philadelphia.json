@@ -1,0 +1,1272 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-raymond-of-penafort-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:46:51Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T05:19:12Z",
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:32Z",
+  "summary": "One church. Both November issues (image-only) print the same schedule box: Sat 5 PM; Sun 8 and 10 AM; Mon, Tue, Thu, Fri, Sat 8 AM; Sat confession 4-4:45 PM; a Tue/Thu 8:30-9:30 AM Holy Hour and first-Monday Adoration 7-8 PM, all matching the website. Plus a Thanksgiving Mass Nov 26 9 AM. Open: the intentions also print Adoration under Monday (leaning leave out).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+      "fetched_at": "2026-11-15T16:46:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5b9601d083aa9a92377392e6cd94f73fec00dcbc9529b693908e87bf27541744",
+      "fetched_at": "2026-11-08T15:55:23Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+      "bulletins": [
+        "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+        "5b9601d083aa9a92377392e6cd94f73fec00dcbc9529b693908e87bf27541744"
+      ],
+      "cached": false,
+      "cost_usd": 0.002381,
+      "at": "2026-12-01T05:23:56.396956+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mass: ... Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Mass: ... Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Sat., Nov 21 8:00am Richard Vilchek / 5:00pm Timothy Johnsen"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday at 8:00am & 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Sunday at 8:00am & 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Sunday at 8:00am & 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Sun., Nov 22 8:00am People of the Parish / 10:00am Rasheem R. Davis"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday at 8:00am & 10:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Sunday at 8:00am & 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Sunday at 8:00am & 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Sun., Nov 22 8:00am People of the Parish / 10:00am Rasheem R. Davis"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday at 8:00am & 10:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mon., Nov 16 8:00am ... Tue., Nov 17 8:00am ... Thur., Nov 19 8:00am ... Fri., Nov 20 8:00am ... Sat., Nov 21 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass: Mon, Tues, Thurs & Fri at 8:00am”"
+        }
+      ],
+      "rationale": "R1: the p1 schedule box of both issues gives the weekday 8:00 AM Mass (no Wednesday), and both weeks' intentions list each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mon., Nov 16 8:00am ... Tue., Nov 17 8:00am ... Thur., Nov 19 8:00am ... Fri., Nov 20 8:00am ... Sat., Nov 21 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass: Mon, Tues, Thurs & Fri at 8:00am”"
+        }
+      ],
+      "rationale": "R1: the p1 schedule box of both issues gives the weekday 8:00 AM Mass (no Wednesday), and both weeks' intentions list each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mon., Nov 16 8:00am ... Tue., Nov 17 8:00am ... Thur., Nov 19 8:00am ... Fri., Nov 20 8:00am ... Sat., Nov 21 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass: Mon, Tues, Thurs & Fri at 8:00am”"
+        }
+      ],
+      "rationale": "R1: the p1 schedule box of both issues gives the weekday 8:00 AM Mass (no Wednesday), and both weeks' intentions list each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mon., Nov 16 8:00am ... Tue., Nov 17 8:00am ... Thur., Nov 19 8:00am ... Fri., Nov 20 8:00am ... Sat., Nov 21 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass: Mon, Tues, Thurs & Fri at 8:00am”"
+        }
+      ],
+      "rationale": "R1: the p1 schedule box of both issues gives the weekday 8:00 AM Mass (no Wednesday), and both weeks' intentions list each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Mass: Mon, Tues, Thurs & Fri at 8:00am / Saturday at 8:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mon., Nov 16 8:00am ... Tue., Nov 17 8:00am ... Thur., Nov 19 8:00am ... Fri., Nov 20 8:00am ... Sat., Nov 21 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday at 8:00am & 5:00pm”"
+        }
+      ],
+      "rationale": "R1: the p1 schedule box of both issues gives the weekday 8:00 AM Mass (no Wednesday), and both weeks' intentions list each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Church confessional, before the 5:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Confessions: ... Father will also be available from 4:00pm-4:45pm before Saturday Vigil Mass in the Church Confessional"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Confessions: ... Father will also be available from 4:00pm-4:45pm before Saturday Vigil Mass in the Church Confessional"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Father will also be available from 4:00pm-4:45pm before Saturday Vigil Mass in the Church Confessional”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; POLICY, Times: the printed clock times are used.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Confessions: Please call the Rectory to schedule an appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with the Rosary"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am. Please join us. Enter the Church through the ramp door."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am. Please join us. Enter the Church through the ramp door."
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Tue., Nov 17 8:00am Robert Irlan / Eucharistic Adoration 8:30am – 9:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am.”"
+        }
+      ],
+      "rationale": "R1: the p1 notice in both issues names Tuesday and Thursday 8:30-9:30 AM; a Eucharistic Holy Hour is Adoration (POLICY). The intentions' Adoration lines (after Mon and Tue) don't show Thursday, but saintraymond.net/prayer-worship also gives 'Tuesdays and Thursdays 8:30-9:30 AM'; the Monday reading is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with the Rosary"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am. Please join us. Enter the Church through the ramp door."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am. Please join us. Enter the Church through the ramp door."
+        },
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Tue., Nov 17 8:00am Robert Irlan / Eucharistic Adoration 8:30am – 9:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am.”"
+        }
+      ],
+      "rationale": "R1: the p1 notice in both issues names Tuesday and Thursday 8:30-9:30 AM; a Eucharistic Holy Hour is Adoration (POLICY). The intentions' Adoration lines (after Mon and Tue) don't show Thursday, but saintraymond.net/prayer-worship also gives 'Tuesdays and Thursdays 8:30-9:30 AM'; the Monday reading is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 1,
+          "said": "Mon., Nov 16 8:00am Rasheem R. Davis / Eucharistic Adoration 8:30am – 9:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 1,
+          "said": "Mon., Nov 09 8:00am Barbara Rhone / Eucharistic Adoration 8:30am – 9:30am"
+        }
+      ],
+      "rationale": "R28: both issues' intentions print an Adoration line under Monday and Tuesday, but the same page's notice in both issues says 'Tuesday and Thursday from 8:30am to 9:30am' and the website (saintraymond.net/prayer-worship, read 2026-12-01) gives 'Tuesdays and Thursdays 8:30-9:30 AM'. The intentions line looks like a fixed template placed after the wrong day (R39). Leaning leave out: two sources name Thursday, and a wrong time is worse than a missing one (POLICY).",
+      "question": "Add Monday Adoration 8:30-9:30 AM, which the intentions print under Monday's Mass?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Mondays 8:30-9:30 AM",
+          "entry": {
+            "church_slug": "st-raymond-of-penafort-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": "09:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:32Z"
+      }
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 2,
+          "said": "FACETIME WITH JESUS Prayer & fellowship every first Monday 7-9 PM at St. Raymond Church. Join us for Eucharistic Adoration from 7-8 PM followed by snacks and a fireside chat from 8-9 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b9601d0",
+          "page": 2,
+          "said": "FACETIME WITH JESUS Prayer & fellowship every first Monday 7-9 PM at St. Raymond Church. Join us for Eucharistic Adoration from 7-8 PM followed by snacks and a fireside chat from 8-9 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Prayer & fellowship\nevery first Monday 7–9 PM\nat St. Raymond Church\n\nJoin us for Eucharistic Adoration from 7–8 PM\nfollowed by snacks and a fireside chat from 8–9 PM”"
+        }
+      ],
+      "rationale": "R1: the p2 flyer in both issues names the week (POLICY Weekly rule 2) and times the Adoration itself 7-8 PM at the church; the fellowship 8-9 PM is not recorded. Neither issue's week holds a first Monday (R11). saintraymond.net/prayer-worship also gives 'First Monday of every month 7-8 PM'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raymond-of-penafort-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "228ca2a7",
+          "page": 4,
+          "said": "Celebrate Thanksgiving Mass with Us ... our annual Thanksgiving Mass on Thursday, November 26, at 9:00 AM ... All are welcome!"
+        },
+        {
+          "source": "c1",
+          "bulletin": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Join us as we gather in prayer and gratitude for our annual Thanksgiving Mass on Thursday, November 26, at 9:00 AM.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated, open holiday Mass after as_of (POLICY rule 7). R17: no cancellation of the weekly Thursday 8:00 AM is printed, so the weekly slot is left alone, as in st-joseph-warrington s13.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f9d61d61484fe15b34986b3f3da8f6cb",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T05:23:56.396956+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "228ca2a745b69551b2698cec29424306bb9f69db0d351af0ad0bf14354bf121a",
+        "fetched_at": "2026-11-15T16:46:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5b9601d083aa9a92377392e6cd94f73fec00dcbc9529b693908e87bf27541744",
+        "fetched_at": "2026-11-08T15:55:23Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002381,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass: Mon, Tues, Thurs & Fri at 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass: Mon, Tues, Thurs & Fri at 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass: Mon, Tues, Thurs & Fri at 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass: Mon, Tues, Thurs & Fri at 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass: Mon, Tues, Thurs & Fri at 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass: Mon, Tues, Thurs & Fri at 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass: Mon, Tues, Thurs & Fri at 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass: Mon, Tues, Thurs & Fri at 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday at 8:00am & 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday at 8:00am & 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday at 8:00am & 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday at 8:00am & 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday at 8:00am & 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at 8:00am & 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday at 8:00am & 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at 8:00am & 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Church Confessional; before Saturday Vigil Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Father will also be available from 4:00pm-4:45pm before Saturday Vigil Mass in the Church Confessional"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Father will also be available from 4:00pm-4:45pm before Saturday Vigil Mass in the Church Confessional"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon., Nov 16 8:00am Rasheem R. Davis\nEucharistic Adoration 8:30am – 9:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon., Nov 09 8:00am Barbara Rhone\nEucharistic Adoration 8:30am – 9:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "There is a Eucharistic Holy Hour with the praying of the Rosary on Tuesday and Thursday from 8:30am to 9:30am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Prayer & fellowship\nevery first Monday 7–9 PM\nat St. Raymond Church\n\nJoin us for Eucharistic Adoration from 7–8 PM\nfollowed by snacks and a fireside chat from 8–9 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Prayer & fellowship\nevery first Monday 7–9 PM\nat St. Raymond Church\n\nJoin us for Eucharistic Adoration from 7–8 PM\nfollowed by snacks and a fireside chat from 8–9 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-raymond-of-penafort-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Join us as we gather in prayer and gratitude for our annual Thanksgiving Mass on Thursday, November 26, at 9:00 AM."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "753382e5634f79f91ba40de35610402312db4bbcb9e308d8b36a88627b56e6b3",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o10"
+        ],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "adoration Mon 08:30-09:30 @st-raymond-of-penafort-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

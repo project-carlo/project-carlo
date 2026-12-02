@@ -1,0 +1,1965 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-malachy-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:46:14Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T05:06:44Z",
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:25Z",
+  "summary": "Two listed churches: Sunday Masses (10 AM, 7 PM) and Sunday confession at St. Malachy Church; weekday Masses, Adoration and weekday 11 AM confession at the Temple Newman Center, identical in both November issues. Website adds Sunday 6-7 PM confession (settled, R6). Open: the website-only Saint Malachy Adoration Chapel, daily 7 AM-7 PM.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+      "fetched_at": "2026-11-15T16:46:14Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "40c006839ceb9a004e6a3217d00f0c207ed814034a562f73fe60e3cbe54589d3",
+      "fetched_at": "2026-11-08T15:54:52Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+      "bulletins": [
+        "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+        "40c006839ceb9a004e6a3217d00f0c207ed814034a562f73fe60e3cbe54589d3"
+      ],
+      "cached": false,
+      "cost_usd": 0.001641,
+      "at": "2026-12-01T05:11:51.115098+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY MASS 10AM & 7PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY MASS 10AM & 7PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Sunday Mass is celebrated at 10:00 AM and 7:00 PM at Saint Malachy Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY MASS 10AM & 7PM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues prints the Sunday times; it names no church, and R6: the parish website places both at Saint Malachy Church (the 10 AM Mass also ties to the church's St. Joseph altar, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY MASS 10AM & 7PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY MASS 10AM & 7PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Sunday Mass is celebrated at 10:00 AM and 7:00 PM at Saint Malachy Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY MASS 10AM & 7PM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues prints the Sunday times; it names no church, and R6: the parish website places both at Saint Malachy Church (the 10 AM Mass also ties to the church's St. Joseph altar, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues under the Temple Newman Center heading.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues under the Temple Newman Center heading.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues under the Temple Newman Center heading.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues under the Temple Newman Center heading.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: ... THURS:5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: ... THURS:5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASS AT THE TEMPLE NEWMAN CENTER: THURS:5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues under the Temple Newman Center heading.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; no end time is printed, so none is recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; no end time is printed, so none is recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; no end time is printed, so none is recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: ... THURS: 9AM-5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: ... THURS: 9AM-5PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “ADORATION AT TEMPLE NEWMAN CENTER: THURS: 9AM-5PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "09:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE SUNDAYS AT 9:00AM-9:45AM AT SAINT MALACHY CHURCH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE SUNDAYS AT 9:00AM-9:45AM AT SAINT MALACHY CHURCH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAYS AT 9:00AM-9:45AM AT SAINT MALACHY CHURCH”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the website gives the same 9:00 to 9:45 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “M-FRI AT TEMPLE NEWMAN CENTER 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; no end time printed. Not 'during Adoration', so it keeps its own start (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “M-FRI AT TEMPLE NEWMAN CENTER 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; no end time printed. Not 'during Adoration', so it keeps its own start (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “M-FRI AT TEMPLE NEWMAN CENTER 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; no end time printed. Not 'during Adoration', so it keeps its own start (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “M-FRI AT TEMPLE NEWMAN CENTER 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; no end time printed. Not 'during Adoration', so it keeps its own start (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "temple-newman-center-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40c00683",
+          "page": 1,
+          "said": "CONFESSION SCHEDULE ... M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “M-FRI AT TEMPLE NEWMAN CENTER 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; no end time printed. Not 'during Adoration', so it keeps its own start (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 4,
+          "said": "CATHEDRAL BASILICA OF SAINTS PETER AND PAUL ... ANNUAL EUCHARISTIC DEVOTION FORTY HOURS DEVOTION ... SUNDAY, NOVEMBER 29, 2026"
+        }
+      ],
+      "rationale": "R22: a flyer for the Cathedral Basilica's Forty Hours, another parish's church; not St. Malachy's.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 7:00 PM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Sunday from 9:00 to 9:45 AM and 6:00 to 7:00 PM. Weekly Confession is also offered at the Temple University Newman Center.",
+          "schedule_check": {
+            "checked_at": "2026-12-01T05:09:25Z",
+            "current_because": "Homepage checked 2026-12-01; its Sunday Mass times and Sunday 9:00-9:45 confession match both November issues word for word, it describes the new Temple Newman Center link, and its 'Beginning September 20' fellowship note fits 2026 (Sept 20, 2026 is a Sunday).",
+            "bulletin": "af42833b",
+            "fits_because": "af42833b p1 prints only the Sunday 9:00-9:45 AM confession; the 7 PM Sunday Mass it prints fits a 6-7 PM confession before it, and the site also says 'offered before both Sunday Masses'. A missing mention, not a conflict (R6)."
+          }
+        }
+      ],
+      "rationale": "R6: website-only time on a current homepage whose other times match the bulletin box exactly; ends at the printed 7:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Saint Malachy Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Eucharistic Adoration The Saint Malachy Chapel is open daily from 7:00 AM to 7:00 PM."
+        },
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "ADORATION CHAPEL 7 AM to 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM THURS: 9AM-5PM"
+        }
+      ],
+      "rationale": "R6/R38: only the homepage has it, under 'Eucharistic Adoration' and 'ADORATION CHAPEL', on a page whose Mass and confession times match both issues. Leaning per st-basil-the-great-kimberton s19 (website-only Adoration, bulletin silence is a missing mention) and ss-philip-and-james-exton s15 (one parish church, chapel named for it). Hard because the bulletin box lists Adoration only at the Newman Center, 'open daily' reads close to building hours (R38), and no page gives the chapel's address. No exposition claimed.",
+      "question": "Add the website's Saint Malachy Adoration Chapel hours, daily 7:00 AM-7:00 PM, at St. Malachy Church?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM",
+          "entry": {
+            "church_slug": "st-malachy-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Saint Malachy Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:25Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Saint Malachy Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Eucharistic Adoration The Saint Malachy Chapel is open daily from 7:00 AM to 7:00 PM."
+        },
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "ADORATION CHAPEL 7 AM to 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM THURS: 9AM-5PM"
+        }
+      ],
+      "rationale": "R6/R38: only the homepage has it, under 'Eucharistic Adoration' and 'ADORATION CHAPEL', on a page whose Mass and confession times match both issues. Leaning per st-basil-the-great-kimberton s19 (website-only Adoration, bulletin silence is a missing mention) and ss-philip-and-james-exton s15 (one parish church, chapel named for it). Hard because the bulletin box lists Adoration only at the Newman Center, 'open daily' reads close to building hours (R38), and no page gives the chapel's address. No exposition claimed.",
+      "question": "Add the website's Saint Malachy Adoration Chapel hours, daily 7:00 AM-7:00 PM, at St. Malachy Church?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM",
+          "entry": {
+            "church_slug": "st-malachy-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Saint Malachy Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:25Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Saint Malachy Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Eucharistic Adoration The Saint Malachy Chapel is open daily from 7:00 AM to 7:00 PM."
+        },
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "ADORATION CHAPEL 7 AM to 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM THURS: 9AM-5PM"
+        }
+      ],
+      "rationale": "R6/R38: only the homepage has it, under 'Eucharistic Adoration' and 'ADORATION CHAPEL', on a page whose Mass and confession times match both issues. Leaning per st-basil-the-great-kimberton s19 (website-only Adoration, bulletin silence is a missing mention) and ss-philip-and-james-exton s15 (one parish church, chapel named for it). Hard because the bulletin box lists Adoration only at the Newman Center, 'open daily' reads close to building hours (R38), and no page gives the chapel's address. No exposition claimed.",
+      "question": "Add the website's Saint Malachy Adoration Chapel hours, daily 7:00 AM-7:00 PM, at St. Malachy Church?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM",
+          "entry": {
+            "church_slug": "st-malachy-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Saint Malachy Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:25Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Saint Malachy Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Eucharistic Adoration The Saint Malachy Chapel is open daily from 7:00 AM to 7:00 PM."
+        },
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "ADORATION CHAPEL 7 AM to 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM THURS: 9AM-5PM"
+        }
+      ],
+      "rationale": "R6/R38: only the homepage has it, under 'Eucharistic Adoration' and 'ADORATION CHAPEL', on a page whose Mass and confession times match both issues. Leaning per st-basil-the-great-kimberton s19 (website-only Adoration, bulletin silence is a missing mention) and ss-philip-and-james-exton s15 (one parish church, chapel named for it). Hard because the bulletin box lists Adoration only at the Newman Center, 'open daily' reads close to building hours (R38), and no page gives the chapel's address. No exposition claimed.",
+      "question": "Add the website's Saint Malachy Adoration Chapel hours, daily 7:00 AM-7:00 PM, at St. Malachy Church?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM",
+          "entry": {
+            "church_slug": "st-malachy-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Saint Malachy Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:25Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Saint Malachy Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Eucharistic Adoration The Saint Malachy Chapel is open daily from 7:00 AM to 7:00 PM."
+        },
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "ADORATION CHAPEL 7 AM to 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM THURS: 9AM-5PM"
+        }
+      ],
+      "rationale": "R6/R38: only the homepage has it, under 'Eucharistic Adoration' and 'ADORATION CHAPEL', on a page whose Mass and confession times match both issues. Leaning per st-basil-the-great-kimberton s19 (website-only Adoration, bulletin silence is a missing mention) and ss-philip-and-james-exton s15 (one parish church, chapel named for it). Hard because the bulletin box lists Adoration only at the Newman Center, 'open daily' reads close to building hours (R38), and no page gives the chapel's address. No exposition claimed.",
+      "question": "Add the website's Saint Malachy Adoration Chapel hours, daily 7:00 AM-7:00 PM, at St. Malachy Church?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM",
+          "entry": {
+            "church_slug": "st-malachy-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Saint Malachy Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:25Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Saint Malachy Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Eucharistic Adoration The Saint Malachy Chapel is open daily from 7:00 AM to 7:00 PM."
+        },
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "ADORATION CHAPEL 7 AM to 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM THURS: 9AM-5PM"
+        }
+      ],
+      "rationale": "R6/R38: only the homepage has it, under 'Eucharistic Adoration' and 'ADORATION CHAPEL', on a page whose Mass and confession times match both issues. Leaning per st-basil-the-great-kimberton s19 (website-only Adoration, bulletin silence is a missing mention) and ss-philip-and-james-exton s15 (one parish church, chapel named for it). Hard because the bulletin box lists Adoration only at the Newman Center, 'open daily' reads close to building hours (R38), and no page gives the chapel's address. No exposition claimed.",
+      "question": "Add the website's Saint Malachy Adoration Chapel hours, daily 7:00 AM-7:00 PM, at St. Malachy Church?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM",
+          "entry": {
+            "church_slug": "st-malachy-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Saint Malachy Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:25Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-malachy-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Saint Malachy Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "Eucharistic Adoration The Saint Malachy Chapel is open daily from 7:00 AM to 7:00 PM."
+        },
+        {
+          "source": "website",
+          "url": "https://stmalachyphilly.org/",
+          "said": "ADORATION CHAPEL 7 AM to 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af42833b",
+          "page": 1,
+          "said": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM THURS: 9AM-5PM"
+        }
+      ],
+      "rationale": "R6/R38: only the homepage has it, under 'Eucharistic Adoration' and 'ADORATION CHAPEL', on a page whose Mass and confession times match both issues. Leaning per st-basil-the-great-kimberton s19 (website-only Adoration, bulletin silence is a missing mention) and ss-philip-and-james-exton s15 (one parish church, chapel named for it). Hard because the bulletin box lists Adoration only at the Newman Center, 'open daily' reads close to building hours (R38), and no page gives the chapel's address. No exposition claimed.",
+      "question": "Add the website's Saint Malachy Adoration Chapel hours, daily 7:00 AM-7:00 PM, at St. Malachy Church?",
+      "options": [
+        {
+          "label": "Daily 7:00 AM-7:00 PM",
+          "entry": {
+            "church_slug": "st-malachy-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Saint Malachy Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:25Z"
+      },
+      "group": "chapel"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "eb28465e1fee2f5990c2146b5461938a",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T05:11:51.115098+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "af42833bad095a816cc88bb3cc167912d0f0b7f00f7ebe272a183e2c9148ed0f",
+        "fetched_at": "2026-11-15T16:46:14Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "40c006839ceb9a004e6a3217d00f0c207ed814034a562f73fe60e3cbe54589d3",
+        "fetched_at": "2026-11-08T15:54:52Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001641,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-malachy-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY MASS 10AM & 7PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY MASS 10AM & 7PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-malachy-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY MASS 10AM & 7PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY MASS 10AM & 7PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: MON, TUES, WED, FRI: 12:10PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: THURS:5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASS AT THE TEMPLE NEWMAN CENTER: THURS:5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-malachy-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "09:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAYS AT 9:00AM-9:45AM AT SAINT MALACHY CHURCH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAYS AT 9:00AM-9:45AM AT SAINT MALACHY CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "M-FRI AT TEMPLE NEWMAN CENTER 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION AT TEMPLE NEWMAN CENTER: MON, WED, FRI: 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "temple-newman-center-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION AT TEMPLE NEWMAN CENTER: THURS: 9AM-5PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION AT TEMPLE NEWMAN CENTER: THURS: 9AM-5PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "50e918529b293b083f720e33fdeaa8d3feb83c64f7bf32485a40ac946927c19c",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sun 18:00-19:00 @st-malachy-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

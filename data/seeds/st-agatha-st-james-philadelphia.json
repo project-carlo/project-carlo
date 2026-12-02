@@ -1,0 +1,4340 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-agatha-st-james-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:44:21Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T09:53:17Z",
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:38Z",
+  "summary": "Two listed places: the church (Sunday Masses, 1st-Saturday Filipino vigil, Thursday 7-8 PM Adoration and Confession) and St. Bede Chapel, the Newman Center chapel (weekday 12:05 and 5:30 PM Masses, 2nd-4th Saturday 5:30 PM vigils, Wednesday all-day Adoration whose 8 AM-10 PM hours come from the website). Both issues' boxes agree. Dated changes come from the parish's Nov 19, 2026 Christmas and Winter Break post (an image): evening Masses and vigils suspended Dec 14-Jan 12, no daily Masses Dec 28-31, Jan 1 Mass in the church. Open: Friday 5:30 PM Mass (website banner says Tue-Thu), a fifth-Saturday vigil, Sunday confession 45 vs 30 minutes, website-only Tue-Fri 9-10 AM Adoration, and where the Christmas Eve 5:30 PM and Christmas Day 11:30 AM Masses are held.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+      "fetched_at": "2026-11-15T16:44:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a8d1571f93fda9754b6adf08b4facf85b4ab1750fadd1f1410c0e968e495dde0",
+      "fetched_at": "2026-11-08T15:53:24Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+      "bulletins": [
+        "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+        "a8d1571f93fda9754b6adf08b4facf85b4ab1750fadd1f1410c0e968e495dde0"
+      ],
+      "cached": false,
+      "cost_usd": 0.00486,
+      "at": "2026-12-01T09:59:23.857229+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Sunday 9am, 11:30am, 5:30pm in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Sunday 9am, 11:30am, 5:30pm in church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday 9am, 11:30am, 5:30pm in church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues; the website gives the same (Main Church).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Sunday 9am, 11:30am, 5:30pm in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Sunday 9am, 11:30am, 5:30pm in church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday 9am, 11:30am, 5:30pm in church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues; the website gives the same (Main Church).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Sunday 9am, 11:30am, 5:30pm in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Sunday 9am, 11:30am, 5:30pm in church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday 9am, 11:30am, 5:30pm in church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues; the website gives the same (Main Church).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/mass-and-confession",
+          "said": "Daily Masses are held in the chapel on the 2nd floor of the Newman Center."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday-Friday at 12:05pm in chapel”"
+        }
+      ],
+      "rationale": "R1: both issues' box. 'Chapel' is the Newman Center chapel, St. Bede Chapel on the church list (111 S. 38th St., 2nd floor), as the website says (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/mass-and-confession",
+          "said": "Daily Masses are held in the chapel on the 2nd floor of the Newman Center."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday-Friday at 12:05pm in chapel”"
+        }
+      ],
+      "rationale": "R1: both issues' box. 'Chapel' is the Newman Center chapel, St. Bede Chapel on the church list (111 S. 38th St., 2nd floor), as the website says (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/mass-and-confession",
+          "said": "Daily Masses are held in the chapel on the 2nd floor of the Newman Center."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday-Friday at 12:05pm in chapel”"
+        }
+      ],
+      "rationale": "R1: both issues' box. 'Chapel' is the Newman Center chapel, St. Bede Chapel on the church list (111 S. 38th St., 2nd floor), as the website says (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/mass-and-confession",
+          "said": "Daily Masses are held in the chapel on the 2nd floor of the Newman Center."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday-Friday at 12:05pm in chapel”"
+        }
+      ],
+      "rationale": "R1: both issues' box. 'Chapel' is the Newman Center chapel, St. Bede Chapel on the church list (111 S. 38th St., 2nd floor), as the website says (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Daily Mass Monday-Friday at 12:05pm in chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/mass-and-confession",
+          "said": "Daily Masses are held in the chapel on the 2nd floor of the Newman Center."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday-Friday at 12:05pm in chapel”"
+        }
+      ],
+      "rationale": "R1: both issues' box. 'Chapel' is the Newman Center chapel, St. Bede Chapel on the church list (111 S. 38th St., 2nd floor), as the website says (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Tuesday-Friday at 5:30pm in chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Tuesday-Friday at 5:30pm in chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/",
+          "said": "Daily Mass (Newman Chapel): MON-FRI | 12:05pm, TUES-THURS | 5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday-Friday at 5:30pm in chapel”"
+        }
+      ],
+      "rationale": "R1: both issues' box; the website banner agrees for Tue-Thu. Friday is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Tuesday-Friday at 5:30pm in chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Tuesday-Friday at 5:30pm in chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/",
+          "said": "Daily Mass (Newman Chapel): MON-FRI | 12:05pm, TUES-THURS | 5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday-Friday at 5:30pm in chapel”"
+        }
+      ],
+      "rationale": "R1: both issues' box; the website banner agrees for Tue-Thu. Friday is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Tuesday-Friday at 5:30pm in chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Tuesday-Friday at 5:30pm in chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/",
+          "said": "Daily Mass (Newman Chapel): MON-FRI | 12:05pm, TUES-THURS | 5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday-Friday at 5:30pm in chapel”"
+        }
+      ],
+      "rationale": "R1: both issues' box; the website banner agrees for Tue-Thu. Friday is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Tuesday-Friday at 5:30pm in chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Tuesday-Friday at 5:30pm in chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/",
+          "said": "Daily Mass (Newman Chapel): MON-FRI | 12:05pm, TUES-THURS | 5:30pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/mass-and-confession",
+          "said": "Normal Schedule: Monday-Friday: 12:05pm Tuesday-Friday: 5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Tuesday-Friday at 5:30pm in chapel”"
+        }
+      ],
+      "rationale": "R28/R6: both bulletins' box and the site's Mass & Confession page say Tue-Fri, but the homepage banner (current: it announces the Dec 14-Jan 12 holiday schedule, posted after the Nov 15 issue) says Tue-Thu. Leaning on the two bulletin issues, as annunciation-bvm-havertown s9 preferred the weekly-edited bulletin; the banner may be newer, so a Friday drop is possible.",
+      "question": "Is there a Friday 5:30 PM Mass in the Newman chapel?",
+      "options": [
+        {
+          "label": "Fridays 5:30 PM",
+          "entry": {
+            "church_slug": "st-bede-chapel-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "17:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Newman Center chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      }
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Filipino"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "1st Saturdays: Filipino Mass at 7pm in the church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "1st Saturdays: Filipino Mass at 7pm in the church"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/",
+          "said": "Saturday Vigils: Filipino (1st Saturday) 7pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “1st Saturdays: Filipino Mass at 7pm in the church”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: named by its week in both issues' box; the website agrees. '(resuming Sept. 5)' gives only a start, so no season (R15).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: both issues' box; website banner agrees. No season (R15).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Korean"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/",
+          "said": "Korean (3rd) 5:30pm"
+        }
+      ],
+      "rationale": "R1: both issues' box and the current homepage banner give 5:30. The Mass & Confession page's 'Korean (3rd): 4:30pm' is on a stale page (its holiday list is dated 2025 and it names a priest not on the current staff list), so it is not followed (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Intercultural"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: both issues' box; website banner agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+        }
+      ],
+      "rationale": "R30: 'Other Saturdays' literally covers a fifth Saturday, but the language list and the website ('Spanish (2nd) 5:30pm, Korean (3rd) 5:30pm, Intercultural (4th) 5:30pm') name only weeks 2-4. Leaning on the box's plain words.",
+      "question": "Add a fifth-Saturday 5:30 PM vigil in the Newman chapel ('Other Saturdays')?",
+      "options": [
+        {
+          "label": "Fifth Saturdays 5:30 PM",
+          "entry": {
+            "church_slug": "st-bede-chapel-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "17:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "fifth"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Newman Center chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      }
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 9:00 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Confession Available 45 minutes before each Sunday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Confession Available 45 minutes before each Sunday Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/mass-and-confession",
+          "said": "Confessions are heard 30 minutes before each Sunday Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Available 45 minutes before each Sunday Mass”"
+        }
+      ],
+      "rationale": "R28/R10: both issues' box say 45 minutes; the website's Mass & Confession page says 30, but that page looks stale (its holiday list is dated 2025, it names a priest not on the bulletin's staff list, and its Korean vigil time disagrees with the current banner). Leaning on the bulletin as annunciation-bvm-havertown s9 and st-agnes-sellersville s12 did. Sunday Masses are in the church.",
+      "question": "Sunday confession: 45 minutes before each Mass (bulletin) or 30 minutes (website)?",
+      "options": [
+        {
+          "label": "45 minutes before (bulletin)",
+          "entry": {
+            "church_slug": "st-agatha-st-james-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:15",
+            "end_time": "09:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "30 minutes before (website)",
+          "entry": {
+            "church_slug": "st-agatha-st-james-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": "09:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 9:00 AM Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      },
+      "group": "sunconf"
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:45",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 11:30 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Confession Available 45 minutes before each Sunday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Confession Available 45 minutes before each Sunday Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/mass-and-confession",
+          "said": "Confessions are heard 30 minutes before each Sunday Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Available 45 minutes before each Sunday Mass”"
+        }
+      ],
+      "rationale": "R28/R10: both issues' box say 45 minutes; the website's Mass & Confession page says 30, but that page looks stale (its holiday list is dated 2025, it names a priest not on the bulletin's staff list, and its Korean vigil time disagrees with the current banner). Leaning on the bulletin as annunciation-bvm-havertown s9 and st-agnes-sellersville s12 did. Sunday Masses are in the church.",
+      "question": "Sunday confession: 45 minutes before each Mass (bulletin) or 30 minutes (website)?",
+      "options": [
+        {
+          "label": "45 minutes before (bulletin)",
+          "entry": {
+            "church_slug": "st-agatha-st-james-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:45",
+            "end_time": "11:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 11:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "30 minutes before (website)",
+          "entry": {
+            "church_slug": "st-agatha-st-james-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": "11:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 11:30 AM Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      },
+      "group": "sunconf"
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:45",
+        "end_time": "17:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 5:30 PM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Confession Available 45 minutes before each Sunday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Confession Available 45 minutes before each Sunday Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/mass-and-confession",
+          "said": "Confessions are heard 30 minutes before each Sunday Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Available 45 minutes before each Sunday Mass”"
+        }
+      ],
+      "rationale": "R28/R10: both issues' box say 45 minutes; the website's Mass & Confession page says 30, but that page looks stale (its holiday list is dated 2025, it names a priest not on the bulletin's staff list, and its Korean vigil time disagrees with the current banner). Leaning on the bulletin as annunciation-bvm-havertown s9 and st-agnes-sellersville s12 did. Sunday Masses are in the church.",
+      "question": "Sunday confession: 45 minutes before each Mass (bulletin) or 30 minutes (website)?",
+      "options": [
+        {
+          "label": "45 minutes before (bulletin)",
+          "entry": {
+            "church_slug": "st-agatha-st-james-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "16:45",
+            "end_time": "17:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 5:30 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "30 minutes before (website)",
+          "entry": {
+            "church_slug": "st-agatha-st-james-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": "17:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 5:30 PM Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      },
+      "group": "sunconf"
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Confession ... Thursdays from 7-8pm in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Confession ... Thursdays from 7-8pm in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 1,
+          "said": "This Thursday, November 19th ... Join our Open Mic Night at 8pm, after Adoration & Confession."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thursdays from 7-8pm in church”"
+        }
+      ],
+      "rationale": "R1: both issues' Mass Schedule box print 7-8 PM, and p1 puts the Nov 19 Open Mic 'at 8pm, after Adoration & Confession'. The 'Month of the Eucharist' panel's '6-7pm' (both issues p3) is outweighed (see the excluded 6 PM slot).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Adoration Thursdays from 7-8pm in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Adoration Thursdays from 7-8pm in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 1,
+          "said": "Join our Open Mic Night at 8pm, after Adoration & Confession."
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/prayer-adoration",
+          "said": "During the months from September to May, we expose the Blessed Sacrament ... Thursday: 7:00-8:00pm (Main Church)"
+        }
+      ],
+      "rationale": "R1: both issues' box and p1; the website gives the same time. Its September-May season is one a November issue can't show (R6), kept as in st-luke-the-evangelist-glenside s12 and st-alphonsus-maple-glen s15.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Thursday Adoration & Confession from 6-7pm in the church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Thursday Adoration & Confession from 6-7pm in the church"
+        }
+      ],
+      "rationale": "R40: the promotional 'Month of the Eucharist' panel says 6-7 PM, against the schedule box (7-8 PM, both issues), p1's Nov 19 'Open Mic Night at 8pm, after Adoration & Confession' and the website (7:00-8:00pm). Three sources against one; the 6-7 PM Thursday confession is left out alike.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Thursday Adoration & Confession from 6-7pm in the church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Thursday Adoration & Confession from 6-7pm in the church"
+        }
+      ],
+      "rationale": "R40: same as the 6 PM Adoration: the box, p1 and the website give 7-8 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "22:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": "Newman Center chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Wednesday All-Day Adoration in the Newman Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Wednesday All-Day Adoration in the Newman Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/prayer-adoration",
+          "said": "During the months from September to May, we expose the Blessed Sacrament ... Wednesday: 8am-10pm (Newman Chapel)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:06Z",
+            "current_because": "Read 2026-12-01; its Thursday 7:00-8:00pm (Main Church) matches both issues' box exactly, and its Wednesday matches the bulletins' current 'Wednesday All-Day Adoration in the Newman Chapel'.",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 prints all-day Wednesday Adoration in the Newman Chapel with no hours; the site supplies the hours (R6), inside the chapel's stated 7am-10pm opening."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletin names all-day Wednesday Adoration in the Newman chapel without hours; the parish's Adoration page gives 8 AM-10 PM, September-May.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": "Newman Center chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/prayer-adoration",
+          "said": "During the months from September to May, we expose the Blessed Sacrament ... Tuesday-Friday: 9:00-10:00am (Newman Chapel)"
+        }
+      ],
+      "rationale": "R29/R6: only the website gives it; neither bulletin mentions it (a missing mention, not a conflict). The same page's Wednesday and Thursday Adoration fit both issues. Leaning per precedent st-basil-the-great-kimberton s19 (website-only Adoration on a page that otherwise matches). Hard because the page has no date.",
+      "question": "Add the website's Tue-Fri 9:00-10:00 AM Adoration in the Newman chapel (September-May)?",
+      "options": [
+        {
+          "label": "Tue-Fri 9-10 AM, Sept-May",
+          "entry": {
+            "church_slug": "st-bede-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "10:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 5,
+              "end_day": null
+            },
+            "note": "Newman Center chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      },
+      "group": "s26"
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": "Newman Center chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/prayer-adoration",
+          "said": "During the months from September to May, we expose the Blessed Sacrament ... Tuesday-Friday: 9:00-10:00am (Newman Chapel)"
+        }
+      ],
+      "rationale": "R29/R6: only the website gives it; neither bulletin mentions it (a missing mention, not a conflict). The same page's Wednesday and Thursday Adoration fit both issues. Leaning per precedent st-basil-the-great-kimberton s19 (website-only Adoration on a page that otherwise matches). Hard because the page has no date.",
+      "question": "Add the website's Tue-Fri 9:00-10:00 AM Adoration in the Newman chapel (September-May)?",
+      "options": [
+        {
+          "label": "Tue-Fri 9-10 AM, Sept-May",
+          "entry": {
+            "church_slug": "st-bede-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "10:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 5,
+              "end_day": null
+            },
+            "note": "Newman Center chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      },
+      "group": "s26"
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": "Newman Center chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/prayer-adoration",
+          "said": "During the months from September to May, we expose the Blessed Sacrament ... Tuesday-Friday: 9:00-10:00am (Newman Chapel)"
+        }
+      ],
+      "rationale": "R29/R6: only the website gives it; neither bulletin mentions it (a missing mention, not a conflict). The same page's Wednesday and Thursday Adoration fit both issues. Leaning per precedent st-basil-the-great-kimberton s19 (website-only Adoration on a page that otherwise matches). Hard because the page has no date.",
+      "question": "Add the website's Tue-Fri 9:00-10:00 AM Adoration in the Newman chapel (September-May)?",
+      "options": [
+        {
+          "label": "Tue-Fri 9-10 AM, Sept-May",
+          "entry": {
+            "church_slug": "st-bede-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "10:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 5,
+              "end_day": null
+            },
+            "note": "Newman Center chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      },
+      "group": "s26"
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": "Newman Center chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/prayer-adoration",
+          "said": "During the months from September to May, we expose the Blessed Sacrament ... Tuesday-Friday: 9:00-10:00am (Newman Chapel)"
+        }
+      ],
+      "rationale": "R29/R6: only the website gives it; neither bulletin mentions it (a missing mention, not a conflict). The same page's Wednesday and Thursday Adoration fit both issues. Leaning per precedent st-basil-the-great-kimberton s19 (website-only Adoration on a page that otherwise matches). Hard because the page has no date.",
+      "question": "Add the website's Tue-Fri 9:00-10:00 AM Adoration in the Newman chapel (September-May)?",
+      "options": [
+        {
+          "label": "Tue-Fri 9-10 AM, Sept-May",
+          "entry": {
+            "church_slug": "st-bede-chapel-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "10:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 5,
+              "end_day": null
+            },
+            "note": "Newman Center chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      },
+      "group": "s26"
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Eucharistic Adoration every Sunday before each Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Eucharistic Adoration every Sunday before each Mass"
+        }
+      ],
+      "rationale": "R24/R26: no definite time is given for Sunday Adoration before each Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Confession ... and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a8d1571f",
+          "page": 3,
+          "said": "Confession ... and by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Night of Mercy"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d04f0485",
+          "page": 3,
+          "said": "Advent Night of Mercy on December 3rd, 7-9pm in Church"
+        }
+      ],
+      "rationale": "R24/POLICY, Final source checks: the bulletin doesn't call it Confession or Adoration and gives no component times; decided like the Night of Reparation in st-thomas-more-south-coventry s18. The weekly Thursday 7-8 PM Adoration and Confession already covers Dec 3.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-18",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-29",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-30",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s43",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s44",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s45",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-05",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s46",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-06",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s47",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s48",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s49",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-12",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends the 5:30 PM weekday Masses Dec 14-Jan 12 (taken as inclusive).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s50",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends Saturday vigils Dec 14-Jan 12; this is that Saturday's vigil.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s51",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-26",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends Saturday vigils Dec 14-Jan 12; this is that Saturday's vigil.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s52",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-02",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends Saturday vigils Dec 14-Jan 12; this is that Saturday's vigil.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s53",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-09",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Winter break"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 14th - Jan. 12th No 5:30pm weekday Masses or Saturday vigils",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated Christmas and Winter Break schedule suspends Saturday vigils Dec 14-Jan 12; this is that Saturday's vigil.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s54",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Christmas Eve - Dec. 24th 5:30pm Mass only",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: 'Mass only' states that the usual 12:05 PM is not held, which is more than R17's silent omission (as our-mother-of-good-counsel-bryn-mawr s21).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s55",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Christmas Day - Dec. 25th 11:30am Mass only",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: 'Mass only' states the usual 12:05 PM is not held (as our-mother-of-good-counsel-bryn-mawr s21).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s56",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-28",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center closed"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 28th - 31st Newman Center closed with no daily Masses",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated schedule says no daily Masses Dec 28-31.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s57",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-29",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center closed"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 28th - 31st Newman Center closed with no daily Masses",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated schedule says no daily Masses Dec 28-31.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s58",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-30",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center closed"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 28th - 31st Newman Center closed with no daily Masses",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated schedule says no daily Masses Dec 28-31.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s59",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center closed"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 28th - 31st Newman Center closed with no daily Masses",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated schedule says no daily Masses Dec 28-31.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s60",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-30",
+        "start_time": "08:00",
+        "end_time": "22:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Newman Center closed"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Dec. 28th - 31st Newman Center closed with no daily Masses",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the Newman Center, where the chapel is, is closed Dec 28-31, so Wednesday's Adoration there can't take place (as st-john-the-evangelist-philadelphia s41). Hard because Adoration isn't named.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s61",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bede-chapel-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "New Year's Day - Jan. 1st 12:05pm Mass in the main church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16, POLICY Weekly or dated: the Friday 12:05 PM chapel Mass moves to the main church that day; a move is a cancellation plus the new Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s62",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "New Year's Day - Jan. 1st 12:05pm Mass in the main church",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:57:30Z",
+            "current_because": "Parish post dated Nov 19, 2026, 'Thanksgiving, Christmas, & Winter Break Mass Schedule' (its schedule is a posted image, read 2026-12-01); the homepage banner read 2026-12-01 repeats the Dec 14-Jan 12 range, and its dates fit 2026-27 (Dec 24 a Thursday, Jan 1 a Friday).",
+            "bulletin": "d04f0485",
+            "fits_because": "d04f0485 p3 gives Mon-Fri 12:05 PM and Tue-Fri 5:30 PM Mass in the chapel and the Saturday vigils; the post changes exactly those for the break and keeps Sunday Masses as printed."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's dated schedule places the Jan 1 Mass in the main church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s63",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Christmas Eve - Dec. 24th 5:30pm Mass only"
+        }
+      ],
+      "rationale": "R32: the parish's dated Nov 19 post gives the time but not the place. Leaning to the church: 5:30 PM is the Sunday evening Mass time held in the church, the chapel's 5:30 weekday Masses are suspended then, and the post names a place only where it moves Jan 1's chapel Mass to the main church. Hard because st-thomas-aquinas-croydon s15 left out a holy-day Mass whose place wasn't named. Unlike st-joseph-coatesville s45 the post is this year's.",
+      "question": "Add the Christmas Eve 5:30 PM Mass (Thu Dec 24) in the church? The post gives no place.",
+      "options": [
+        {
+          "label": "Dec 24 5:30 PM in the church",
+          "entry": {
+            "church_slug": "st-agatha-st-james-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "17:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      }
+    },
+    {
+      "id": "s64",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-agatha-st-james-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.saintsaj.org/announcements/2026/11/19/0f8zdelsfgvivg0jvbp3u16dmggakt",
+          "said": "Christmas Day - Dec. 25th 11:30am Mass only"
+        }
+      ],
+      "rationale": "R32: same as the Christmas Eve Mass: dated, this year's post, no place. 11:30 AM is the Sunday Mass time held in the church. Hard for the same reason (st-thomas-aquinas-croydon s15).",
+      "question": "Add the Christmas Day 11:30 AM Mass (Fri Dec 25) in the church? The post gives no place.",
+      "options": [
+        {
+          "label": "Dec 25 11:30 AM in the church",
+          "entry": {
+            "church_slug": "st-agatha-st-james-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "11:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:38Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "56b96b3f121598c4a84b0d9bbd790dd4",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:59:23.857229+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "d04f048506637d56fd8f6326cdf949492d7d80b45ce6613597b055e4b9555bde",
+        "fetched_at": "2026-11-15T16:44:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a8d1571f93fda9754b6adf08b4facf85b4ab1750fadd1f1410c0e968e495dde0",
+        "fetched_at": "2026-11-08T15:53:24Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00486,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday 9am, 11:30am, 5:30pm in church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday 9am, 11:30am, 5:30pm in church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday 9am, 11:30am, 5:30pm in church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday 9am, 11:30am, 5:30pm in church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday 9am, 11:30am, 5:30pm in church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday 9am, 11:30am, 5:30pm in church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday-Friday at 12:05pm in chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday-Friday at 5:30pm in chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Tuesday-Friday at 5:30pm in chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday-Friday at 5:30pm in chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Tuesday-Friday at 5:30pm in chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday-Friday at 5:30pm in chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Tuesday-Friday at 5:30pm in chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday-Friday at 5:30pm in chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Tuesday-Friday at 5:30pm in chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Filipino Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "1st Saturdays: Filipino Mass at 7pm in the church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "1st Saturdays: Filipino Mass at 7pm in the church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-bede-chapel-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "third",
+            "fourth",
+            "fifth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Newman Chapel; Spanish (2nd), Korean (3rd), Intercultural (4th)",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Available 45 minutes before each Sunday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Available 45 minutes before each Sunday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:45",
+          "end_time": "11:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Available 45 minutes before each Sunday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Available 45 minutes before each Sunday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:45",
+          "end_time": "17:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Available 45 minutes before each Sunday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Available 45 minutes before each Sunday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursdays from 7-8pm in church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Thursdays from 7-8pm in church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 11,
+            "start_day": null,
+            "end_month": 11,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday Adoration & Confession from 6-7pm in the church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Thursday Adoration & Confession from 6-7pm in the church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursdays from 7-8pm in church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Thursdays from 7-8pm in church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-agatha-st-james-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 11,
+            "start_day": null,
+            "end_month": 11,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday Adoration & Confession from 6-7pm in the church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Thursday Adoration & Confession from 6-7pm in the church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "e096c3a0125d9f93c5a3dd7c89904346ce8ba2dd8a9b57008492466fd7fb36dd",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "mass Sat 17:30 @st-bede-chapel-philadelphia second,third,fourth,fifth",
+        "seed_said": "mass Sat 17:30 @st-bede-chapel-philadelphia second",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d04f0485",
+              "page": 3,
+              "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+            }
+          ],
+          "why": "R1, POLICY Weekly rule 2: the same 5:30 PM chapel vigil is kept as one slot per named week (s14 2nd Spanish, s15 3rd Korean, s16 4th Intercultural) so each carries its language note; the fifth Saturday, which the language list doesn't name, is asked in s17 with 'Fifth Saturdays 5:30 PM' as the leaning.",
+          "at": "2026-12-01T09:59:41Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "excluded",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o19"
+        ],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "confession Thu 18:00-19:00 @st-agatha-st-james-philadelphia season=11-11",
+        "seed_said": "confession Thu 18:00-19:00 @st-agatha-st-james-philadelphia",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d04f0485",
+              "page": 3,
+              "said": "Adoration Thursdays from 7-8pm in church; Confession ... Thursdays from 7-8pm in church"
+            }
+          ],
+          "why": "R40: the Mass Schedule box of both issues gives Thursday 7-8 PM, and p1 of the newest says of Thursday Nov 19, inside the 'Month of the Eucharist' panel's own November: 'Join our Open Mic Night at 8pm, after Adoration & Confession', so even in November it runs 7-8. The panel's 6-7pm is outweighed; the 7-8 PM slots (s21, s22) are kept and the 6-7 left out.",
+          "at": "2026-12-01T09:59:48Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o20"
+        ],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "adoration Thu 19:00-20:00 @st-agatha-st-james-philadelphia",
+        "seed_said": "adoration Thu 19:00-20:00 @st-agatha-st-james-philadelphia season=9-5",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "excluded",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "adoration Thu 18:00-19:00 @st-agatha-st-james-philadelphia season=11-11",
+        "seed_said": "adoration Thu 18:00-19:00 @st-agatha-st-james-philadelphia",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d04f0485",
+              "page": 3,
+              "said": "Adoration Thursdays from 7-8pm in church; Confession ... Thursdays from 7-8pm in church"
+            }
+          ],
+          "why": "R40: the Mass Schedule box of both issues gives Thursday 7-8 PM, and p1 of the newest says of Thursday Nov 19, inside the 'Month of the Eucharist' panel's own November: 'Join our Open Mic Night at 8pm, after Adoration & Confession', so even in November it runs 7-8. The panel's 6-7pm is outweighed; the 7-8 PM slots (s21, s22) are kept and the 6-7 left out.",
+          "at": "2026-12-01T09:59:52Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Sat 17:30 @st-bede-chapel-philadelphia third",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Sat 17:30 @st-bede-chapel-philadelphia fourth",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d04f0485",
+              "page": 3,
+              "said": "Other Saturdays: 5:30pm in chapel (Spanish Mass 2nd, Korean 3rd, Intercultural 4th)"
+            }
+          ],
+          "why": "R1: the fourth-Saturday 5:30 PM Intercultural vigil is printed in both issues' box; gpt-6-luna has it inside its combined 2nd-5th entry (d1), so it is not extra.",
+          "at": "2026-12-01T09:59:44Z"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s25"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Wed 08:00-22:00 @st-bede-chapel-philadelphia season=9-5",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s33"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-15 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s34"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-16 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d10",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s35"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-17 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d11",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s36"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-18 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d12",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s37"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-22 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d13",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s38"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-23 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d14",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s39"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d15",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s54"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 12:05 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d16",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s40"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d17",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s55"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 12:05 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d18",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s41"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-29 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d19",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s57"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-29 12:05 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d20",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s42"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-30 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d21",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s58"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-30 12:05 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d22",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s43"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d23",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s59"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 12:05 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d24",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s44"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d25",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s61"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 12:05 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d26",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s45"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-05 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d27",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s46"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-06 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d28",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s47"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-07 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d29",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s48"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-08 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d30",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s49"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-12 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d31",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s50"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-19 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d32",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s51"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-26 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d33",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s52"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-02 19:00 cancelled @st-agatha-st-james-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d34",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s53"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-09 17:30 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d35",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s56"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-28 12:05 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d36",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s60"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-12-30 08:00-22:00 cancelled @st-bede-chapel-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d37",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s62"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 12:05 @st-agatha-st-james-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

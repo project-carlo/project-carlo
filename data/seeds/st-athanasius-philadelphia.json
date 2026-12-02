@@ -1,0 +1,931 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-athanasius-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:44:35Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T05:15:32Z",
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:30Z",
+  "summary": "Two churches: St. Athanasius (Sat 4 PM, Sun 10 AM, weekdays 9 AM, Tue Adoration 9 AM-6 PM and Confession 3-4 PM) and St. Benedict (Sun 8 AM). Both November issues print the same schedule box and the website matches. The box doesn't name a church for weekday Mass or Tuesday Confession; both are placed at St. Athanasius (school parking lot, rectory door). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+      "fetched_at": "2026-11-15T16:44:35Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "de16eefe9f44dc3909f15eed5ce2695f42ff6396f004cc0c07505708b2546a11",
+      "fetched_at": "2026-11-08T15:53:37Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+      "bulletins": [
+        "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+        "de16eefe9f44dc3909f15eed5ce2695f42ff6396f004cc0c07505708b2546a11"
+      ],
+      "cached": false,
+      "cost_usd": 0.001686,
+      "at": "2026-12-01T05:18:56.016691+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 2,
+          "said": "Mon. 9:00 am Nov 16 ... Fri. 9:00 am Nov 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in each weekday's intentions. The box names no church for weekdays, but the entry is through the school parking lot (St. Athanasius School, rectory@saschool.org) and the box names St. Benedict only for the Sunday 8 AM, so the weekday Mass is at St. Athanasius.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 2,
+          "said": "Mon. 9:00 am Nov 16 ... Fri. 9:00 am Nov 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in each weekday's intentions. The box names no church for weekdays, but the entry is through the school parking lot (St. Athanasius School, rectory@saschool.org) and the box names St. Benedict only for the Sunday 8 AM, so the weekday Mass is at St. Athanasius.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 2,
+          "said": "Mon. 9:00 am Nov 16 ... Fri. 9:00 am Nov 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in each weekday's intentions. The box names no church for weekdays, but the entry is through the school parking lot (St. Athanasius School, rectory@saschool.org) and the box names St. Benedict only for the Sunday 8 AM, so the weekday Mass is at St. Athanasius.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 2,
+          "said": "Mon. 9:00 am Nov 16 ... Fri. 9:00 am Nov 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in each weekday's intentions. The box names no church for weekdays, but the entry is through the school parking lot (St. Athanasius School, rectory@saschool.org) and the box names St. Benedict only for the Sunday 8 AM, so the weekday Mass is at St. Athanasius.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 AM Morning Prayer 8:45 (Please enter through the school parking lot)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 2,
+          "said": "Mon. 9:00 am Nov 16 ... Fri. 9:00 am Nov 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in each weekday's intentions. The box names no church for weekdays, but the entry is through the school parking lot (St. Athanasius School, rectory@saschool.org) and the box names St. Benedict only for the Sunday 8 AM, so the weekday Mass is at St. Athanasius.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Saturdays 4:00 PM St. A's"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "Saturdays 4:00 PM St. A's"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 2,
+          "said": "Sat. 4:00 pm Nov 14 / Nov 21"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays 4:00 PM St. A’s”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues, at St. A's.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Sundays 8:00 AM St. Benedict 1940 East Chelten Ave."
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "Sundays 8:00 AM St. Benedict 1940 East Chelten Ave."
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 2,
+          "said": "Sun. St. B 8:00am Nov 15"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays 8:00 AM St. Benedict 1940 East Chelten Ave.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues, at St. Benedict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "10:00 AM St. Athanasius"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "10:00 AM St. Athanasius"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 2,
+          "said": "Sun. St. A 10:00am Nov 22"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM St. Athanasius”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues, at St. Athanasius.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass; Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Tuesdays 9:00 - 6:00pm Tuesday following 9 am Mass until 6 pm with Divine Mercy Chaplet and Benediction. Please enter through the door closest to the rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Tuesdays 9:00 - 6:00pm Tuesday following 9 am Mass until 6 pm with Divine Mercy Chaplet and Benediction. Please enter through the door closest to the rectory."
+        },
+        {
+          "source": "website",
+          "url": "https://stathanasiuschurch.us/",
+          "said": "Adoration of the Blessed Sacrament Tuesdays: 9:00 AM -6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration of the Blessed Sacrament Tuesdays 9:00 – 6:00pm Tuesday following 9 am Mass until 6 pm with Divine Mercy Chaplet and Benediction.”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: the box prints the clock times 9:00-6:00 PM, and a printed clock time wins over 'following 9 am Mass'. The rectory (2050 E. Walnut Lane) is at St. Athanasius. The homepage's footer says 6:30 PM, but its main block and both bulletins say 6:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Confessions Tuesday 3 to 4 pm And by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de16eefe",
+          "page": 1,
+          "said": "Confessions Tuesday 3 to 4 pm And by appointment"
+        },
+        {
+          "source": "website",
+          "url": "https://stathanasiuschurch.us/",
+          "said": "Confession Tuesdays: 3:00 PM - 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions Tuesday 3 to 4 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the website agrees. No church is named; it falls within Tuesday's Adoration at St. Athanasius, where the parish's weekday services are, so it is placed there.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "18f9e6aa",
+          "page": 1,
+          "said": "Confessions ... And by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b154dc769067004720efe68a80a7e1e1",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T05:18:56.016691+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "18f9e6aa248f5dc76b24e6f6c07a3b4d7fdfe83398c9b2f7f3a5d3829f6840ce",
+        "fetched_at": "2026-11-15T16:44:35Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "de16eefe9f44dc3909f15eed5ce2695f42ff6396f004cc0c07505708b2546a11",
+        "fetched_at": "2026-11-08T15:53:37Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001686,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-athanasius-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-athanasius-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-athanasius-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-athanasius-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-athanasius-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-athanasius-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 4:00 PM St. A’s"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays 4:00 PM St. A’s"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-benedict-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays 8:00 AM St. Benedict 1940 East Chelten Ave."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays 8:00 AM St. Benedict 1940 East Chelten Ave."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-athanasius-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM St. Athanasius"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM St. Athanasius"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-athanasius-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions Tuesday 3 to 4 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions Tuesday 3 to 4 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-athanasius-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament Tuesdays 9:00 – 6:00pm Tuesday following 9 am Mass until 6 pm with Divine Mercy Chaplet and Benediction."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament Tuesdays 9:00 – 6:00pm Tuesday following 9 am Mass until 6 pm with Divine Mercy Chaplet and Benediction."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4af6da7721880d9c10658914b142a38ccfe57fbdffc7c5fa19553d8e24317d45",
+    "differences": []
+  }
+}

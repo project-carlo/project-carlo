@@ -1,0 +1,953 @@
+{
+  "schema_version": 1,
+  "parish_slug": "old-st-marys-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:42:12Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T04:41:47Z",
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:13Z",
+  "summary": "One church (Old St. Mary); Holy Trinity Church is described in the masthead but no times are given for it. Weekly Sat 4:30 PM vigil, Sun 10 AM, Mon-Fri 7:30 AM and Sat 4 PM confession agree in both issues and on the website. Open: the pastor's hedged note of a Dec 8 4:30 PM Mass and confessions from 4 PM.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+      "fetched_at": "2026-11-15T16:42:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "04539c839871d905985b6a649ee8c5413c082aaf2474861ee079c351f29bb0b0",
+      "fetched_at": "2026-11-08T15:52:56Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+      "bulletins": [
+        "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+        "04539c839871d905985b6a649ee8c5413c082aaf2474861ee079c351f29bb0b0"
+      ],
+      "cached": false,
+      "cost_usd": 0.001686,
+      "at": "2026-12-01T04:44:15.399013+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Vigil: 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04539c83",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Vigil: 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 2,
+          "said": "Sat. Vigil 11/14 4:30 pm ... Sat. Vigil 11/21 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil: 4:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in both weeks' intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 1,
+          "said": "Sunday: 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04539c83",
+          "page": 1,
+          "said": "Sunday: 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 2,
+          "said": "Sun. 11/15 10 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 10:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04539c83",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 3,
+          "said": "DAILY MASS IN OSM CHURCH MON-FRI 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. - Fri.: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box, the intentions (p2 'Daily Mass 7:30 a.m. Mon – Fri') and p3 of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04539c83",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 3,
+          "said": "DAILY MASS IN OSM CHURCH MON-FRI 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. - Fri.: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box, the intentions (p2 'Daily Mass 7:30 a.m. Mon – Fri') and p3 of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04539c83",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 3,
+          "said": "DAILY MASS IN OSM CHURCH MON-FRI 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. - Fri.: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box, the intentions (p2 'Daily Mass 7:30 a.m. Mon – Fri') and p3 of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04539c83",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 3,
+          "said": "DAILY MASS IN OSM CHURCH MON-FRI 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. - Fri.: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box, the intentions (p2 'Daily Mass 7:30 a.m. Mon – Fri') and p3 of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04539c83",
+          "page": 1,
+          "said": "Mon. - Fri.: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 3,
+          "said": "DAILY MASS IN OSM CHURCH MON-FRI 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. - Fri.: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box, the intentions (p2 'Daily Mass 7:30 a.m. Mon – Fri') and p3 of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 4:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 1,
+          "said": "RECONCILIATION Saturday: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04539c83",
+          "page": 1,
+          "said": "RECONCILIATION Saturday: 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 2,
+          "said": "Sacrament of Reconciliation Saturdays 4:00 pm Ask the priest who is inside or outside of church if you wish to go to confession."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock time running up to the 4:30 PM vigil with no end of its own, so no end_time; both issues and the website print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 1,
+          "said": "BAPTISM Call Rectory for registration"
+        }
+      ],
+      "rationale": "R24: not Mass, Confession or Adoration, and no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 3,
+          "said": "And I believe we will have confessions on December 8 from 4 pm with me and another priest. I will celebrate the 4:30 mass then and the other priest will continue to hear confessions."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “I will celebrate the 4:30 mass then”"
+        }
+      ],
+      "rationale": "R30: the pastor's note dates a 4:30 Mass on Dec 8 (the holy day; weekdays otherwise have only 7:30 AM). The Mass is stated plainly ('I will celebrate'), but it sits in a hedged sentence ('I believe') in a chatty note, not a schedule; the Nov 8 issue and the website say nothing of Dec 8. Leaning include: a dated, open Mass at the one church. The weekly 7:30 AM is left alone (R17).",
+      "question": "Add the Immaculate Conception Mass, Tue Dec 8, 4:30 PM?",
+      "options": [
+        {
+          "label": "Dec 8 4:30 PM",
+          "entry": {
+            "church_slug": "old-st-marys-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "16:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:13Z"
+      }
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "old-st-marys-philadelphia",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; continues during the 4:30 PM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8689ac41",
+          "page": 3,
+          "said": "And I believe we will have confessions on December 8 from 4 pm with me and another priest. I will celebrate the 4:30 mass then and the other priest will continue to hear confessions."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “I believe we will have confessions on December 8 from 4 pm with me and another priest.”"
+        }
+      ],
+      "rationale": "R30: a printed date and start; no end (one priest continues through the Mass), so none recorded. Hard because the pastor hedges ('I believe we will have'); printed once. Leaning include since the start time is the parish's own and nothing contradicts it.",
+      "question": "Add confession on Tue Dec 8 from 4:00 PM (continuing during the 4:30 Mass)?",
+      "options": [
+        {
+          "label": "Dec 8 from 4:00 PM",
+          "entry": {
+            "church_slug": "old-st-marys-philadelphia",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception; continues during the 4:30 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:13Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "eea9161f8a16748c9434e3ead5bcd6d7",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T04:44:15.399013+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "8689ac410b6df543c1c45a7b9db3501d494654deb70c01fe46aa6fc60538eeac",
+        "fetched_at": "2026-11-15T16:42:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "04539c839871d905985b6a649ee8c5413c082aaf2474861ee079c351f29bb0b0",
+        "fetched_at": "2026-11-08T15:52:56Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001686,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. - Fri.: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "I will celebrate the 4:30 mass then"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "old-st-marys-philadelphia",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "I believe we will have confessions on December 8 from 4 pm with me and another priest."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8a6c605a5f17eb3e7aabfde6bb4d1f3bd9e09e52b7b047a24b0af3b18ad055cf",
+    "differences": []
+  }
+}

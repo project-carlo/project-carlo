@@ -1,0 +1,1285 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-nicholas-of-tolentine-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:46:38Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T09:23:24Z",
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:24Z",
+  "summary": "One church. Both November issues print the same schedule: weekday and Saturday 8:00 AM, Sat 5:00 PM vigil, Sun 9:00 and 11:00 AM, Saturday Adoration 3:30-4:45 PM, plus Thanksgiving Masses Nov 25 6:30 PM and Nov 26 10:00 AM. Open: Saturday confession, where both bulletins give 3:30-4:45 PM and the website 4:00-5:00 PM; the standing holy-day line is left out.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+      "fetched_at": "2026-11-15T16:46:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "47ec3c214fd1d87d1a3439473e243d911e0d116c5e10ec66cc01fb349087b6ae",
+      "fetched_at": "2026-11-08T15:55:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+      "bulletins": [
+        "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+        "47ec3c214fd1d87d1a3439473e243d911e0d116c5e10ec66cc01fb349087b6ae"
+      ],
+      "cached": false,
+      "cost_usd": 0.005106,
+      "at": "2026-12-01T09:28:12.625803+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues prints Weekdays 8:00AM, and both weeks' intentions list an 8:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues prints Weekdays 8:00AM, and both weeks' intentions list an 8:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues prints Weekdays 8:00AM, and both weeks' intentions list an 8:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues prints Weekdays 8:00AM, and both weeks' intentions list an 8:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 1,
+          "said": "MASS SCHEDULE Weekdays: 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "8:00 AM intentions listed Monday through Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues prints Weekdays 8:00AM, and both weeks' intentions list an 8:00 AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "SATURDAY, NOVEMBER 21 8:00 AM Grace Zungolo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "SATURDAY, NOVEMBER 14 8:00AM Lorraine & Neil Proner"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "Weekdays: 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “SATURDAY, NOVEMBER 14\n8:00 AM Lorraine and Neil Pronek\n...\nSATURDAY, NOVEMBER 21\n8:00 AM Grace Zungolo”"
+        }
+      ],
+      "rationale": "R1, R35: the box's 'Weekdays: 8:00AM' and an 8:00 AM Saturday Mass in the intentions of both weeks (Nov 14, Nov 21); the website's 'Daily Mass: 8:00 AM' agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "Vigil Saturday Evening: 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 1,
+          "said": "Vigil Saturday Evening: 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Vigil Saturday Evening: 5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; intentions list Sat 5:00 PM both weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "Sunday: 9:00 & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 1,
+          "said": "Sunday: 9:00 & 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 & 11:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; intentions list 9:00 and 11:00 AM both weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "Sunday: 9:00 & 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 1,
+          "said": "Sunday: 9:00 & 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 & 11:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; intentions list 9:00 and 11:00 AM both weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "Adoration of the Blessed Sacrament-Saturdays 3:30-4:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "Adoration of the Blessed Sacrament-Saturdays 3:30-4:45PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Adoration of the Blessed Sacrament-Saturdays 3:30-4:45PM”"
+        }
+      ],
+      "rationale": "R1: Parish Organizations list of both issues. The website doesn't mention Adoration, a missing mention only (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "Sacrament of Penance and Reconciliation (Confession)--Saturdays from 3:30 to 4:45PM or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "Sacrament of Penance and Reconciliation (Confession)--Saturdays from 3:30 to 4:45PM or by appointment."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stnicksphila.com/reconciliation",
+          "said": "Confessions, the Sacrament of Penance and Reconciliation, are heard on Saturdays from 4:00 to 5:00 PM (in Chapel) or by appointment."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stnicksphila.com/",
+          "said": "CONFESSIONS Saturday: 4:00 to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p6 “Sacrament of Penance and Reconciliation (Confession)--Saturdays from 3:30 to 4:45PM or by appointment.”"
+        }
+      ],
+      "rationale": "R28/R6: a real conflict between both bulletins and the website. Leaning bulletin per precedent annunciation-bvm-havertown s9: both issues print 3:30-4:45, matching the Saturday Adoration hours, and the website's holy-day times (Eve 7:00 PM; 8:00, 12:00 Noon, 7:00 PM) also disagree with the bulletin's (6:30 PM; 8:00, 9:00 AM, 6:30 PM), so the site looks less maintained.",
+      "question": "Saturday confession: bulletin 3:30-4:45 PM or website 4:00-5:00 PM (in Chapel)?",
+      "options": [
+        {
+          "label": "Sat 3:30-4:45 PM (bulletin)",
+          "entry": {
+            "church_slug": "st-nicholas-of-tolentine-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sat 4:00-5:00 PM (website)",
+          "entry": {
+            "church_slug": "st-nicholas-of-tolentine-philadelphia",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "In the chapel"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:24Z"
+      }
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Vigil"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 2,
+          "said": "THANKSGIVING VIGIL MASS Wednesday, November 25th at 6:30PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 2,
+          "said": "THANKSGIVING VIGIL MASS Wednesday, November 25th at 6:30PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “THANKSGIVING VIGIL MASS\nWednesday, November 25th\nat 6:30PM.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass outside the weekly schedule (POLICY rule 7), after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 2,
+          "said": "THANKSGIVING MASS 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 2,
+          "said": "THANKSGIVING MASS 10:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “THANKSGIVING MASS 10:00AM”"
+        }
+      ],
+      "rationale": "R1, R16: printed directly under the Wednesday, November 25th vigil, so it is Thanksgiving Day, Nov 26. R17: the weekly Thursday 8:00 AM is left alone since no cancellation is printed (as st-joseph-warrington s13).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 1,
+          "said": "Eve of Holy Days: 6:30PM Holy Days: 8:00, 9:00AM & 6:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 1,
+          "said": "Eve of Holy Days: 6:30PM Holy Days: 8:00, 9:00AM & 6:30PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stnicksphila.com/",
+          "said": "Eve of Holy Days/Vigil Mass - 7:00 PM Holy Day - 8:00, 12:00 Noon, 7:00 PM"
+        }
+      ],
+      "rationale": "POLICY, Dates: a standing holy-day line with no dated notice pins no date, as the generic line left out in st-isaac-jogues-wayne s27; the website's line also disagrees with it. December issues will print Dec 8 for update mode.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "First Friday Devotions-After morning Mass every First Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "First Friday Devotions-After morning Mass every First Friday"
+        }
+      ],
+      "rationale": "R24: devotions not called Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98e49912",
+          "page": 6,
+          "said": "Sacrament of Penance and Reconciliation (Confession)--Saturdays from 3:30 to 4:45PM or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "47ec3c21",
+          "page": 6,
+          "said": "Sacrament of Penance and Reconciliation (Confession)--Saturdays from 3:30 to 4:45PM or by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "23487007125e55a866202e5364094578",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:28:12.625803+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "98e49912f6f86c88abe2d699573cc983c9f90e5aa73129809b163ae2a23b9ca6",
+        "fetched_at": "2026-11-15T16:46:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "47ec3c214fd1d87d1a3439473e243d911e0d116c5e10ec66cc01fb349087b6ae",
+        "fetched_at": "2026-11-08T15:55:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005106,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "SATURDAY, NOVEMBER 14\n8:00 AM Lorraine and Neil Pronek\n...\nSATURDAY, NOVEMBER 21\n8:00 AM Grace Zungolo"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "SATURDAY, NOVEMBER 14\n8:00AM Lorraine and Neil Proner"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Vigil Saturday Evening: 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Vigil Saturday Evening: 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 & 11:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 & 11:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 & 11:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 & 11:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Sacrament of Penance and Reconciliation (Confession)--Saturdays from 3:30 to 4:45PM or by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Sacrament of Penance and Reconciliation (Confession)--Saturdays from 3:30 to 4:45PM or by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Adoration of the Blessed Sacrament-Saturdays 3:30-4:45PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Adoration of the Blessed Sacrament-Saturdays 3:30-4:45PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THANKSGIVING VIGIL MASS\nWednesday, November 25th\nat 6:30PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "THANKSGIVING VIGIL MASS\nWednesday, November 25th\nat 6:30PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THANKSGIVING MASS 10:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "THANKSGIVING MASS 10:00AM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "1de1da77b2c5bfc67ea18f1e6e6c4ae8b56dd9ace22db2748ab900e423f3b65e",
+    "differences": []
+  }
+}

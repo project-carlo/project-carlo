@@ -1,0 +1,994 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-michael-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T15:40:07Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T04:18:03Z",
+  "reviewer": "agent:seed-review@ff0bb41e949e",
+  "approved_at": "2026-12-01T04:41:21Z",
+  "summary": "One church, St. Michael, Fishtown. Both November issues print the same schedule: Sunday 9:30 AM English and 11:30 AM Spanish, Mon-Fri 8:30 AM (no Saturday Mass), Sunday 10:30-11:20 AM and Thursday 5-6:30 PM confession, and Thursday exposition 9 AM-8 PM. No open questions; left out: a one-person anniversary Mass, confession by call, and the Dec 12 Advent retreat's untimed sacraments.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+      "fetched_at": "2026-11-15T15:40:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "61ace5e23aa4d13b8a787666369288833564a6be1b2df2f108b1ad9f888ee90d",
+      "fetched_at": "2026-11-08T15:12:55Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+      "bulletins": [
+        "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+        "61ace5e23aa4d13b8a787666369288833564a6be1b2df2f108b1ad9f888ee90d"
+      ],
+      "cached": false,
+      "cost_usd": 0.001964,
+      "at": "2026-12-01T04:21:07.123085+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "SUNDAY MASS 9:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "SUNDAY MASS 9:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "11/22 ... 9:30AM -Catherine Galdo"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "SUNDAY MASS ... 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "SUNDAY MASS ... 11:30 am Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "11/22 ... 11:30AM - Imelda Davila Zayas"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 am Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "11/16 ... 8:30AM Souls of Purgatory; 11/20 ... 8:30AM Sisters of Life"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon-Fri 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both issues; both weeks' intentions list an 8:30 AM Mass each weekday. Neither issue prints any Saturday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "11/16 ... 8:30AM Souls of Purgatory; 11/20 ... 8:30AM Sisters of Life"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon-Fri 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both issues; both weeks' intentions list an 8:30 AM Mass each weekday. Neither issue prints any Saturday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "11/16 ... 8:30AM Souls of Purgatory; 11/20 ... 8:30AM Sisters of Life"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon-Fri 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both issues; both weeks' intentions list an 8:30 AM Mass each weekday. Neither issue prints any Saturday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "11/16 ... 8:30AM Souls of Purgatory; 11/20 ... 8:30AM Sisters of Life"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon-Fri 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both issues; both weeks' intentions list an 8:30 AM Mass each weekday. Neither issue prints any Saturday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "Daily Mass/Misa Diaria Mon-Fri 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "11/16 ... 8:30AM Souls of Purgatory; 11/20 ... 8:30AM Sisters of Life"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon-Fri 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both issues; both weeks' intentions list an 8:30 AM Mass each weekday. Neither issue prints any Saturday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": "11:20",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "CONFESSIONS Sunday 10:30am to 11:20am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "CONFESSIONS Sunday 10:30am to 11:20am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 10:30am to 11:20am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 confession box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "CONFESSIONS ... Thursday 5pm to 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "CONFESSIONS ... Thursday 5pm to 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "Confessions every Thursday From 5:00pm to 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 2,
+          "said": "Confessions every Thursday From 5:00pm to 6:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday 5pm to 6:30pm”"
+        }
+      ],
+      "rationale": "R1: printed on p1 and p2 of both issues with its own clock times, so it keeps them (POLICY, Times) though it falls inside Thursday Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition, after the 8:30 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Thursday following the Mass; From 9:00a.m to 8:00p.m"
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Thursday following the Mass; From 9:00a.m to 8:00p.m"
+        },
+        {
+          "source": "c1",
+          "bulletin": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday following the Mass; From 9:00a.m to 8:00p.m”"
+        }
+      ],
+      "rationale": "R1: printed on p2 of both issues; the printed clock times win over 'following the Mass' (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-18",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Anniversary Mass for one person"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 2,
+          "said": "11/18 ... 6:00PM Offelia Perez Jimenez Año de Aniversario"
+        }
+      ],
+      "rationale": "R24: an anniversary Mass for one person, printed only in the intentions with no invitation to the parish, is closed (POLICY, What to extract); no Wednesday evening Mass appears in either box or the Nov 11 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 1,
+          "said": "or at any time, call the Rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61ace5e2",
+          "page": 1,
+          "said": "or at any time, call the Rectory."
+        }
+      ],
+      "rationale": "R26: confession by calling the rectory has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "237a92e7",
+          "page": 3,
+          "said": "Advent Retreat ... Dec, 12 (2026) at 10:30 am and finish at 1:30 pm ... time of prayer, mediation and the sacraments ... in the Church basement"
+        }
+      ],
+      "rationale": "R24, POLICY Final source checks: the retreat's 'sacraments' give no Mass, Confession or Adoration with its own time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "1650a42ebbaf791ba3a52963f3d4f296",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T04:21:07.123085+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "237a92e7645e5856bf4620a4e9ac641875d8959e3bd8bd2189d3ed371d1bd372",
+        "fetched_at": "2026-11-15T15:40:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "61ace5e23aa4d13b8a787666369288833564a6be1b2df2f108b1ad9f888ee90d",
+        "fetched_at": "2026-11-08T15:12:55Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001964,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 am Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 am Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon-Fri 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": "11:20",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 10:30am to 11:20am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 10:30am to 11:20am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday 5pm to 6:30pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions every Thursday From 5:00pm to 6:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday 5pm to 6:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions every Thursday From 5:00pm to 6:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-michael-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday following the Mass; From 9:00a.m to 8:00p.m"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday following the Mass; From 9:00a.m to 8:00p.m"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "3e277ca0c71b508716fa99b3f646caeb1591f3e35be173ffc3cb49e386978362",
+    "differences": []
+  }
+}

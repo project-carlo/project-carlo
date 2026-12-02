@@ -1,0 +1,2795 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-lourdes-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:16:17Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T09:36:26Z",
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:30Z",
+  "summary": "One church (Mercedarian Friars). Both November issues print only Mass intentions, no schedule box: Sat 8:30 AM and 4 PM, Sun 8, 9:30 (Latin), 11:30 AM, 8 PM, Mon-Fri 6:30 AM. Confession is from the website, whose Mass times match. Open: the website's Labor Day-Memorial Day weekday season and summer 8:30 Mass, the hedged Friars' Intention Mass, and Thursday Adoration (partly in the Rectory Chapel).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+      "fetched_at": "2026-11-15T16:16:17Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b2b019bea801d25951eb5e080085b23a64acf3d2f791106c171a6d4e35fc1d69",
+      "fetched_at": "2026-11-08T15:41:27Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+      "bulletins": [
+        "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+        "b2b019bea801d25951eb5e080085b23a64acf3d2f791106c171a6d4e35fc1d69"
+      ],
+      "cached": false,
+      "cost_usd": 0.001531,
+      "at": "2026-12-01T09:41:52.546307+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Saturday ... 4:00pm +[intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Saturday ... 4:00pm +[intention]"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Saturday Vigil: 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, November 21 — 4:00pm +Vincent and Anna Carbone; and Anthony DiSante”"
+        }
+      ],
+      "rationale": "R1, R35: the Saturday 4:00 PM Mass is in both weeks' intentions and the website's Mass Times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Sunday ... 8:00am +[intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Sunday ... 8:00am +[intention]"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Sunday: 8:00 am, 9:30 am (Latin High Mass), 11:30 am, and 8:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 15 — 8:00am +James Mayo, III”"
+        }
+      ],
+      "rationale": "R1, R35: in both weeks' intentions (two Sundays each) and the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Latin High Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Sunday ... 9:30am [intention]; Readings for 9:30am Mass - 25th Sunday after Pentecost"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Sunday ... 9:30am [intention]; Readings for 9:30am Mass - 25th Sunday after Pentecost"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "9:30 am (Latin High Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 15 — 9:30am Albert Milani”"
+        }
+      ],
+      "rationale": "R1, R35: in both weeks' intentions and the website, which names it a Latin High Mass (language note).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Sunday ... 11:30am [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Sunday ... 11:30am [intention]"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Sunday: 8:00 am, 9:30 am (Latin High Mass), 11:30 am, and 8:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 15 — 11:30am +Felix Goizueta Diaz”"
+        }
+      ],
+      "rationale": "R1, R35: in both weeks' intentions and the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Sunday ... 8:00pm Pro Populo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Sunday ... 8:00pm Pro Populo"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Sunday: 8:00 am, 9:30 am (Latin High Mass), 11:30 am, and 8:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 15 — 8:00pm Pro Populo”"
+        }
+      ],
+      "rationale": "R1, R35: in both weeks' intentions and the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Saturday, November 21 8:30am +For the Deceased Legionaries"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Saturday, November 14 8:30am For the sick & ill parishioners"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Mercedarian Saturday Salve – At the beginning of Saturday Morning Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, November 21 — 8:30am +For the Deceased Legionaries throughout the World”"
+        }
+      ],
+      "rationale": "R1, R35: an 8:30 AM Saturday Mass is in both weeks' intentions (no 6:30 on Saturday); the website confirms a Saturday morning Mass. No season is printed for Saturday, so it is year-round.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Regular Mass Schedule (Labor Day–Memorial Day) Parish Mass - 6:30 a.m. ... Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R35: Mon-Fri 6:30 AM is in both weeks' intentions. The website, whose times match both issues, limits it to Labor Day-Memorial Day; a November issue can't show the summer change (R6). Leaning per precedent st-maria-goretti-hatfield s11 and st-genevieve-flourtown s15 (season from a current website) and st-david-willow-grove s12 (add the summer schedule too). The holidays move, so the season is approximated to Sept 8-May 24, which always falls in the regular schedule (as st-alphonsus-maple-glen s15 approximated 'mid-June'); late May and Sept 1-7 are left unclaimed (R33).",
+      "question": "Weekday parish Mass: 6:30 AM Labor Day-Memorial Day and 8:30 AM in summer, as the website says, or 6:30 AM year-round?",
+      "options": [
+        {
+          "label": "Seasonal per website",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "6:30 AM year-round",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "weekday-season"
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Regular Mass Schedule (Labor Day–Memorial Day) Parish Mass - 6:30 a.m. ... Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R35: Mon-Fri 6:30 AM is in both weeks' intentions. The website, whose times match both issues, limits it to Labor Day-Memorial Day; a November issue can't show the summer change (R6). Leaning per precedent st-maria-goretti-hatfield s11 and st-genevieve-flourtown s15 (season from a current website) and st-david-willow-grove s12 (add the summer schedule too). The holidays move, so the season is approximated to Sept 8-May 24, which always falls in the regular schedule (as st-alphonsus-maple-glen s15 approximated 'mid-June'); late May and Sept 1-7 are left unclaimed (R33).",
+      "question": "Weekday parish Mass: 6:30 AM Labor Day-Memorial Day and 8:30 AM in summer, as the website says, or 6:30 AM year-round?",
+      "options": [
+        {
+          "label": "Seasonal per website",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "6:30 AM year-round",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "weekday-season"
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Regular Mass Schedule (Labor Day–Memorial Day) Parish Mass - 6:30 a.m. ... Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R35: Mon-Fri 6:30 AM is in both weeks' intentions. The website, whose times match both issues, limits it to Labor Day-Memorial Day; a November issue can't show the summer change (R6). Leaning per precedent st-maria-goretti-hatfield s11 and st-genevieve-flourtown s15 (season from a current website) and st-david-willow-grove s12 (add the summer schedule too). The holidays move, so the season is approximated to Sept 8-May 24, which always falls in the regular schedule (as st-alphonsus-maple-glen s15 approximated 'mid-June'); late May and Sept 1-7 are left unclaimed (R33).",
+      "question": "Weekday parish Mass: 6:30 AM Labor Day-Memorial Day and 8:30 AM in summer, as the website says, or 6:30 AM year-round?",
+      "options": [
+        {
+          "label": "Seasonal per website",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "6:30 AM year-round",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "weekday-season"
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Regular Mass Schedule (Labor Day–Memorial Day) Parish Mass - 6:30 a.m. ... Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R35: Mon-Fri 6:30 AM is in both weeks' intentions. The website, whose times match both issues, limits it to Labor Day-Memorial Day; a November issue can't show the summer change (R6). Leaning per precedent st-maria-goretti-hatfield s11 and st-genevieve-flourtown s15 (season from a current website) and st-david-willow-grove s12 (add the summer schedule too). The holidays move, so the season is approximated to Sept 8-May 24, which always falls in the regular schedule (as st-alphonsus-maple-glen s15 approximated 'mid-June'); late May and Sept 1-7 are left unclaimed (R33).",
+      "question": "Weekday parish Mass: 6:30 AM Labor Day-Memorial Day and 8:30 AM in summer, as the website says, or 6:30 AM year-round?",
+      "options": [
+        {
+          "label": "Seasonal per website",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "6:30 AM year-round",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "weekday-season"
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b2b019be",
+          "page": 2,
+          "said": "Monday ... Friday 6:30am [intention each day]"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Regular Mass Schedule (Labor Day–Memorial Day) Parish Mass - 6:30 a.m. ... Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R35: Mon-Fri 6:30 AM is in both weeks' intentions. The website, whose times match both issues, limits it to Labor Day-Memorial Day; a November issue can't show the summer change (R6). Leaning per precedent st-maria-goretti-hatfield s11 and st-genevieve-flourtown s15 (season from a current website) and st-david-willow-grove s12 (add the summer schedule too). The holidays move, so the season is approximated to Sept 8-May 24, which always falls in the regular schedule (as st-alphonsus-maple-glen s15 approximated 'mid-June'); late May and Sept 1-7 are left unclaimed (R33).",
+      "question": "Weekday parish Mass: 6:30 AM Labor Day-Memorial Day and 8:30 AM in summer, as the website says, or 6:30 AM year-round?",
+      "options": [
+        {
+          "label": "Seasonal per website",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "6:30 AM year-round",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "weekday-season"
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Summer schedule"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R6: the summer side of the weekday-season question (decide alike); June 1-Aug 31 always falls between Memorial Day and Labor Day. Leaning per precedent st-david-willow-grove s12.",
+      "question": "Add the website's summer weekday parish Mass, 8:30 AM (Memorial Day-Labor Day, approximated June 1-Aug 31)?",
+      "options": [
+        {
+          "label": "Summer 8:30 AM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Summer schedule"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "summer-mass"
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Summer schedule"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R6: the summer side of the weekday-season question (decide alike); June 1-Aug 31 always falls between Memorial Day and Labor Day. Leaning per precedent st-david-willow-grove s12.",
+      "question": "Add the website's summer weekday parish Mass, 8:30 AM (Memorial Day-Labor Day, approximated June 1-Aug 31)?",
+      "options": [
+        {
+          "label": "Summer 8:30 AM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Summer schedule"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "summer-mass"
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Summer schedule"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R6: the summer side of the weekday-season question (decide alike); June 1-Aug 31 always falls between Memorial Day and Labor Day. Leaning per precedent st-david-willow-grove s12.",
+      "question": "Add the website's summer weekday parish Mass, 8:30 AM (Memorial Day-Labor Day, approximated June 1-Aug 31)?",
+      "options": [
+        {
+          "label": "Summer 8:30 AM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Summer schedule"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "summer-mass"
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Summer schedule"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R6: the summer side of the weekday-season question (decide alike); June 1-Aug 31 always falls between Memorial Day and Labor Day. Leaning per precedent st-david-willow-grove s12.",
+      "question": "Add the website's summer weekday parish Mass, 8:30 AM (Memorial Day-Labor Day, approximated June 1-Aug 31)?",
+      "options": [
+        {
+          "label": "Summer 8:30 AM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Summer schedule"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "summer-mass"
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Summer schedule"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m."
+        }
+      ],
+      "rationale": "R6: the summer side of the weekday-season question (decide alike); June 1-Aug 31 always falls between Memorial Day and Labor Day. Leaning per precedent st-david-willow-grove s12.",
+      "question": "Add the website's summer weekday parish Mass, 8:30 AM (Memorial Day-Labor Day, approximated June 1-Aug 31)?",
+      "options": [
+        {
+          "label": "Summer 8:30 AM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Summer schedule"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "summer-mass"
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Friars’ Intention Mass * - Ordinarily 8:30 a.m. ... This Mass is not part of the regular parish Mass schedule and may occasionally be omitted."
+        }
+      ],
+      "rationale": "R30: the website hedges it ('ordinarily', 'may occasionally be omitted', 'not part of the regular parish Mass schedule') and neither week's intentions list an 8:30 AM weekday Mass. A wrong time is worse than a missing one (POLICY). Hard because it is in the church, the website times the Rosary and Thursday Adoration 'Following the 8:30 a.m. Mass', and nothing closes it to the public.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Friars’ Intention Mass * - Ordinarily 8:30 a.m. ... This Mass is not part of the regular parish Mass schedule and may occasionally be omitted."
+        }
+      ],
+      "rationale": "R30: the website hedges it ('ordinarily', 'may occasionally be omitted', 'not part of the regular parish Mass schedule') and neither week's intentions list an 8:30 AM weekday Mass. A wrong time is worse than a missing one (POLICY). Hard because it is in the church, the website times the Rosary and Thursday Adoration 'Following the 8:30 a.m. Mass', and nothing closes it to the public.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Friars’ Intention Mass * - Ordinarily 8:30 a.m. ... This Mass is not part of the regular parish Mass schedule and may occasionally be omitted."
+        }
+      ],
+      "rationale": "R30: the website hedges it ('ordinarily', 'may occasionally be omitted', 'not part of the regular parish Mass schedule') and neither week's intentions list an 8:30 AM weekday Mass. A wrong time is worse than a missing one (POLICY). Hard because it is in the church, the website times the Rosary and Thursday Adoration 'Following the 8:30 a.m. Mass', and nothing closes it to the public.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Friars’ Intention Mass * - Ordinarily 8:30 a.m. ... This Mass is not part of the regular parish Mass schedule and may occasionally be omitted."
+        }
+      ],
+      "rationale": "R30: the website hedges it ('ordinarily', 'may occasionally be omitted', 'not part of the regular parish Mass schedule') and neither week's intentions list an 8:30 AM weekday Mass. A wrong time is worse than a missing one (POLICY). Hard because it is in the church, the website times the Rosary and Thursday Adoration 'Following the 8:30 a.m. Mass', and nothing closes it to the public.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Friars’ Intention Mass * - Ordinarily 8:30 a.m. ... This Mass is not part of the regular parish Mass schedule and may occasionally be omitted."
+        }
+      ],
+      "rationale": "R30: the website hedges it ('ordinarily', 'may occasionally be omitted', 'not part of the regular parish Mass schedule') and neither week's intentions list an 8:30 AM weekday Mass. A wrong time is worse than a missing one (POLICY). Hard because it is in the church, the website times the Rosary and Thursday Adoration 'Following the 8:30 a.m. Mass', and nothing closes it to the public.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) Friars’ Intention Mass* - Ordinarily 6:30 a.m."
+        }
+      ],
+      "rationale": "R30: the summer side of the same question; same hedging.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) Friars’ Intention Mass* - Ordinarily 6:30 a.m."
+        }
+      ],
+      "rationale": "R30: the summer side of the same question; same hedging.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) Friars’ Intention Mass* - Ordinarily 6:30 a.m."
+        }
+      ],
+      "rationale": "R30: the summer side of the same question; same hedging.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) Friars’ Intention Mass* - Ordinarily 6:30 a.m."
+        }
+      ],
+      "rationale": "R30: the summer side of the same question; same hedging.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Friars' Intention Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) Friars’ Intention Mass* - Ordinarily 6:30 a.m."
+        }
+      ],
+      "rationale": "R30: the summer side of the same question; same hedging.",
+      "question": "Include the Friars' Intention Mass (ordinarily 8:30 AM Labor Day-Memorial Day, 6:30 AM in summer), which the website says is not part of the parish schedule?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "06:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Friars' Intention Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "friars"
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": 8,
+          "end_month": 5,
+          "end_day": 24
+        },
+        "note": "Main altar; in the Rectory Chapel approx. 8:20 AM-4 PM; Benediction at 7 PM Vespers"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Thursday Eucharistic Adoration / Eucharistic Exposition on Main Altar Following Parish Mass ... MBS transferred to Rectory Chapel at 8:20 a.m. (apprx.)/10:00 am* / MBS transferred back to Main Altar in Church just before 4:00 p.m. ... 7:00 PM - Vespers, Benediction, Compline"
+        }
+      ],
+      "rationale": "R6, R10: website only (the bulletins print no Adoration: a missing mention), on a page whose Mass times match both issues, as st-basil-the-great-kimberton s19 included website-only Adoration. Exposition follows the 6:30 AM parish Mass, so 7:00 AM (30 min after a weekday Mass). No end recorded: Benediction comes inside the 7 PM Vespers program with no clock time (POLICY, Final source checks). Leaning per precedent stella-maris-philadelphia s11 and ss-philip-and-james-exton s15 that the rectory chapel is on the church's grounds. Hard because the midday hours are in the Rectory Chapel, whose address isn't printed, and the website says changes are announced for holy days.",
+      "question": "Add Thursday Adoration (exposition after the parish Mass; Benediction with 7 PM Vespers) at the church, from 7:00 AM Sept 8-May 24 and 9:00 AM in summer, no end?",
+      "options": [
+        {
+          "label": "Thursdays after parish Mass, no end",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "07:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": 8,
+              "end_month": 5,
+              "end_day": 24
+            },
+            "note": "Main altar; in the Rectory Chapel approx. 8:20 AM-4 PM; Benediction at 7 PM Vespers"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "thu-adoration"
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 6,
+          "start_day": 1,
+          "end_month": 8,
+          "end_day": 31
+        },
+        "note": "Main altar; in the Rectory Chapel approx. 10 AM-4 PM; Benediction at 7 PM Vespers"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Summer Mass Schedule (Memorial Day–Labor Day) ... Parish Mass - 8:30 a.m. ... Eucharistic Exposition on Main Altar Following Parish Mass ... 10:00 a.m. from Memorial Day through Labor Day"
+        }
+      ],
+      "rationale": "R6, R10: the summer side: exposition follows the 8:30 AM summer parish Mass, so 9:00 AM. Same doubts as the regular-season slot.",
+      "question": "Add Thursday Adoration (exposition after the parish Mass; Benediction with 7 PM Vespers) at the church, from 7:00 AM Sept 8-May 24 and 9:00 AM in summer, no end?",
+      "options": [
+        {
+          "label": "Thursdays after parish Mass, no end",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 6,
+              "start_day": 1,
+              "end_month": 8,
+              "end_day": 31
+            },
+            "note": "Main altar; in the Rectory Chapel approx. 10 AM-4 PM; Benediction at 7 PM Vespers"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:30Z"
+      },
+      "group": "thu-adoration"
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At St. Charles Borromeo Seminary, Ambler"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 3,
+          "said": "Celebration Supper on Saturday, December 12, 2026 from 4:00–8:00pm at St. Charles Borromeo Seminary ... The evening includes 4:00 pm Mass"
+        }
+      ],
+      "rationale": "R22: at the seminary in Ambler, not one of the parish's churches; also a ticketed event.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Retreat at Daylesford Abbey, Paoli"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6e3c9ed0",
+          "page": 3,
+          "said": "Advent Retreat on Saturday, December 19, 2026 from 11:30am-5pm at the Daylesford Abbey, Paoli, PA ... an opportunity for Confession, and Mass at 4 pm"
+        }
+      ],
+      "rationale": "R22: at Daylesford Abbey, not one of the parish's churches; a registered retreat. Its confession has no time (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Confession Times Weekend Saturday: 2:30 pm–3:45 pm",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:38:58Z",
+            "current_because": "Homepage read 2026-12-01; its weekend and weekday Mass times (Sat 4:00 pm; Sun 8, 9:30, 11:30 am, 8 pm; weekday parish Mass 6:30 am in the regular season) match the Mass intentions of both November 2026 issues exactly.",
+            "bulletin": "6e3c9ed0",
+            "fits_because": "The bulletins (6e3c9ed0 p2, b2b019be p2) print only Mass intentions and no confession schedule, so the website's confession times are a missing mention, not a conflict (R6); each fits around the Masses those issues list."
+          }
+        }
+      ],
+      "rationale": "R6: website confession schedule on a page whose Mass times match both issues; ends before the 4:00 PM vigil.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Confession Times Weekend ... Sunday: 3:00 pm–4:00 pm",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:39:02Z",
+            "current_because": "Homepage read 2026-12-01; its weekend and weekday Mass times (Sat 4:00 pm; Sun 8, 9:30, 11:30 am, 8 pm; weekday parish Mass 6:30 am in the regular season) match the Mass intentions of both November 2026 issues exactly.",
+            "bulletin": "6e3c9ed0",
+            "fits_because": "The bulletins (6e3c9ed0 p2, b2b019be p2) print only Mass intentions and no confession schedule, so the website's confession times are a missing mention, not a conflict (R6); each fits around the Masses those issues list."
+          }
+        }
+      ],
+      "rationale": "R6: website confession schedule on a page whose Mass times match both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Weekday Monday/Wednesday/Friday: 7:30 am–8:00 am",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:39:06Z",
+            "current_because": "Homepage read 2026-12-01; its weekend and weekday Mass times (Sat 4:00 pm; Sun 8, 9:30, 11:30 am, 8 pm; weekday parish Mass 6:30 am in the regular season) match the Mass intentions of both November 2026 issues exactly.",
+            "bulletin": "6e3c9ed0",
+            "fits_because": "The bulletins (6e3c9ed0 p2, b2b019be p2) print only Mass intentions and no confession schedule, so the website's confession times are a missing mention, not a conflict (R6); each fits around the Masses those issues list."
+          }
+        }
+      ],
+      "rationale": "R6: website confession schedule on a page whose Mass times match both issues; after the 6:30 AM parish Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Weekday Monday/Wednesday/Friday: 7:30 am–8:00 am",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:39:06Z",
+            "current_because": "Homepage read 2026-12-01; its weekend and weekday Mass times (Sat 4:00 pm; Sun 8, 9:30, 11:30 am, 8 pm; weekday parish Mass 6:30 am in the regular season) match the Mass intentions of both November 2026 issues exactly.",
+            "bulletin": "6e3c9ed0",
+            "fits_because": "The bulletins (6e3c9ed0 p2, b2b019be p2) print only Mass intentions and no confession schedule, so the website's confession times are a missing mention, not a conflict (R6); each fits around the Masses those issues list."
+          }
+        }
+      ],
+      "rationale": "R6: website confession schedule on a page whose Mass times match both issues; after the 6:30 AM parish Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Weekday Monday/Wednesday/Friday: 7:30 am–8:00 am",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:39:06Z",
+            "current_because": "Homepage read 2026-12-01; its weekend and weekday Mass times (Sat 4:00 pm; Sun 8, 9:30, 11:30 am, 8 pm; weekday parish Mass 6:30 am in the regular season) match the Mass intentions of both November 2026 issues exactly.",
+            "bulletin": "6e3c9ed0",
+            "fits_because": "The bulletins (6e3c9ed0 p2, b2b019be p2) print only Mass intentions and no confession schedule, so the website's confession times are a missing mention, not a conflict (R6); each fits around the Masses those issues list."
+          }
+        }
+      ],
+      "rationale": "R6: website confession schedule on a page whose Mass times match both issues; after the 6:30 AM parish Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Tuesday: 6:30 pm–7:00 pm (or until no more penitents)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:39:11Z",
+            "current_because": "Homepage read 2026-12-01; its weekend and weekday Mass times (Sat 4:00 pm; Sun 8, 9:30, 11:30 am, 8 pm; weekday parish Mass 6:30 am in the regular season) match the Mass intentions of both November 2026 issues exactly.",
+            "bulletin": "6e3c9ed0",
+            "fits_because": "The bulletins (6e3c9ed0 p2, b2b019be p2) print only Mass intentions and no confession schedule, so the website's confession times are a missing mention, not a conflict (R6); each fits around the Masses those issues list."
+          }
+        }
+      ],
+      "rationale": "R6: website confession schedule; the printed end 7:00 PM is kept ('or until no more penitents' may run later).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladylourdes.org/",
+          "said": "Thursday: 6:30 pm–7:00 pm (If confessor is to preside at Vespers, confession will end at 6:50pm and will resume after compline if penitents remain)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T09:39:15Z",
+            "current_because": "Homepage read 2026-12-01; its weekend and weekday Mass times (Sat 4:00 pm; Sun 8, 9:30, 11:30 am, 8 pm; weekday parish Mass 6:30 am in the regular season) match the Mass intentions of both November 2026 issues exactly.",
+            "bulletin": "6e3c9ed0",
+            "fits_because": "The bulletins (6e3c9ed0 p2, b2b019be p2) print only Mass intentions and no confession schedule, so the website's confession times are a missing mention, not a conflict (R6); each fits around the Masses those issues list."
+          }
+        }
+      ],
+      "rationale": "R6: website confession schedule; the printed 6:30-7:00 PM is kept, the 6:50 early end is an occasional variation.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0bf16df8fad13c8aaae8d62616ea1123",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:41:52.546307+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6e3c9ed0f34e595110fcb1e078aa72d764d982338544666069c80127f06377f6",
+        "fetched_at": "2026-11-15T16:16:17Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b2b019bea801d25951eb5e080085b23a64acf3d2f791106c171a6d4e35fc1d69",
+        "fetched_at": "2026-11-08T15:41:27Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001531,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, November 16 — 6:30am Anh Linh Family"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, November 9 — 6:30am +William Crafts"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, November 17 — 6:30am +All Souls in Purgatory"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, November 10 — 6:30am Special Intention"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, November 18 — 6:30am +Olive and Angelo Seppe"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday, November 11 — 6:30am For All those serving in the Military & Retired"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, November 19 — 6:30am Peace in the World"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday, November 12 — 6:30am +Olive and Angelo Seppe"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, November 20 — 6:30am +Olive and Angelo Seppe"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday, November 13 — 6:30am +Olive and Angelo Seppe"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, November 21 — 8:30am +For the Deceased Legionaries throughout the World"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, November 14 — 8:30am For the sick & ill parishioners in the parish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, November 21 — 4:00pm +Vincent and Anna Carbone; and Anthony DiSante"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, November 14 — 4:00pm +In Remembrance of the Deceased Students of Our Lady of Lourdes School"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 15 — 8:00am +James Mayo, III"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 8 — 8:00am +All Souls in Purgatory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 15 — 9:30am Albert Milani"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 8 — 9:30am +Linette Schrieber"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 15 — 11:30am +Felix Goizueta Diaz"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 8 — 11:30am Pro Populo"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 15 — 8:00pm Pro Populo"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 8 — 8:00pm Yvonne Ferrara and Mya Ramseyer"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "cfbb69e184eea1fe78bfc4a25be47c568c3ffcfc42446dd4f6942281d67c7ad9",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o1",
+          "o2",
+          "o3",
+          "o4",
+          "o5"
+        ],
+        "slots": [
+          "s7",
+          "s8",
+          "s9",
+          "s10",
+          "s11"
+        ],
+        "opinion_said": "mass Mon,Tue,Wed,Thu,Fri 06:30 @our-lady-of-lourdes-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sat 14:30-15:45 @our-lady-of-lourdes-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s32"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sun 15:00-16:00 @our-lady-of-lourdes-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s33",
+          "s34",
+          "s35"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Mon,Wed,Fri 07:30-08:00 @our-lady-of-lourdes-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s36",
+          "s37"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Tue,Thu 18:30-19:00 @our-lady-of-lourdes-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

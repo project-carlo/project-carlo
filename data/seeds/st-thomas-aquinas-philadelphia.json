@@ -1,0 +1,1611 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-thomas-aquinas-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T15:40:38Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T08:49:58Z",
+  "reviewer": "agent:seed-review@5f94fe9f9ef6",
+  "approved_at": "2026-12-01T09:19:07Z",
+  "summary": "One church (1719 Morris St.); both November issues (image-only) print the same weekend schedule: Sat 4 PM English, 6 PM Spanish; Sun 8 AM Vietnamese, 10 AM English, 12 PM Indonesian, 5 PM Spanish, plus a stated Nov 15 Vietnamese cancellation. Open (one grouped question): whether the 'Chapel' / Aquinas Center chapel, which holds the Mon-Sat 8:30 AM Masses, the Thursday 7 PM Holy Hour and the last-Friday 7 PM Mass, is at the church. Confession is only 'before every Mass' or by appointment; the website could not be read.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+      "fetched_at": "2026-11-15T15:40:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b4afe3153132abf25b600770aa72700eeb745f446cee516be10d2a6d74ab88bf",
+      "fetched_at": "2026-11-08T15:13:53Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+      "bulletins": [
+        "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+        "b4afe3153132abf25b600770aa72700eeb745f446cee516be10d2a6d74ab88bf"
+      ],
+      "cached": false,
+      "cost_usd": 0.003262,
+      "at": "2026-12-01T08:59:24.417293+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Saturday Vigil Mass 4:00PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Saturday Vigil Mass 4:00PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass 4:00PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; the intentions (p2) list it on Nov 7, 14 and 21.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Saturday Vigil Mass 6: 00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Saturday Vigil Mass 6: 00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; the intentions list it each Saturday. The Nov 28 Antorcha Guadalupana Mass (p5 'Misa a la 6pm') and the Dec 12 Spanish solemn Mass at 6 pm (b4afe3153132 p4) are at this regular Mass (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Sunday 8:00AM (Vietnamese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Sunday 8:00AM (Vietnamese)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00AM (Vietnamese)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; the Nov 22 intentions list '8:00 am Vietnamese Mass'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Sunday 10:00AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Sunday 10:00AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Indonesian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Sunday 12:00PM (Indonesian )"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Sunday 12:00PM (Indonesian )"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00PM (Indonesian)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Sunday 5:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Sunday 5:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-15",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 2,
+          "said": "Sunday November 15 ... 8:00 am No Vietnamese Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 2,
+          "said": "Sunday November 15 ... 8:00 am No Vietnamese Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00 am No Vietnamese Mass”"
+        }
+      ],
+      "rationale": "R1, R16: both issues' intentions state there is no Vietnamese Mass on Sunday Nov 15, the as_of date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekdays 8:30AM (Chapel)”"
+        }
+      ],
+      "rationale": "R32: the weekday Mass is plainly weekly (box and both weeks' intentions); only its place is open. The box says only '(Chapel)', against 'Holidays 8:30AM (Church)'; the Spanish page names 'la capilla del Aquinas Center', a parish building (phone 215-334-2312, the rectory's; breakfast 'after the 10:00 AM Mass in the Aquinas Center', p3) whose address no page prints. One church; nothing places the chapel elsewhere. Leaning per precedent our-lady-of-consolation-philadelphia s9 and ss-philip-and-james-exton s15. The website (staquinas.com) could not be read.",
+      "question": "Is the 'Chapel' (the Aquinas Center chapel) at St. Thomas Aquinas Church, so its weekday Masses, Thursday Holy Hour and last-Friday Mass go there?",
+      "options": [
+        {
+          "label": "At the church, in the chapel",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:07Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekdays 8:30AM (Chapel)”"
+        }
+      ],
+      "rationale": "R32: the weekday Mass is plainly weekly (box and both weeks' intentions); only its place is open. The box says only '(Chapel)', against 'Holidays 8:30AM (Church)'; the Spanish page names 'la capilla del Aquinas Center', a parish building (phone 215-334-2312, the rectory's; breakfast 'after the 10:00 AM Mass in the Aquinas Center', p3) whose address no page prints. One church; nothing places the chapel elsewhere. Leaning per precedent our-lady-of-consolation-philadelphia s9 and ss-philip-and-james-exton s15. The website (staquinas.com) could not be read.",
+      "question": "Is the 'Chapel' (the Aquinas Center chapel) at St. Thomas Aquinas Church, so its weekday Masses, Thursday Holy Hour and last-Friday Mass go there?",
+      "options": [
+        {
+          "label": "At the church, in the chapel",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:07Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekdays 8:30AM (Chapel)”"
+        }
+      ],
+      "rationale": "R32: the weekday Mass is plainly weekly (box and both weeks' intentions); only its place is open. The box says only '(Chapel)', against 'Holidays 8:30AM (Church)'; the Spanish page names 'la capilla del Aquinas Center', a parish building (phone 215-334-2312, the rectory's; breakfast 'after the 10:00 AM Mass in the Aquinas Center', p3) whose address no page prints. One church; nothing places the chapel elsewhere. Leaning per precedent our-lady-of-consolation-philadelphia s9 and ss-philip-and-james-exton s15. The website (staquinas.com) could not be read.",
+      "question": "Is the 'Chapel' (the Aquinas Center chapel) at St. Thomas Aquinas Church, so its weekday Masses, Thursday Holy Hour and last-Friday Mass go there?",
+      "options": [
+        {
+          "label": "At the church, in the chapel",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:07Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekdays 8:30AM (Chapel)”"
+        }
+      ],
+      "rationale": "R32: the weekday Mass is plainly weekly (box and both weeks' intentions); only its place is open. The box says only '(Chapel)', against 'Holidays 8:30AM (Church)'; the Spanish page names 'la capilla del Aquinas Center', a parish building (phone 215-334-2312, the rectory's; breakfast 'after the 10:00 AM Mass in the Aquinas Center', p3) whose address no page prints. One church; nothing places the chapel elsewhere. Leaning per precedent our-lady-of-consolation-philadelphia s9 and ss-philip-and-james-exton s15. The website (staquinas.com) could not be read.",
+      "question": "Is the 'Chapel' (the Aquinas Center chapel) at St. Thomas Aquinas Church, so its weekday Masses, Thursday Holy Hour and last-Friday Mass go there?",
+      "options": [
+        {
+          "label": "At the church, in the chapel",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:07Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Weekdays 8:30AM (Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 2,
+          "said": "Monday November 16 8:30 AM ... Friday November 20 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Weekdays 8:30AM (Chapel)”"
+        }
+      ],
+      "rationale": "R32: the weekday Mass is plainly weekly (box and both weeks' intentions); only its place is open. The box says only '(Chapel)', against 'Holidays 8:30AM (Church)'; the Spanish page names 'la capilla del Aquinas Center', a parish building (phone 215-334-2312, the rectory's; breakfast 'after the 10:00 AM Mass in the Aquinas Center', p3) whose address no page prints. One church; nothing places the chapel elsewhere. Leaning per precedent our-lady-of-consolation-philadelphia s9 and ss-philip-and-james-exton s15. The website (staquinas.com) could not be read.",
+      "question": "Is the 'Chapel' (the Aquinas Center chapel) at St. Thomas Aquinas Church, so its weekday Masses, Thursday Holy Hour and last-Friday Mass go there?",
+      "options": [
+        {
+          "label": "At the church, in the chapel",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:07Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 2,
+          "said": "Saturday November 14 8:30 am For Vocations ... Saturday November 21 8:30 am In memory Nancy Nardy"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 2,
+          "said": "Saturday November 7 8:30 am ... Saturday November 14 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Saturday November 21\n8:30 am In memory of Nancy Nardy by Joseph Porchia”"
+        }
+      ],
+      "rationale": "R35 for recurrence: Saturday 8:30 am Mass is in the intentions on Nov 7, 14 and 21, the weekday time of the p1 box ('Weekdays 8:30AM (Chapel)'). R32 for place, as the weekday Masses: leaning per precedent our-lady-of-consolation-philadelphia s9.",
+      "question": "Is the 'Chapel' (the Aquinas Center chapel) at St. Thomas Aquinas Church, so its weekday Masses, Thursday Holy Hour and last-Friday Mass go there?",
+      "options": [
+        {
+          "label": "At the church, in the chapel",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:07Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour, Aquinas Center chapel"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 5,
+          "said": "Hora Santa todos los Jueves a las 7:00PM ... en la capilla del Aquinas Center . Todos son bienvenidos"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 5,
+          "said": "Hora Santa todos los Jueves a las 7:00PM ... en la capilla del Aquinas Center . Todos son bienvenidos"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 5,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p5 “Hora Santa todos los Jueves a las 7:00PM. Acompañanos a tener unos minutos de silencio y contemplar el poder sanador de Jesus en la capilla del Aquinas Center. Todos son bienvenidos”"
+        }
+      ],
+      "rationale": "POLICY counts a Holy Hour as Adoration; weekly ('todos los Jueves') in both issues. No end printed, so none recorded. R32 for place: leaning per precedent our-lady-of-consolation-philadelphia s9.",
+      "question": "Is the 'Chapel' (the Aquinas Center chapel) at St. Thomas Aquinas Church, so its weekday Masses, Thursday Holy Hour and last-Friday Mass go there?",
+      "options": [
+        {
+          "label": "At the church, in the chapel",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-philadelphia",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour, Aquinas Center chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:07Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "last"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Aquinas Center chapel"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 5,
+          "said": "Santa Misa los ultimos viernes de cada mes en la Capilla del Aquinas Center a las 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 5,
+          "said": "Santa Misa los ultimos viernes de cada mes en la Capilla del Aquinas Center a las 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+          "page": 5,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p5 “Santa Misa los ultimos viernes de cada mes en la Capilla del Aquinas Center a las 7:00 pm”"
+        }
+      ],
+      "rationale": "POLICY Weekly rule 2: named by its week (last Friday), in both issues; neither issue's week holds a last Friday (R11). R32 for place: leaning per precedent our-lady-of-consolation-philadelphia s9.",
+      "question": "Is the 'Chapel' (the Aquinas Center chapel) at St. Thomas Aquinas Church, so its weekday Masses, Thursday Holy Hour and last-Friday Mass go there?",
+      "options": [
+        {
+          "label": "At the church, in the chapel",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-philadelphia",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "last"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Aquinas Center chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@5f94fe9f9ef6",
+        "at": "2026-12-01T09:19:07Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 3,
+          "said": "Confessions Before every Mass or call the rectory for an appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 3,
+          "said": "Confessions Before every Mass or call the rectory for an appointment."
+        }
+      ],
+      "rationale": "R26: 'before every Mass' gives no minutes or clock time, and the appointment line has none (POLICY, Times; skip anything without a definite start). The Spanish page also says 'Haga una cita para las confesiones' (p5).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 1,
+          "said": "Holidays 8:30AM (Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4afe315",
+          "page": 1,
+          "said": "Holidays 8:30AM (Church)"
+        }
+      ],
+      "rationale": "R24, POLICY Dates: a standing holiday line with no date, as the undated holy-day lines left out in st-isaac-jogues-wayne s27; the 8:30 time is the weekday Mass's anyway.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "21:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Cathedral Basilica of SS. Peter and Paul"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94fd76a7",
+          "page": 4,
+          "said": "Friday -December 11, 2026 -procession from St. Thomas Aquinas parking lot at 7:00 pm to the Cathedral St. Peter & Paul followed by Mass at 9:00 pm"
+        }
+      ],
+      "rationale": "R22: the Mass is at the Cathedral, another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "bf9e770cd668bae4e8db0f096b3dd96e",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T08:59:24.417293+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "94fd76a7a60184bb41b444a72c315e87fad1a418cb5025bdd78f457dd787fc79",
+        "fetched_at": "2026-11-15T15:40:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b4afe3153132abf25b600770aa72700eeb745f446cee516be10d2a6d74ab88bf",
+        "fetched_at": "2026-11-08T15:13:53Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003262,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday November 21\n8:30 am In memory of Nancy Nardy by Joseph Porchia"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday November 7\n8:30 am In memory of Anne Maria Xuanlieu Nguyen Simon Peter Guong Tran"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 4:00PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 4:00PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00AM (Vietnamese)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00AM (Vietnamese)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Indonesian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00PM (Indonesian)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00PM (Indonesian)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30AM (Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "last"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Aquinas Center chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Santa Misa los ultimos viernes de cada mes en la Capilla del Aquinas Center a las 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Santa Misa los ultimos viernes de cada mes en la Capilla del Aquinas Center a las 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Aquinas Center chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Hora Santa todos los Jueves a las 7:00PM. Acompañanos a tener unos minutos de silencio y contemplar el poder sanador de Jesus en la capilla del Aquinas Center. Todos son bienvenidos"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Hora Santa todos los Jueves a las 7:00PM. Acompañanos a tener unos minutos de silencio y contemplar el poder sanador de Jesus en la capilla del Aquinas Center. Todos son bienvenidos"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-15",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00 am No Vietnamese Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:00 am No Vietnamese Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "07957812149b83b3464c96472e91d0496028d0549eb2768fc3487bc882579714",
+    "differences": []
+  }
+}

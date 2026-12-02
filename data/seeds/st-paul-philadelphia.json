@@ -1,0 +1,1096 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-paul-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:16:37Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T09:28:24Z",
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:26Z",
+  "summary": "Two churches: St. Paul (Sat 5 PM vigil; Sun 8 AM, 12 PM, 5 PM; Mon-Fri 7:30 AM; Sat confession 4:15-4:45 PM) and St. Mary Magdalen de Pazzi (Sun 10 AM). Both November issues and the website agree. Left out: SMdP's on-request Sunday confession, the undated holy-day lines, and the website's temporary move of all St. Paul Masses to SMdP from Jan 8 to Feb 14, 2027 (R20), which update mode must pick up. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+      "fetched_at": "2026-11-15T16:16:37Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0ef331d6abe1377711c9f61dcd557de640ccd02342aeac672e282a381961dd1a",
+      "fetched_at": "2026-11-08T15:41:49Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+      "bulletins": [
+        "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+        "0ef331d6abe1377711c9f61dcd557de640ccd02342aeac672e282a381961dd1a"
+      ],
+      "cached": false,
+      "cost_usd": 0.004187,
+      "at": "2026-12-01T09:32:09.883843+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Saint Paul Church 923 Christian Street Vigil of Sunday: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Saint Paul Church 923 Christian Street Vigil of Sunday: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 2,
+          "said": "SATURDAY, November 7 Vigil Mass 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Vigil of Sunday: 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Paul Church schedule box of both issues; the intentions list the Saturday vigil each week. The website's Jan 8-Feb 14, 2027 move to St. Mary Magdalen de Pazzi is left to update mode (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Saint Paul Church ... Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Saint Paul Church ... Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 2,
+          "said": "SUNDAY, November 15 8:00AM ... 12:00 PM ... 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 12:00 PM, 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Paul Church schedule box of both issues, and each week's intentions list 8:00, 12:00 and 5:00. The website's Jan 8-Feb 14, 2027 move to St. Mary Magdalen de Pazzi is left to update mode (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Saint Paul Church ... Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Saint Paul Church ... Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 2,
+          "said": "SUNDAY, November 15 8:00AM ... 12:00 PM ... 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 12:00 PM, 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Paul Church schedule box of both issues, and each week's intentions list 8:00, 12:00 and 5:00. The website's Jan 8-Feb 14, 2027 move to St. Mary Magdalen de Pazzi is left to update mode (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Saint Paul Church ... Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Saint Paul Church ... Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 2,
+          "said": "SUNDAY, November 15 8:00AM ... 12:00 PM ... 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 12:00 PM, 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Paul Church schedule box of both issues, and each week's intentions list 8:00, 12:00 and 5:00. The website's Jan 8-Feb 14, 2027 move to St. Mary Magdalen de Pazzi is left to update mode (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 2,
+          "said": "WEEKDAY MASSES - 7:30 AM MONDAY, November 16 ... FRIDAY, November 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon—Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Paul Church in the schedule box of both issues; the intentions list Monday-Friday at 7:30 AM. The website's Jan 8-Feb 14, 2027 move is left to update mode (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 2,
+          "said": "WEEKDAY MASSES - 7:30 AM MONDAY, November 16 ... FRIDAY, November 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon—Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Paul Church in the schedule box of both issues; the intentions list Monday-Friday at 7:30 AM. The website's Jan 8-Feb 14, 2027 move is left to update mode (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 2,
+          "said": "WEEKDAY MASSES - 7:30 AM MONDAY, November 16 ... FRIDAY, November 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon—Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Paul Church in the schedule box of both issues; the intentions list Monday-Friday at 7:30 AM. The website's Jan 8-Feb 14, 2027 move is left to update mode (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 2,
+          "said": "WEEKDAY MASSES - 7:30 AM MONDAY, November 16 ... FRIDAY, November 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon—Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Paul Church in the schedule box of both issues; the intentions list Monday-Friday at 7:30 AM. The website's Jan 8-Feb 14, 2027 move is left to update mode (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Saint Paul Church ... Mon—Fri: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 2,
+          "said": "WEEKDAY MASSES - 7:30 AM MONDAY, November 16 ... FRIDAY, November 20"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon—Fri: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed under Saint Paul Church in the schedule box of both issues; the intentions list Monday-Friday at 7:30 AM. The website's Jan 8-Feb 14, 2027 move is left to update mode (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-de-pazzi-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "St. Mary Magdalen de Pazzi Church 714 Montrose Street Sunday: 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "St. Mary Magdalen de Pazzi Church 714 Montrose Street Sunday: 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 2,
+          "said": "10:00 AM Saint Mary Magdalen de Pazzi Purgatorial Society Members"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 10:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Mary Magdalen de Pazzi box of both issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:15",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "Sacrament of Reconciliation St. Paul: Saturday, 4:15-4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "Sacrament of Reconciliation St. Paul: Saturday, 4:15-4:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Paul: Saturday, 4:15-4:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "St. Mary Magdalen de Pazzi: Sunday-On Request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "St. Mary Magdalen de Pazzi: Sunday-On Request"
+        }
+      ],
+      "rationale": "R26: confession on request with no stated time or tie to a Mass, so there is nothing to record (unlike C5, no 'after the Mass').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalen-de-pazzi-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 1,
+          "said": "St. Mary Magdalen de Pazzi Church ... Vigil of Holy Days: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ef331d6",
+          "page": 1,
+          "said": "St. Mary Magdalen de Pazzi Church ... Vigil of Holy Days: 5:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "http://www.stpaulphilly.org/",
+          "said": "Vigil of Holy Days: 5:00pm"
+        }
+      ],
+      "rationale": "POLICY, Dates: the standing 'Vigil of Holy Days' line names no date, and no read issue or the website prints this year's holy-day schedule, so projecting Dec 7 would be inventing a date (as st-isaac-jogues-wayne s27 left out an undated standing holiday line). The 'Holy Day: 7:30 AM' at St. Paul falls on the weekly weekday 7:30 for Dec 8 and Jan 1 anyway. Update mode will read the December issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3923473f",
+          "page": 6,
+          "said": "Thanksgiving Prayer Service & Food Blessing Wednesday November 25 6:00 PM St. Paul Church"
+        }
+      ],
+      "rationale": "R24: a prayer service, not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "http://www.stpaulphilly.org/",
+          "said": "Temporary Change: January 8 – February 14, 2027 While St. Paul Church undergoes renovations, all Masses , including those normally celebrated at St. Paul, will be held at St. Mary Magdalen de Pazzi Church"
+        }
+      ],
+      "rationale": "R20: a change announced for later (Jan 8-Feb 14, 2027), printed only on the website; the current St. Paul schedule is kept and the move is left out. A season can't express a one-time six-week move (R33). Update mode will read the January bulletins, which should print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "51c67ebdaec375177d944de49d51e303",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:32:09.883843+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3923473f8f58dd15b770b88225db6dc4003869e441721c6ee94563ed79818591",
+        "fetched_at": "2026-11-15T16:16:37Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "0ef331d6abe1377711c9f61dcd557de640ccd02342aeac672e282a381961dd1a",
+        "fetched_at": "2026-11-08T15:41:49Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004187,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Vigil of Sunday: 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Vigil of Sunday: 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 12:00 PM, 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon—Fri: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-magdalen-de-pazzi-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 10:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 10:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-paul-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:15",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Paul: Saturday, 4:15-4:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Paul: Saturday, 4:15-4:45 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "6fe0c339ad9507ef3dd9a19eb44805bfa050a9e696faa2571f8019621d8ecbf3",
+    "differences": []
+  }
+}

@@ -1,0 +1,598 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-ignatius-of-loyola-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T15:39:58Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T09:50:00Z",
+  "reviewer": "agent:seed-review@21dda07d0221",
+  "approved_at": "2026-12-01T10:15:36Z",
+  "summary": "One church with a Sunday-only schedule: Sunday 10 AM Mass, Sunday 9:15-9:45 AM confession and a last-Sunday 2 PM Ghanaian community Mass, the same in both issues and on the website; the first-Wednesday Mass at a nursing home is left out. Dated: Thanksgiving Mass Nov 26 10 AM. Open: whether to apply the standing holy-day line (10 AM, 7 PM) to Dec 8.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2d06a5958fc76a504690ce1c7e65856432dd0f5299ed94533de6a8bf8ad5b690",
+      "fetched_at": "2026-11-15T15:39:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d8d368282ba3b55c9d8815217d0271f6b2aebbbb655e8c5e7b9bdd30aab7ccb2",
+      "fetched_at": "2026-11-08T15:12:13Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2d06a5958fc76a504690ce1c7e65856432dd0f5299ed94533de6a8bf8ad5b690",
+      "bulletins": [
+        "2d06a5958fc76a504690ce1c7e65856432dd0f5299ed94533de6a8bf8ad5b690",
+        "d8d368282ba3b55c9d8815217d0271f6b2aebbbb655e8c5e7b9bdd30aab7ccb2"
+      ],
+      "cached": false,
+      "cost_usd": 0.001493,
+      "at": "2026-12-01T09:53:05.092680+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ignatius-of-loyola-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d06a595",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8d36828",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday 10:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d06a5958fc76a504690ce1c7e65856432dd0f5299ed94533de6a8bf8ad5b690",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 10:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the website gives 'Sunday Mass: 10:00 AM Saint Ignatius Church'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ignatius-of-loyola-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "last"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Ghanaian community Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d06a595",
+          "page": 1,
+          "said": "Ghanian Monthly Mass 2:00pm (Last Sunday of the Month)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8d36828",
+          "page": 1,
+          "said": "Ghanian Monthly Mass 2:00pm (Last Sunday of the Month)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d06a595",
+          "page": 4,
+          "said": "Please join us on the last Sunday f every month at 2:00pm to celebrate Mass with our Ghanaian Catholic families"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8d36828",
+          "page": 4,
+          "said": "Please join us on the last Sunday f every month at 2:00pm to celebrate Mass with our Ghanaian Catholic families"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d06a5958fc76a504690ce1c7e65856432dd0f5299ed94533de6a8bf8ad5b690",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Ghanian Monthly Mass 2:00pm (Last Sunday of the Month)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: listed in the parish's own Mass schedule box of both issues and named by its week (last Sunday); p4 invites all ('Please join us'), so it is open. Listed apart from the nursing-home Mass, which names its own venue, so it is at the parish's one church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ignatius-of-loyola-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "09:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d06a595",
+          "page": 1,
+          "said": "Confession: Sundays 9:15am to 9:45am or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8d36828",
+          "page": 1,
+          "said": "Confession: Sundays 9:15am to 9:45am or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d06a5958fc76a504690ce1c7e65856432dd0f5299ed94533de6a8bf8ad5b690",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession: Sundays 9:15am to 9:45am or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both issues; the website agrees ('Before Sunday Mass 9:15AM - 9:45 AM').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d06a595",
+          "page": 1,
+          "said": "Confession: Sundays 9:15am to 9:45am or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ignatius-of-loyola-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d06a595",
+          "page": 3,
+          "said": "THANKSGIVING DAY MASS- Will be celebrated on Thursday, November 26th at 10:00am."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d06a5958fc76a504690ce1c7e65856432dd0f5299ed94533de6a8bf8ad5b690",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “THANKSGIVING DAY MASS- Will be celebrated on Thursday, November 26th at 10:00am.”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly rule 7: a dated holiday Mass outside the weekly schedule, on or after as_of; also in the pastor's column on p3. There is no weekday Mass, so nothing is replaced.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ignatius-of-loyola-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "West Park Nursing & Rehab"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d06a595",
+          "page": 1,
+          "said": "Nursing Home Monthly Mass: 9:30am 1st Wednesday of the Month (West Park Nursing & Rehab)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8d36828",
+          "page": 1,
+          "said": "Nursing Home Monthly Mass: 9:30am 1st Wednesday of the Month (West Park Nursing & Rehab)"
+        }
+      ],
+      "rationale": "R22, POLICY Churches and chapels: held at a nursing home at another address (website: '9:30 AM at West Park Nursing Home'), not a listed church, and likely for residents.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ignatius-of-loyola-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d06a595",
+          "page": 1,
+          "said": "Holy Days of Obligation: 10am and 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8d36828",
+          "page": 1,
+          "said": "Holy Days of Obligation: 10am and 7pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stignatiuswestphilly.org",
+          "said": "Holy Day Masses : 10:00am & 7:00 PM Saint Ignatius Church"
+        }
+      ],
+      "rationale": "R30, leaning per precedent st-isaac-jogues-wayne s27: both issues' year-round box and the homepage give only a generic holy-day line with no date or dated notice, unlike our-lady-of-consolation-parkesburg s12; neither read issue names Dec 8 (POLICY, Dates). Hard because the times are probably right and Dec 8 is the next holy day; the Nov 22 and 29 issues (on the bulletin host, not yet stored) may print them, and update mode will read them. Christmas and Jan 1 are not asked: Christmas usually has its own schedule.",
+      "question": "Add the standing holy-day Masses (10 AM and 7 PM) on Tue Dec 8, Immaculate Conception?",
+      "options": [
+        {
+          "label": "Dec 8 10 AM and 7 PM",
+          "entry": {
+            "church_slug": "st-ignatius-of-loyola-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:36Z"
+      },
+      "group": "holyday"
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ignatius-of-loyola-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d06a595",
+          "page": 1,
+          "said": "Holy Days of Obligation: 10am and 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d8d36828",
+          "page": 1,
+          "said": "Holy Days of Obligation: 10am and 7pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stignatiuswestphilly.org",
+          "said": "Holy Day Masses : 10:00am & 7:00 PM Saint Ignatius Church"
+        }
+      ],
+      "rationale": "R30, leaning per precedent st-isaac-jogues-wayne s27: both issues' year-round box and the homepage give only a generic holy-day line with no date or dated notice, unlike our-lady-of-consolation-parkesburg s12; neither read issue names Dec 8 (POLICY, Dates). Hard because the times are probably right and Dec 8 is the next holy day; the Nov 22 and 29 issues (on the bulletin host, not yet stored) may print them, and update mode will read them. Christmas and Jan 1 are not asked: Christmas usually has its own schedule.",
+      "question": "Add the standing holy-day Masses (10 AM and 7 PM) on Tue Dec 8, Immaculate Conception?",
+      "options": [
+        {
+          "label": "Dec 8 10 AM and 7 PM",
+          "entry": {
+            "church_slug": "st-ignatius-of-loyola-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@21dda07d0221",
+        "at": "2026-12-01T10:15:36Z"
+      },
+      "group": "holyday"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "d5b4a2fb1e698522503c2da7c9fe99d2",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T09:53:05.092680+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2d06a5958fc76a504690ce1c7e65856432dd0f5299ed94533de6a8bf8ad5b690",
+        "fetched_at": "2026-11-15T15:39:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d8d368282ba3b55c9d8815217d0271f6b2aebbbb655e8c5e7b9bdd30aab7ccb2",
+        "fetched_at": "2026-11-08T15:12:13Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001493,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-ignatius-of-loyola-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 10:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 10:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-ignatius-of-loyola-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "last"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Ghanaian cultural Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Ghanian Monthly Mass 2:00pm (Last Sunday of the Month)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Ghanian Monthly Mass 2:00pm (Last Sunday of the Month)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-ignatius-of-loyola-philadelphia",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "09:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession: Sundays 9:15am to 9:45am or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession: Sundays 9:15am to 9:45am or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-ignatius-of-loyola-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "THANKSGIVING DAY MASS- Will be celebrated on Thursday, November 26th at 10:00am."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d40a1199e5b83dd1cc96f9abb4d3004e28be627f38c5c65fe75c4daae8c09eea",
+    "differences": []
+  }
+}

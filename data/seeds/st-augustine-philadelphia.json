@@ -1,0 +1,1473 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-augustine-philadelphia",
+  "status": "approved",
+  "as_of": "2026-11-15T16:44:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-01T04:44:27Z",
+  "reviewer": "agent:seed-review@b4953570c103",
+  "approved_at": "2026-12-01T08:12:15Z",
+  "summary": "One church (St. Augustine, Santo Niño shrine). Both November issues print Sunday 9, 11 AM and 7 PM and Mon-Fri 12:05 PM Masses, and confession 'after Sunday Masses' (timed per R10). Dated: Thanksgiving 10 AM, the Dec 14 7:30 PM Simbang Gabi Mass, and the parish website's year-dated 2026-27 Christmas/New Year schedule. Open: whether Thanksgiving's 12:05 PM was cancelled.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+      "fetched_at": "2026-11-15T16:44:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "fc8bd0b7d3658689a8476c5805a927949ea8f84014c1ad074c57803be5695702",
+      "fetched_at": "2026-11-08T15:53:44Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+      "bulletins": [
+        "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+        "fc8bd0b7d3658689a8476c5805a927949ea8f84014c1ad074c57803be5695702"
+      ],
+      "cached": false,
+      "cost_usd": 0.001615,
+      "at": "2026-12-01T04:48:49.033417+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Mass Schedule: ... Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Mass Schedule: ... Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Sunday, November 22, 2026 ... 9:00 AM Fr. Drennen 11:00 AM Fr. Keating 7:00 PM Fr. Morrissey"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 AM, 11:00 AM & 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both issues and in both weeks' intentions and celebrant lists.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Mass Schedule: ... Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Mass Schedule: ... Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Sunday, November 22, 2026 ... 9:00 AM Fr. Drennen 11:00 AM Fr. Keating 7:00 PM Fr. Morrissey"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 AM, 11:00 AM & 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both issues and in both weeks' intentions and celebrant lists.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Mass Schedule: ... Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Mass Schedule: ... Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Sunday, November 22, 2026 ... 9:00 AM Fr. Drennen 11:00 AM Fr. Keating 7:00 PM Fr. Morrissey"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 AM, 11:00 AM & 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both issues and in both weeks' intentions and celebrant lists.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Monday, November 16, 2026 12:05 PM For the People"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:05 PM (LiveStreamed)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both issues; the intentions list a 12:05 PM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Monday, November 16, 2026 12:05 PM For the People"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:05 PM (LiveStreamed)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both issues; the intentions list a 12:05 PM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Monday, November 16, 2026 12:05 PM For the People"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:05 PM (LiveStreamed)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both issues; the intentions list a 12:05 PM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Monday, November 16, 2026 12:05 PM For the People"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:05 PM (LiveStreamed)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both issues; the intentions list a 12:05 PM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Mass Schedule: Monday - Friday: 12:05 PM (LiveStreamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Monday, November 16, 2026 12:05 PM For the People"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:05 PM (LiveStreamed)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both issues; the intentions list a 12:05 PM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Sacrament of Reconciliation After Sunday Masses or Anytime by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Sacrament of Reconciliation After Sunday Masses or Anytime by appointment."
+        }
+      ],
+      "rationale": "R10: 'After Sunday Masses' with no clock time; POLICY times it 1 hour after each Sunday Mass starts, no end. The website says the same ('After Sunday Masses, or anytime by request').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 11:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Sacrament of Reconciliation After Sunday Masses or Anytime by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Sacrament of Reconciliation After Sunday Masses or Anytime by appointment."
+        }
+      ],
+      "rationale": "R10: 'After Sunday Masses' with no clock time; POLICY times it 1 hour after each Sunday Mass starts, no end. The Santo Nino novena also follows this Mass (p1), but the confession line names all Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Sacrament of Reconciliation After Sunday Masses or Anytime by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc8bd0b7",
+          "page": 1,
+          "said": "Sacrament of Reconciliation After Sunday Masses or Anytime by appointment."
+        }
+      ],
+      "rationale": "R10: 'After Sunday Masses' with no clock time; POLICY times it 1 hour after each Sunday Mass starts, no end.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Sacrament of Reconciliation ... Anytime by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 1,
+          "said": "Each Sunday, after the 11:00 AM Mass there is a novena in honor of the Santo Nino."
+        }
+      ],
+      "rationale": "R24: a novena is a devotion POLICY doesn't count; the Tuesday 8 PM Rosary is on Zoom and likewise left out.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Thursday, November 26, 2026 THANKSGIVING DAY 10:00 AM Fr. Morrissey"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, November 26, 2026 THANKSGIVING DAY 10:00 AM Fr. Morrissey”"
+        }
+      ],
+      "rationale": "R1, R16: a holiday Mass at a time outside the weekly schedule is dated (POLICY rule 7); Nov 26 is after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi (Filipino Night Mass)"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 5,
+          "said": "SIMBANG GABI ... Monday, December 14, 2026 at 7:30 PM (Please note date change) Rev. Andrew Labatorio, C.I.C.M. Principal Celebrant"
+        },
+        {
+          "source": "website",
+          "url": "http://www.st-augustinechurch.com/s/Sinbang-2026-2.pdf",
+          "said": "Simbang Gabi (Night Mass) at St. Augustine December 14, Monday ... Christmas Prelude ... at 7:00 pm. Followed by Mass celebration at 7:30 pm. St.Augustine Church 250 N 4th St."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Monday, December 14, 2026 at 7:30 PM (Please note date change) Rev. Andrew Labatorio, C.I.C.M. Principal Celebrant”"
+        }
+      ],
+      "rationale": "R1: the newest issue's full-page flyer dates it (POLICY, Dates); the parish's own flyer linked from its homepage (read as a picture, 2026-11-30) calls it a Mass at 7:30 PM at St. Augustine Church, after a 7:00 choir prelude. Open: 'You're invited'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "http://www.st-augustinechurch.com/s/Christmas-2026.pdf",
+          "said": "Thursday, December 24, 2026 CHRISTMAS EVE 5:30 PM and 8:30 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:46:59Z",
+            "current_because": "Linked from the current homepage (read 2026-11-30) as 'the 2026-2027 Christmas Holiday Mass Schedule'; the PDF is headed 'CHRISTMAS MASS SCHEDULE 2026 - 2027' and every printed weekday fits 2026-27 (Thu Dec 24, Fri Dec 25, Thu Dec 31, Fri Jan 1). The homepage's weekly times match both bulletins.",
+            "bulletin": "79704446",
+            "fits_because": "7970444665 (Nov 15) prints no Christmas times (a missing mention, R6); its Sunday 9/11/7 and weekday 12:05 schedule matches the site, and holiday Masses at 10:00 AM fit its Thanksgiving 10:00 AM."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own dated 2026-2027 Christmas schedule, linked from its homepage; nothing read contradicts it. Year-dated, unlike the undated lists in st-isaac-jogues-wayne s27 and st-joseph-coatesville s45.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "20:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "http://www.st-augustinechurch.com/s/Christmas-2026.pdf",
+          "said": "Thursday, December 24, 2026 CHRISTMAS EVE 5:30 PM and 8:30 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:46:59Z",
+            "current_because": "Linked from the current homepage (read 2026-11-30) as 'the 2026-2027 Christmas Holiday Mass Schedule'; the PDF is headed 'CHRISTMAS MASS SCHEDULE 2026 - 2027' and every printed weekday fits 2026-27 (Thu Dec 24, Fri Dec 25, Thu Dec 31, Fri Jan 1). The homepage's weekly times match both bulletins.",
+            "bulletin": "79704446",
+            "fits_because": "7970444665 (Nov 15) prints no Christmas times (a missing mention, R6); its Sunday 9/11/7 and weekday 12:05 schedule matches the site, and holiday Masses at 10:00 AM fit its Thanksgiving 10:00 AM."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own dated 2026-2027 Christmas schedule, linked from its homepage; nothing read contradicts it. Year-dated, unlike the undated lists in st-isaac-jogues-wayne s27 and st-joseph-coatesville s45.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "http://www.st-augustinechurch.com/s/Christmas-2026.pdf",
+          "said": "Friday, December 25, 2026 THE NATIVITY OF THE LORD CHRISTMAS DAY 10:00 AM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:46:59Z",
+            "current_because": "Linked from the current homepage (read 2026-11-30) as 'the 2026-2027 Christmas Holiday Mass Schedule'; the PDF is headed 'CHRISTMAS MASS SCHEDULE 2026 - 2027' and every printed weekday fits 2026-27 (Thu Dec 24, Fri Dec 25, Thu Dec 31, Fri Jan 1). The homepage's weekly times match both bulletins.",
+            "bulletin": "79704446",
+            "fits_because": "7970444665 (Nov 15) prints no Christmas times (a missing mention, R6); its Sunday 9/11/7 and weekday 12:05 schedule matches the site, and holiday Masses at 10:00 AM fit its Thanksgiving 10:00 AM."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own dated 2026-2027 Christmas schedule. The weekly Friday 12:05 PM is left alone (R17): nothing says it is cancelled.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "http://www.st-augustinechurch.com/s/Christmas-2026.pdf",
+          "said": "SOLEMNITY OF MARY, THE HOLY MOTHER OF GOD New Year's Day Thursday, December 31, 2026 7:00 PM (Vigil)",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:46:59Z",
+            "current_because": "Linked from the current homepage (read 2026-11-30) as 'the 2026-2027 Christmas Holiday Mass Schedule'; the PDF is headed 'CHRISTMAS MASS SCHEDULE 2026 - 2027' and every printed weekday fits 2026-27 (Thu Dec 24, Fri Dec 25, Thu Dec 31, Fri Jan 1). The homepage's weekly times match both bulletins.",
+            "bulletin": "79704446",
+            "fits_because": "7970444665 (Nov 15) prints no Christmas times (a missing mention, R6); its Sunday 9/11/7 and weekday 12:05 schedule matches the site, and holiday Masses at 10:00 AM fit its Thanksgiving 10:00 AM."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own dated 2026-2027 Christmas schedule; the weekly Thursday 12:05 PM is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "http://www.st-augustinechurch.com/s/Christmas-2026.pdf",
+          "said": "Friday, January 01, 2027 10:00 AM",
+          "schedule_check": {
+            "checked_at": "2026-12-01T04:46:59Z",
+            "current_because": "Linked from the current homepage (read 2026-11-30) as 'the 2026-2027 Christmas Holiday Mass Schedule'; the PDF is headed 'CHRISTMAS MASS SCHEDULE 2026 - 2027' and every printed weekday fits 2026-27 (Thu Dec 24, Fri Dec 25, Thu Dec 31, Fri Jan 1). The homepage's weekly times match both bulletins.",
+            "bulletin": "79704446",
+            "fits_because": "7970444665 (Nov 15) prints no Christmas times (a missing mention, R6); its Sunday 9/11/7 and weekday 12:05 schedule matches the site, and holiday Masses at 10:00 AM fit its Thanksgiving 10:00 AM."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own dated 2026-2027 Christmas schedule; the weekly Friday 12:05 PM is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-philadelphia",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79704446",
+          "page": 2,
+          "said": "Thursday, November 26, 2026 THANKSGIVING DAY 10:00 AM Fr. Morrissey"
+        }
+      ],
+      "rationale": "R17 records a cancellation only when stated, and nothing says 'cancelled' or 'only'. But the p2 celebrant list gives every Mass of each day and shows only 10:00 AM on Thanksgiving, as reviewers recorded cancellations for our-mother-of-good-counsel-bryn-mawr s21 ('One Mass') and our-lady-of-mount-carmel-doylestown s15 (a day schedule box); st-joseph-warrington s13 left the weekday slot alone. Leaning with R17 since this is a celebrant roster, not a schedule notice. The date has passed.",
+      "question": "Record Thanksgiving's (Thu Nov 26) 12:05 PM weekday Mass as cancelled, since the celebrant list gives only a 10:00 AM Mass that day?",
+      "options": [
+        {
+          "label": "No; keep the weekly slot (R17)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Record the cancellation",
+          "entry": {
+            "church_slug": "st-augustine-philadelphia",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "12:05",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving Day"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@b4953570c103",
+        "at": "2026-12-01T08:12:15Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0c9b0f650ead78af045fa278f20db4f8",
+    "today": "2026-11-15",
+    "revealed_at": "2026-12-01T04:48:49.033417+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7970444665de14609113681b0511164d56486fb7ac4519cadf3683425ce7bfb5",
+        "fetched_at": "2026-11-15T16:44:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "fc8bd0b7d3658689a8476c5805a927949ea8f84014c1ad074c57803be5695702",
+        "fetched_at": "2026-11-08T15:53:44Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001615,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:05 PM (LiveStreamed)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 AM, 11:00 AM & 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, November 26, 2026 THANKSGIVING DAY 10:00 AM Fr. Morrissey"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Monday, December 14, 2026 at 7:30 PM (Please note date change) Rev. Andrew Labatorio, C.I.C.M. Principal Celebrant"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-augustine-philadelphia",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Replaced by the 10:00 AM Thanksgiving Day Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, November 26, 2026 THANKSGIVING DAY 10:00 AM Fr. Morrissey"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0e16806cc49b91c783f2decc407c8a3203382db65c0422b23aa9e24c93fc9dbd",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o11"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "mass 2026-11-26 12:05 cancelled @st-augustine-philadelphia",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s9"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sun 10:00 @st-augustine-philadelphia",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "79704446",
+              "page": 1,
+              "said": "Sacrament of Reconciliation After Sunday Masses or Anytime by appointment."
+            }
+          ],
+          "why": "R10: confession timed relative to a Mass with no clock time is worked out per POLICY, Times: 1 hour after the 9:00 AM Mass starts, so 10:00 AM, with no end. The same line is printed in fc8bd0b7 p1, and the website also says 'After Sunday Masses'.",
+          "at": "2026-12-01T04:49:13Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s10"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sun 12:00 @st-augustine-philadelphia",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "79704446",
+              "page": 1,
+              "said": "Sacrament of Reconciliation After Sunday Masses or Anytime by appointment."
+            }
+          ],
+          "why": "R10: confession timed relative to a Mass with no clock time is worked out per POLICY, Times: 1 hour after the 11:00 AM Mass starts, so 12:00 PM, with no end. The same line is printed in fc8bd0b7 p1, and the website also says 'After Sunday Masses'.",
+          "at": "2026-12-01T04:49:17Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s11"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sun 20:00 @st-augustine-philadelphia",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "79704446",
+              "page": 1,
+              "said": "Sacrament of Reconciliation After Sunday Masses or Anytime by appointment."
+            }
+          ],
+          "why": "R10: confession timed relative to a Mass with no clock time is worked out per POLICY, Times: 1 hour after the 7:00 PM Mass starts, so 8:00 PM, with no end. The same line is printed in fc8bd0b7 p1, and the website also says 'After Sunday Masses'.",
+          "at": "2026-12-01T04:49:20Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 17:30 @st-augustine-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 20:30 @st-augustine-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 10:00 @st-augustine-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-31 19:00 @st-augustine-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 10:00 @st-augustine-philadelphia",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
