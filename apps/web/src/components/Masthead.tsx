@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { useDocumentLinks } from "@/lib/documentLinks";
+import { TAGLINE } from "@/copy";
 import { cn } from "@/lib/utils";
 
 interface MastheadProps {
@@ -17,7 +18,7 @@ interface MastheadProps {
 /** Site title block — wordmark and optional tagline. The wordmark links
  *  back to the map at `/`. */
 export function Masthead({
-  tagline = "Mass, Confession & Adoration times near you",
+  tagline = TAGLINE,
   compact = false,
   aside,
   className = "",
@@ -38,8 +39,8 @@ export function Masthead({
     );
   }
 
-  // The tagline is the <h1>: it carries the intent keywords ("Mass,
-  // Confession & Adoration times near you") that the branded wordmark lacks.
+  // The tagline is the <h1>: it says what the site is ("Catholic parish
+  // schedules"), which the branded wordmark doesn't.
   // On a phone it's read but not shown, so the map gets the room.
   return (
     <header className={cn("space-y-2", className)}>
