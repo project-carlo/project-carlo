@@ -1,0 +1,1159 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-star-of-the-sea-holy-savior-ocean-city",
+  "status": "ready",
+  "as_of": "2026-11-29T17:29:53Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T19:19:54Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: St. Mary Star of the Sea (Sun 7 AM, Mon-Thu 8:30 AM, Wed 9-12 Adoration/Benediction) and Holy Savior (Sat 3:30-4:30 Confession, Sat 5:15 PM, Sun 10 AM). The 'Off Season' schedule box is identical in all four issues (Nov 8-29) and gives no months, so no season is recorded (R15); update mode will catch the summer schedule. No open questions; Advent penance services are at other parishes.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+      "fetched_at": "2026-11-29T17:29:53Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3866d2b4efc34adf195237148f616045c1f97c6de85884d738a176feff186cc9",
+      "fetched_at": "2026-11-24T00:08:18Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b15dc5ed0d62967bb9b2bc776b578a146d4f0b2bc493a95f11231b9c143d1a82",
+      "fetched_at": "2026-11-15T16:15:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f3c70bb420d2941537cad277c3e92315bd03efcc2c03c076a8c913a8e697069d",
+      "fetched_at": "2026-11-08T15:41:04Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+      "bulletins": [
+        "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+        "3866d2b4efc34adf195237148f616045c1f97c6de85884d738a176feff186cc9",
+        "b15dc5ed0d62967bb9b2bc776b578a146d4f0b2bc493a95f11231b9c143d1a82",
+        "f3c70bb420d2941537cad277c3e92315bd03efcc2c03c076a8c913a8e697069d"
+      ],
+      "cached": false,
+      "cost_usd": 0.006619,
+      "at": "2026-12-02T19:23:32.783949+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-ocean-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "St. Mary Star of the Sea Church 200 S. Baltimore Avenue 7:00am Sunday — Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3866d2b4",
+          "page": 1,
+          "said": "St. Mary Star of the Sea Church 200 S. Baltimore Avenue 7:00am Sunday — Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b15dc5ed",
+          "page": 1,
+          "said": "St. Mary Star of the Sea Church 200 S. Baltimore Avenue 7:00am Sunday — Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3c70bb4",
+          "page": 1,
+          "said": "St. Mary Star of the Sea Church 200 S. Baltimore Avenue 7:00am Sunday — Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00am Sunday — Mass”"
+        }
+      ],
+      "rationale": "R1: printed under the St. Mary Star of the Sea heading of the schedule box in all four issues; the Nov 29 intentions list Sunday 7:00am St. Mary.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-ocean-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3866d2b4",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b15dc5ed",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3c70bb4",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 3,
+          "said": "Nov. 30 Monday 8:30am St. Mary ... Dec. 3 Thursday 8:30am St. Mary; Dec. 4 Friday (No Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday-Thursday — Daily Mass”"
+        }
+      ],
+      "rationale": "R1: St. Mary box of all four issues; the intentions confirm Mon-Thu at St. Mary and no Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-ocean-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3866d2b4",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b15dc5ed",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3c70bb4",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 3,
+          "said": "Nov. 30 Monday 8:30am St. Mary ... Dec. 3 Thursday 8:30am St. Mary; Dec. 4 Friday (No Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday-Thursday — Daily Mass”"
+        }
+      ],
+      "rationale": "R1: St. Mary box of all four issues; the intentions confirm Mon-Thu at St. Mary and no Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-ocean-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3866d2b4",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b15dc5ed",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3c70bb4",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 3,
+          "said": "Nov. 30 Monday 8:30am St. Mary ... Dec. 3 Thursday 8:30am St. Mary; Dec. 4 Friday (No Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday-Thursday — Daily Mass”"
+        }
+      ],
+      "rationale": "R1: St. Mary box of all four issues; the intentions confirm Mon-Thu at St. Mary and no Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-ocean-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3866d2b4",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b15dc5ed",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3c70bb4",
+          "page": 1,
+          "said": "8:30am Monday-Thursday — Daily Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 3,
+          "said": "Nov. 30 Monday 8:30am St. Mary ... Dec. 3 Thursday 8:30am St. Mary; Dec. 4 Friday (No Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday-Thursday — Daily Mass”"
+        }
+      ],
+      "rationale": "R1: St. Mary box of all four issues; the intentions confirm Mon-Thu at St. Mary and no Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-ocean-city",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "9:00am-12:00pm Wednesday — Adoration/Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3866d2b4",
+          "page": 1,
+          "said": "9:00am-12:00pm Wednesday — Adoration/Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b15dc5ed",
+          "page": 1,
+          "said": "9:00am-12:00pm Wednesday — Adoration/Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3c70bb4",
+          "page": 1,
+          "said": "9:00am-12:00pm Wednesday — Adoration/Benediction"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00am-12:00pm Wednesday — Adoration/Benediction”"
+        }
+      ],
+      "rationale": "R1: St. Mary box of all four issues; POLICY records Benediction as the note of one Adoration event.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-savior-ocean-city",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "Holy Savior Mission Church 1705 Philadelphia Avenue 3:30-4:30pm Saturday — Confession"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3866d2b4",
+          "page": 1,
+          "said": "Holy Savior Mission Church 1705 Philadelphia Avenue 3:30-4:30pm Saturday — Confession"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b15dc5ed",
+          "page": 1,
+          "said": "Holy Savior Mission Church 1705 Philadelphia Avenue 3:30-4:30pm Saturday — Confession"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3c70bb4",
+          "page": 1,
+          "said": "Holy Savior Mission Church 1705 Philadelphia Avenue 3:30-4:30pm Saturday — Confession"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "Confessions Saturday: 3:30-4:30pm (none following Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3:30-4:30pm Saturday — Confession”"
+        }
+      ],
+      "rationale": "R1: under the Holy Savior heading in all four issues; the Confessions box gives the same hours.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-savior-ocean-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "5:15pm Saturday — (Vigil) Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3866d2b4",
+          "page": 1,
+          "said": "5:15pm Saturday — (Vigil) Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b15dc5ed",
+          "page": 1,
+          "said": "5:15pm Saturday — (Vigil) Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3c70bb4",
+          "page": 1,
+          "said": "5:15pm Saturday — (Vigil) Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 3,
+          "said": "Nov. 28 Saturday 5:15pm Holy Savior"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:15pm Saturday — (Vigil) Mass”"
+        }
+      ],
+      "rationale": "R1: Holy Savior box of all four issues; the intentions place it at Holy Savior.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-savior-ocean-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "10:00am Sunday — Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3866d2b4",
+          "page": 1,
+          "said": "10:00am Sunday — Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b15dc5ed",
+          "page": 1,
+          "said": "10:00am Sunday — Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f3c70bb4",
+          "page": 1,
+          "said": "10:00am Sunday — Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 3,
+          "said": "Nov. 29 Sunday 10:00am Holy Savior"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00am Sunday — Mass”"
+        }
+      ],
+      "rationale": "R1: Holy Savior box of all four issues; the intentions place it at Holy Savior.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 1,
+          "said": "8:00am Monday-Thursday — Rosary prayed before Mass"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aa8d1637",
+          "page": 2,
+          "said": "combined Advent Penance Service with St. Luke's Parish on Wednesday, December 9 at 6:00pm at St. Luke Church ... Monday, December 7 at 6:00pm at St. John Neumann Church (Berlin) ... Tuesday, December 15 at 5:00pm at St. Ann Church (Bethany Beach)"
+        }
+      ],
+      "rationale": "R22: all three Advent Penance Services are at other parishes' churches (St. Luke, St. John Neumann, St. Ann), none at St. Mary or Holy Savior.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "28255901bb0819283a07f0e51c3840aa",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T19:23:32.783949+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "aa8d1637eca3e937bf081d8d94b5c2e85d30b86ed30cbca792925822a3e1e565",
+        "fetched_at": "2026-11-29T17:29:53Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3866d2b4efc34adf195237148f616045c1f97c6de85884d738a176feff186cc9",
+        "fetched_at": "2026-11-24T00:08:18Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "b15dc5ed0d62967bb9b2bc776b578a146d4f0b2bc493a95f11231b9c143d1a82",
+        "fetched_at": "2026-11-15T16:15:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "f3c70bb420d2941537cad277c3e92315bd03efcc2c03c076a8c913a8e697069d",
+        "fetched_at": "2026-11-08T15:41:04Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006619,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-ocean-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00am Sunday — Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00am Sunday — Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00am Sunday — Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "7:00am Sunday — Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-ocean-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-ocean-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-ocean-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-ocean-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "8:30am Monday-Thursday — Daily Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-savior-ocean-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:15pm Saturday — (Vigil) Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:15pm Saturday — (Vigil) Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5:15pm Saturday — (Vigil) Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "5:15pm Saturday — (Vigil) Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-savior-ocean-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00am Sunday — Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00am Sunday — Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00am Sunday — Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "10:00am Sunday — Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-ocean-city",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "None following Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions Saturday: 3:30-4:30pm (none following Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions Saturday: 3:30-4:30pm (none following Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions Saturday: 3:30-4:30pm (none following Mass)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confessions Saturday: 3:30-4:30pm (none following Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-savior-ocean-city",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3:30-4:30pm Saturday — Confession"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3:30-4:30pm Saturday — Confession"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "3:30-4:30pm Saturday — Confession"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "3:30-4:30pm Saturday — Confession"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-ocean-city",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00am-12:00pm Wednesday — Adoration/Benediction"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00am-12:00pm Wednesday — Adoration/Benediction"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00am-12:00pm Wednesday — Adoration/Benediction"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "9:00am-12:00pm Wednesday — Adoration/Benediction"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "39b11b050d00464233dc4699cf4f861fb0ebffd6a194252bbb31951358c4781c",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o8"
+        ],
+        "slots": [],
+        "opinion_said": "confession Sat 15:30-16:30 @st-mary-star-of-the-sea-ocean-city",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "aa8d1637",
+              "page": 1,
+              "said": "Holy Savior Mission Church 1705 Philadelphia Avenue 3:30-4:30pm Saturday — Confession"
+            }
+          ],
+          "why": "R1, POLICY Final source checks: the church-specific Holy Savior heading of the schedule box (all four issues) places the Saturday 3:30-4:30pm Confession at Holy Savior (slot s7); the St. Mary heading lists no Confession. The separate 'Confessions Saturday: 3:30-4:30pm' box is a parish-wide sacraments summary of the same time, with no church named, so it is not a second Confession at St. Mary.",
+          "at": "2026-12-02T19:23:49Z"
+        }
+      }
+    ]
+  }
+}
