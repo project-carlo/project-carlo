@@ -1,0 +1,812 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-dennis-galena",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:46:02Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T11:29:38Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. Dennis, Galena MD. All four issues (Nov 8-29) are only images. Three print the same p1 box: Sun 8 AM, Sun 11 AM Spanish, Thu/Fri 8:30 AM, and Sunday confession 7:00-7:30 AM. The intentions and website agree. Dated: the Dec 12 Guadalupe Mass at 5:30 PM. Open: the day of the Spanish confession 10-10:30 AM. First Friday Adoration is left out because no time is printed.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+      "fetched_at": "2026-11-29T17:46:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c9c198b7636257edf6432144bafcb0e32e4a0d438240589c25a8368443a4df42",
+      "fetched_at": "2026-11-24T00:03:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e5ee7adf1c5d28b3f89ddb6098671d6d29b6c7417cb39fff031f7776eebe324d",
+      "fetched_at": "2026-11-15T16:38:06Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e0f6bfa94e634e87960c51daa8b6fe848a01f8c793865be6273b3b1e34e1a2b8",
+      "fetched_at": "2026-11-08T15:52:16Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+      "bulletins": [
+        "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+        "c9c198b7636257edf6432144bafcb0e32e4a0d438240589c25a8368443a4df42",
+        "e5ee7adf1c5d28b3f89ddb6098671d6d29b6c7417cb39fff031f7776eebe324d",
+        "e0f6bfa94e634e87960c51daa8b6fe848a01f8c793865be6273b3b1e34e1a2b8"
+      ],
+      "cached": false,
+      "cost_usd": 0.002855,
+      "at": "2026-12-02T11:32:34.811585+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dennis-galena",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e5ee7adf",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0f6bfa9",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday 8 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 5,
+          "said": "Sunday, 8:00 am December 6, 2026"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of the Nov 29, Nov 15 and Nov 8 issues and in every issue's intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dennis-galena",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 1,
+          "said": "Thursday & Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e5ee7adf",
+          "page": 1,
+          "said": "Thursday & Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0f6bfa9",
+          "page": 1,
+          "said": "Thursday & Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 5,
+          "said": "Thursday, 8:30 am December 3, 2026 / Friday, 8:30 am December 4, 2026"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday & Friday 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of three issues and in all four issues' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dennis-galena",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 1,
+          "said": "Thursday & Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e5ee7adf",
+          "page": 1,
+          "said": "Thursday & Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0f6bfa9",
+          "page": 1,
+          "said": "Thursday & Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 5,
+          "said": "Thursday, 8:30 am December 3, 2026 / Friday, 8:30 am December 4, 2026"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday & Friday 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of three issues and in all four issues' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dennis-galena",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 1,
+          "said": "HISPANIC MASS Sunday 11am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e5ee7adf",
+          "page": 1,
+          "said": "HISPANIC MASS Sunday 11am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0f6bfa9",
+          "page": 1,
+          "said": "HISPANIC MASS Sunday 11am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 5,
+          "said": "Sunday, 11:00 am December 6, 2026"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “HISPANIC MASS\nSunday 11am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of three issues and in every issue's intentions; the website gives 'Spanish Mass on Sundays: at 11:00 am'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dennis-galena",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "07:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 1,
+          "said": "RECONCILIATION: Sunday 7:00-7:30 am or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e5ee7adf",
+          "page": 1,
+          "said": "RECONCILIATION: Sunday 7:00-7:30 am or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0f6bfa9",
+          "page": 1,
+          "said": "RECONCILIATION: Sunday 7:00-7:30 am or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:00-7:30 am or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of three issues; the website agrees ('Confession on Sundays: 7:00 am – 7:30 am'). 'By appointment' has no time (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 1,
+          "said": "RECONCILIATION: Sunday 7:00-7:30 am or by appointment / Confesiones en Español de 10 a 10:30 am o con previa cita"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e5ee7adf",
+          "page": 1,
+          "said": "RECONCILIATION: Sunday 7:00-7:30 am or by appointment / Confesiones en Español de 10 a 10:30 am o con previa cita"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0f6bfa9",
+          "page": 1,
+          "said": "RECONCILIATION: Sunday 7:00-7:30 am or by appointment / Confesiones en Español de 10 a 10:30 am o con previa cita"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Confesiones en Español de 10 a 10:30 am o con previa cita”"
+        }
+      ],
+      "rationale": "R30: the line follows 'Sunday 7:00-7:30 am' under RECONCILIATION and ends right before the Sunday 11am Hispanic Mass, so Sunday is the likely day, but it names none (POLICY, Dates: don't guess). The website lists only the Sunday 7:00-7:30 confession. Leaning Sunday because the line follows the Sunday entry and fits the Spanish Mass's time.",
+      "question": "Spanish confession 'de 10 a 10:30 am' names no day. Record it on Sundays, before the 11 AM Spanish Mass?",
+      "options": [
+        {
+          "label": "Sundays 10:00-10:30 AM",
+          "entry": {
+            "church_slug": "st-dennis-galena",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:00",
+            "end_time": "10:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dennis-galena",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 4,
+          "said": "Day of Our Lady of Guadalupe SATURDAY, DECEMBER 12 5:00 PM - ROSARY 5:30 PM - MASS 6:30 PM - MAÑANITAS ... ST. DENNIS CHURCH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “SATURDAY, DECEMBER 12\n5:30 PM – MASS”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass at St. Dennis after as_of. The Rosary and Mañanitas are not Mass, Confession or Adoration (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 2,
+          "said": "Note that there is no Bible Study on First Fridays due to Eucharistic Adoration."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c9c198b7",
+          "page": 2,
+          "said": "Note that there is no Bible Study on First Fridays due to Eucharistic Adoration."
+        }
+      ],
+      "rationale": "R26: First Friday Eucharistic Adoration is mentioned only in passing, with no time in any of the four issues or on the homepage. Bible Study runs Fridays 9-10:30 am, which suggests a morning Adoration, but no time is printed. Update mode can add it when a time is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b502c863",
+          "page": 1,
+          "said": "LIVE STREAM MASS: Saturdays at 4pm, Tuesday & Wednesday at 8:30 am. www.youtube.com/c/StPolycarpSmyrnaDE"
+        }
+      ],
+      "rationale": "R22: these are St. Polycarp's (Smyrna, DE) Masses, listed under 'PARISH OFFICE—ST. POLYCARP'. That is another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "68e0a08f660bc08211ed3043ad759573",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T11:32:34.811585+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "b502c8633a120111bace6b72c4be00a02d32c7f539d155d3229cde07b117c0ee",
+        "fetched_at": "2026-11-29T17:46:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c9c198b7636257edf6432144bafcb0e32e4a0d438240589c25a8368443a4df42",
+        "fetched_at": "2026-11-24T00:03:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e5ee7adf1c5d28b3f89ddb6098671d6d29b6c7417cb39fff031f7776eebe324d",
+        "fetched_at": "2026-11-15T16:38:06Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "e0f6bfa94e634e87960c51daa8b6fe848a01f8c793865be6273b3b1e34e1a2b8",
+        "fetched_at": "2026-11-08T15:52:16Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002855,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-dennis-galena",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Sunday, 8:00 am November 29, 2026"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 8 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-dennis-galena",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Hispanic Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "HISPANIC MASS\nSunday 11am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Sunday, 11:00 am November 29, 2026"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "HISPANIC MASS\nSunday 11am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "HISPANIC MASS\nSunday 11am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-dennis-galena",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday & Friday 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Thursday, 8:30 am November 26, 2026"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday & Friday 8:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Thursday & Friday 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-dennis-galena",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday & Friday 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Friday, 8:30 am November 27, 2026"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday & Friday 8:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Thursday & Friday 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-dennis-galena",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "07:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:00-7:30 am or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:00-7:30 am or by appointment"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 7:00-7:30 am or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-dennis-galena",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confesiones en Español de 10 a 10:30 am o con previa cita"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confesiones en Español de 10 a 10:30 am o con previa cita"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confesiones en Español de 10 a 10:30 am o con previa cita"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-dennis-galena",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "SATURDAY, DECEMBER 12\n5:30 PM – MASS"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "6512ed9b457dd3d12abaf87371b475d10fe59800c6701f431e3278efb664216a",
+    "differences": []
+  }
+}
