@@ -1,0 +1,2464 @@
+{
+  "schema_version": 1,
+  "parish_slug": "incarnation-st-james-ewing",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:09:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:02:15Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches, Incarnation (Ewing) and St. James (Trenton). Weekend, weekday and Saturday Confession times agree in all four issues, the intentions and the website. Dated December holy-day, Christmas, penance service and Dec 4 Adoration come from the newest issue. Open: a First Friday Adoration line found only in the PDF's hidden text layer, and a Dec 3 10 AM intentions line that looks copied from Thanksgiving week.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+      "fetched_at": "2026-11-29T17:09:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "863dd2802da6c5fadbc5e9fa98c5d236b7093a42ae2903a1afb8169de75f414e",
+      "fetched_at": "2026-11-24T00:09:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "288e15d6a9f31fe81b78d29101ee51ca4c8d6645dd79223786534e0075eb17f0",
+      "fetched_at": "2026-11-15T16:17:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "60c5683d994c8fa881b3c7df8300f043e29ff882ee6f20c7a9b7dfa7f088368d",
+      "fetched_at": "2026-11-08T15:42:58Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+      "bulletins": [
+        "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+        "863dd2802da6c5fadbc5e9fa98c5d236b7093a42ae2903a1afb8169de75f414e",
+        "288e15d6a9f31fe81b78d29101ee51ca4c8d6645dd79223786534e0075eb17f0",
+        "60c5683d994c8fa881b3c7df8300f043e29ff882ee6f20c7a9b7dfa7f088368d"
+      ],
+      "cached": false,
+      "cost_usd": 0.010153,
+      "at": "2026-12-02T00:05:50.237414+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "SATURDAY 4:00pm @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "SATURDAY 4:00pm @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "SATURDAY 4:00pm @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "SATURDAY 4:00pm @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "SATURDAY, DECEMBER 5, 2026 I 4:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY\n4:00pm @ Incarnation”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in every week's intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "SUNDAY 7:30am | 11:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "SUNDAY 7:30am | 11:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "SUNDAY 7:30am | 11:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "SUNDAY 7:30am | 11:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 6, 2026 I 7:30 ... I 11:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY\n7:30am | 11:00am @ Incarnation”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in every week's intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "SUNDAY 7:30am | 11:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "SUNDAY 7:30am | 11:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "SUNDAY 7:30am | 11:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "SUNDAY 7:30am | 11:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 6, 2026 I 7:30 ... I 11:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY\n7:30am | 11:00am @ Incarnation”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in every week's intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "SUNDAY 9:30am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "SUNDAY 9:30am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "SUNDAY 9:30am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "SUNDAY 9:30am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "SJ 9:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY\n9:30am @ St. James”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in every week's intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30, 2026 I 8:00 / WEDNESDAY, DECEMBER 2 I 8:00 / FRIDAY, DECEMBER 4 I 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30, 2026 I 8:00 / WEDNESDAY, DECEMBER 2 I 8:00 / FRIDAY, DECEMBER 4 I 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30, 2026 I 8:00 / WEDNESDAY, DECEMBER 2 I 8:00 / FRIDAY, DECEMBER 4 I 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "TUESDAY, DECEMBER 1, 2026 SJ 8:00 / SATURDAY, DECEMBER 5 SJ 8:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 3,
+          "said": "THURSDAY, NOVEMBER 19/12, 2026 SJ 8:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 3,
+          "said": "THURSDAY, NOVEMBER 19/12, 2026 SJ 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the intentions (Thursday SJ 8:00 on Nov 12 and 19); the website agrees. For the Dec 3 intentions line see the separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "TUESDAY, DECEMBER 1, 2026 SJ 8:00 / SATURDAY, DECEMBER 5 SJ 8:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 3,
+          "said": "THURSDAY, NOVEMBER 19/12, 2026 SJ 8:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 3,
+          "said": "THURSDAY, NOVEMBER 19/12, 2026 SJ 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the intentions (Thursday SJ 8:00 on Nov 12 and 19); the website agrees. For the Dec 3 intentions line see the separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "TUESDAY, THURSDAY, SATURDAY 8:00am @ St. James"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "TUESDAY, DECEMBER 1, 2026 SJ 8:00 / SATURDAY, DECEMBER 5 SJ 8:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 3,
+          "said": "THURSDAY, NOVEMBER 19/12, 2026 SJ 8:00"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 3,
+          "said": "THURSDAY, NOVEMBER 19/12, 2026 SJ 8:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four issues and in the intentions (Thursday SJ 8:00 on Nov 12 and 19); the website agrees. For the Dec 3 intentions line see the separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "SATURDAY 4:00pm @ Incarnation Confession 3:00-3:45 or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "SATURDAY 4:00pm @ Incarnation Confession 3:00-3:45 or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "SATURDAY 4:00pm @ Incarnation Confession 3:00-3:45 or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "SATURDAY 4:00pm @ Incarnation Confession 3:00-3:45 or by appointment"
+        },
+        {
+          "source": "website",
+          "url": "https://www.incarnationstjames.org/reconciliation",
+          "said": "Confessions are available every Saturday afternoon at the Incarnation worship site from 3:00 – 3:45 p.m. or by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY\n4:00pm @ Incarnation\nConfession 3:00-3:45\nor by appointment”"
+        }
+      ],
+      "rationale": "R1: printed under Saturday at Incarnation in all four issues; the website places it at Incarnation.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "SUNDAY ... Confession by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "SUNDAY ... Confession by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "SUNDAY ... Confession by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation Adoration follows on First Fridays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation Adoration follows on First Fridays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "288e15d6",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation Adoration follows on First Fridays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "60c5683d",
+          "page": 1,
+          "said": "MONDAY, WEDNESDAY, FRIDAY 8:00am @ Incarnation Adoration follows on First Fridays"
+        }
+      ],
+      "rationale": "R30: the line exists only in duplicate copies of the schedule box in the PDF's text layer; the box actually printed on p1 of the newest issue (rendered) omits it, and also omits 'Confession by appointment' on Sunday, so it reads as a stale hidden template. The First Friday this issue covers (Dec 4) has Adoration at 7:00 PM instead (latest p4), and the website's schedule and reconciliation pages mention no Adoration. Leaning leave out.",
+      "question": "Add First Friday Adoration after the 8 AM Mass at Incarnation (8:30 AM)?",
+      "options": [
+        {
+          "label": "First Fridays 8:30 AM",
+          "entry": {
+            "church_slug": "incarnation-ewing",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "after the 8:00 AM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 3,
+          "said": "THURSDAY, DECEMBER 3, 2026 I 10:00 Pastor's Intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 3,
+          "said": "THURSDAY, NOVEMBER 26, 2026-THANKSGIVING I 10:00 Jeff Guelcher"
+        }
+      ],
+      "rationale": "R39: Thursday Mass is 8:00 AM at St. James in every box (latest p1) and in the Nov 12 and 19 intentions. 'I 10:00' was the Thanksgiving Mass (863dd280 p4 'Mass for Thanksgiving Day November 26 10:00AM Incarnation Church'); the Dec 3 line looks carried over from that week's template, and nothing announces a change. If it is real, the Dec 3 8 AM at St. James would also be off. Leaning leave out; the weekly Thursday 8 AM stays.",
+      "question": "Add a 10:00 AM Mass at Incarnation on Thursday, December 3?",
+      "options": [
+        {
+          "label": "Dec 3 10:00 AM at Incarnation",
+          "entry": {
+            "church_slug": "incarnation-ewing",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "with Evening Prayer"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 4,
+          "said": "ADORATION of the EUCHARIST and EVENING PRAYER Dec. 4 7:00PM INCARNATION CHURCH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 4,
+          "said": "ADORATION of the EUCHARIST and EVENING PRAYER Dec. 4 7:00PM INCARNATION CHURCH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “ADORATION of the EUCHARIST and EVENING PRAYER\nDec. 4\n7:00PM\nINCARNATION CHURCH”"
+        }
+      ],
+      "rationale": "R1, R13: a dated poster in the last two issues; it does not say First Friday, so it is dated. No end time is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "Monday, December 7, Vigil Mass, 6:00pm at Incarnation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Monday, December 7, Vigil Mass, 6:00pm at Incarnation”"
+        }
+      ],
+      "rationale": "R1, R40: the dated December schedule gives 6:00 PM; the box's generic 'Vigil 7:00pm' has no date, and the specific card wins for this date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "Tuesday, December 8, Holy Day Mass, 12:15pm Incarnation / Tuesday, December 8, Holy Day Mass, 7:00pm, Incarnation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Tuesday, December 8, Holy Day Mass, 12:15pm Incarnation”"
+        }
+      ],
+      "rationale": "R1: the dated December holiday schedule. The 8:00 AM at St. James that day is the weekly Tuesday Mass (POLICY, Weekly or dated 6/7), not recorded again.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "Tuesday, December 8, Holy Day Mass, 12:15pm Incarnation / Tuesday, December 8, Holy Day Mass, 7:00pm, Incarnation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Tuesday, December 8, Holy Day Mass, 7:00pm, Incarnation”"
+        }
+      ],
+      "rationale": "R1: the dated December holiday schedule. The 8:00 AM at St. James that day is the weekly Tuesday Mass (POLICY, Weekly or dated 6/7), not recorded again.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Penance Service"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "ADVENT PENANCE SERVICE Saturday, December 12, 10:00am at Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 4,
+          "said": "ADVENT PENANCE SERVICE SAT. DEC. 12 WHEN: 10:00AM WHERE: INCARNATION CHURCH"
+        },
+        {
+          "source": "website",
+          "url": "https://www.incarnationstjames.org/reconciliation",
+          "said": "Seasonal communal penances services are scheduled during Advent and Lenten Season. Individual Confession is required for absolution to be given."
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “ADVENT PENANCE SERVICE\nSaturday, December 12, 10:00am at Incarnation”"
+        }
+      ],
+      "rationale": "R1, POLICY (Penance is Confession): a dated penance service with individual confession; no end time is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "SIMBANG GABI MASS Thursday, December 17, 7:00pm at Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "863dd280",
+          "page": 5,
+          "said": "Simbang Gabi Mass Thursday evening, December 17"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “SIMBANG GABI MASS\nThursday, December 17, 7:00pm at Incarnation”"
+        }
+      ],
+      "rationale": "R1: the dated December schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "CHRISTMAS EVE Thursday, December 24, 4:00pm at Incarnation"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 4,
+          "said": "Dec 24 @ 4PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Thursday, December 24, 4:00pm at Incarnation”"
+        }
+      ],
+      "rationale": "R1: the dated December schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "Friday, December 25, 7:30am at Incarnation / Friday, December 25, 11:00am at Incarnation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Friday, December 25, 7:30am at Incarnation”"
+        }
+      ],
+      "rationale": "R1: the dated December schedule. The weekly Friday 8:00 AM is left alone: no source cancels it (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "Friday, December 25, 7:30am at Incarnation / Friday, December 25, 11:00am at Incarnation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Friday, December 25, 11:00am at Incarnation”"
+        }
+      ],
+      "rationale": "R1: the dated December schedule. The weekly Friday 8:00 AM is left alone: no source cancels it (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "Friday, December 25, 9:30am at St James"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Friday, December 25, 9:30am at St James”"
+        }
+      ],
+      "rationale": "R1: the dated December schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-26",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "Saturday, December 26, NO MORNING MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James”"
+        }
+      ],
+      "rationale": "R1, R16: the only Saturday morning Mass is 8:00 AM at St. James (p1), so 'no morning Mass' cancels it on that date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-james-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "NEW YEAR'S EVE Thursday, December 31, 10:00am at St James"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Thursday, December 31, 10:00am at St James”"
+        }
+      ],
+      "rationale": "R1, R17: dated Mass recorded; the weekly Thursday 8:00 AM is not stated cancelled, so it is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, the Holy Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "eacd1a1c",
+          "page": 5,
+          "said": "MARY, THE HOLY MOTHER OF GOD Friday, January 1, 2027, 10:00am at Incarnation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Friday, January 1, 2027, 10:00am at Incarnation”"
+        }
+      ],
+      "rationale": "R1, R17: dated Mass recorded; the weekly Friday 8:00 AM is not stated cancelled, so it is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "80c296cf89a067dc0c74cc36d5999ac3",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T00:05:50.237414+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "eacd1a1c7a772695a671816f566ef86312ea77d7358c4b9dd90cc5210ebc1b41",
+        "fetched_at": "2026-11-29T17:09:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "863dd2802da6c5fadbc5e9fa98c5d236b7093a42ae2903a1afb8169de75f414e",
+        "fetched_at": "2026-11-24T00:09:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "288e15d6a9f31fe81b78d29101ee51ca4c8d6645dd79223786534e0075eb17f0",
+        "fetched_at": "2026-11-15T16:17:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "60c5683d994c8fa881b3c7df8300f043e29ff882ee6f20c7a9b7dfa7f088368d",
+        "fetched_at": "2026-11-08T15:42:58Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.010153,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY\n4:00pm @ Incarnation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY\n4:00pm @ Incarnation"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY\n4:00pm @ Incarnation"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SATURDAY\n4:00pm @ Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY\n7:30am | 11:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY\n7:30am | 11:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY\n7:30am | 11:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SUNDAY\n7:30am | 11:00am @ Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY\n7:30am | 11:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY\n7:30am | 11:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY\n7:30am | 11:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SUNDAY\n7:30am | 11:00am @ Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-james-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY\n9:30am @ St. James"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY\n9:30am @ St. James"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY\n9:30am @ St. James"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SUNDAY\n9:30am @ St. James"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-james-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-james-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-james-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY\n4:00pm @ Incarnation\nConfession 3:00-3:45\nor by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY\n4:00pm @ Incarnation\nConfession 3:00-3:45\nor by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY\n4:00pm @ Incarnation\nConfession 3:00-3:45\nor by appointment"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "SATURDAY\n4:00pm @ Incarnation\nConfession 3:00-3:45\nor by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation\nAdoration follows on First Fridays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation\nAdoration follows on First Fridays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation\nAdoration follows on First Fridays"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "MONDAY, WEDNESDAY, FRIDAY\n8:00am @ Incarnation\nAdoration follows on First Fridays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "THURSDAY, DECEMBER 3, 2026\nI 10:00 Pastor’s Intentions"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Monday, December 7, Vigil Mass, 6:00pm at Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Tuesday, December 8, Holy Day Mass, 12:15pm Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Tuesday, December 8, Holy Day Mass, 7:00pm, Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "SIMBANG GABI MASS\nThursday, December 17, 7:00pm at Incarnation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Simbang Gabi Mass\nThursday evening, December 17,\n2026\nIncarnation Worship Site\n7:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Thursday, December 24, 4:00pm at Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Friday, December 25, 7:30am at Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-james-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Friday, December 25, 9:30am at St James"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Friday, December 25, 11:00am at Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-james-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Thursday, December 31, 10:00am at St James"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Mary, the Holy Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Friday, January 1, 2027, 10:00am at Incarnation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "ADVENT PENANCE SERVICE\nSaturday, December 12, 10:00am at Incarnation"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "ADVENT PENANCE SERVICE\nSAT. DEC. 12\nWHEN: 10:00AM\nWHERE: INCARNATION CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "incarnation-ewing",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Evening Prayer",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "ADORATION of the EUCHARIST and EVENING PRAYER\nDec. 4\n7:00PM\nINCARNATION CHURCH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "ADORATION of the EUCHARIST and EVENING PRAYER\nDec. 4\n7:00PM\nINCARNATION CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-james-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-26",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY, THURSDAY, SATURDAY\n8:00am @ St. James"
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Saturday, December 26, NO MORNING MASS"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "12f26565e8229f7b7126efc130f8a6d694b85e501f1c9e59602c6edb2ccf2ffb",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "adoration Fri 08:30 @incarnation-ewing first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "mass 2026-12-03 10:00 @incarnation-ewing",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
