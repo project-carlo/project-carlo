@@ -1,0 +1,3575 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-ann-st-thomas-wilmington",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:15:42Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T09:37:46Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches, St. Ann and St. Thomas the Apostle. The weekly Mass, confession and daily 7-7 adoration-chapel times are the same in the front-page boxes of all three text bulletins read (Nov 15, 22, 29); St. Thomas's Saturday 5 PM vigil ended Nov 1 (sainttom.org is stale). Dated: Advent confessions and Christmas Masses. Open: whether the Dec 14 Advent confessions printed on the St. Thomas page are also at St. Thomas.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+      "fetched_at": "2026-11-29T17:15:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f1cae773a75b377bdeef5d53a9b8b958e46b7e7a6213c94e9e705fb55c543bf9",
+      "fetched_at": "2026-11-24T00:10:35Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "540025fdad465c9dca33e9b914fbfa839cf0d8c755081ef85bd3755264b90c2f",
+      "fetched_at": "2026-11-15T15:56:16Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "42939068aa9223b2ee6efa785061f03d4ed7a8892fb0c77cc734c4c51cf1c9ac",
+      "fetched_at": "2026-11-08T15:26:01Z",
+      "published_date": null,
+      "read": false
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+      "bulletins": [
+        "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+        "f1cae773a75b377bdeef5d53a9b8b958e46b7e7a6213c94e9e705fb55c543bf9",
+        "540025fdad465c9dca33e9b914fbfa839cf0d8c755081ef85bd3755264b90c2f",
+        "42939068aa9223b2ee6efa785061f03d4ed7a8892fb0c77cc734c4c51cf1c9ac"
+      ],
+      "cached": false,
+      "cost_usd": 0.00725,
+      "at": "2026-12-02T09:42:23.406989+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Saturday 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Saturday 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Saturday 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Ann's schedule box on the front page of all three bulletins read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m., 10:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Ann's schedule box on the front page of all three bulletins read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Sunday 7:30 a.m., 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m., 10:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Ann's schedule box on the front page of all three bulletins read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon.-Fri. 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Ann's schedule box on the front page of all three bulletins read; the intentions (p4) list each weekday 8:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon.-Fri. 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Ann's schedule box on the front page of all three bulletins read; the intentions (p4) list each weekday 8:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon.-Fri. 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Ann's schedule box on the front page of all three bulletins read; the intentions (p4) list each weekday 8:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon.-Fri. 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Ann's schedule box on the front page of all three bulletins read; the intentions (p4) list each weekday 8:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Ann Mass Schedule Mon.-Fri. 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon.-Fri. 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Ann's schedule box on the front page of all three bulletins read; the intentions (p4) list each weekday 8:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Confessional in the church vestibule"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "Confessions Schedule Saturday 8:30-9:30 a.m. Confessional located in the vestibule of the church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "Confessions Schedule Saturday 8:30-9:30 a.m. Confessional located in the vestibule of the church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "Confessions Schedule Saturday 8:30-9:30 a.m. Confessional located in the vestibule of the church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:30-9:30 a.m. Confessional located in the vestibule of the church”"
+        }
+      ],
+      "rationale": "R1: printed in St. Ann's schedule box in all three bulletins read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Adoration Chapel, behind the church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/divine-mercy-adoration-chapel",
+          "said": "The Blessed Sacrament is exposed 7 days a week. The chapel is open 7 days a week from 7am until 7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish calls it its Eucharistic adoration chapel, on St. Ann's grounds behind the church, open 7 a.m.-7 p.m. daily in all three bulletins; the parish website says the Blessed Sacrament is exposed 7 days a week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Adoration Chapel, behind the church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/divine-mercy-adoration-chapel",
+          "said": "The Blessed Sacrament is exposed 7 days a week. The chapel is open 7 days a week from 7am until 7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish calls it its Eucharistic adoration chapel, on St. Ann's grounds behind the church, open 7 a.m.-7 p.m. daily in all three bulletins; the parish website says the Blessed Sacrament is exposed 7 days a week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Adoration Chapel, behind the church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/divine-mercy-adoration-chapel",
+          "said": "The Blessed Sacrament is exposed 7 days a week. The chapel is open 7 days a week from 7am until 7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish calls it its Eucharistic adoration chapel, on St. Ann's grounds behind the church, open 7 a.m.-7 p.m. daily in all three bulletins; the parish website says the Blessed Sacrament is exposed 7 days a week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Adoration Chapel, behind the church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/divine-mercy-adoration-chapel",
+          "said": "The Blessed Sacrament is exposed 7 days a week. The chapel is open 7 days a week from 7am until 7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish calls it its Eucharistic adoration chapel, on St. Ann's grounds behind the church, open 7 a.m.-7 p.m. daily in all three bulletins; the parish website says the Blessed Sacrament is exposed 7 days a week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Adoration Chapel, behind the church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/divine-mercy-adoration-chapel",
+          "said": "The Blessed Sacrament is exposed 7 days a week. The chapel is open 7 days a week from 7am until 7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish calls it its Eucharistic adoration chapel, on St. Ann's grounds behind the church, open 7 a.m.-7 p.m. daily in all three bulletins; the parish website says the Blessed Sacrament is exposed 7 days a week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Adoration Chapel, behind the church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/divine-mercy-adoration-chapel",
+          "said": "The Blessed Sacrament is exposed 7 days a week. The chapel is open 7 days a week from 7am until 7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish calls it its Eucharistic adoration chapel, on St. Ann's grounds behind the church, open 7 a.m.-7 p.m. daily in all three bulletins; the parish website says the Blessed Sacrament is exposed 7 days a week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Adoration Chapel, behind the church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 2,
+          "said": "Adorers for Eucharistic Adoration ... our adoration chapel ... The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/divine-mercy-adoration-chapel",
+          "said": "The Blessed Sacrament is exposed 7 days a week. The chapel is open 7 days a week from 7am until 7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day.”"
+        }
+      ],
+      "rationale": "R38, R1: the parish calls it its Eucharistic adoration chapel, on St. Ann's grounds behind the church, open 7 a.m.-7 p.m. daily in all three bulletins; the parish website says the Blessed Sacrament is exposed 7 days a week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Sunday 8:00 a.m. and 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Sunday 8:00 a.m. and 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Sunday 8:00 a.m. and 10:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 a.m. and 10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Thomas's schedule box on the front page of all three bulletins read; intentions (p6) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Sunday 8:00 a.m. and 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Sunday 8:00 a.m. and 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Sunday 8:00 a.m. and 10:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 a.m. and 10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Thomas's schedule box on the front page of all three bulletins read; intentions (p6) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Tues.-Thurs. 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Tues.-Thurs. 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Tues.-Thurs. 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tues.-Thurs. 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Thomas's schedule box on the front page of all three bulletins read; intentions (p6) list Tue-Thu 9:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Tues.-Thurs. 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Tues.-Thurs. 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Tues.-Thurs. 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tues.-Thurs. 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Thomas's schedule box on the front page of all three bulletins read; intentions (p6) list Tue-Thu 9:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Tues.-Thurs. 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Tues.-Thurs. 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "St. Thomas the Apostle Mass Schedule Tues.-Thurs. 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tues.-Thurs. 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Thomas's schedule box on the front page of all three bulletins read; intentions (p6) list Tue-Thu 9:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass; confessional at the back of the church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 1,
+          "said": "Confession Schedule Sunday, after 8:00 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 1,
+          "said": "Confession Schedule Sunday, after 8:00 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 1,
+          "said": "Confession Schedule Sunday, after 8:00 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 6,
+          "said": "Confession will now be heard immediately after the 8:00 a.m. Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, after 8:00 a.m. Mass. Confessional located in the back of the church”"
+        }
+      ],
+      "rationale": "R10, R1: no clock time is given, so POLICY times confession after a weekend Mass at one hour after it starts (9:00); printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 6,
+          "said": "SCHEDULE CHANGE. Reminder: as of November 1, the Saturday 5:00 p.m. Mass was discontinued due to very low attendance."
+        },
+        {
+          "source": "website",
+          "url": "https://sainttom.org/resources/mass-schedule/",
+          "said": "Saturday 5:00 PM (Vigil Mass)"
+        }
+      ],
+      "rationale": "R6, R40: the bulletin says the Saturday 5:00 p.m. Mass at St. Thomas was discontinued Nov 1 and no schedule box lists it; sainttom.org still shows it, a stale page.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://sainttom.org/resources/mass-schedule/",
+          "said": "Confession Saturday 4:00 PM – 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 6,
+          "said": "Confession will now be heard immediately after the 8:00 a.m. Mass."
+        }
+      ],
+      "rationale": "R6: sainttom.org still lists Saturday confession before the discontinued 5:00 p.m. vigil; the bulletins replaced it with Sunday confession after the 8:00 a.m. Mass. Stale page.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "12:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 4,
+          "said": "ADVENT CONFESSIONS. On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/news/advent-confessions",
+          "said": "On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m.; also on Thursday, December 17, 2026, from 5:00 p.m. to 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent confessions under the St. Ann News heading, after as_of; St. Ann's website repeats them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "17:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 4,
+          "said": "ADVENT CONFESSIONS. On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/news/advent-confessions",
+          "said": "On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m.; also on Thursday, December 17, 2026, from 5:00 p.m. to 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent confessions under the St. Ann News heading, after as_of; St. Ann's website repeats them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "17:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 4,
+          "said": "also on Thursday, December 17, 2026, from 5:00 p.m. to 6:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannwilmington.com/news/advent-confessions",
+          "said": "Also on Thursday, December 17, 2026, from 5:00 p.m. to 6:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m.; also on Thursday, December 17, 2026, from 5:00 p.m. to 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent confession under the St. Ann News heading, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 6,
+          "said": "ADVENT CONFESSIONS. On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p6 “On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R32: the St. Thomas News page (p6) prints the same Dec 14 times 'in the Church' as St. Ann's page (p4), without Dec 17. It may mean St. Thomas's church or merely repeat St. Ann's notice; sainttom.org says nothing. Leaning include, since a church-specific heading is useful evidence (rules, Location) and the parish has two priests.",
+      "question": "Add the Dec 14 Advent confessions (12-2 PM, 5-7 PM) at St. Thomas too?",
+      "options": [
+        {
+          "label": "Yes, at St. Thomas",
+          "entry": {
+            "church_slug": "st-thomas-the-apostle-wilmington",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-14",
+            "start_time": "12:00",
+            "end_time": "14:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent confessions"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "stthomas-advent"
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 6,
+          "said": "ADVENT CONFESSIONS. On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p6 “On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R32: the St. Thomas News page (p6) prints the same Dec 14 times 'in the Church' as St. Ann's page (p4), without Dec 17. It may mean St. Thomas's church or merely repeat St. Ann's notice; sainttom.org says nothing. Leaning include, since a church-specific heading is useful evidence (rules, Location) and the parish has two priests.",
+      "question": "Add the Dec 14 Advent confessions (12-2 PM, 5-7 PM) at St. Thomas too?",
+      "options": [
+        {
+          "label": "Yes, at St. Thomas",
+          "entry": {
+            "church_slug": "st-thomas-the-apostle-wilmington",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-14",
+            "start_time": "17:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent confessions"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "stthomas-advent"
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; in the Church and in the Social Hall"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 4,
+          "said": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Church 4:00 p.m. – Mass in the Social Hall"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 4,
+          "said": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Church 4:00 p.m. – Mass in the Social Hall"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 4,
+          "said": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Church 4:00 p.m. – Mass in the Social Hall"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Church”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Churches: the Christmas schedule under St. Ann News; the Social Hall Mass is at St. Ann at the same hour, so one slot names both rooms.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 4,
+          "said": "7:00 p.m. – Mass in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 4,
+          "said": "7:00 p.m. – Mass in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 4,
+          "said": "7:00 p.m. – Mass in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Christmas Eve Masses (Thurs, 12/24) 7:00 p.m. – Mass in the Church”"
+        }
+      ],
+      "rationale": "R1, R16: St. Ann's Christmas Eve schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 4,
+          "said": "12:00 a.m. – Midnight Mass in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 4,
+          "said": "12:00 a.m. – Midnight Mass in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 4,
+          "said": "12:00 a.m. – Midnight Mass in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Christmas Eve Masses (Thurs, 12/24) 12:00 a.m. – Midnight Mass in the Church”"
+        }
+      ],
+      "rationale": "R1, R16: St. Ann's Midnight Mass, listed under Christmas Eve; it starts at 00:00 on Dec 25.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 4,
+          "said": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church 11:00 a.m. – Mass in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 4,
+          "said": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church 11:00 a.m. – Mass in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 4,
+          "said": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church 11:00 a.m. – Mass in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church”"
+        }
+      ],
+      "rationale": "R1, R16: St. Ann's Christmas Day schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 4,
+          "said": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church 11:00 a.m. – Mass in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 4,
+          "said": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church 11:00 a.m. – Mass in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 4,
+          "said": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church 11:00 a.m. – Mass in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Christmas Day Masses (Fri., 12/25) 11:00 a.m. – Mass in the Church”"
+        }
+      ],
+      "rationale": "R1, R16: St. Ann's Christmas Day schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 6,
+          "said": "Christmas Eve Mass (12/24): 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 6,
+          "said": "Christmas Eve Mass (12/24): 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 6,
+          "said": "Christmas Eve Mass (12/24): 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Christmas Eve Mass (12/24): 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: St. Thomas's Christmas schedule (St. Thomas News).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass at the High Altar"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 6,
+          "said": "Midnight Mass: 12:00 a.m. (Mass at High Altar)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 6,
+          "said": "Midnight Mass: 12:00 a.m. (Mass at High Altar)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 6,
+          "said": "Midnight Mass: 12:00 a.m. (Mass at High Altar)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Midnight Mass: 12:00 a.m. (Mass at High Altar)”"
+        }
+      ],
+      "rationale": "R1, R16: St. Thomas's Midnight Mass, 00:00 on Dec 25.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-the-apostle-wilmington",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 6,
+          "said": "Christmas Day Mass (12/25): 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1cae773",
+          "page": 6,
+          "said": "Christmas Day Mass (12/25): 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "540025fd",
+          "page": 6,
+          "said": "Christmas Day Mass (12/25): 10:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Christmas Day Mass (12/25): 10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1, R16: St. Thomas's Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-wilmington",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Reconciliation"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 5,
+          "said": "First Reconciliation ... When: Friday, December 4, 6:30 p.m. Where: St. Ann Church Who: Second grade students and their families"
+        }
+      ],
+      "rationale": "POLICY, What to extract; R24: First Reconciliation is limited to second-grade candidates and families, not open confession.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 5,
+          "said": "our Advent journey will kick off in a very special school Mass. Mass with Bishop Koenig."
+        }
+      ],
+      "rationale": "R24, R26: a school Mass with no time or date, limited to the school.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 10,
+          "said": "On Saturday, December 5, 2026, at 10:00 a.m., St. Patrick's Chapel in Pilottown (Conowingo), Maryland ... will be opened for its annual Advent Mass."
+        }
+      ],
+      "rationale": "R22: a diocesan notice for a chapel in Maryland, not one of the parish's churches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a83904a8",
+          "page": 2,
+          "said": "Confessions are available to members of the faithful at the scheduled times or by appointment."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "1c4052e85bdb92a8fdfa0243adc9d060",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T09:42:23.406989+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a83904a8b0d8f8ca26ce6e71dabdb99a8718b656f23d02eded3e3de039aa800f",
+        "fetched_at": "2026-11-29T17:15:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f1cae773a75b377bdeef5d53a9b8b958e46b7e7a6213c94e9e705fb55c543bf9",
+        "fetched_at": "2026-11-24T00:10:35Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "540025fdad465c9dca33e9b914fbfa839cf0d8c755081ef85bd3755264b90c2f",
+        "fetched_at": "2026-11-15T15:56:16Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "42939068aa9223b2ee6efa785061f03d4ed7a8892fb0c77cc734c4c51cf1c9ac",
+        "fetched_at": "2026-11-08T15:26:01Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00725,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4:00 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 4:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 10:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 10:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Mon.-Fri. 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 a.m. and 10:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 a.m. and 10:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 a.m. and 10:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 8:00 a.m. and 10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 a.m. and 10:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 a.m. and 10:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 a.m. and 10:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday 8:00 a.m. and 10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Tues.-Thurs. 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Confessional in the vestibule of the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30-9:30 a.m. Confessional located in the vestibule of the church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:30-9:30 a.m. Confessional located in the vestibule of the church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:30-9:30 a.m. Confessional located in the vestibule of the church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Saturday 8:30-9:30 a.m. Confessional located in the vestibule of the church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Confessional in the back of the church; after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, after 8:00 a.m. Mass. Confessional located in the back of the church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, after 8:00 a.m. Mass. Confessional located in the back of the church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, after 8:00 a.m. Mass. Confessional located in the back of the church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Confession will now be heard immediately after the 8:00 a.m. Mass."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sunday, after 8:00 a.m. Mass. Confessional located in the back of the church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration chapel behind the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration chapel behind the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration chapel behind the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration chapel behind the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration chapel behind the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration chapel behind the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration chapel behind the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The chapel is located behind the church, and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "The chapel is located behind the church and it is open from 7:00 a.m. to 7:00 p.m. every day."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Social Hall; Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Social Hall"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Social Hall"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Social Hall"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 4:00 p.m. – Mass in the Social Hall"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 7:00 p.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 7:00 p.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 7:00 p.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 7:00 p.m. – Mass in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Christmas Eve Mass (12/24): 5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Christmas Eve Mass (12/24): 5:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Christmas Eve Mass (12/24): 5:00 p.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "Christmas Eve Mass (12/24): 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Midnight Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 12:00 a.m. – Midnight Mass in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 12:00 a.m. – Midnight Mass in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 12:00 a.m. – Midnight Mass in the Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Christmas Eve Masses (Thurs, 12/24) 12:00 a.m. – Midnight Mass in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Christmas Day Masses (Fri., 12/25) 9:00 a.m. – Mass in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Christmas Day Masses (Fri., 12/25) 11:00 a.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Christmas Day Masses (Fri., 12/25) 11:00 a.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Christmas Day Masses (Fri., 12/25) 11:00 a.m. – Mass in the Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Christmas Day Masses (Fri., 12/25) 11:00 a.m. – Mass in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Midnight Mass; High Altar",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Midnight Mass: 12:00 a.m. (Mass at High Altar)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Midnight Mass: 12:00 a.m. (Mass at High Altar)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Midnight Mass: 12:00 a.m. (Mass at High Altar)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "Midnight Mass: 12:00 a.m. (Mass at the High Altar)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Christmas Day Mass (12/25): 10:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Christmas Day Mass (12/25): 10:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Christmas Day Mass (12/25): 10:00 a.m."
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "Christmas Day Mass (12/25): 10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "First Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "When: Friday, December 4, 6:30 p.m. Where: St. Ann Church Who: Second grade students and their families"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "12:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m.; also on Thursday, December 17, 2026, from 5:00 p.m. to 6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "12:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "17:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m.; also on Thursday, December 17, 2026, from 5:00 p.m. to 6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-thomas-the-apostle-wilmington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "17:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-ann-wilmington",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "17:00",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "On Monday, December 14, 2026, special Advent confession times will be offered in the Church from 12:00 p.m. to 2:00 p.m., and from 5:00 p.m. to 7:00 p.m.; also on Thursday, December 17, 2026, from 5:00 p.m. to 6:00 p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c4dd282aa76a456641d94f1a4a5a3a21f0cb0080ba00ce56f9adcb7167cf635a",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o32"
+        ],
+        "slots": [
+          "s38"
+        ],
+        "opinion_said": "confession 2026-12-04 18:30 @st-ann-wilmington",
+        "seed_said": "confession 2026-12-04 18:30 @st-ann-wilmington",
+        "resolution": {
+          "how": "auto",
+          "reason": "policy-exclusion"
+        }
+      }
+    ]
+  }
+}
