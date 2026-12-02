@@ -1,0 +1,1622 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-trenton",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:30:31Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:28:38Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, mostly Spanish-language. Weekly schedule (Sat 4 PM English, Sun 9:30/11:30, Mon-Thu 9 AM, Friday 6 PM Holy Hour with confessions and 7 PM Mass) is identical in all four issues read. Open: the Sacred Heart group's First Saturday 6 PM Holy Hour, listed only among parish organizations.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+      "fetched_at": "2026-11-29T17:30:31Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4a10e8add7ff9604f120d09526727298c2cba9b7838fcaf47259c4b5d3ce73a0",
+      "fetched_at": "2026-11-23T23:55:09Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4e9ecb02cb837a1d62981e21f312596b2755c7e89092bfbf4055a8a56130bea9",
+      "fetched_at": "2026-11-15T15:45:34Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "81a944d707b4bd6fcd59e3220d64fc4e4c170e98457a07ec7e53e7fd3a3209e6",
+      "fetched_at": "2026-11-08T15:15:31Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+      "bulletins": [
+        "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+        "4a10e8add7ff9604f120d09526727298c2cba9b7838fcaf47259c4b5d3ce73a0",
+        "4e9ecb02cb837a1d62981e21f312596b2755c7e89092bfbf4055a8a56130bea9",
+        "81a944d707b4bd6fcd59e3220d64fc4e4c170e98457a07ec7e53e7fd3a3209e6"
+      ],
+      "cached": false,
+      "cost_usd": 0.007636,
+      "at": "2026-12-02T00:31:00.220674+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "ENGLISH MASSES Saturday: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "ENGLISH MASSES Saturday: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "ENGLISH MASSES Saturday: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 3,
+          "said": "Saturday ... 4:00 PM [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a10e8ad",
+          "page": 3,
+          "said": "Saturday ... 4:00 PM [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 3,
+          "said": "Saturday ... 4:00 PM [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 3,
+          "said": "Saturday ... 4:00 PM [intention]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday 4:00 PM All Souls”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three text issues prints it, and every issue's intentions list a Saturday 4:00 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 4:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Saturday: 4:00 PM Confessions: 30 minutes before mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Saturday: 4:00 PM Confessions: 30 minutes before mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Saturday: 4:00 PM Confessions: 30 minutes before mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: 30 minutes before mass.”"
+        }
+      ],
+      "rationale": "R1, R10: '30 minutes before mass' under the Saturday 4:00 PM Mass runs 3:30-4:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "MISAS EN ESPAÑOL Domingo: 9:30 am y 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "MISAS EN ESPAÑOL Domingo: 9:30 am y 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "MISAS EN ESPAÑOL Domingo: 9:30 am y 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 3,
+          "said": "Sunday 9:30 AM ... 11:30 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a10e8ad",
+          "page": 3,
+          "said": "Sunday 9:30 AM ... 11:30 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 3,
+          "said": "Sunday 9:30 AM ... 11:30 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 3,
+          "said": "Sunday 9:30 AM ... 11:30 AM [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday 9:30 AM Pedro Ramon Peralta”"
+        }
+      ],
+      "rationale": "R1: schedule box of every text issue and every issue's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "MISAS EN ESPAÑOL Domingo: 9:30 am y 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "MISAS EN ESPAÑOL Domingo: 9:30 am y 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "MISAS EN ESPAÑOL Domingo: 9:30 am y 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 3,
+          "said": "Sunday 9:30 AM ... 11:30 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a10e8ad",
+          "page": 3,
+          "said": "Sunday 9:30 AM ... 11:30 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 3,
+          "said": "Sunday 9:30 AM ... 11:30 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 3,
+          "said": "Sunday 9:30 AM ... 11:30 AM [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “11:30 AM Hilda Quiñonez”"
+        }
+      ],
+      "rationale": "R1: schedule box of every text issue and every issue's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Confesiones después de la misa de 9:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Confesiones después de la misa de 9:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Confesiones después de la misa de 9:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confesiones después de la misa de 9:30”"
+        }
+      ],
+      "rationale": "R1, R10: after a weekend Mass is one hour after it starts; no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a10e8ad",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday 9:00 AM Por la Paz del Mundo”"
+        }
+      ],
+      "rationale": "R1: under the Misas en Español heading of the schedule box; every issue's intentions list Mon-Thu 9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a10e8ad",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday 9:00 AM Por la Comunidad de San José”"
+        }
+      ],
+      "rationale": "R1: under the Misas en Español heading of the schedule box; every issue's intentions list Mon-Thu 9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a10e8ad",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Wednesday 9:00 AM Por las almas del purgatorio”"
+        }
+      ],
+      "rationale": "R1: under the Misas en Español heading of the schedule box; every issue's intentions list Mon-Thu 9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Lunes—Jueves: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a10e8ad",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 3,
+          "said": "Monday-Thursday 9:00 AM [intentions]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thursday 9:00 AM Octavia Dejesus Rodriguez”"
+        }
+      ],
+      "rationale": "R1: under the Misas en Español heading of the schedule box; every issue's intentions list Mon-Thu 9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hora Santa Parroquial; Exposition"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Hora Santa Parroquial: Todos los Viernes a las 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Hora Santa Parroquial: Todos los Viernes a las 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Hora Santa Parroquial: Todos los Viernes a las 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 3,
+          "said": "Friday 6:00 PM Exposición del Santísimo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a10e8ad",
+          "page": 3,
+          "said": "Friday 6:00 PM Exposición del Santísimo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 3,
+          "said": "Friday 6:00 PM Exposición del Santísimo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 3,
+          "said": "Friday 6:00 PM Exposición del Santísimo"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “6:00 PM Exposición del Santísimo”"
+        }
+      ],
+      "rationale": "R1, POLICY (Holy Hour is Adoration): every Friday 6:00 PM; the intentions say the Blessed Sacrament is exposed. No end time is printed, so none is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Hora Santa Parroquial ... Confesiones de 6:00 A 6:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Hora Santa Parroquial ... Confesiones de 6:00 A 6:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Hora Santa Parroquial ... Confesiones de 6:00 A 6:50 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confesiones de 6:00 A 6:50 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Friday Holy Hour block of the schedule box in every text issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Todos los Viernes ... 7:00 PM Misa Solemne"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Todos los Viernes ... 7:00 PM Misa Solemne"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Todos los Viernes ... 7:00 PM Misa Solemne"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 3,
+          "said": "Friday 7:00 PM [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a10e8ad",
+          "page": 3,
+          "said": "Friday 7:00 PM [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 3,
+          "said": "Friday 7:00 PM [intention]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 3,
+          "said": "Friday 7:00 PM [intention]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 PM Misa Solemne”"
+        }
+      ],
+      "rationale": "R1: weekly Friday 7:00 PM Mass in the schedule box; every issue's intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Sagrado Corazón de Jesús – Hora Santa - 1er Sábado del mes en la capilla 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4e9ecb02",
+          "page": 1,
+          "said": "Sagrado Corazón de Jesús – Hora Santa - 1er Sábado del mes en la capilla 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81a944d7",
+          "page": 1,
+          "said": "Sagrado Corazón de Jesús – Hora Santa - 1er Sábado del mes en la capilla 6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Sagrado Corazón de Jesús – Hora Santa - 1er Sábado del mes en la capilla 6:00 pm”"
+        }
+      ],
+      "rationale": "R30: printed only in the Parish Organizations list, beside a group contact, not in the schedule box. A Holy Hour is Adoration under POLICY and nothing limits it to members; the chapel ('la capilla', also used for the Divine Mercy chaplet and Cursillo) is the parish's own. Leaning include. R11: the Dec 5 first Saturday falls in the newest issue's week, but the intentions list no Saturday 6 PM item.",
+      "question": "Add the Sacred Heart group's First Saturday Holy Hour, 6:00 PM in the chapel?",
+      "options": [
+        {
+          "label": "First Saturdays 6:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-trenton",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Sagrado Corazón de Jesús Holy Hour, chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Men's formation, gym"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 2,
+          "said": "Formación para Hombres Mayores de 18 años ... Tendremos Adoración Eucarística ... 5 de Diciembre Iniciando a las 6:30 pm En el Gym ... No se permiten niños"
+        }
+      ],
+      "rationale": "R24, POLICY (Final source checks): a formation evening for men over 18 in the gym; the Adoration within it has no time of its own and the event is limited to a group.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Chaplet, chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 2,
+          "said": "Todos los Domingo a las 3:00 PM Coronilla a la Divina Misericordia En la capilla"
+        }
+      ],
+      "rationale": "R24: a chaplet is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0d2c92f",
+          "page": 1,
+          "said": "Sick Calls: Anytime. Please notify the office"
+        }
+      ],
+      "rationale": "R26: no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e9b55b5440b3e465509d53b25be2c255",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T00:31:00.220674+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c0d2c92f3fbbd06bb2a0d81290880dd8993737bde51dd0fce0871c8027a81f37",
+        "fetched_at": "2026-11-29T17:30:31Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4a10e8add7ff9604f120d09526727298c2cba9b7838fcaf47259c4b5d3ce73a0",
+        "fetched_at": "2026-11-23T23:55:09Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "4e9ecb02cb837a1d62981e21f312596b2755c7e89092bfbf4055a8a56130bea9",
+        "fetched_at": "2026-11-15T15:45:34Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "81a944d707b4bd6fcd59e3220d64fc4e4c170e98457a07ec7e53e7fd3a3209e6",
+        "fetched_at": "2026-11-08T15:15:31Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007636,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": null,
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday 4:00 PM All Souls"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday 4:00 PM In Thanksgiving for Patrick Merara and My-Hans Lytha Moise"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Saturday 4:00 PM All Souls"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Saturday 4:00 PM In Thanksgiving for Noemi Rivera Birthday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday 9:30 AM Pedro Ramon Peralta"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday 9:30 AM Angela Salgado"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Sunday 9:30 AM En Accion de Gracias por la Liga Deportiva La Union"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Sunday 9:30 AM Eusebia Guerra de Escobar"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "11:30 AM Hilda Quiñonez"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "11:30 AM En Acción de Gracias por la Liga Deportiva La Unión"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "11:30 AM Rosa Angélica Orantes"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "11:30 AM En Acción de Gracias por la Liga Deportiva La Unión"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday 9:00 AM Por la Paz del Mundo"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Monday 9:00 AM Maximina Garcia"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday 9:00 AM Por la Paz del Mundo"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Monday 9:00 AM Por las Benditas Almas del Purgatorio"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday 9:00 AM Por la Comunidad de San José"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Tuesday 9:00 AM Por la Comunidad de San Jose"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Tuesday 9:00 AM Por la Comunidad de San Jose"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Tuesday 9:00 AM Por la Comunidad de San Jose"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Wednesday 9:00 AM Por las almas del purgatorio"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Wednesday 9:00 AM Por todos los Inmigrantes"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Wednesday 9:00 AM Juan Rosario"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Wednesday 9:00 AM Por las Almas del Purgatorio"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday 9:00 AM Octavia Dejesus Rodriguez"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Thursday 9:00 AM Thanksgiving day Dia de Accion de Gracias"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Thursday 9:00 AM Por todos los Sacerdotes"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Thursday 9:00 AM Por todos los Sacerdotes"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 PM Misa Solemne"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Friday 7:00 PM Por las Almas del Purgatorio"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Friday 7:00 PM Marcelina Rosario"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "Friday 7:00 PM Basilio Amable Bueno"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 4:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: 30 minutes before mass."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: 30 minutes before mass."
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confessions: 30 minutes before mass."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confesiones después de la misa de 9:30"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confesiones después de la misa de 9:30"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confesiones después de la misa de 9:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "18:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confesiones de 6:00 A 6:50 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confesiones de 6:00 A 6:50 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Confesiones de 6:00 A 6:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6:00 PM Exposición del Santísimo"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "6:00 PM Exposición del Santísimo"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "6:00 PM Exposición del Santísimo"
+          },
+          {
+            "bulletin": "B4",
+            "page": 3,
+            "quote": "6:00 PM Exposición del Santísimo"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-trenton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sagrado Corazón de Jesús – Hora Santa - 1er Sábado del mes en la capilla 6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sagrado Corazón de Jesús – Hora Santa - 1er Sábado del mes en la capilla 6:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Sagrado Corazón de Jesús – Hora Santa - 1er Sábado del mes en la capilla 6:00 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0454937121dbfbf61663f343ecca668890dae9f0d2af44ee40a98fce60e5a99f",
+    "differences": []
+  }
+}
