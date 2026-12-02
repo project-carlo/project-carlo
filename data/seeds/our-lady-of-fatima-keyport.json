@@ -1,0 +1,1707 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-fatima-keyport",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:09:59Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T01:03:35Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches, but the list holds only St. Joseph; Jesus the Lord (118 Broad St) is missing (church_list_issues). No bulletin prints a schedule box: weekly times come from four weeks of Mass intentions plus the parish's Mass Schedule page, neither naming a church. Open: whether the English weekly Masses are at St. Joseph (leaning yes) and whether the Spanish Masses and Wednesday Adoration are (leaning no, at JTL); also a Dec 9 novena Mass and the Dec 12 Guadalupe Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+      "fetched_at": "2026-11-29T17:09:59Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e9f229e5bbc8026f5acf20e82ea82fc7becb495e16392d48d2bf73f6d512b8ae",
+      "fetched_at": "2026-11-24T00:09:10Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "92056d25de6df83ebed3ac62a3e2fe5dcea9358c7e55af83207c9a33b6d3b803",
+      "fetched_at": "2026-11-15T16:18:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9009c4d3c8313297410db1bfdd574298364c826f5b9b9239bc90ca2fb37c9789",
+      "fetched_at": "2026-11-08T15:43:17Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+      "bulletins": [
+        "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+        "e9f229e5bbc8026f5acf20e82ea82fc7becb495e16392d48d2bf73f6d512b8ae",
+        "92056d25de6df83ebed3ac62a3e2fe5dcea9358c7e55af83207c9a33b6d3b803",
+        "9009c4d3c8313297410db1bfdd574298364c826f5b9b9239bc90ca2fb37c9789"
+      ],
+      "cached": false,
+      "cost_usd": 0.010901,
+      "at": "2026-12-02T01:09:07.003139+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 2,
+          "said": "Saturday November 28, 2026 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9f229e5",
+          "page": 2,
+          "said": "Saturday November 21/14/7, 2026 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 2,
+          "said": "Saturday November 21/14/7, 2026 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 2,
+          "said": "Saturday November 21/14/7, 2026 4:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.fatimakeyport.org/mass-schedule",
+          "said": "Saturday Confessions 3:15 - 3:45 followed by 4pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 2,
+          "said": "Confessions Saturday / Sábado 3:15 pm St. Joseph Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday November 28, 2026 4:00 pm”"
+        }
+      ],
+      "rationale": "R1, R35, R6: the 4 PM Saturday Mass has intentions in all four issues (p2). The website puts it right after the Saturday confession, which the bulletin places at St. Joseph Church, and the Dec 5 4 PM Mass is followed by the blessing of the Church Nativity and fellowship in the gym (latest p4). So it is at St. Joseph.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 2,
+          "said": "Confessions / Confesiones Saturday / Sábado 3:15 pm St. Joseph Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9f229e5",
+          "page": 2,
+          "said": "Confessions / Confesiones Saturday / Sábado 3:15 pm St. Joseph Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 2,
+          "said": "Confessions / Confesiones Saturday / Sábado 3:15 pm St. Joseph Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 2,
+          "said": "Confessions / Confesiones Saturday / Sábado 3:15 pm St. Joseph Church"
+        },
+        {
+          "source": "website",
+          "url": "https://www.fatimakeyport.org/mass-schedule",
+          "said": "Saturday Confessions 3:15 - 3:45 followed by 4pm Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-02T01:08:27Z",
+            "current_because": "Read 2026-12-01; every Mass time on the page (Sat 4pm, Sun 9/10:30/12, Tue and Thu 12pm, Wed 7pm Spanish) matches the Mass intentions of all four November 2026 issues, and its Saturday 3:15 confession matches the p2 box",
+            "bulletin": "7d1759ba",
+            "fits_because": "7d1759ba p2 prints Saturday 3:15 pm confession at St. Joseph Church and the same Mass times in the intentions; the site adds only the end time and the Wednesday Adoration"
+          }
+        }
+      ],
+      "rationale": "R1, R6: the p2 box of all four issues gives Saturday 3:15 pm at St. Joseph Church with no end; the parish's own schedule page, whose times all match the bulletins, ends it at 3:45.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 2,
+          "said": "Sunday November 29, 2026 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9f229e5",
+          "page": 2,
+          "said": "Sunday ... 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 2,
+          "said": "Sunday ... 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 2,
+          "said": "Sunday ... 9:00 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.fatimakeyport.org/mass-schedule",
+          "said": "Sunday 9am Children's Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Sunday November 29, 2026 9:00 am”"
+        }
+      ],
+      "rationale": "R32: no source names the church of the weekly Masses; the parish has two churches (St. Joseph, 376 Maple Pl, and Jesus the Lord, 118 Broad St, not on the church list). Leaning St. Joseph: every English special Mass is at SJ (Thanksgiving 10 AM 'St. Joseph Church' replacing 'NO MASS AT 12:00 PM ON THURSDAY NOV 26', 92056d25 p3; Dec 8 6 PM English (SJ) with 'NO MASS AT 12 PM ON TUESDAY DECEMBER 8TH', latest p5; Christmas and Jan 1 English at SJ, latest p5), while the Spanish Masses are at JTL. Weekly times: intentions of all four issues and the website.",
+      "question": "Are the parish's English weekly Masses (Sun 9:00 and 10:30 AM, Tue and Thu 12:00 PM) at St. Joseph Church?",
+      "options": [
+        {
+          "label": "At St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-keyport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (at Jesus the Lord or unknown)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "english"
+    },
+    {
+      "id": "s4",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 2,
+          "said": "Sunday November 29, 2026 ... 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9f229e5",
+          "page": 2,
+          "said": "Sunday ... 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 2,
+          "said": "Sunday ... 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 2,
+          "said": "Sunday ... 10:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.fatimakeyport.org/mass-schedule",
+          "said": "Sunday 10:30 Mass (Live streamed)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “10:30 am”"
+        }
+      ],
+      "rationale": "R32: as the group's Sunday 9 AM slot; intentions of all four issues and the website give 10:30.",
+      "question": "Are the parish's English weekly Masses (Sun 9:00 and 10:30 AM, Tue and Thu 12:00 PM) at St. Joseph Church?",
+      "options": [
+        {
+          "label": "At St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-keyport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (at Jesus the Lord or unknown)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "english"
+    },
+    {
+      "id": "s5",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 2,
+          "said": "Tuesday December 1, 2026 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9f229e5",
+          "page": 2,
+          "said": "Tuesday November 24/17/10, 2026 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 2,
+          "said": "Tuesday November 24/17/10, 2026 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 2,
+          "said": "Tuesday November 24/17/10, 2026 12:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.fatimakeyport.org/mass-schedule",
+          "said": "Tuesday 12pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "6:00 pm English Mass (SJ) NO MASS AT 12 PM ON TUESDAY DECEMBER 8TH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Tuesday December 1, 2026 12:00 pm”"
+        }
+      ],
+      "rationale": "R32: as the group's Sunday 9 AM slot. The Dec 8 card cancelling the 12 PM Tuesday Mass sits under the SJ English Mass, which points to St. Joseph.",
+      "question": "Are the parish's English weekly Masses (Sun 9:00 and 10:30 AM, Tue and Thu 12:00 PM) at St. Joseph Church?",
+      "options": [
+        {
+          "label": "At St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-keyport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (at Jesus the Lord or unknown)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "english"
+    },
+    {
+      "id": "s6",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 2,
+          "said": "Thursday December 3, 2026 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 2,
+          "said": "Thursday November 19/12, 2026 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 2,
+          "said": "Thursday November 19/12, 2026 12:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.fatimakeyport.org/mass-schedule",
+          "said": "Thursday 12pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 3,
+          "said": "THANKSGIVING ENGLISH MASS Thursday November 26 10:00 am St. Joseph Church ... NO MASS AT 12:00 PM ON THURSDAY NOV 26"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Thursday December 3, 2026 12:00 pm”"
+        }
+      ],
+      "rationale": "R32: as the group's Sunday 9 AM slot. The Nov 22 issue lists no Thursday intentions because the Nov 26 noon Mass was replaced by the Thanksgiving Mass at St. Joseph, which points to St. Joseph.",
+      "question": "Are the parish's English weekly Masses (Sun 9:00 and 10:30 AM, Tue and Thu 12:00 PM) at St. Joseph Church?",
+      "options": [
+        {
+          "label": "At St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-keyport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (at Jesus the Lord or unknown)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "english"
+    },
+    {
+      "id": "s7",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 2,
+          "said": "Sunday November 29, 2026 ... 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9f229e5",
+          "page": 2,
+          "said": "Sunday ... 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 2,
+          "said": "Sunday ... 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 2,
+          "said": "Sunday ... 12:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.fatimakeyport.org/mass-schedule",
+          "said": "Sunday 12pm Spanish Mass (Live streamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 3,
+          "said": "Celebración Domingo 15 de Noviembre del 2026 Misa a las 12:00 pm Iglesia Jesús el Señor"
+        }
+      ],
+      "rationale": "R32/R23: no source names the church of the weekly Spanish Masses. Leaning Jesus the Lord (118 Broad St, not on the church list): the Nov 15 Sunday 12 PM Mass was at 'Iglesia Jesús el Señor' (9009c4d3 p3), the Wednesday Nov 25 7 PM Spanish Mass was there with 'NO HABRA ADORACION' (92056d25 p3), and Christmas Spanish Masses are at JTL (latest p5). Against: the Dec 8 Spanish Mass is at SJ (latest p5).",
+      "question": "Are the Spanish Sunday 12 PM and Wednesday 7 PM Masses and the Wednesday 6:30 PM Adoration at St. Joseph Church?",
+      "options": [
+        {
+          "label": "At St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-keyport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out (at Jesus the Lord Church, not on the church list)",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "spanish"
+    },
+    {
+      "id": "s8",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 2,
+          "said": "Wednesday December 2, 2026 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 2,
+          "said": "Wednesday November 18/11, 2026 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 2,
+          "said": "Wednesday November 18/11, 2026 7:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.fatimakeyport.org/mass-schedule",
+          "said": "Wednesday ... followed by the Spanish Mass at 7pm (Live streamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 3,
+          "said": "MISA EN ESPAÑOL VISPERA DE ACCION DE GRACIAS Miércoles 25 de Noviembre 7:00 pm Iglesia Jesús el Señor"
+        }
+      ],
+      "rationale": "R32/R23: as the group's Sunday 12 PM slot; the Wednesday Thanksgiving-eve Spanish Mass at the usual 7 PM was at Jesus the Lord.",
+      "question": "Are the Spanish Sunday 12 PM and Wednesday 7 PM Masses and the Wednesday 6:30 PM Adoration at St. Joseph Church?",
+      "options": [
+        {
+          "label": "At St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-keyport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out (at Jesus the Lord Church, not on the church list)",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "spanish"
+    },
+    {
+      "id": "s9",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.fatimakeyport.org/mass-schedule",
+          "said": "Wednesday Adoration of the Blessed Sacrament (Bi-lingual) 6:30pm followed by the Spanish Mass at 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 3,
+          "said": "7:00 pm Iglesia Jesús el Señor. NO HABRA ADORACION AL SANTISIMO SACRAMENTO NO ADORATION OF THE BLESSED SARAMENT"
+        }
+      ],
+      "rationale": "R32/R23, R6: website only (bulletin never prints the weekly time, which R6 allows); the Nov 25 notice that there would be no Adoration with the JTL Spanish Mass suggests it is normally at Jesus the Lord. Runs until the 7 PM Mass, so no end (POLICY, Times).",
+      "question": "Are the Spanish Sunday 12 PM and Wednesday 7 PM Masses and the Wednesday 6:30 PM Adoration at St. Joseph Church?",
+      "options": [
+        {
+          "label": "At St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-keyport",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "18:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Bilingual; before the 7:00 PM Spanish Mass"
+          }
+        },
+        {
+          "label": "Leave out (at Jesus the Lord Church, not on the church list)",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "spanish"
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; English"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "Solemnity of the Immaculate Conception December 8th 6:00 pm English Mass (SJ)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9f229e5",
+          "page": 4,
+          "said": "6:00 pm English Mass (SJ)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "92056d25",
+          "page": 6,
+          "said": "6:00 pm English Mass (SJ)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 6,
+          "said": "6:00 pm English Mass (SJ)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “6:00 pm English Mass (SJ)”"
+        }
+      ],
+      "rationale": "R1: the holy-day card of the newest (and every older) issue places it at SJ.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "Diciembre 8th 7:30 pm Misa en Español (SJ)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9009c4d3",
+          "page": 6,
+          "said": "Día de las Velitas Diciembre 8 despues de la Misa de las 7:30 pm Saint Joseph Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “7:30 pm Misa en Español (SJ)”"
+        }
+      ],
+      "rationale": "R1: the Spanish holy-day card places it at SJ; the Nov 8 issue's Velitas poster confirms 7:30 PM at Saint Joseph Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "NO MASS AT 12 PM ON TUESDAY DECEMBER 8TH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “NO MASS AT 12 PM ON TUESDAY DECEMBER 8TH”"
+        }
+      ],
+      "rationale": "R1, R16: the newest bulletin cancels the Tuesday noon Mass on Dec 8, inside the SJ English holy-day card. Kept apart from the 'english' group per R27.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 6,
+          "said": "NOVENA Del 3 al 11 de Diciembre Casa de Retiro Juan Pablo II 7:00 pm 8 y 9 de Diciembre Misa en Iglesia San José"
+        }
+      ],
+      "rationale": "R30: the poster says the novena moves to a Mass at San José on Dec 8 and 9 but prints only the novena's 7:00 pm, under the retreat house. Dec 8 is covered by the 7:30 PM Spanish holy-day Mass. Leaning include: Dec 9 is a Wednesday, whose regular Spanish Mass is at 7 PM (website, intentions).",
+      "question": "Add a 7:00 PM Spanish Mass at St. Joseph on Wednesday, December 9 (Guadalupe novena)?",
+      "options": [
+        {
+          "label": "Dec 9 7:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-keyport",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-09",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish; Guadalupe novena"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 6,
+          "said": "12 de Diciembre Misa/ Mass 7:00 pm Seguido por el convivio en el Gimnasio Followed by the fellowship in the Gym"
+        }
+      ],
+      "rationale": "R32: the poster names no church. The gym fellowship does not place it: the JTL Mass of Nov 15 was also followed by a fellowship in the 'Cafeteria de San Jose' (9009c4d3 p3). Spanish-community feasts are at JTL (Nov 15) and at SJ (Dec 8), so leaning leave out.",
+      "question": "Add the Our Lady of Guadalupe Mass on Saturday, December 12 at 7:00 PM at St. Joseph?",
+      "options": [
+        {
+          "label": "Dec 12 7:00 PM at St. Joseph",
+          "entry": {
+            "church_slug": "st-joseph-keyport",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-12",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe"
+          }
+        },
+        {
+          "label": "Leave out (church not stated)",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; Angel's Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "Christmas Eve ENGLISH THURSDAY DECEMBER 24th, 2026 Angel's Mass 5:00 pm (SJ)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Angel's Mass 5:00 pm (SJ)”"
+        }
+      ],
+      "rationale": "R1: the Christmas Mass schedule places it at SJ.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; Midnight Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "Midnight Mass 11:00 pm (SJ)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Midnight Mass 11:00 pm (SJ)”"
+        }
+      ],
+      "rationale": "R1: the Christmas Mass schedule places it at SJ; carols at 10:45 are not a Mass (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "Christmas Day FRIDAY DECEMBER 25th, 2026 Christmas Mass 10:00 am (SJ)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Mass 10:00 am (SJ)”"
+        }
+      ],
+      "rationale": "R1: the Christmas Mass schedule places it at SJ.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "Solemnity of Mary The Holy Mother of God ENGLISH MASS FRIDAY JANUARY 1st, 2027 12:00 PM SAINT JOSEPH CHURCH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “FRIDAY JANUARY 1st, 2027 12:00 PM SAINT JOSEPH CHURCH”"
+        }
+      ],
+      "rationale": "R1: dated holy-day Mass at St. Joseph Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At Jesus the Lord Church; Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "JUEVES 24 DE DICIEMBRE, 2026 Misa de Noche Buena 7:30 pm (JTL)"
+        }
+      ],
+      "rationale": "R23: at Jesus the Lord Church (118 Broad St), which the church list lacks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-keyport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At Jesus the Lord Church; Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 5,
+          "said": "VIERNES 25 DE DICIEMBRE, 2026 Misa de Navidad: 12:00 pm (JTL)"
+        }
+      ],
+      "rationale": "R23: at Jesus the Lord Church (118 Broad St), which the church list lacks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7d1759ba",
+          "page": 6,
+          "said": "NOVENA Del 3 al 11 de Diciembre Casa de Retiro Juan Pablo II 7:00 pm; SERENATA 11 de Diciembre 6:30 pm"
+        }
+      ],
+      "rationale": "R24, R22: novena and serenade are devotions, not Mass, Confession or Adoration, and the novena nights are at a retreat house, not a parish church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "church_list_issues": [
+    {
+      "church": "Jesus the Lord Church, 118 Broad Street, Keyport, NJ 07735 (Our Lady of Fatima parish's second church)",
+      "said": "Misa de Noche Buena 7:30 pm (JTL); Misa de Navidad 12:00 pm (JTL)",
+      "bulletin": "7d1759ba",
+      "page": 5
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "35937ddb1b18242bfae718ec8d1de82d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T01:09:07.003139+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7d1759ba0052018bb582e8aacb0f183c96bf9af1d0888786a578585951716cfc",
+        "fetched_at": "2026-11-29T17:09:59Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e9f229e5bbc8026f5acf20e82ea82fc7becb495e16392d48d2bf73f6d512b8ae",
+        "fetched_at": "2026-11-24T00:09:10Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "92056d25de6df83ebed3ac62a3e2fe5dcea9358c7e55af83207c9a33b6d3b803",
+        "fetched_at": "2026-11-15T16:18:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "9009c4d3c8313297410db1bfdd574298364c826f5b9b9239bc90ca2fb37c9789",
+        "fetched_at": "2026-11-08T15:43:17Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.010901,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday November 28, 2026 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday November 21, 2026 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday November 14, 2026 4:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday November 7, 2026 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday November 29, 2026 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday November 22, 2026 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday November 15, 2026 9:00 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Sunday November 8, 2026 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "10:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "10:30 am"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "10:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday December 1, 2026 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday November 24, 2026 12:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday November 17, 2026 12:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Tuesday November 10, 2026 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday December 3, 2026 12:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday November 19, 2026 12:00 pm"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Thursday November 12, 2026 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish 2nd Saturday; English 3rd Saturday",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday / Sábado 3:15 pm\nSt. Joseph Church\nESPAÑOL: 2do Sábado del mes\nENGLISH: 3rd Saturday of the month"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday / Sábado 3:15 pm\nSt. Joseph Church\nESPAÑOL: 2do Sábado del mes\nENGLISH: 3rd Saturday of the month"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday / Sábado 3:15 pm\nSt. Joseph Church\nESPAÑOL: 2do Sábado del mes\nENGLISH: 3rd Saturday of the month"
+          },
+          {
+            "bulletin": "B4",
+            "page": 2,
+            "quote": "Saturday / Sábado 3:15 pm\nSt. Joseph Church\nESPAÑOL: 2do Sábado del mes\nENGLISH: 3rd Saturday of the month"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "6:00 pm English Mass (SJ)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "6:00 pm English Mass (SJ)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "6:00 pm English Mass (SJ)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "6:00 pm English Mass (SJ)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "7:30 pm Misa en Español (SJ)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "7:30 pm Misa en Español (SJ)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "7:30 pm Misa en Español (SJ)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "7:30 pm Misa en Español (SJ)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Angel's Mass 5:00 pm (SJ)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Midnight Mass 11:00 pm (SJ)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Mass 10:00 am (SJ)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, the Holy Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "FRIDAY JANUARY 1st, 2027 12:00 PM SAINT JOSEPH CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-keyport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "NO MASS AT 12 PM ON TUESDAY DECEMBER 8TH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "NO MASS AT 12 PM ON TUESDAY DECEMBER 8TH"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "NO MASS AT 12 PM ON TUESDAY DECEMBER 8TH"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "NO MASS AT 12 PM ON TUESDAY DECEMBER 8TH"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "15fa8e0348cbca9ec6c9c791a8d47e44531820c3e238ceea8d07e416e686b861",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o6"
+        ],
+        "slots": [
+          "s2"
+        ],
+        "opinion_said": "confession Sat 15:15 @st-joseph-keyport",
+        "seed_said": "confession Sat 15:15-15:45 @st-joseph-keyport",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
