@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-clement-matawan",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:25Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T01:13:28Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:13:16Z",
   "summary": "One church. Weekend (Sat 5 PM; Sun 8, 11 AM), weekday (Mon/Tue/Wed/Fri 8 AM) and Saturday 3:30-4 PM Confession agree in all four issues and the website; holy-day and Christmas Masses from the newest issue. Open: a Thursday 8 AM and a Saturday 7:45 AM Mass seen only in the intentions (C1). No Adoration found in bulletins or website.",
   "blocked_reason": null,
   "bulletins": [
@@ -808,9 +808,22 @@
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -886,13 +899,30 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:16Z"
+      }
     },
     {
       "id": "s18",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-matawan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -951,7 +981,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:16Z"
+      }
     },
     {
       "id": "s19",

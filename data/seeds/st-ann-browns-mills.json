@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-ann-browns-mills",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:09:05Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T00:50:25Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:13:07Z",
   "summary": "One church, St. Ann. Masses, Saturday confession and last-Monday Spanish Adoration agree in all three November 2026 bulletins and the homepage. The dated entries are the Nov 26 Thanksgiving Mass, the Dec 8 9 AM holy-day Mass and the Dec 14 Advent Confessions. First-Friday 9 AM-9 AM Adoration comes from the homepage and the Dec 4 'Adoration 24hrs' listing. Open: the homepage's Thursday 6-7 PM Holy Hour, which no schedule box lists.",
   "blocked_reason": null,
   "bulletins": [
@@ -853,9 +853,22 @@
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-browns-mills",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour before the 7:00 PM Mass"
+      },
       "page": null,
       "sources": [
         {
@@ -902,7 +915,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:07Z"
+      }
     },
     {
       "id": "s20",

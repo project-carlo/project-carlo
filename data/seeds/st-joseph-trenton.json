@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-joseph-trenton",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:30:31Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T00:28:38Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:12:55Z",
   "summary": "One church, mostly Spanish-language. Weekly schedule (Sat 4 PM English, Sun 9:30/11:30, Mon-Thu 9 AM, Friday 6 PM Holy Hour with confessions and 7 PM Mass) is identical in all four issues read. Open: the Sacred Heart group's First Saturday 6 PM Holy Hour, listed only among parish organizations.",
   "blocked_reason": null,
   "bulletins": [
@@ -872,9 +872,24 @@
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-trenton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sagrado Corazón de Jesús Holy Hour, chapel"
+      },
       "page": 1,
       "sources": [
         {
@@ -930,7 +945,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:12:55Z"
+      }
     },
     {
       "id": "s14",

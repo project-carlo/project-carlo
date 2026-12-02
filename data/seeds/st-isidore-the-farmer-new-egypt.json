@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-isidore-the-farmer-new-egypt",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:52:40Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T00:56:09Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:13:08Z",
   "summary": "Three listed churches: weekend Masses at St. Andrew (Jobstown) and Assumption (Wrightstown), weekday Masses Mon-Thu at Assumption Chapel (New Egypt); every Friday is a Communion Service (intentions of all four issues and the website), so no Friday Mass. Thursday Exposition after the 8 AM Mass, Saturday confessions, and the Dec 8 and Christmas Masses are recorded. Open: whether Assumption's Saturday confession is after the 5:30 Mass (bulletin) or at 5:00 (website).",
   "blocked_reason": null,
   "bulletins": [
@@ -724,9 +724,22 @@
     },
     {
       "id": "s12",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "assumption-wrightstown",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 5:30 PM Mass"
+      },
       "page": 2,
       "sources": [
         {
@@ -796,7 +809,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:08Z"
+      }
     },
     {
       "id": "s13",

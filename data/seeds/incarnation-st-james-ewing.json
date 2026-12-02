@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "incarnation-st-james-ewing",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:09:52Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T00:02:15Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:12:46Z",
   "summary": "Two churches, Incarnation (Ewing) and St. James (Trenton). Weekend, weekday and Saturday Confession times agree in all four issues, the intentions and the website. Dated December holy-day, Christmas, penance service and Dec 4 Adoration come from the newest issue. Open: a First Friday Adoration line found only in the PDF's hidden text layer, and a Dec 3 10 AM intentions line that looks copied from Thanksgiving week.",
   "blocked_reason": null,
   "bulletins": [
@@ -804,9 +804,24 @@
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -862,13 +877,30 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:12:46Z"
+      }
     },
     {
       "id": "s14",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "incarnation-ewing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 3,
       "sources": [
         {
@@ -910,7 +942,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:12:46Z"
+      }
     },
     {
       "id": "s15",

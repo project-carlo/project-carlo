@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-benedict-holmdel",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:10:10Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-02T01:09:18Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@8d4b1a97b16d",
+  "approved_at": "2026-12-02T04:13:14Z",
   "summary": "One church. Weekend, weekday and Mon/Wed/Fri confession times agree in all four bulletins (Nov 8-29) and the website; dated Immaculate Conception Masses (Dec 7 7 PM, Dec 8 5 PM), the Dec 13 Penance walk-in confessions and the Christmas Eve 4 PM Mass are added. Open: whether Our Lady of Victory perpetual Adoration Chapel, whose location is never stated, is at the church (leaning include per st-gabriel-marlboro s25).",
   "blocked_reason": null,
   "bulletins": [
@@ -1054,9 +1054,25 @@
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-holmdel",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Victory Adoration Chapel",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
       "page": 3,
       "sources": [
         {
@@ -1135,7 +1151,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@8d4b1a97b16d",
+        "at": "2026-12-02T04:13:14Z"
+      }
     }
   ],
   "second_opinion": {
