@@ -1,0 +1,2828 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-the-angels-trenton",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:52:11Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:18:45Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches, St. Joachim (SJC) and Immaculate Conception (ICC); all four issues' p1 box and the website agree on the weekend, Mon-Thu 12:15 PM, first-Friday and Thursday Spanish Masses, Saturday confession and the Holy Hours (Wed 3 PM from the website). Open: the Dec 3/4 Spanish Mass venues, the Dec 5 Juquila Mass, Dec 8 venues and an SJC cancellation, and Advent confession times.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+      "fetched_at": "2026-11-29T17:52:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "435cb5e64ab1d4422261e7c36c91513205185885a1b36e5425f2fc6e363bf631",
+      "fetched_at": "2026-11-24T00:09:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b9b23021e128f9ca5d10a0d5aeaa9c77d657a8b3c912f1859d27cfbd1020939d",
+      "fetched_at": "2026-11-15T16:48:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "aef16d91ec85d7f41d386eabf4bea9c9a0f6ee379fdc4aec596555cfa1a084d1",
+      "fetched_at": "2026-11-08T15:57:04Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+      "bulletins": [
+        "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+        "435cb5e64ab1d4422261e7c36c91513205185885a1b36e5425f2fc6e363bf631",
+        "b9b23021e128f9ca5d10a0d5aeaa9c77d657a8b3c912f1859d27cfbd1020939d",
+        "aef16d91ec85d7f41d386eabf4bea9c9a0f6ee379fdc4aec596555cfa1a084d1"
+      ],
+      "cached": false,
+      "cost_usd": 0.00676,
+      "at": "2026-12-02T00:26:51.159387+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Saturdays - Sábados: 4:00 PM - SJC - English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "Saturdays - Sábados: 4:00 PM - SJC - English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "Saturdays - Sábados: 4:00 PM - SJC - English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "Saturdays - Sábados: 4:00 PM - SJC - English Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “4:00 PM - SJC - English Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all four issues; the intentions list it each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "6:30 PM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "6:30 PM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "6:30 PM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "6:30 PM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 6,
+          "said": "Sábado, 5 de Diciembre 6:30PM (ICC)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:30 PM - ICC - Misa en Español”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues and the Spanish intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "7:30 AM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "7:30 AM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "7:30 AM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "7:30 AM - ICC - Misa en Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30 AM - ICC - Misa en Español”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "9:30 AM - ICC - English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "9:30 AM - ICC - English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "9:30 AM - ICC - English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "9:30 AM - ICC - English Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM - ICC - English Mass”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "11:00 AM - SJC - English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "11:00 AM - SJC - English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "11:00 AM - SJC - English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "11:00 AM - SJC - English Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 AM - SJC - English Mass”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "12:30 PM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "12:30 PM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "12:30 PM - ICC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "12:30 PM - ICC - Misa en Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30 PM - ICC - Misa en Español”"
+        }
+      ],
+      "rationale": "R1: schedule box of all four issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 6,
+          "said": "Monday, November 30th 12:15PM (SJC) ... Thursday, December 3rd 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 6,
+          "said": "Monday, November 23rd 12:15PM (SJC) ... Thursday, November 26th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 6,
+          "said": "Monday, November 16th 12:15PM (SJC) ... Thursday, November 19th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 5,
+          "said": "Monday, November 9th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Novena to the Miraculous Medal every Monday after 12:15 PM mass - SJC"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olanj.org/",
+          "said": "English: Monday – Thursday 12:15 p.m. - St. Joachim Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Monday, November 30th\n12:15PM (SJC)”"
+        }
+      ],
+      "rationale": "R35: the Mon-Thu 12:15 PM SJC Mass is in the intentions of all four issues, and the p1 devotion lines tie Mon-Thu devotions to it; the website gives the same. The p1 box lists only the First Friday weekday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 6,
+          "said": "Monday, November 30th 12:15PM (SJC) ... Thursday, December 3rd 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 6,
+          "said": "Monday, November 23rd 12:15PM (SJC) ... Thursday, November 26th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 6,
+          "said": "Monday, November 16th 12:15PM (SJC) ... Thursday, November 19th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 5,
+          "said": "Monday, November 9th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Novena to the Miraculous Medal every Monday after 12:15 PM mass - SJC"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olanj.org/",
+          "said": "English: Monday – Thursday 12:15 p.m. - St. Joachim Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Tuesday, December 1st\n12:15PM (SJC)”"
+        }
+      ],
+      "rationale": "R35: the Mon-Thu 12:15 PM SJC Mass is in the intentions of all four issues, and the p1 devotion lines tie Mon-Thu devotions to it; the website gives the same. The p1 box lists only the First Friday weekday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 6,
+          "said": "Monday, November 30th 12:15PM (SJC) ... Thursday, December 3rd 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 6,
+          "said": "Monday, November 23rd 12:15PM (SJC) ... Thursday, November 26th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 6,
+          "said": "Monday, November 16th 12:15PM (SJC) ... Thursday, November 19th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 5,
+          "said": "Monday, November 9th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Novena to the Miraculous Medal every Monday after 12:15 PM mass - SJC"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olanj.org/",
+          "said": "English: Monday – Thursday 12:15 p.m. - St. Joachim Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Wednesday, December 2nd\n12:15pm (SJC)”"
+        }
+      ],
+      "rationale": "R35: the Mon-Thu 12:15 PM SJC Mass is in the intentions of all four issues, and the p1 devotion lines tie Mon-Thu devotions to it; the website gives the same. The p1 box lists only the First Friday weekday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 6,
+          "said": "Monday, November 30th 12:15PM (SJC) ... Thursday, December 3rd 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 6,
+          "said": "Monday, November 23rd 12:15PM (SJC) ... Thursday, November 26th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 6,
+          "said": "Monday, November 16th 12:15PM (SJC) ... Thursday, November 19th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 5,
+          "said": "Monday, November 9th 12:15PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Novena to the Miraculous Medal every Monday after 12:15 PM mass - SJC"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olanj.org/",
+          "said": "English: Monday – Thursday 12:15 p.m. - St. Joachim Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Thursday, December 3rd\n12:15PM (SJC)”"
+        }
+      ],
+      "rationale": "R35: the Mon-Thu 12:15 PM SJC Mass is in the intentions of all four issues, and the p1 devotion lines tie Mon-Thu devotions to it; the website gives the same. The p1 box lists only the First Friday weekday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sacred Heart prayers follow"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "First Friday of the Month: 12:15 PM Mass - SJC followed by prayers to the Sacred Heart of Jesus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "First Friday of the Month: 12:15 PM Mass - SJC followed by prayers to the Sacred Heart of Jesus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "First Friday of the Month: 12:15 PM Mass - SJC followed by prayers to the Sacred Heart of Jesus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "First Friday of the Month: 12:15 PM Mass - SJC followed by prayers to the Sacred Heart of Jesus"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olanj.org/",
+          "said": "The first Friday of each month at 12:15 p.m. with prayer to Sacred heart of Jesus - St. Joachim Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday of the Month: 12:15 PM Mass - SJC followed by prayers to the Sacred Heart of Jesus”"
+        }
+      ],
+      "rationale": "R1: named first-Friday Mass in the box of all four issues; other Fridays are 'NO MASS' in the intentions (435cb5e6, b9b23021 p6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Jueves: 7:00 PM - SJC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "Jueves: 7:00 PM - SJC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "Jueves: 7:00 PM - SJC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "Jueves: 7:00 PM - SJC - Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 6,
+          "said": "Jueves, 19 de Noviembre 7:00PM (SJC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 5,
+          "said": "Jueves, 12 de Noviembre 7:00PM (SJC)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olanj.org/",
+          "said": "Español: Jueves 7:00 p.m. - San Joaquín"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Jueves: 7:00 PM - SJC - Misa en Español”"
+        }
+      ],
+      "rationale": "R1: box of all four issues, two weeks' intentions and the website put it at SJC. The newest intentions' 'ICC' on Dec 3 is asked separately (s-dec3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Confessions/Confesiones: Saturdays-Sábados: 3:15 - 3:45 PM - SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "Confessions/Confesiones: Saturdays-Sábados: 3:15 - 3:45 PM - SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "Confessions/Confesiones: Saturdays-Sábados: 3:15 - 3:45 PM - SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "Confessions/Confesiones: Saturdays-Sábados: 3:15 - 3:45 PM - SJC"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olanj.org/",
+          "said": "RECONCILIATION SATURDAYS 3:15 - 3:45 p.m. English - St. Joachim Church"
+        }
+      ],
+      "rationale": "R1: the box of all four issues and the website. The Advent posters' 3:00 start is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hora Santa, Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Hora Santa todos los Lunes, 6:30 PM - SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "Hora Santa todos los Lunes, 6:30 PM - SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "Hora Santa todos los Lunes, 6:30 PM - SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "Hora Santa todos los Lunes, 6:30 PM - SJC"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olanj.org/",
+          "said": "ADORATION MONDAYS 6:30 p.m. Español - St. Joachim Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Hora Santa todos los Lunes, 6:30 PM - SJC”"
+        }
+      ],
+      "rationale": "R1, POLICY (a Holy Hour is Adoration): box of all four issues and the website. No end time is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hora Santa por Vocaciones, Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Hora Santa por Vocaciones Sacerdotales y al Diaconado todos los Jueves, 6:00 pm —SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 1,
+          "said": "Hora Santa por Vocaciones Sacerdotales y al Diaconado todos los Jueves, 6:00 pm —SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9b23021",
+          "page": 1,
+          "said": "Hora Santa por Vocaciones Sacerdotales y al Diaconado todos los Jueves, 6:00 pm —SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 1,
+          "said": "Hora Santa por Vocaciones Sacerdotales y al Diaconado todos los Jueves, 6:00 pm —SJC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 9,
+          "said": "Lunes – 6:30 pm & Jueves – 6pm en San Joaquín"
+        }
+      ],
+      "rationale": "R1, POLICY (a Holy Hour is Adoration): box of all four issues. No end time is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 4,
+          "said": "Sacred Heart of Jesus First Friday of the Month December 6, 2026 @ 12:15pm Saint Joachim Church"
+        }
+      ],
+      "rationale": "R1: Dec 6 is a Sunday; the card is the First Friday (Dec 4) 12:15 PM Mass, misdated, which the weekly first-Friday slot covers. No extra Sunday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sagrado Corazón / Inmaculado Corazón"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 9,
+          "said": "Primer Viernes del Mes 4 de Deciembre, 2026 @ 6pm Iglesia San Joaquín"
+        }
+      ],
+      "rationale": "R24: the card names the occasion but not the service (Mass, Holy Hour or devotion), so no type can be recorded; the 7 PM Mass that day is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 10,
+          "said": "Sábado, 12 de diciembre de 2026 A partir de las 5:30 PM Comenzamos en la Iglesia de San Joaquín ~ Santo Rosario ~ Procesión ... ~ Santa Misa Solemne en la Iglesia de la Inmaculada Concepción"
+        }
+      ],
+      "rationale": "R24: the Guadalupe Mass follows a rosary and procession from 5:30 PM, so it has no definite start time. The Dec 11 7 PM-12 AM Vigilia in the parish auditorium is a celebration, not a Mass or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-trenton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 4,
+          "said": "Solemnity of the Immaculate Conception ... December 8 12:15pm Solemn Mass Immaculate Conception"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 4,
+          "said": "December 8 12:15pm Solemn Mass Immaculate Conception Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “December 8\n12:15pm\nSolemn Mass\nImmaculate Conception”"
+        }
+      ],
+      "rationale": "R1, R3: the newest issue prints the holy-day Mass; the previous issue's same card names Immaculate Conception Church as its place.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joachim-trenton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour, bilingual"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.olanj.org/",
+          "said": "ADORATION ... WEDNESDAYS 3:00 p.m Bilingual - St. Joachim Church",
+          "schedule_check": {
+            "checked_at": "2026-12-02T00:26:12Z",
+            "current_because": "Read 2026-12-01; the homepage's Mass, confession and Monday Adoration times match all four 2026 bulletins' p1 box exactly, and the bulletins themselves refer to a 3 PM holy hour in November 2026.",
+            "bulletin": "d62e6faa",
+            "fits_because": "d62e6faa p1 lists the other services identically; aef16d91 p4 'Wednesday, November 11 ... Mass will be at 12:15pm, there will not be holy hour at 3pm' and 435cb5e6 p4/p9 'There will not be holy hours at 3pm' (Nov 25-26) show the 3 PM holy hour runs and is suspended only on office-closed days."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "aef16d91",
+          "page": 4,
+          "said": "Wednesday, November 11 ... Mass will be at 12:15pm, there will not be holy hour at 3pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 4,
+          "said": "Parish office will be closed November 25-26 There will not be holy hours at 3pm."
+        }
+      ],
+      "rationale": "R6: the website gives a weekly Wednesday 3:00 PM bilingual Adoration at SJC; it is absent from the p1 box, but two bulletins' closure notices confirm a 3 PM holy hour on Wednesday (Nov 11). A missing mention is no conflict. No end time is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 4,
+          "said": "Divine Mercy Chaplet 3:30pm every Saturday before 4pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 1,
+          "said": "Novena to the Miraculous Medal every Monday after 12:15 PM mass - SJC; Saint Anthony Novena ... every Tuesday; Prayers to Saint Joseph every Wednesday; ... every Thursday after 12:15 PM Mass"
+        }
+      ],
+      "rationale": "R24: devotions (chaplet, novenas, prayers), not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 6,
+          "said": "Jueves, 3 de Diciembre 7:00 PM (ICC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 6,
+          "said": "Jueves, 26 de Noviembre Misa Accion de Gracias 12 PM (ICC)"
+        }
+      ],
+      "rationale": "R40/C8, leaning per precedent holy-cross-rumson s14 (a slip, not a change): the box of all four issues, the website and the Nov 12 and Nov 19 intentions put it at SJC. The Dec 3 entry sits where the previous issue's Thanksgiving Mass at ICC stood, so the ICC label looks copied forward. If moved, the weekly SJC slot would also need a Dec 3 cancellation.",
+      "question": "The Dec 3 Spanish intentions put the Thursday 7 PM Mass at ICC. Move it for Dec 3?",
+      "options": [
+        {
+          "label": "No: a slip, Dec 3 stays at SJC (weekly slot)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Move Dec 3 to ICC",
+          "entry": {
+            "church_slug": "immaculate-conception-trenton",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 6,
+          "said": "Viernes, 4 de Diciembre 7:00 PM (ICC)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 9,
+          "said": "Sagrado Corazón de Jesús & Inmaculado Corazón de María Primer Viernes del Mes 4 de Deciembre, 2026 @ 6pm Iglesia San Joaquín"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p6 “Viernes, 4 de Diciembre\n7:00 PM (ICC)”"
+        }
+      ],
+      "rationale": "R28/R32: the Spanish intentions list a 7 PM Mass at ICC; the Spanish first-Friday card puts the day's celebration at 6 PM at SJC and names no Mass. No other Friday has a Spanish Mass (Fridays are 'NO MASS'), and no older issue's week holds a first Friday (R11), so it is dated. Leaning to the intentions, the only listing that names a Mass and a church; the doubt is the ICC label also seen on Dec 3.",
+      "question": "Add a Spanish Mass on Friday, December 4 (first Friday), 7:00 PM?",
+      "options": [
+        {
+          "label": "Dec 4 7 PM at ICC",
+          "entry": {
+            "church_slug": "immaculate-conception-trenton",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish, First Friday"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Dec 4 7 PM at SJC",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish, First Friday"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 9,
+          "said": "¡Gran Celebración en honor a Nuestra Señora de Juquila! ... Sábado, 5 de Diciembre 6:00 PM - Iglesia de San Joaquín. Tendremos un compartir fraterno después de la Santa Misa."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 9,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p9 “Sábado, 5 de Diciembre\n6:00 PM - Iglesia de San Joaquín\nTendremos un compartir fraterno después de la Santa Misa.”"
+        }
+      ],
+      "rationale": "R30: the card gives the celebration's time and church and says a fellowship follows 'the Holy Mass', but does not say in so many words that the Mass begins at 6:00. Open to all ('Ven con tu familia'). The regular 6:30 PM ICC Spanish Mass is still listed that day (p6).",
+      "question": "Add the Our Lady of Juquila Mass, Saturday December 5, 6:00 PM at St. Joachim?",
+      "options": [
+        {
+          "label": "Dec 5 6 PM at SJC",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Nuestra Señora de Juquila, Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 4,
+          "said": "December 8 12:15pm Solemn Mass Immaculate Conception Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 4,
+          "said": "December 8 12:15pm Solemn Mass Immaculate Conception"
+        }
+      ],
+      "rationale": "R17 records no unstated cancellation, but leaning per precedent st-catherine-of-siena-farmingdale s29: the same hour's weekday Mass is printed at the other church on the holy day, so it moves there.",
+      "question": "Cancel the Tuesday 12:15 PM St. Joachim Mass on December 8, when the Solemn Mass is at Immaculate Conception at 12:15?",
+      "options": [
+        {
+          "label": "Cancel Dec 8 at SJC",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:15",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Solemn Mass at Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Keep it",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 9,
+          "said": "Solemnidad de la Inmaculada Concepción ... 8 de diciembre 6:00 pm – Hora Santa 7:00 pm – Misa Solemne"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 9,
+          "said": "8 de diciembre 6:00 pm – Hora Santa 7:00 pm – Misa Solemne"
+        }
+      ],
+      "rationale": "R32: no church is named. Leaning ICC: the English Solemn Mass that day is at Immaculate Conception Church (435cb5e6 p4), its patronal feast. SJC is possible since the weekly Spanish Holy Hours and Thursday Mass are there.",
+      "question": "Where are the Immaculate Conception Spanish Hora Santa (6 PM) and Solemn Mass (7 PM) on December 8?",
+      "options": [
+        {
+          "label": "At Immaculate Conception",
+          "entry": {
+            "church_slug": "immaculate-conception-trenton",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Hora Santa, Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "At St. Joachim",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Hora Santa, Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "dec8-evening"
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 9,
+          "said": "8 de diciembre 6:00 pm – Hora Santa 7:00 pm – Misa Solemne"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 9,
+          "said": "8 de diciembre 6:00 pm – Hora Santa 7:00 pm – Misa Solemne"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+          "page": 9,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p9 “8 de diciembre\n6:00 pm – Hora Santa\n7:00 pm – Misa Solemne”"
+        }
+      ],
+      "rationale": "R32: no church is named. Leaning ICC: the English Solemn Mass that day is at Immaculate Conception Church (435cb5e6 p4), its patronal feast. SJC is possible since the weekly Spanish Holy Hours and Thursday Mass are there.",
+      "question": "Where are the Immaculate Conception Spanish Hora Santa (6 PM) and Solemn Mass (7 PM) on December 8?",
+      "options": [
+        {
+          "label": "At Immaculate Conception",
+          "entry": {
+            "church_slug": "immaculate-conception-trenton",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish, Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "At St. Joachim",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish, Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "dec8-evening"
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 4,
+          "said": "Take time this Advent ... Confessions are heard every Saturday 3:00–3:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 2,
+          "said": "Throughout Advent, confessions will be available during all Holy Hours and on Saturdays beginning at 3:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 4,
+          "said": "Confessions are heard every Saturday from 3:00–3:45 PM."
+        }
+      ],
+      "rationale": "R28: the p1 box and website give 3:15-3:45; the Advent card and the pastor's letter give 3:00 for Advent. Leaning per precedent st-john-lakehurst s17 (Advent 2026 season). The weekly 3:15-3:45 slot overlaps it in Advent.",
+      "question": "Add Advent 2026 Saturday Confession from 3:00 PM (3:00-3:45 PM, Nov 29-Dec 24)?",
+      "options": [
+        {
+          "label": "Advent 2026 Sat 3:00-3:45 PM",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "15:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "Advent"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (3:15-3:45 only)",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 2,
+          "said": "Throughout Advent, confessions will be available during all Holy Hours"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 9,
+          "said": "Las confesiones se estarán escuchando durante las Horas Santas de los días: Lunes – 6:30 pm & Jueves – 6pm en San Joaquín."
+        }
+      ],
+      "rationale": "POLICY (during Adoration takes its times; no end printed), leaning per precedent st-john-lakehurst s17 for the Advent 2026 season. The pastor's 'all Holy Hours' includes the website's Wednesday 3 PM one, which the Spanish card does not name.",
+      "question": "Add Advent 2026 Confession during the Holy Hours (Mon 6:30 PM, Wed 3 PM, Thu 6 PM at SJC, Nov 29-Dec 24)?",
+      "options": [
+        {
+          "label": "Advent 2026, during the Holy Hours",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "18:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "During Adoration"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-hh-conf"
+    },
+    {
+      "id": "s30",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 2,
+          "said": "Throughout Advent, confessions will be available during all Holy Hours"
+        }
+      ],
+      "rationale": "POLICY (during Adoration takes its times; no end printed), leaning per precedent st-john-lakehurst s17 for the Advent 2026 season. The pastor's 'all Holy Hours' includes the website's Wednesday 3 PM one, which the Spanish card does not name.",
+      "question": "Add Advent 2026 Confession during the Holy Hours (Mon 6:30 PM, Wed 3 PM, Thu 6 PM at SJC, Nov 29-Dec 24)?",
+      "options": [
+        {
+          "label": "Advent 2026, during the Holy Hours",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "During Adoration"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-hh-conf"
+    },
+    {
+      "id": "s31",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 2,
+          "said": "Throughout Advent, confessions will be available during all Holy Hours"
+        },
+        {
+          "source": "agent",
+          "bulletin": "435cb5e6",
+          "page": 9,
+          "said": "Lunes – 6:30 pm & Jueves – 6pm en San Joaquín."
+        }
+      ],
+      "rationale": "POLICY (during Adoration takes its times; no end printed), leaning per precedent st-john-lakehurst s17 for the Advent 2026 season. The pastor's 'all Holy Hours' includes the website's Wednesday 3 PM one, which the Spanish card does not name.",
+      "question": "Add Advent 2026 Confession during the Holy Hours (Mon 6:30 PM, Wed 3 PM, Thu 6 PM at SJC, Nov 29-Dec 24)?",
+      "options": [
+        {
+          "label": "Advent 2026, during the Holy Hours",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "During Adoration"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-hh-conf"
+    },
+    {
+      "id": "s32",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 9,
+          "said": "8 de diciembre 6:00 pm – Hora Santa 7:00 pm – Misa Solemne"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d62e6faa",
+          "page": 2,
+          "said": "Throughout Advent, confessions will be available during all Holy Hours"
+        }
+      ],
+      "rationale": "R32: no church is named for the Hora Santa. Leaning ICC: the English Solemn Mass that day is at Immaculate Conception Church (435cb5e6 p4), its patronal feast. Confession during this Advent Holy Hour follows the pastor's letter (POLICY, during Adoration takes its times; the Hora Santa runs until the 7 PM Mass with no end of its own, so no end time).",
+      "question": "Where are the Immaculate Conception Spanish Hora Santa (6 PM) and Solemn Mass (7 PM) on December 8?",
+      "options": [
+        {
+          "label": "At Immaculate Conception",
+          "entry": {
+            "church_slug": "immaculate-conception-trenton",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Adoration (Advent)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "At St. Joachim",
+          "entry": {
+            "church_slug": "st-joachim-trenton",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Adoration (Advent)"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "dec8-evening"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c2128baa2cd2f38dff0332bedbac3298",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T00:26:51.159387+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "d62e6faa44c5d403b92be7f39eb62f26b40e4b61deda58b4f643aff91fe82363",
+        "fetched_at": "2026-11-29T17:52:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "435cb5e64ab1d4422261e7c36c91513205185885a1b36e5425f2fc6e363bf631",
+        "fetched_at": "2026-11-24T00:09:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "b9b23021e128f9ca5d10a0d5aeaa9c77d657a8b3c912f1859d27cfbd1020939d",
+        "fetched_at": "2026-11-15T16:48:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "aef16d91ec85d7f41d386eabf4bea9c9a0f6ee379fdc4aec596555cfa1a084d1",
+        "fetched_at": "2026-11-08T15:57:04Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00676,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Monday, November 30th\n12:15PM (SJC)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Monday, November 23rd\n12:15PM (SJC)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Monday, November 16th\n12:15PM (SJC)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "Monday, November 9th\n12:15PM (SJC)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Tuesday, December 1st\n12:15PM (SJC)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Tuesday, November 24th\n12:15PM (SJC)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Tuesday, November 17th\n12:15PM (SJC)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "Tuesday, November 10th\n12:15PM (SJC)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Wednesday, December 2nd\n12:15pm (SJC)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Wednesday, November 25th\n12:15pm (SJC)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Wednesday, November 18th\n12:15pm (SJC)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "Wednesday, November 11th\n12:15pm (SJC)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Thursday, December 3rd\n12:15PM (SJC)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Thursday, November 26th\n12:15PM (SJC)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Thursday, November 19th\n12:15PM (SJC)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 6,
+            "quote": "Thursday, November 12th\n12:15PM (SJC)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Jueves: 7:00 PM - SJC - Misa en Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Jueves: 7:00 PM - SJC - Misa en Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Jueves: 7:00 PM - SJC - Misa en Español"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Jueves: 7:00 PM - SJC - Misa en Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday of the Month: 12:15 PM Mass - SJC followed by prayers to the Sacred Heart of Jesus"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday of the Month: 12:15 PM Mass - SJC followed by prayers to the Sacred Heart of Jesus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday of the Month: 12:15 PM Mass - SJC followed by prayers to the Sacred Heart of Jesus"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "First Friday of the Month: 12:15 PM Mass - SJC followed by prayers to the Sacred Heart of Jesus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "4:00 PM - SJC - English Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "4:00 PM - SJC - English Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "4:00 PM - SJC - English Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "4:00 PM - SJC - English Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30 PM - ICC - Misa en Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30 PM - ICC - Misa en Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:30 PM - ICC - Misa en Español"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "6:30 PM - ICC - Misa en Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30 AM - ICC - Misa en Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30 AM - ICC - Misa en Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30 AM - ICC - Misa en Español"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "7:30 AM - ICC - Misa en Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM - ICC - English Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM - ICC - English Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30 AM - ICC - English Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "9:30 AM - ICC - English Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 AM - SJC - English Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 AM - SJC - English Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00 AM - SJC - English Mass"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "11:00 AM - SJC - English Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30 PM - ICC - Misa en Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30 PM - ICC - Misa en Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:30 PM - ICC - Misa en Español"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "12:30 PM - ICC - Misa en Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Confessions are heard every Saturday 3:00–3:45pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Confessions are heard every Saturday from 3:00–3:45 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Hora Santa todos los Lunes, 6:30 PM - SJC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Hora Santa todos los Lunes, 6:30 PM - SJC"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Hora Santa todos los Lunes, 6:30 PM - SJC"
+          },
+          {
+            "bulletin": "B4",
+            "page": 1,
+            "quote": "Hora Santa todos los Lunes, 6:30 PM - SJC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Jueves, 3 de Diciembre\n7:00 PM (ICC)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-joachim-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Juquila celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Sábado, 5 de Diciembre\n6:00 PM - Iglesia de San Joaquín\nTendremos un compartir fraterno después de la Santa Misa."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Viernes, 4 de Diciembre\n7:00 PM (ICC)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "December 8\n12:15pm\nSolemn Mass\nImmaculate Conception"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "December 8\n12:15pm\nSolemn Mass\nImmaculate Conception"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "8 de diciembre\n6:00 pm – Hora Santa\n7:00 pm – Misa Solemne"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "8 de diciembre\n6:00 pm – Hora Santa\n7:00 pm – Misa Solemne"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Throughout Advent, confessions will be available during all Holy Hours"
+          },
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "8 de diciembre\n6:00 pm – Hora Santa\n7:00 pm – Misa Solemne"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "immaculate-conception-trenton",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "8 de diciembre\n6:00 pm – Hora Santa\n7:00 pm – Misa Solemne"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "8 de diciembre\n6:00 pm – Hora Santa\n7:00 pm – Misa Solemne"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "e0d13fa7e7594416417c484fba11f1721f9de5c6062982999c15ca34a366e2a2",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o15"
+        ],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "mass 2026-12-03 19:00 @immaculate-conception-trenton",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "start time"
+        ],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "confession Sat 15:00-15:45 @st-joachim-trenton",
+        "seed_said": "confession Sat 15:15-15:45 @st-joachim-trenton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d62e6faa",
+              "page": 1,
+              "said": "Confessions/Confesiones: Saturdays-Sábados: 3:15 - 3:45 PM - SJC"
+            }
+          ],
+          "why": "R1/R40: the standing 3:15-3:45 is in the p1 box of all four issues and on the website; the 3:00-3:45 cards (d62e6faa, 435cb5e6 p4) are framed 'Take time this Advent', matching the pastor's 'Throughout Advent ... Saturdays beginning at 3:00 p.m.' (d62e6faa p2). The Advent 3:00 slot is asked in s28.",
+          "at": "2026-12-02T00:27:40Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o20"
+        ],
+        "slots": [],
+        "opinion_said": "confession 2026-12-08 18:00-19:00 @immaculate-conception-trenton",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d62e6faa",
+              "page": 9,
+              "said": "8 de diciembre 6:00 pm – Hora Santa 7:00 pm – Misa Solemne"
+            }
+          ],
+          "why": "POLICY, Times: the Hora Santa has a start but no end of its own and runs up to the 7 PM Mass, so no end time; confession during it at 6 PM is asked (group dec8-evening, s32) since no church is named (R32).",
+          "at": "2026-12-02T00:27:44Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-08 18:00-19:00 @immaculate-conception-trenton",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d62e6faa",
+              "page": 9,
+              "said": "8 de diciembre 6:00 pm – Hora Santa 7:00 pm – Misa Solemne"
+            }
+          ],
+          "why": "POLICY, Times: a time running until a Mass with no end of its own has no end_time; the 6 PM Hora Santa is asked (group dec8-evening, s26) with ICC as the leaning, since no church is named (R32).",
+          "at": "2026-12-02T00:27:48Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Thu 18:00 @st-joachim-trenton",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d62e6faa",
+              "page": 1,
+              "said": "Hora Santa por Vocaciones Sacerdotales y al Diaconado todos los Jueves, 6:00 pm —SJC"
+            }
+          ],
+          "why": "R1, POLICY (a Holy Hour is Adoration): printed weekly in the p1 box of all four issues; 435cb5e6 p9 also names the 'Jueves – 6pm' Holy Hour at San Joaquín.",
+          "at": "2026-12-02T00:27:52Z"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Wed 15:00 @st-joachim-trenton",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
