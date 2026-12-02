@@ -1,0 +1,1280 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-queen-of-peace-hainesport",
+  "status": "ready",
+  "as_of": "2026-11-29T17:52:12Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T00:43:13Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, Tue-Fri 9 AM Masses, Saturday Confession and Wednesday Adoration agree in all four bulletins read (Nov 8-29); the Monday 9 AM is a Communion Service and is left out. Dated: the Dec 8 6 PM Immaculate Conception Mass. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+      "fetched_at": "2026-11-29T17:52:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "eef1e0dc61ce866bd0a12fd57df77279b06c65412802c87629b18bb6929ed33a",
+      "fetched_at": "2026-11-24T00:09:01Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a3956970ff0810807698a1e393af2ad36427d00d691ab5118f1f87ac428b7b62",
+      "fetched_at": "2026-11-15T16:48:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e485443ff9e8440076d4e3bcf1aa739c1859ad46ec8f8a1b15bcc1ec6c11614a",
+      "fetched_at": "2026-11-08T15:57:06Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+      "bulletins": [
+        "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+        "eef1e0dc61ce866bd0a12fd57df77279b06c65412802c87629b18bb6929ed33a",
+        "a3956970ff0810807698a1e393af2ad36427d00d691ab5118f1f87ac428b7b62",
+        "e485443ff9e8440076d4e3bcf1aa739c1859ad46ec8f8a1b15bcc1ec6c11614a"
+      ],
+      "cached": false,
+      "cost_usd": 0.003822,
+      "at": "2026-12-02T00:45:28.474433+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "WEEKEND MASSES (Parish Church) Saturday Evening 4:30 PM (With Live Streaming)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "WEEKEND MASSES (Parish Church) Saturday Evening 4:30 PM (With Live Streaming)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "WEEKEND MASSES (Parish Church) Saturday Evening 4:30 PM (With Live Streaming)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "WEEKEND MASSES (Parish Church) Saturday Evening 4:30 PM (With Live Streaming)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 2,
+          "said": "Saturday, December 5, 2026 4:30 p.m. Ginny Fama"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “WEEKEND MASSES (Parish Church) Saturday Evening 4:30 PM (With Live Streaming)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read; the intentions agree. The p6 note about moving weekend Masses 'back to the Center in the New Year' is a future change (R20).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 2,
+          "said": "Sunday, December 6, 2026 7:30 a.m. ... 9:00 a.m. ... 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read; the intentions agree. The Dec 6 Children's Ministry Mass is the regular 10:30 (POLICY, Weekly or dated rule 7). Planned New Year move to the Parish Center is R20.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 2,
+          "said": "Sunday, December 6, 2026 7:30 a.m. ... 9:00 a.m. ... 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read; the intentions agree. The Dec 6 Children's Ministry Mass is the regular 10:30 (POLICY, Weekly or dated rule 7). Planned New Year move to the Parish Center is R20.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 2,
+          "said": "Sunday, December 6, 2026 7:30 a.m. ... 9:00 a.m. ... 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all four bulletins read; the intentions agree. The Dec 6 Children's Ministry Mass is the regular 10:30 (POLICY, Weekly or dated rule 7). Planned New Year move to the Parish Center is R20.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 2,
+          "said": "Tuesday, December 1, 2026 9:00 a.m. ... Friday, December 4, 2026 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “DAILY MASSES Tuesday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read; the intentions list each. The Dec 8 holy-day 9:00 AM Mass (p4) falls on Tuesday and is this weekly slot (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 2,
+          "said": "Tuesday, December 1, 2026 9:00 a.m. ... Friday, December 4, 2026 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “DAILY MASSES Tuesday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read; the intentions list each. The Dec 8 holy-day 9:00 AM Mass (p4) falls on Tuesday and is this weekly slot (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 2,
+          "said": "Tuesday, December 1, 2026 9:00 a.m. ... Friday, December 4, 2026 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “DAILY MASSES Tuesday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read; the intentions list each. The Dec 8 holy-day 9:00 AM Mass (p4) falls on Tuesday and is this weekly slot (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "DAILY MASSES Tuesday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 2,
+          "said": "Tuesday, December 1, 2026 9:00 a.m. ... Friday, December 4, 2026 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “DAILY MASSES Tuesday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read; the intentions list each. The Dec 8 holy-day 9:00 AM Mass (p4) falls on Tuesday and is this weekly slot (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Communion Service"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "COMMUNION SERVICE Monday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "COMMUNION SERVICE Monday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "COMMUNION SERVICE Monday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "COMMUNION SERVICE Monday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 2,
+          "said": "Monday, November 30, 2026 9:00 a.m. Communion Service"
+        }
+      ],
+      "rationale": "R24/R25: POLICY, a Communion Service is not a Mass; there is no Monday Mass to cancel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:45",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "CONFESSIONS (Parish Church) Saturday: 3:45 PM - 4:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "CONFESSIONS (Parish Church) Saturday: 3:45 PM - 4:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "CONFESSIONS (Parish Church) Saturday: 3:45 PM - 4:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "CONFESSIONS (Parish Church) Saturday: 3:45 PM - 4:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “CONFESSIONS (Parish Church) Saturday: 3:45 PM - 4:15 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all four bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "Eucharistic Adoration and Benediction Wednesdays Adoration 2 PM - 5 PM Benediction 5 PM Parish Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "eef1e0dc",
+          "page": 4,
+          "said": "Eucharistic Adoration and Benediction Wednesdays Adoration 2 PM - 5 PM Benediction 5 PM Parish Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a3956970",
+          "page": 4,
+          "said": "Eucharistic Adoration and Benediction Wednesdays Adoration 2 PM - 5 PM Benediction 5 PM Parish Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e485443f",
+          "page": 4,
+          "said": "Eucharistic Adoration and Benediction Wednesdays Adoration 2 PM - 5 PM Benediction 5 PM Parish Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Eucharistic Adoration and Benediction Wednesdays Adoration 2 PM - 5 PM Benediction 5 PM Parish Church”"
+        }
+      ],
+      "rationale": "R1: printed in all four bulletins read; POLICY records Adoration with Benediction as one event with the note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-peace-hainesport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7c012eed",
+          "page": 4,
+          "said": "Solemnity of the Immaculate Conception ... December 8, 2026 Mass Schedule 9:00 AM and 6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Solemnity of the Immaculate Conception of the Blessed Virgin Mary (A Holy Day of Obligation) December 8, 2026 Mass Schedule 9:00 AM and 6:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule, dated; the 9:00 AM is the weekly Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "167ad885645cb1031492b8180e7a7fec",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T00:45:28.474433+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7c012eede3d87fd3c2065b70d673817cd3cd038d8c0de8acc46663aa9b290a06",
+        "fetched_at": "2026-11-29T17:52:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "eef1e0dc61ce866bd0a12fd57df77279b06c65412802c87629b18bb6929ed33a",
+        "fetched_at": "2026-11-24T00:09:01Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "a3956970ff0810807698a1e393af2ad36427d00d691ab5118f1f87ac428b7b62",
+        "fetched_at": "2026-11-15T16:48:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B4",
+        "content_hash": "e485443ff9e8440076d4e3bcf1aa739c1859ad46ec8f8a1b15bcc1ec6c11614a",
+        "fetched_at": "2026-11-08T15:57:06Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003822,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B4",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "DAILY MASSES Tuesday - Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "WEEKEND MASSES (Parish Church) Saturday Evening 4:30 PM (With Live Streaming)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "WEEKEND MASSES (Parish Church) Saturday Evening 4:30 PM (With Live Streaming)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "WEEKEND MASSES (Parish Church) Saturday Evening 4:30 PM (With Live Streaming)"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "WEEKEND MASSES (Parish Church) Saturday Evening 4:30 PM (With Live Streaming)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Sunday (Parish Church) 7:30 AM, 9:00 AM and 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:45",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "CONFESSIONS (Parish Church) Saturday: 3:45 PM - 4:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "CONFESSIONS (Parish Church) Saturday: 3:45 PM - 4:15 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "CONFESSIONS (Parish Church) Saturday: 3:45 PM - 4:15 PM"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "CONFESSIONS (Parish Church) Saturday: 3:45 PM - 4:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Eucharistic Adoration and Benediction Wednesdays Adoration 2 PM - 5 PM Benediction 5 PM Parish Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Eucharistic Adoration and Benediction Wednesdays Adoration 2 PM - 5 PM Benediction 5 PM Parish Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Eucharistic Adoration and Benediction Wednesdays Adoration 2 PM - 5 PM Benediction 5 PM Parish Church"
+          },
+          {
+            "bulletin": "B4",
+            "page": 4,
+            "quote": "Eucharistic Adoration and Benediction Wednesdays Adoration 2 PM - 5 PM Benediction 5 PM Parish Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-queen-of-peace-hainesport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary (A Holy Day of Obligation) December 8, 2026 Mass Schedule 9:00 AM and 6:00 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "04d6824a45ba8c1e4335a35b394ba43415054b460ce5810bdc7bbb12cd7396c7",
+    "differences": []
+  }
+}
